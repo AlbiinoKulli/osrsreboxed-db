@@ -152,7 +152,9 @@ def _forms_of_one_npc(npc_id: int, variants: list) -> bool:
         params = template_params(variant.template)
         bonuses.add(
             tuple(
-                _as_number(params.get(f"{key}{variant.version_number}", params.get(key)))
+                _as_number(
+                    params.get(f"{key}{variant.version_number}", params.get(key))
+                )
                 for key in _BONUS_KEYS
             )
         )

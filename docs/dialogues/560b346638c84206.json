@@ -179,6 +179,16 @@
                 "npc": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss."
               },
               {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "npc": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
                 "npc": "Now, did you want something else?"
               },
               {

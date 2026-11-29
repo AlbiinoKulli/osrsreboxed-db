@@ -1359,8 +1359,152 @@
                     "text": "Can you tell me more about the Abyss?",
                     "steps": [
                       {
-                        "type": "call",
-                        "branch": "c_DINR"
+                        "player": "Can you tell me more about the Abyss?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "Right... And what does it have to do with runecrafting?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "So did you discover the Abyss?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "How did you manage it?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "condition",
+                        "text": "After Temple of the Eye:",
+                        "steps": [
+                          {
+                            "type": "call",
+                            "branch": "PO1PUP"
+                          }
+                        ],
+                        "id": "MVDEyi"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "Now, did you want something else?",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "other",
+                        "id": "gjU0VF"
                       }
                     ]
                   },
@@ -1389,8 +1533,152 @@
             "text": "Can you tell me more about the Abyss?",
             "steps": [
               {
-                "type": "call",
-                "branch": "c_DINR"
+                "player": "Can you tell me more about the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Right... And what does it have to do with runecrafting?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "So did you discover the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "How did you manage it?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "PO1PUP"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "Now, did you want something else?",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "jump",
+                "reference": "other",
+                "id": "gjU0VF"
               }
             ]
           },
@@ -1474,8 +1762,152 @@
                     "text": "Can you tell me more about the Abyss?",
                     "steps": [
                       {
-                        "type": "call",
-                        "branch": "c_DINR"
+                        "player": "Can you tell me more about the Abyss?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "Right... And what does it have to do with runecrafting?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "So did you discover the Abyss?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "player": "How did you manage it?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "condition",
+                        "text": "After Temple of the Eye:",
+                        "steps": [
+                          {
+                            "type": "call",
+                            "branch": "PO1PUP"
+                          }
+                        ],
+                        "id": "MVDEyi"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Mage of Zamorak",
+                        "text": "Now, did you want something else?",
+                        "speaker_ids": [
+                          2580,
+                          2581,
+                          2582,
+                          4936,
+                          4937,
+                          4938
+                        ]
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "other",
+                        "id": "gjU0VF"
                       }
                     ]
                   },
@@ -1511,8 +1943,152 @@
             "text": "Can you tell me more about the Abyss?",
             "steps": [
               {
-                "type": "call",
-                "branch": "c_DINR"
+                "player": "Can you tell me more about the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Right... And what does it have to do with runecrafting?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "So did you discover the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "How did you manage it?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "PO1PUP"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "Now, did you want something else?",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "jump",
+                "reference": "other",
+                "id": "gjU0VF"
               }
             ]
           },
@@ -2003,8 +2579,152 @@
             "text": "Can you tell me more about the Abyss?",
             "steps": [
               {
-                "type": "call",
-                "branch": "c_DINR"
+                "player": "Can you tell me more about the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Right... And what does it have to do with runecrafting?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "So did you discover the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "How did you manage it?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "PO1PUP"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "Now, did you want something else?",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "jump",
+                "reference": "other",
+                "id": "gjU0VF"
               }
             ]
           },
@@ -2168,8 +2888,152 @@
             "text": "Can you tell me more about the Abyss?",
             "steps": [
               {
-                "type": "call",
-                "branch": "c_DINR"
+                "player": "Can you tell me more about the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Right... And what does it have to do with runecrafting?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "So did you discover the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "How did you manage it?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "PO1PUP"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "Now, did you want something else?",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "jump",
+                "reference": "other",
+                "id": "gjU0VF"
               }
             ]
           },
@@ -2257,8 +3121,152 @@
             "text": "Can you tell me more about the Abyss?",
             "steps": [
               {
-                "type": "call",
-                "branch": "c_DINR"
+                "player": "Can you tell me more about the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Right... And what does it have to do with runecrafting?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "So did you discover the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "How did you manage it?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "PO1PUP"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "Now, did you want something else?",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "jump",
+                "reference": "other",
+                "id": "gjU0VF"
               }
             ]
           },
@@ -3208,8 +4216,152 @@
             "text": "Can you tell me more about the Abyss?",
             "steps": [
               {
-                "type": "call",
-                "branch": "c_DINR"
+                "player": "Can you tell me more about the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Right... And what does it have to do with runecrafting?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "So did you discover the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "How did you manage it?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "PO1PUP"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "Now, did you want something else?",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "jump",
+                "reference": "other",
+                "id": "gjU0VF"
               }
             ]
           },
@@ -10579,8 +11731,152 @@
             "text": "Can you tell me more about the Abyss?",
             "steps": [
               {
-                "type": "call",
-                "branch": "c_DINR"
+                "player": "Can you tell me more about the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Right... And what does it have to do with runecrafting?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "So did you discover the Abyss?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "player": "How did you manage it?"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "PO1PUP"
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
+                "type": "line",
+                "speaker": "Mage of Zamorak",
+                "text": "Now, did you want something else?",
+                "speaker_ids": [
+                  2580,
+                  2581,
+                  2582,
+                  4936,
+                  4937,
+                  4938
+                ]
+              },
+              {
+                "type": "jump",
+                "reference": "other",
+                "id": "gjU0VF"
               }
             ]
           },
@@ -11598,6 +12894,26 @@
                 ]
               },
               {
+                "type": "condition",
+                "text": "After Temple of the Eye:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Mage of Zamorak",
+                    "text": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!",
+                    "speaker_ids": [
+                      2580,
+                      2581,
+                      2582,
+                      4936,
+                      4937,
+                      4938
+                    ]
+                  }
+                ],
+                "id": "MVDEyi"
+              },
+              {
                 "type": "line",
                 "speaker": "Mage of Zamorak",
                 "text": "Now, did you want something else?",
@@ -11946,14 +13262,11 @@
         ]
       }
     ],
-    "c_DINR": [
-      {
-        "player": "Can you tell me more about the Abyss?"
-      },
+    "PO1PUP": [
       {
         "type": "line",
         "speaker": "Mage of Zamorak",
-        "text": "It is a hard place to describe. We often refer to it as another plane, but that isn't quite accurate. If anything, it is more like a plane that sits between all other planes.",
+        "text": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!",
         "speaker_ids": [
           2580,
           2581,
@@ -11962,127 +13275,6 @@
           4937,
           4938
         ]
-      },
-      {
-        "player": "Right... And what does it have to do with runecrafting?"
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "In truth, nothing at all. However, it has everything to do with teleportation. You see, time and space work differently in the Abyss.",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "For example, you can travel to the Abyss, walk a few steps and then exit, only to find yourself somewhere completely different from where you entered. You might even find yourself on a different plane.",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "You can also enter the Abyss and spend days there, but on your return, only moments have passed.",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "This is why the Abyss is so useful. It can be used as an effective hub for teleportation. In fact, all teleportation that we know of uses the Abyss, you just don't realise it.",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "player": "Wait... So when I teleport, I'm actually travelling through the Abyss?"
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "In some ways, I suppose you are. Whenever you use a teleport spell, that spell is actually travelling through the Abyss and using it to link two places together.",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "player": "So did you discover the Abyss?"
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "No. Knowledge of the Abyss has existed for a long time, hence it being used for teleportation. However, we believe we may be the first to have properly gained access in centuries.",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "player": "How did you manage it?"
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "By complete accident. One of our initiates was performing a routine teleportation experiment when something went wrong. Instead of ending up at their destination, they found themselves in the Abyss.",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "type": "line",
-        "speaker": "Mage of Zamorak",
-        "text": "Now, did you want something else?",
-        "speaker_ids": [
-          2580,
-          2581,
-          2582,
-          4936,
-          4937,
-          4938
-        ]
-      },
-      {
-        "type": "jump",
-        "reference": "other",
-        "id": "gjU0VF"
       }
     ],
     "5DSrvR": [

@@ -2240,3 +2240,35 @@ def test_the_golem_capture_lines_and_the_curators_fossil_island_menu():
     ]
     # The Wiki's own wording stays where the capture words a line differently.
     assert "Damage... severe... Task... incomplete..." in json.dumps(start)
+
+
+def test_mage_of_zamorak_abyss_answer_after_temple_of_the_eye():
+    sources = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(encoding="utf-8")
+    )
+    page = json.loads(
+        (config.DATA_PATH / "dialogues" / "wiki-pages.json").read_text(encoding="utf-8")
+    )["Transcript:Mage of Zamorak"]
+    source = sources["Mage of Zamorak"]
+    raw = apply_capture_lines("Mage of Zamorak", page["wikitext"], source, page["revision"])
+    assert raw != page["wikitext"]
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines("Mage of Zamorak", "\n" + page["wikitext"], source, page["revision"])
+
+    dialogues = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8"))
+    variant = dialogues["Mage of Zamorak"]["variants"]["standard-dialogue-after-completing-enter-the-abyss"]
+    menu = next(step for step in variant if step.get("type") == "choice")["options"]
+    abyss = next(option for option in menu if option["text"] == "Can you tell me more about the Abyss?")["steps"]
+    # The Temple of the Eye line sits between the accident and the follow-up question (rsprox.net 3218, tick 2613).
+    at = next(i for i, step in enumerate(abyss) if step.get("npc", "").startswith("By complete accident."))
+    condition, follow_up = abyss[at + 1], abyss[at + 2]
+    assert (condition["type"], condition["text"]) == ("condition", "After Temple of the Eye:")
+    assert condition["steps"] == [{
+        "npc": "Of course, once we realised what had happened, we knew exactly how to safely handle it. "
+        "We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!"
+    }]
+    # Everyone gets the follow-up, outside the condition.
+    assert follow_up == {"npc": "Now, did you want something else?"}
+    # The group answer keeps the Wiki's opening sentence: one Temple of the Eye finisher's capture does not retire it.
+    group = next(option for option in menu if option["text"] == "Can you tell me more about your group?")["steps"]
+    assert group[1]["npc"].startswith("I suppose you have proven yourself trustworthy. We are a group of mages")

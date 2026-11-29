@@ -258,6 +258,12 @@ def resolve_navigation(record, anchors=None):
         while the player has no Excalibur). The option belongs to the menu, shown
         while its condition holds; parsed as it stands, the condition only ran
         after the menu had been answered and closed, so the option never showed.
+
+        The guarded option can also sit in the middle of the menu, with more
+        `{{topt}}` alternatives after the condition (Reldo before Shield of Arrav,
+        Brugsen Bursen). Those parse as a second, prompt-less choice; with no
+        `{{tselect}}` of their own they are the same menu's later options, so they
+        join it too, and so do any guarded options after them.
         """
         index = 0
         while index < len(nodes):
@@ -265,13 +271,29 @@ def resolve_navigation(record, anchors=None):
             append_trailing_guarded_options(node.get("steps", []))
             for option in node.get("options", []):
                 append_trailing_guarded_options(option.get("steps", []))
-            if node.get("type") != "choice" or not node.get("options") or node.get("_anchors"):
+            if (
+                node.get("type") != "choice"
+                or not node.get("options")
+                or node.get("_anchors")
+            ):
                 index += 1
                 continue
             end = index + 1
+            guarded = False
             while end < len(nodes):
                 condition = nodes[end]
                 branch = condition.get("steps", [])
+                if (
+                    guarded
+                    and condition.get("type") == "choice"
+                    and condition.get("options")
+                    and not condition.get("prompt")
+                    and not condition.get("_anchors")
+                    and not condition.get("_tselect")
+                ):
+                    node["options"].extend(condition["options"])
+                    end += 1
+                    continue
                 if (
                     condition.get("type") != "condition"
                     or condition.get("_anchors")
@@ -288,6 +310,7 @@ def resolve_navigation(record, anchors=None):
                 option["condition"] = condition["text"]
                 option["condition_id"] = condition["id"]
                 node["options"].append(option)
+                guarded = True
                 end += 1
             del nodes[index + 1 : end]
             index += 1
@@ -898,6 +921,7 @@ def resolve_navigation(record, anchors=None):
         node.pop("_anchor", None)
         node.pop("_anchors", None)
         node.pop("_continue_to", None)
+        node.pop("_tselect", None)
 
     from scripts.dialogues.hooks import token
 

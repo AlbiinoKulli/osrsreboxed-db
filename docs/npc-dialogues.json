@@ -185638,9 +185638,6 @@
               },
               {
                 "npc": "Here you go. One starter pack. Enjoy."
-              },
-              {
-                "type": "end"
               }
             ],
             "id": "nj39-u"
@@ -185731,9 +185728,6 @@
                           },
                           {
                             "npc": "Please yourself. You will now respawn in Lumbridge when you die. Let me know if you change your mind."
-                          },
-                          {
-                            "type": "end"
                           }
                         ]
                       },
@@ -185742,9 +185736,6 @@
                         "steps": [
                           {
                             "player": "Okay, respawning here sounds great."
-                          },
-                          {
-                            "type": "end"
                           }
                         ]
                       }
@@ -185757,12 +185748,7 @@
             "id": "31HhC1",
             "condition": "If the player is on a Deadman Mode world:",
             "condition_id": "l_rAR3"
-          }
-        ]
-      },
-      {
-        "type": "choice",
-        "options": [
+          },
           {
             "text": "Can you tell me the price of an item?",
             "steps": [
@@ -1030271,9 +1030257,6 @@
                         },
                         {
                           "player": "Great! Thank you."
-                        },
-                        {
-                          "type": "end"
                         }
                       ],
                       "hook": "quest:shield-of-arrav:start",
@@ -1030284,9 +1030267,6 @@
                       "steps": [
                         {
                           "player": "Actually, I don't think I am. Goodbye."
-                        },
-                        {
-                          "type": "end"
                         }
                       ]
                     }
@@ -1030340,9 +1030320,6 @@
                             },
                             {
                               "npc": "King Roald has been very generous with my salary, so I can spare you some coins for your trouble."
-                            },
-                            {
-                              "type": "end"
                             }
                           ]
                         },
@@ -1030363,9 +1030340,6 @@
                             },
                             {
                               "npc": "These little things seem to be everywhere these days! Perhaps you'd like them?"
-                            },
-                            {
-                              "type": "end"
                             }
                           ]
                         },
@@ -1030386,9 +1030360,6 @@
                             },
                             {
                               "npc": "My old friend Aubury sent me some runes in return for some books he wanted. Perhaps you'd like them?"
-                            },
-                            {
-                              "type": "end"
                             }
                           ]
                         }
@@ -1030401,12 +1030372,7 @@
               "id": "b6-VeS",
               "condition": "If the player has a message for him:",
               "condition_id": "FeOKl3"
-            }
-          ]
-        },
-        {
-          "type": "choice",
-          "options": [
+            },
             {
               "text": "Do you have anything to trade?",
               "steps": [

@@ -190,6 +190,49 @@ def test_identical_tie_keeps_the_previous_choice():
     assert "the first one is used" in reason
 
 
+# Forms of one NPC (Earthen Nagua): the Weakened form shares the Normal form's id, and only
+# the melee defence tells them apart.
+SHARED_FORM_ID = """{{Infobox Monster
+|version1 = Normal
+|version2 = Reinforced
+|version3 = Weakened
+|name = Earthen Nagua
+|id1 = 14420
+|id2 = 14421
+|id3 = 14420
+|combat = 128
+|hitpoints = 160
+|dslash1 = 50
+|dslash2 = 70
+|dslash3 = 0
+}}"""
+
+
+def test_forms_sharing_an_id_use_the_first_one_whatever_the_previous_choice():
+    raw = {"Earthen Nagua": SHARED_FORM_ID}
+    index = vr.build_index(raw)
+    game = vr.cache_stats({"combatLevel": 128, "stats": [1, 1, 1, 160, 1, 1]})
+    # The builder's id map keeps the last version listing an id: version 3, Weakened.
+    normal, reason = vr.resolve(
+        14420, "Earthen Nagua", game, index, raw, previous=("Earthen Nagua", "3")
+    )
+    assert normal is not None and normal.version_name == "Normal"
+    assert reason.startswith("ambiguous:")
+    reinforced, _ = vr.resolve(14421, "Earthen Nagua", game, index, raw)
+    assert reinforced is not None and reinforced.version_name == "Reinforced"
+
+
+def test_committed_output_gives_the_earthen_nagua_its_normal_defence():
+    entry = _committed(14420)
+    assert entry["wiki_url"].endswith("/Earthen_Nagua#Normal")
+    assert (
+        entry["defence_stab"],
+        entry["defence_slash"],
+        entry["defence_crush"],
+    ) == (30, 50, 50)
+    assert _committed(14421)["defence_slash"] == 70
+
+
 def test_committed_output_uses_the_level_25_wolf_for_116():
     # Regression on the regenerated output: 116 was built from the Level 11 wolf before the fix.
     entry = json.loads(

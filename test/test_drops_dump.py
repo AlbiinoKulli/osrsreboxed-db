@@ -1528,6 +1528,37 @@ def test_parameterized_included_drop_tables_do_not_vanish():
     )
 
 
+def test_whole_table_templates_give_humans_their_main_drops():
+    # Man, Woman, Thief and the other humans keep their table in {{Human drop table}}.
+    source = (
+        "{{Infobox Monster|id=3106}}\n==Drops==\n{{Human drop table}}\n"
+        "===Tertiary===\n{{DropsTableHead}}\n"
+        "{{DropsLineClue|type=easy|rarity=1/128|f2p=yes}}\n{{DropsTableBottom}}"
+    )
+    templates = {"Human drop table": """<includeonly>===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Coins===
+{{DropsTableHead}}
+{{DropsLine|name=Coins|quantity=3|rarity=38/128}}
+{{DropsLine|name=Coins|quantity=10|rarity=23/128|namenotes={{(f)}}|gemw=No}}
+{{DropsLine|name=Coins|quantity=15|rarity=90/128}}
+{{DropsTableBottom}}</includeonly><noinclude>[[Category:Drop table templates]]</noinclude>"""}
+    tables = drops_wikitext.parse_all_drop_tables(
+        source, included_templates=templates, page_title="Man"
+    )
+    assert len(tables) == 1 and tables[0].npc_ids == [3106]
+    names = [d.name for d in tables[0].drops]
+    assert names.count("Bones") == 1
+    assert sorted(d.quantity for d in tables[0].drops if d.name == "Coins") == ["15", "3"]
+    with pytest.raises(ValueError):
+        drops_wikitext.parse_all_drop_tables(
+            "==Drops==\n{{Human drop table}}", included_templates={}
+        )
+
+
 def test_included_drop_tables_fail_closed_for_missing_or_cyclic_sources():
     for templates in ({}, {"Family/Drops": "{{Family/Drops}}"}):
         with pytest.raises(ValueError):
@@ -1551,7 +1582,7 @@ def test_cached_parameterized_revenant_family_has_real_resolved_drops():
     affected = {
         name: text
         for name, text in pages.items()
-        if included_tables.template_titles(text or "")
+        if included_tables.parameterized_titles(text or "")
     }
     assert len(affected) >= 12
     for name, text in affected.items():

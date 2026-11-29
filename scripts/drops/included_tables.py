@@ -19,6 +19,21 @@ import mwparserfromhell
 
 
 DROP_ROWS = ("dropsline", "dropslineclue")
+# Whole drop tables kept in a template of their own and transcluded under a page's
+# ==Drops== heading ("{{Human drop table}}" on Man, Woman, Thief, ...). They expand like
+# the parameterized /Drops sources; without this those pages export no main table.
+WHOLE_TABLE_TEMPLATES = frozenset({"human drop table", "human drop table members"})
+
+
+def is_included_source(name):
+    name = name.strip().lower()
+    return name.endswith("/drops") or name in WHOLE_TABLE_TEMPLATES
+
+
+def parameterized_titles(text):
+    """The /Drops sources, whose rows form one exact main pool. A whole-table
+    template is ordinary drop wikitext once expanded (it may roll shared tables)."""
+    return [name for name in template_titles(text) if name.lower().endswith("/drops")]
 RATE_FIELDS = ("rarity", "altrarity")
 
 
@@ -27,7 +42,7 @@ def template_titles(text):
         dict.fromkeys(
             str(t.name).strip()
             for t in mwparserfromhell.parse(text).filter_templates()
-            if str(t.name).strip().lower().endswith("/drops")
+            if is_included_source(str(t.name))
         )
     )
 
@@ -122,7 +137,7 @@ def expand(text, templates, page_title="", stack=()):
     # Only include sources are interpreted; ordinary monster pages are unchanged.
     for template in reversed(code.filter_templates()):
         name = str(template.name).strip()
-        if not name.lower().endswith("/drops"):
+        if not is_included_source(name):
             continue
         if name in stack or name not in templates:
             raise ValueError(f"Missing or cyclic included drop template: {name}")

@@ -2058,7 +2058,7 @@ def parse_all_drop_tables(
     from scripts.drops import included_tables
 
     has_includes = (
-        bool(included_tables.template_titles(wikitext))
+        bool(included_tables.parameterized_titles(wikitext))
         and included_templates is not None
     )
     # A copied fragment does not describe this encounter's complete loot contract.

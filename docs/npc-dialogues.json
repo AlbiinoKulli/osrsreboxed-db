@@ -117984,20 +117984,15 @@
         },
         {
           "type": "condition",
-          "text": "If this is the first time the player has talked to Avan after completing Family Pest:",
+          "text": "If this is the first time the player has talked to Avan after completing Family Pest and they do not have the goldsmith gauntlets Avan made for them during Family Pest:",
           "steps": [
             {
               "npc": "As a token of my appreciation, I will happily forge you as many pairs of Goldsmith gauntlets as you desire."
             },
             {
-              "type": "input",
-              "text": "How many would you like to take?",
-              "id": "lEtW8v"
-            },
-            {
               "type": "message",
-              "text": "Avan hands you some goldsmith gauntlets.",
-              "id": "WoB3G1"
+              "text": "Avan hands you a pair of Goldsmith gauntlets.",
+              "id": "vD-A9c"
             },
             {
               "npc": "You will find the rate you gain experience when smelting gold much improved whilst wearing these gauntlets."
@@ -118009,11 +118004,11 @@
               "type": "end"
             }
           ],
-          "id": "eAVLMa"
+          "id": "NX370X"
         },
         {
           "type": "condition",
-          "text": "If the player has already talked to Avan at least once after completing Family Pest:",
+          "text": "If the player has already talked to Avan at least once after completing Family Pest, or has the goldsmith gauntlets Avan made for them during Family Pest:",
           "steps": [
             {
               "type": "choice",
@@ -118027,12 +118022,12 @@
                     {
                       "type": "input",
                       "text": "How many would you like to take?",
-                      "id": "LC9cAS"
+                      "id": "goNf0k"
                     },
                     {
                       "type": "message",
                       "text": "Avan hands you some goldsmith gauntlets.",
-                      "id": "RuHqrs"
+                      "id": "snCTDx"
                     },
                     {
                       "npc": "You will find the rate you gain experience when smelting gold much improved whilst wearing these gauntlets."
@@ -118053,7 +118048,7 @@
               ]
             }
           ],
-          "id": "pWAsiT"
+          "id": "B4YNvs"
         }
       ]
     }
@@ -319107,7 +319102,68 @@
                   ]
                 },
                 {
-                  "text": "The gauntlets are a family heirloom?"
+                  "text": "I thought these gauntlets were a family heirloom.",
+                  "steps": [
+                    {
+                      "player": "I thought these gauntlets were a family heirloom. How do you have several of them?"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dimintheis",
+                      "text": "I'm sorry for lying to you, [player name], it was just all part of the ploy to make our family seem wealthy.",
+                      "speaker_ids": [
+                        4984,
+                        12629
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dimintheis",
+                      "text": "They're not heirlooms at all, we have crates full of the things hidden away in the basement.",
+                      "speaker_ids": [
+                        4984,
+                        12629
+                      ]
+                    },
+                    {
+                      "player": "And you still think that these are an acceptable reward for what I have done for your family?"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dimintheis",
+                      "text": "It's all I have to give...",
+                      "speaker_ids": [
+                        4984,
+                        12629
+                      ]
+                    },
+                    {
+                      "player": "Very well, I do admit, they are useful."
+                    },
+                    {
+                      "type": "choice",
+                      "options": [
+                        {
+                          "text": "Could I get some more gauntlets, please?",
+                          "steps": [
+                            {
+                              "type": "jump",
+                              "reference": "above",
+                              "id": "hk0U76"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "See you another time, Dimintheis.",
+                          "steps": [
+                            {
+                              "player": "See you another time, Dimintheis."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -319214,7 +319270,68 @@
                   ]
                 },
                 {
-                  "text": "The gauntlets are a family heirloom?"
+                  "text": "I thought these gauntlets were a family heirloom.",
+                  "steps": [
+                    {
+                      "player": "I thought these gauntlets were a family heirloom. How do you have several of them?"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dimintheis",
+                      "text": "I'm sorry for lying to you, [player name], it was just all part of the ploy to make our family seem wealthy.",
+                      "speaker_ids": [
+                        4984,
+                        12629
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dimintheis",
+                      "text": "They're not heirlooms at all, we have crates full of the things hidden away in the basement.",
+                      "speaker_ids": [
+                        4984,
+                        12629
+                      ]
+                    },
+                    {
+                      "player": "And you still think that these are an acceptable reward for what I have done for your family?"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dimintheis",
+                      "text": "It's all I have to give...",
+                      "speaker_ids": [
+                        4984,
+                        12629
+                      ]
+                    },
+                    {
+                      "player": "Very well, I do admit, they are useful."
+                    },
+                    {
+                      "type": "choice",
+                      "options": [
+                        {
+                          "text": "Could I get some more gauntlets, please?",
+                          "steps": [
+                            {
+                              "type": "jump",
+                              "reference": "above",
+                              "id": "hk0U76"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "See you another time, Dimintheis.",
+                          "steps": [
+                            {
+                              "player": "See you another time, Dimintheis."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }

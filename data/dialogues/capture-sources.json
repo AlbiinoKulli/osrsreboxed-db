@@ -4608,7 +4608,7 @@
   },
   "Caleb": {
     "revision": 15255715,
-    "reason": "Wording as the revision 242 capture sends it: the chef option and the player's line ('I see you are a chef. Can you cook me anything?', tick 330), 'world's leading chefs' (331), 'I heard you brought the completed crest' in the gauntlets talk (3517), and 'I received word' and 'cooking gauntlets as you wish.' after Family Pest (6127-6128). After Family Pest the first talk asks how many pairs to take, as the repeat talk does, and the box says 'some' gauntlets (Johnathon ticks 6026-6033, Caleb 6127-6130; Avan's first-talk offer is the Wiki's, with the same prompt).",
+    "reason": "Wording as the revision 242 capture sends it: the chef option and the player's line ('I see you are a chef. Can you cook me anything?', tick 330), 'world's leading chefs' (331), 'I heard you brought the completed crest' in the gauntlets talk (3517), and 'I received word' and 'cooking gauntlets as you wish.' after Family Pest (6127-6128). After Family Pest the first talk asks how many pairs to take, as the repeat talk does, and the box says 'some' gauntlets (Johnathon ticks 6026-6033, Caleb 6127-6130). Avan's first-talk hand-out has no recording and stays the Wiki's.",
     "sources": [
       "RSProx capture FamilyCrest + FamilyPest.bin (revision 242, SHA-256 c03a509bec91e3cedcd919eca805c440c2165226418ae77198d130a493bf8e86)",
       "Transcript:Caleb revision 15255715 as cached; all other lines are parsed unchanged"
@@ -4656,7 +4656,7 @@
   },
   "Johnathon": {
     "revision": 15255817,
-    "reason": "Wording as the revision 242 capture sends it after Family Pest: 'I received word' and the offer 'as many pairs of chaos gauntlets as you wish, to say thanks.' (ticks 6026-6027). After Family Pest the first talk asks how many pairs to take, as the repeat talk does, and the box says 'some' gauntlets (Johnathon ticks 6026-6033, Caleb 6127-6130; Avan's first-talk offer is the Wiki's, with the same prompt).",
+    "reason": "Wording as the revision 242 capture sends it after Family Pest: 'I received word' and the offer 'as many pairs of chaos gauntlets as you wish, to say thanks.' (ticks 6026-6027). After Family Pest the first talk asks how many pairs to take, as the repeat talk does, and the box says 'some' gauntlets (Johnathon ticks 6026-6033, Caleb 6127-6130). Avan's first-talk hand-out has no recording and stays the Wiki's.",
     "sources": [
       "RSProx capture FamilyCrest + FamilyPest.bin (revision 242, SHA-256 c03a509bec91e3cedcd919eca805c440c2165226418ae77198d130a493bf8e86)",
       "Transcript:Johnathon revision 15255817 as cached; all other lines are parsed unchanged"
@@ -4684,7 +4684,7 @@
   },
   "Avan": {
     "revision": 15255845,
-    "reason": "Wording as the revision 242 capture sends it after Family Pest: 'I received word' (tick 6204). After Family Pest the first talk asks how many pairs to take, as the repeat talk does, and the box says 'some' gauntlets (Johnathon ticks 6026-6033, Caleb 6127-6130; Avan's first-talk offer is the Wiki's, with the same prompt).",
+    "reason": "Wording as the revision 242 capture sends it after Family Pest: 'I received word' (tick 6204). The only recorded first talk with Avan after Family Pest (opnpc1 at tick 6199) skips the hand-out: 'I received word...' (6204) goes straight to the 'Could I have some more goldsmith gauntlets, please?|You're welcome.' menu (6205), and the next talk takes the same path (6209-6217: menu, 'How many would you like to take?', 'Avan hands you some goldsmith gauntlets.'). In that run the player had taken Avan's offer during Family Pest ('That sounds good, improve them for me.', goldsmith gauntlets received at 3364) and was still wearing them (worn from 3369), whereas Johnathon and Caleb, whose offers had been declined, did play their first-talk hand-out (6026-6029, 6127-6130). So the repeat-menu branch also covers a player holding Avan's goldsmith gauntlets, and the first-talk hand-out is kept for other players. That condition is inferred from this one run (it cannot tell holding the gauntlets apart from having taken the offer); the first-talk hand-out itself has no Avan recording, so its lines are the Wiki's unchanged.",
     "sources": [
       "RSProx capture FamilyCrest + FamilyPest.bin (revision 242, SHA-256 c03a509bec91e3cedcd919eca805c440c2165226418ae77198d130a493bf8e86)",
       "Transcript:Avan revision 15255845 as cached; all other lines are parsed unchanged"
@@ -4696,12 +4696,14 @@
         "text": "* '''Avan:''' I received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
       },
       {
-        "line": 33,
-        "sha256": "efe3b8d053c47ce391dd853e5ca748527da07f077d54d93a031685fab1419a25",
-        "text": "** {{tbox|pic=Goldsmith gauntlets detail.png|Avan hands you some goldsmith gauntlets.}}",
-        "insert_before": [
-          "** {{tinput|How many would you like to take?}}"
-        ]
+        "line": 31,
+        "sha256": "8aa7631f90aa991fbe5145e4209c99ca386b80338216c53d4614298b3dad0bf1",
+        "text": "* {{tcond|If this is the first time the player has talked to Avan after completing Family Pest and they do not have the goldsmith gauntlets Avan made for them during Family Pest:}}"
+      },
+      {
+        "line": 37,
+        "sha256": "fcdee8c44b5d3f97ed8626d3dc5913da067508e2c9541c04480f05087cc12c2d",
+        "text": "* {{tcond|If the player has already talked to Avan at least once after completing Family Pest, or has the goldsmith gauntlets Avan made for them during Family Pest:}}"
       }
     ]
   },
@@ -4792,6 +4794,26 @@
         "line": 129,
         "sha256": "c5757784fbbe210203706a6a7143fa5be73f6d8fc5a1ae3fb0a365d1ec3416a4",
         "text": "** {{tbox|The sweet smell of great rewards is a distant memory.}}"
+      }
+    ]
+  },
+  "Defender of Varrock": {
+    "revision": 15341906,
+    "reason": "Dimintheis's heirloom option reads 'I thought these gauntlets were a family heirloom.' in his post-Family Pest menu as the revision 242 capture sends it (ticks 3845, 3862, 3872, 3896: 'Could I get some more gauntlets, please?|I thought these gauntlets were a family heirloom.'). The quest's two Dimintheis menus after Family Pest list the same option, so it carries that text and borrows its body from Dimintheis's page again. The quest-time menu with 'I need your help with the zombie invasion.' after Family Pest is in no recording (rsprox.net 1636, revision 226, shows only the menu before Family Pest).",
+    "sources": [
+      "RSProx capture FamilyCrest + FamilyPest.bin (revision 242, SHA-256 c03a509bec91e3cedcd919eca805c440c2165226418ae77198d130a493bf8e86)",
+      "Transcript:Defender of Varrock revision 15341906 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 778,
+        "sha256": "43755a2878019af8425f8768ff48881a3e92261588c45b04007d3efddf86fa59",
+        "text": "** {{topt|quest=No|I thought these gauntlets were a family heirloom.}}"
+      },
+      {
+        "line": 801,
+        "sha256": "43755a2878019af8425f8768ff48881a3e92261588c45b04007d3efddf86fa59",
+        "text": "** {{topt|quest=No|I thought these gauntlets were a family heirloom.}}"
       }
     ]
   },

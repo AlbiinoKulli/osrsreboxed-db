@@ -43732,29 +43732,24 @@
       "raw": "Dialogue with Charlie might be missing}}"
     },
     {
-      "line": 108,
+      "line": 92,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|below}}"
     },
     {
-      "line": 112,
+      "line": 114,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|below}}"
+    },
+    {
+      "line": 118,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 126,
+      "line": 132,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 140,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 144,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|initial}}"
     },
     {
       "line": 146,
@@ -43762,16 +43757,26 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 148,
+      "line": 150,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|initial}}"
+    },
+    {
+      "line": 152,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 263,
+      "line": 154,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 269,
       "reason": "Transcript missing"
     },
     {
-      "line": 389,
+      "line": 395,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continue}}"
     }

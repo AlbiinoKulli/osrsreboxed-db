@@ -2240,3 +2240,68 @@ def test_the_golem_capture_lines_and_the_curators_fossil_island_menu():
     ]
     # The Wiki's own wording stays where the capture words a line differently.
     assert "Damage... severe... Task... incomplete..." in json.dumps(start)
+
+
+def test_eagles_peak_ferret_offer_rejoins_the_trapped_branch():
+    source = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(
+            encoding="utf-8"
+        )
+    )["Eagles' Peak"]
+    page = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())[
+        "Transcript:Eagles' Peak"
+    ]
+    assert source["revision"] == page["revision"]
+    raw = apply_capture_lines(
+        "Eagles' Peak", page["wikitext"], source, page["revision"]
+    )
+    assert raw == apply_capture_lines(
+        "Eagles' Peak", page["wikitext"], source, page["revision"]
+    )
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines(
+            "Eagles' Peak", "\n" + page["wikitext"], source, page["revision"]
+        )
+    # The answer is a source input, not a copied output subtree.
+    corrections = json.loads(
+        (config.DATA_PATH / "dialogues" / "corrections.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    assert "Eagles' Peak" not in corrections
+
+    record = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())[
+        "Eagles' Peak"
+    ]
+    branches = record["branches"]
+    variant = record["variants"][
+        "nickolaus-s-camp-approaching-nickolaus-across-the-chasm"
+    ]
+    for menu in (
+        variant[5]["options"][0]["steps"][2],
+        branches["jump-4cc883fc2dd43345"][2],
+    ):
+        ferret, trapped = menu["options"]
+        assert (
+            ferret["text"]
+            == "Well if you gave me a ferret I could take it back for you."
+        )
+        # Capture local 1002312 (revision 243), ticks 465-475.
+        assert [
+            step.get("player") or step.get("text") for step in ferret["steps"][:5]
+        ] == [
+            "Well if you gave me a ferret I could take it back for you.",
+            "Well that's very kind of you, but I'm afraid all my equipment is down at the camp site.",
+            "I'd go with you but currently I'm somewhat, er...",
+            "Trapped?",
+            "Well I think trapped is quite a negative way of looking at it.",
+        ]
+        # Then "I will admit..." and the "Could I help at all?" menu (ticks 477-479): the same
+        # shared branch the transcript's other trapped routes call, not an inline copy.
+        rejoin = ferret["steps"][5]
+        assert len(ferret["steps"]) == 6 and rejoin["type"] == "jump"
+        [call] = rejoin["steps"]
+        assert call["type"] == "call"
+        assert branches[call["branch"]][0]["text"].startswith("I will admit however")
+        assert "I will admit" not in json.dumps(ferret["steps"][:5])
+        assert trapped["text"] == "So it's not that you're trapped then?"

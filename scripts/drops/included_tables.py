@@ -20,6 +20,20 @@ import mwparserfromhell
 
 DROP_ROWS = ("dropsline", "dropslineclue")
 RATE_FIELDS = ("rarity", "altrarity")
+# Templates that roll one exclusive tertiary pool. The first parameter is "The chance to
+# access the Wilderness Slayer Cave drop table" (the template's /doc page), and each row's
+# rate is its share of that chance.
+EXCLUSIVE_TERTIARY_TEMPLATES = ("WildernessSlayerCaveDropTable",)
+
+
+def exclusive_tertiary_titles(text):
+    return list(
+        dict.fromkeys(
+            str(t.name).strip()
+            for t in mwparserfromhell.parse(text).filter_templates()
+            if str(t.name).strip() in EXCLUSIVE_TERTIARY_TEMPLATES
+        )
+    )
 
 
 def template_titles(text):
@@ -126,22 +140,54 @@ def expand(text, templates, page_title="", stack=()):
             continue
         if name in stack or name not in templates:
             raise ValueError(f"Missing or cyclic included drop template: {name}")
-        params = {str(p.name).strip(): str(p.value) for p in template.params}
-        body = re.sub(
-            r"<noinclude>.*?</noinclude>", "", templates[name], flags=re.S | re.I
-        )
-        body = re.sub(r"</?includeonly>", "", body, flags=re.I)
-        body_code = mwparserfromhell.parse(body)
-        for argument in reversed(body_code.filter_arguments()):
-            key = str(argument.name).strip()
-            value = params.get(
-                key, str(argument.default) if argument.default is not None else ""
-            )
-            body_code.replace(argument, value)
-        body = expand(str(body_code), templates, page_title, (*stack, name))
+        body = _transclude(template, templates[name])
+        body = expand(body, templates, page_title, (*stack, name))
         body = interpret(body, page_title)
         code.replace(template, body)
     return str(code)
+
+
+def _transclude(template, source):
+    """A template call's included source with its arguments filled in."""
+    params = {str(p.name).strip(): str(p.value) for p in template.params}
+    body = re.sub(r"<noinclude>.*?</noinclude>", "", source, flags=re.S | re.I)
+    body = re.sub(r"</?includeonly>", "", body, flags=re.I)
+    code = mwparserfromhell.parse(body)
+    for argument in reversed(code.filter_arguments()):
+        key = str(argument.name).strip()
+        value = params.get(
+            key, str(argument.default) if argument.default is not None else ""
+        )
+        code.replace(argument, value)
+    return str(code)
+
+
+def take_exclusive_tertiary(text, templates, page_title=""):
+    """Take the exclusive tertiary pools out of a drop section.
+
+    :param text: Wikitext of the section.
+    :param templates: Template name to source; ``None`` leaves the section as it is.
+    :return: The section without the pool templates, and (template name, subsection
+        heading, interpreted rows) for each.
+    """
+    if templates is None:
+        return text, []
+    pools = []
+    code = mwparserfromhell.parse(text)
+    for template in code.filter_templates():
+        name = str(template.name).strip()
+        if name not in EXCLUSIVE_TERTIARY_TEMPLATES:
+            continue
+        if name not in templates:
+            raise ValueError(f"Missing exclusive drop template: {name}")
+        above = text[: text.index(str(template))]
+        headings = re.findall(r"^={2,4}\s*(.+?)\s*={2,4}[ \t]*$", above, re.M)
+        rows = interpret(_transclude(template, templates[name]), page_title)
+        pools.append((name, headings[-1] if headings else "Tertiary", rows))
+    for template in code.filter_templates():
+        if str(template.name).strip() in EXCLUSIVE_TERTIARY_TEMPLATES:
+            code.remove(template)
+    return str(code), pools
 
 
 def _escape_ifexpr_comparisons(text):

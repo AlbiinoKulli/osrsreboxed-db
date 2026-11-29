@@ -8,9 +8,10 @@ Program to generate the OSRS npc drops JSON dump.
 Reads the monster wiki page text already fetched by ``scripts.monsters.update``,
 parses every ``==Drops==`` table on those pages, and writes the dump to
 ``docs/drops-json/``. Item and npc IDs come from the databases in this
-repository. The only network access is the wiki's shared drop tables and
-include-only ``{{Uniques/...}}`` and parameterized ``{{.../Drops}}`` templates,
-all cached under ``data/drops/``.
+repository. The only network access is the wiki's shared drop tables,
+include-only ``{{Uniques/...}}``, parameterized ``{{.../Drops}}`` and exclusive
+tertiary (``{{WildernessSlayerCaveDropTable}}``) templates, all cached under
+``data/drops/``.
 
 Usage:
     python -m scripts.drops.update
@@ -192,7 +193,7 @@ def load_unique_template_wikitext(
 def load_included_template_wikitext(
     names: Iterable[str], refresh=False
 ) -> Dict[str, str]:
-    """Cache official raw source for parameterized /Drops transclusions.
+    """Cache official raw source for interpreted drop transclusions.
 
     Discover nested includes too. Missing sources abort rather than silently
     publishing an empty monster table. Raw endpoint avoids API rendering.
@@ -298,7 +299,10 @@ def generate(
         {
             name
             for text in all_wikitext.values()
-            for name in included_tables.template_titles(text or "")
+            for name in (
+                *included_tables.template_titles(text or ""),
+                *included_tables.exclusive_tertiary_titles(text or ""),
+            )
         },
         refresh=refresh_unique,
     )

@@ -140,8 +140,19 @@ def test_quantity_export_preserves_npc_mappings_and_unrelated_reward_paths():
     # pages' unnumbered dropversions (2 and 3 tables instead of 1 each).
     # Eleven ordinary revenants add two task variants each. The maledictus
     # needs encounter-specific multi-recipient loot and is deliberately unmapped.
-    assert len(dump["tables"]) == 1137
+    # The Wilderness Slayer Cave's black dragons and ice giants, and the three
+    # Ancient Prison spiritual creatures, have their own tables.
+    assert len(dump["tables"]) == 1142
     assert len(dump["npcs"]) == 3237
+    for table_id, npc_ids in (
+        ("black_dragon_drop_table_wilderness", ("7861", "7862", "7863")),
+        ("ice_giant_drop_table_wilderness", ("7878", "7879", "7880")),
+        ("spiritual_warrior_drop_table_zaros", ("11290",)),
+        ("spiritual_ranger_drop_table_zaros", ("11291",)),
+        ("spiritual_mage_drop_table_zaros", ("11292",)),
+    ):
+        for npc_id in npc_ids:
+            assert dump["npcs"][npc_id]["tables"] == [table_id]
     # TzKal-Zuk's lead-in rows now export as their own table (new in this export).
     assert dump["npcs"]["7706"]["tables"] == ["tz_kal_zuk"]
     assert {npc_id for npc_id, npc in dump["npcs"].items() if not npc["tables"]} == {

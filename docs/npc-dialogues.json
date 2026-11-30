@@ -138095,6 +138095,355 @@
       ]
     }
   },
+  "Bear Your Soul": {
+    "default": null,
+    "variants": {
+      "reading-the-journey-of-souls": [
+        {
+          "type": "message",
+          "text": "The book referred to an artefact being buried in Kourend, but the author did not specify where it was buried. Maybe you could persuade her to change her mind.",
+          "id": "PcgTh5"
+        }
+      ],
+      "talking-to-aretha": [
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "Respect the souls, traveller.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Why are all these souls here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "OL67AT"
+                }
+              ]
+            },
+            {
+              "text": "Why are you here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "nJv1m9"
+                }
+              ]
+            },
+            {
+              "text": "I've been reading your book...",
+              "steps": [
+                {
+                  "player": "I've been reading your book: 'The Journey of Souls'"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "Let me guess, traveller... did you come to ask me where the soul bearer was buried? Every mortal who reads my book seems to want to get their hands on it.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "Yes please.",
+                      "steps": [
+                        {
+                          "player": "Yes please."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "Mortals are so predictable. This is the kind of thinking that led that adventurer to break into the Guardian's cave and damage the soul bearer in the first place.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "It occurs to me, though, that even if you dig it up, the artefact is damaged. Although the Elders of Arceuus never had the knowledge to repair it, there is one who may be able to help.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "I speak of the Key Master, he who watches over the cave of the three-headed Guardian of the River. He has been there for countless years, and will have absorbed power from the River in that time.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "Now, we buried the artefact in the crypt of the Arceuus church. As I have revealed this secret to you, you will no longer be affected by the spells that prevent unwary explorers from stumbling across it.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "player": "Thanks! I'll be off now."
+                        }
+                      ]
+                    },
+                    {
+                      "text": "No, I don't want your smelly soul bearer.",
+                      "steps": [
+                        {
+                          "player": "No, I don't want your smelly soul bearer."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "Hmmph! So what do you want? I trust you will respect the souls while you are in this hallowed place.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "jump",
+                          "reference": "other",
+                          "id": "fVUX3_"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Okay, I'm respecting the souls.",
+              "steps": [
+                {
+                  "player": "Okay, I'm respecting the souls."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "digging-for-the-artefact": [
+        {
+          "type": "message",
+          "text": "You have found the soul bearer.",
+          "id": "7MEK2-"
+        }
+      ],
+      "talking-to-aretha-after-recovering-the-damaged-soul-bearer": [
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "Respect the souls, traveller.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Why are all these souls here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "OL67AT"
+                }
+              ]
+            },
+            {
+              "text": "Why are you here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "nJv1m9"
+                }
+              ]
+            },
+            {
+              "text": "About the soul bearer again...",
+              "steps": [
+                {
+                  "player": "About the soul bearer again... I've dug it up, but it's damaged."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "This should be of no surprise to you, adventurer, if you paid attention to my book. Indeed, I even spoke of this matter when I first told you where the artefact was buried.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "Although the Elders of Arceuus never had the knowledge to repair it, I told you of one who may be able to help.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "I spoke of the Key Master, he who watches over the cave of the three-headed Guardian of the River. He has been there for countless years, and will have absorbed power from the River in that time.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "player": "Oh yes, I see."
+                }
+              ]
+            },
+            {
+              "text": "Okay, I'm respecting the souls.",
+              "steps": [
+                {
+                  "player": "Okay, I'm respecting the souls."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "talking-to-the-key-master": [
+        {
+          "player": "Aretha said you might be able to repair the soul bearer for me."
+        },
+        {
+          "type": "line",
+          "speaker": "Key Master",
+          "text": "The soul bearer! You have the soul bearer! The voices speak of it often. It is from this place, yet it is not of this place.",
+          "speaker_ids": [
+            12599
+          ]
+        },
+        {
+          "player": "Will you repair it?"
+        },
+        {
+          "type": "line",
+          "speaker": "Key Master",
+          "text": "The voices tell me I can. They speak to me!",
+          "speaker_ids": [
+            12599
+          ]
+        },
+        {
+          "type": "message",
+          "text": "The Key Master repairs your soul bearer.",
+          "id": "WQNDQE"
+        },
+        {
+          "type": "line",
+          "speaker": "Key Master",
+          "text": "The voices say you must use it wisely.",
+          "speaker_ids": [
+            12599
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "What voices?"
+            },
+            {
+              "text": "Can you hear many other people around here?",
+              "steps": [
+                {
+                  "player": "Can you hear many other people around here?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Keeper of Keys",
+                  "text": "[adventurers in each cave]"
+                }
+              ]
+            },
+            {
+              "text": "Thanks, I will.",
+              "steps": [
+                {
+                  "player": "Thanks, I will."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "branches": {
+      "OL67AT": [
+        {
+          "player": "Why are all these souls here?"
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "A corporeal body is a mere flesh-temple in which the soul dwells. As the body fails, the soul loses its home. Without guidance, it would drift into oblivion.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "However, the Soul Altar provides a beacon, drawing the souls to this place where they may join the River.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "The River leads the souls through unchartable realms, transcending the plane of the world as you see it, but the three-headed Guardian keeps them safe.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "The souls are the dead of Kourend - ensure you respect the souls.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "jump",
+          "reference": "other",
+          "id": "mBH5uz"
+        }
+      ],
+      "nJv1m9": [
+        {
+          "player": "Why are you here?"
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "I am here to salute the dead of Kourend whose souls are joining the River. Ensure you respect the souls.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "jump",
+          "reference": "other",
+          "id": "HOrrhX"
+        }
+      ]
+    }
+  },
   "Beaver": {
     "default": null,
     "variants": {
@@ -677602,156 +677951,217 @@
           "npc": "Who goes there? This is no place for a human. You need to leave."
         },
         {
-          "player": "You're starting to scare me man..."
-        },
-        {
-          "npc": "I am no man! They changed me and cursed me to remain here..."
-        },
-        {
           "type": "choice",
           "options": [
             {
-              "text": "What do you mean they changed you?",
+              "text": "Why?",
               "steps": [
                 {
-                  "player": "What do you mean they changed you?"
+                  "player": "Why?"
                 },
                 {
-                  "npc": "I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+                  "npc": "The voices! The voices in my head!"
                 },
                 {
-                  "player": "What happened?"
-                },
-                {
-                  "npc": "One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
-                },
-                {
-                  "npc": "the final ingredient."
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player has not travelled to Great Kourend:",
-                  "steps": [
+                  "type": "choice",
+                  "options": [
                     {
-                      "player": "Kourend? Interesting..."
-                    }
-                  ],
-                  "id": "nXLCtQ"
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player has travelled to Great Kourend:",
-                  "steps": [
+                      "text": "Uh-oh! Tell me about those voices.",
+                      "steps": [
+                        {
+                          "player": "Uh-oh! Tell me about those voices."
+                        },
+                        {
+                          "npc": "They changed me and cursed me to remain here!"
+                        },
+                        {
+                          "type": "choice",
+                          "options": [
+                            {
+                              "text": "What do you mean they changed you?",
+                              "steps": [
+                                {
+                                  "player": "What do you mean they changed you?"
+                                },
+                                {
+                                  "npc": "I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+                                },
+                                {
+                                  "player": "What happened?"
+                                },
+                                {
+                                  "npc": "One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
+                                },
+                                {
+                                  "npc": "the final ingredient."
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player has not travelled to Great Kourend:",
+                                  "steps": [
+                                    {
+                                      "player": "Kourend? Interesting..."
+                                    }
+                                  ],
+                                  "id": "zje9rn"
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player has travelled to Great Kourend:",
+                                  "steps": [
+                                    {
+                                      "player": "Kourend? Oh yeah, I've been there."
+                                    }
+                                  ],
+                                  "id": "6GQAt0"
+                                },
+                                {
+                                  "npc": "Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
+                                },
+                                {
+                                  "npc": "began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
+                                },
+                                {
+                                  "player": "Ouch! But, you still haven't said who changed you?"
+                                },
+                                {
+                                  "npc": "Will you let me finish?"
+                                },
+                                {
+                                  "npc": "I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders."
+                                },
+                                {
+                                  "npc": "They muttered to each other in Archaic Language. After trying to get up several times, I lost hope and stared at the sky."
+                                },
+                                {
+                                  "npc": "I had given up when the tallest of the figures bent over and brought his face right to mine and spoke very softly 'We can save you, but it will come at a cost'."
+                                },
+                                {
+                                  "player": "So they saved you?"
+                                },
+                                {
+                                  "npc": "Yes, of course they saved me, but look at the cost! I have horns coming out of my head, and I'm still blind and stuck here... forever alone."
+                                },
+                                {
+                                  "type": "jump",
+                                  "reference": "other",
+                                  "id": "Efjg8H"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "What was the curse?",
+                              "steps": [
+                                {
+                                  "player": "What was the curse?"
+                                },
+                                {
+                                  "npc": "I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
+                                },
+                                {
+                                  "player": "What monstrosity? What's behind those gates?"
+                                },
+                                {
+                                  "npc": "You really do not want to know. Leave this place, human."
+                                },
+                                {
+                                  "player": "Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
+                                },
+                                {
+                                  "npc": "Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
+                                },
+                                {
+                                  "player": "But I can do it!"
+                                },
+                                {
+                                  "npc": "You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player does not have hellhounds or Cerberus herself as a slayer task:",
+                                  "steps": [
+                                    {
+                                      "npc": "THE VOICES! AAAHHHHH! Leave this place, human!"
+                                    },
+                                    {
+                                      "type": "jump",
+                                      "reference": "other",
+                                      "id": "e0QRKB"
+                                    }
+                                  ],
+                                  "id": "DoOeSZ"
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player has hellhounds or Cerberus herself as a slayer task:",
+                                  "steps": [
+                                    {
+                                      "player": "I have been charged by the slayer masters to eliminate this type of threat."
+                                    },
+                                    {
+                                      "npc": "Then you may pass... may your soul not end up consumed and forever condemned to the-"
+                                    },
+                                    {
+                                      "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
+                                    },
+                                    {
+                                      "type": "jump",
+                                      "reference": "other",
+                                      "id": "5PJJYS"
+                                    }
+                                  ],
+                                  "id": "CspKCd"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Can you hear many other people around here?",
+                              "steps": [
+                                {
+                                  "type": "call",
+                                  "branch": "4r-3Pw"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Goodbye.",
+                              "steps": [
+                                {
+                                  "player": "Goodbye."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
                     {
-                      "player": "Kourend? Oh yeah, I've been there."
+                      "text": "Can you hear many other people around here?",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "4r-3Pw"
+                        }
+                      ]
                     }
-                  ],
-                  "id": "uJ_uAV"
-                },
-                {
-                  "npc": "Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
-                },
-                {
-                  "npc": "began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
-                },
-                {
-                  "player": "Ouch! But, you still haven't said who changed you?"
-                },
-                {
-                  "npc": "Will you let me finish?"
-                },
-                {
-                  "npc": "I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders. They"
-                },
-                {
-                  "npc": "muttered to each other in Archaic Language after trying to get up several times. I lost hope and stared at the sky. I had given up when the tallest of the figures bent over and brought his face right to mine and spoke"
-                },
-                {
-                  "npc": "very softly 'We can save you, but it will come at a cost'."
-                },
-                {
-                  "player": "So they saved you?"
-                },
-                {
-                  "npc": "Yes of course they saved me but look at the cost! I have horns coming out of my head and I'm still blind and stuck here... forever alone."
-                },
-                {
-                  "type": "jump",
-                  "reference": "other",
-                  "id": "0fh6BH"
+                  ]
                 }
               ]
             },
             {
-              "text": "What was the curse?",
+              "text": "Can you hear many other people around here?",
               "steps": [
                 {
-                  "player": "What was the curse?"
-                },
-                {
-                  "npc": "I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
-                },
-                {
-                  "player": "What monstrosity? What's behind those gates?"
-                },
-                {
-                  "npc": "You really do not want to know. Leave this place human."
-                },
-                {
-                  "player": "Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
-                },
-                {
-                  "npc": "Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
-                },
-                {
-                  "player": "But I can do it!"
-                },
-                {
-                  "npc": "You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player does not have hellhounds or Cerberus herself as a slayer task:",
-                  "steps": [
-                    {
-                      "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
-                    },
-                    {
-                      "type": "jump",
-                      "reference": "other",
-                      "id": "NrZYmZ"
-                    }
-                  ],
-                  "id": "eLHU2R"
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player has hellhounds or Cerberus herself as a slayer task:",
-                  "steps": [
-                    {
-                      "player": "I have been charged by the slayer masters to eliminate this type of threat."
-                    },
-                    {
-                      "npc": "Then you may pass... may your soul not end up consumed and forever condemned to the-"
-                    },
-                    {
-                      "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
-                    },
-                    {
-                      "type": "jump",
-                      "reference": "other",
-                      "id": "nCeX3N"
-                    }
-                  ],
-                  "id": "2429x7"
+                  "type": "call",
+                  "branch": "4r-3Pw"
                 }
               ]
             },
             {
-              "text": "Goodbye.",
+              "text": "Okay, I'll leave.",
               "steps": [
                 {
-                  "player": "Goodbye."
+                  "player": "Okay, I'll leave."
                 }
               ]
             }
@@ -677793,12 +678203,39 @@
               ]
             },
             {
+              "text": "Can you hear many other people around here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "4r-3Pw"
+                }
+              ]
+            },
+            {
               "text": "Thanks, I will.",
               "steps": [
                 {
                   "player": "Thanks, I will."
                 }
               ]
+            }
+          ]
+        }
+      ],
+      "after-bear-your-soul": [
+        {
+          "player": "Thanks for repairing my soul bearer."
+        },
+        {
+          "npc": "The voices! The voices in my head!"
+        },
+        {
+          "type": "jump",
+          "id": "a5zHLw",
+          "steps": [
+            {
+              "type": "call",
+              "branch": "jump-70e95b6f428fc959"
             }
           ]
         }
@@ -677830,6 +678267,221 @@
           "type": "message",
           "text": "You are handed a torn part of a clue scroll.",
           "id": "b9JJl-"
+        }
+      ]
+    },
+    "branches": {
+      "jump-70e95b6f428fc959": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Uh-oh! Tell me about those voices.",
+              "steps": [
+                {
+                  "player": "Uh-oh! Tell me about those voices."
+                },
+                {
+                  "npc": "They changed me and cursed me to remain here!"
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "What do you mean they changed you?",
+                      "steps": [
+                        {
+                          "player": "What do you mean they changed you?"
+                        },
+                        {
+                          "npc": "I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+                        },
+                        {
+                          "player": "What happened?"
+                        },
+                        {
+                          "npc": "One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
+                        },
+                        {
+                          "npc": "the final ingredient."
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player has not travelled to Great Kourend:",
+                          "steps": [
+                            {
+                              "player": "Kourend? Interesting..."
+                            }
+                          ],
+                          "id": "zje9rn"
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player has travelled to Great Kourend:",
+                          "steps": [
+                            {
+                              "player": "Kourend? Oh yeah, I've been there."
+                            }
+                          ],
+                          "id": "6GQAt0"
+                        },
+                        {
+                          "npc": "Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
+                        },
+                        {
+                          "npc": "began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
+                        },
+                        {
+                          "player": "Ouch! But, you still haven't said who changed you?"
+                        },
+                        {
+                          "npc": "Will you let me finish?"
+                        },
+                        {
+                          "npc": "I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders."
+                        },
+                        {
+                          "npc": "They muttered to each other in Archaic Language. After trying to get up several times, I lost hope and stared at the sky."
+                        },
+                        {
+                          "npc": "I had given up when the tallest of the figures bent over and brought his face right to mine and spoke very softly 'We can save you, but it will come at a cost'."
+                        },
+                        {
+                          "player": "So they saved you?"
+                        },
+                        {
+                          "npc": "Yes, of course they saved me, but look at the cost! I have horns coming out of my head, and I'm still blind and stuck here... forever alone."
+                        },
+                        {
+                          "type": "jump",
+                          "reference": "other",
+                          "id": "Efjg8H"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "What was the curse?",
+                      "steps": [
+                        {
+                          "player": "What was the curse?"
+                        },
+                        {
+                          "npc": "I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
+                        },
+                        {
+                          "player": "What monstrosity? What's behind those gates?"
+                        },
+                        {
+                          "npc": "You really do not want to know. Leave this place, human."
+                        },
+                        {
+                          "player": "Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
+                        },
+                        {
+                          "npc": "Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
+                        },
+                        {
+                          "player": "But I can do it!"
+                        },
+                        {
+                          "npc": "You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player does not have hellhounds or Cerberus herself as a slayer task:",
+                          "steps": [
+                            {
+                              "npc": "THE VOICES! AAAHHHHH! Leave this place, human!"
+                            },
+                            {
+                              "type": "jump",
+                              "reference": "other",
+                              "id": "e0QRKB"
+                            }
+                          ],
+                          "id": "DoOeSZ"
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player has hellhounds or Cerberus herself as a slayer task:",
+                          "steps": [
+                            {
+                              "player": "I have been charged by the slayer masters to eliminate this type of threat."
+                            },
+                            {
+                              "npc": "Then you may pass... may your soul not end up consumed and forever condemned to the-"
+                            },
+                            {
+                              "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
+                            },
+                            {
+                              "type": "jump",
+                              "reference": "other",
+                              "id": "5PJJYS"
+                            }
+                          ],
+                          "id": "CspKCd"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Can you hear many other people around here?",
+                      "steps": [
+                        {
+                          "player": "Can you hear many other people around here?"
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Keeper of Keys",
+                          "text": "[adventurers in each cave]"
+                        },
+                        {
+                          "type": "end"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Goodbye.",
+                      "steps": [
+                        {
+                          "player": "Goodbye."
+                        },
+                        {
+                          "type": "end"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Can you hear many other people around here?",
+              "steps": [
+                {
+                  "player": "Can you hear many other people around here?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Keeper of Keys",
+                  "text": "[adventurers in each cave]"
+                },
+                {
+                  "type": "end"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "4r-3Pw": [
+        {
+          "player": "Can you hear many other people around here?"
+        },
+        {
+          "type": "line",
+          "speaker": "Keeper of Keys",
+          "text": "[adventurers in each cave]"
         }
       ]
     }

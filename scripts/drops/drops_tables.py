@@ -662,6 +662,42 @@ def _build_independent_rolls(
     return remaining, rolls
 
 
+def _build_tertiary_pools(
+    tertiary: List[ResolvedEntry],
+) -> Tuple[List[ResolvedEntry], List[Dict]]:
+    """Export the rows of an exclusive pool as one group: at most one of them drops."""
+    pools: Dict[str, List[ResolvedEntry]] = {}
+    remaining = []
+    for entry in tertiary:
+        if entry.roll_group:
+            pools.setdefault(entry.roll_group, []).append(entry)
+        else:
+            remaining.append(entry)
+
+    groups = []
+    for name, entries in pools.items():
+        # Each row's rate is its unconditional chance; together they are the access chance.
+        rates = [Fraction(entry.rarity_raw) for entry in entries]
+        access = sum(rates, Fraction(0))
+        if not 0 < access <= 1:
+            raise ValueError(f"Invalid exclusive tertiary pool probability: {name}")
+        normalized, denominator = _scale_pool_rates(entries, rates)
+        groups.append(
+            {
+                "type": "exclusive",
+                "source_access": {
+                    "weight": access.numerator,
+                    "out_of": access.denominator,
+                },
+                "entries": [
+                    _entry_json(replace(entry, roll_group=""), out_of=denominator)
+                    for entry in normalized
+                ],
+            }
+        )
+    return remaining, groups
+
+
 def stacked_assumed_rolls(separate_rolls: List[SeparateRoll]) -> List[SeparateRoll]:
     """Separate rolls made of several rows the wiki gives no rate for.
 
@@ -806,6 +842,47 @@ def _apply_currency_replacements(
     return entries, replacement_weight
 
 
+# The Forthos Dungeon's tattered pages: each of the three rows carries "The drop rate
+# to receive any tattered page is 1/25. When rolled, the player will receive the page
+# they have the fewest of." The rows share that one access; left as three tertiary
+# rows they roll three times as often.
+SHARED_PAGE_NOTE = re.compile(
+    r"drop rate to receive any (?:tattered )?page is 1/(\d+)", re.IGNORECASE
+)
+
+
+def _build_shared_page_group(
+    rows: List[ResolvedEntry],
+) -> Tuple[List[Dict], List[ResolvedEntry]]:
+    """Move the tertiary rows that share one access into an exclusive group."""
+    shared: List[ResolvedEntry] = []
+    denominators = set()
+    for row in rows:
+        # Baby red dragon's grubby key cites the same note; the access is the pages' only.
+        if not row.name.endswith(" page"):
+            continue
+        match = next(filter(None, map(SHARED_PAGE_NOTE.search, row.notes)), None)
+        if match:
+            shared.append(row)
+            denominators.add(int(match.group(1)))
+    if not shared:
+        return [], rows
+    if len(shared) < 2 or len(denominators) != 1:
+        raise ValueError("Unsupported shared page access")
+    denominator = denominators.pop()
+    if any((row.weight or 1, row.out_of) != (1, denominator) for row in shared):
+        raise ValueError("Page rows disagree with their shared access")
+    group = {
+        "type": "exclusive",
+        "source_access": {"weight": 1, "out_of": denominator},
+        "entries": [
+            _entry_json(replace(row, weight=1), out_of=denominator * len(shared))
+            for row in shared
+        ],
+    }
+    return [group], [row for row in rows if row not in shared]
+
+
 def build_table_spec(
     wiki_page: str, table: ParsedDropTable, items: ItemIdLookup
 ) -> DropTableSpec:
@@ -873,6 +950,9 @@ def build_table_spec(
         tertiary_groups, tertiary = build_clue_group(
             table.reward_policy, tertiary, _entry_json
         )
+    tertiary, pool_groups = _build_tertiary_pools(tertiary)
+    page_groups, tertiary = _build_shared_page_group(tertiary)
+    tertiary_groups = [*tertiary_groups, *pool_groups, *page_groups]
 
     standard_main, independent_rolls = _build_independent_rolls(main)
     standard_main, conditional_groups = _build_conditional_groups(standard_main)

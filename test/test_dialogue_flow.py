@@ -963,3 +963,115 @@ def test_myreque_curpile_quiz_is_three_random_questions_and_refusal_is_a_menu_op
     # The refusal branch keeps its own lines and the punch note.
     refusal = menu["options"][1]["steps"]
     assert [step.get("text") for step in refusal if step["type"] == "line"][-1].startswith("You do if")
+
+
+def test_condition_guarding_one_option_after_a_menu_joins_that_menu():
+    value = record(
+        "The Lady of the Lake",
+        """==After completing [[Merlin's Crystal]]==
+* '''The Lady of the Lake:''' Good day to you.
+* {{topt|Who are you?}}
+** '''Player:''' Who are you?
+** {{tact|end}}
+* {{topt|Good day.}}
+** '''Player:''' Good day.
+* {{tcond|If the player does not have [[Excalibur]] in their bank or inventory:}}
+** {{topt|I seek the sword Excalibur.}}
+*** '''Player:''' I seek the sword Excalibur.
+*** '''The Lady of the Lake:''' 500 gold coins ought to do it.
+""",
+    )
+    enrich_records({}, {"The Lady of the Lake": value}, {}, update.clean)
+    steps = value["variants"]["after-completing-merlin-s-crystal"]
+    menu = next(step for step in steps if step.get("type") == "choice")
+    assert [option["text"] for option in menu["options"]] == [
+        "Who are you?",
+        "Good day.",
+        "I seek the sword Excalibur.",
+    ]
+    guarded = menu["options"][2]
+    assert (
+        guarded["condition"]
+        == "If the player does not have Excalibur in their bank or inventory:"
+    )
+    assert guarded["condition_id"]
+    assert follow(value, guarded["steps"])[0]["player"] == "I seek the sword Excalibur."
+    # Nothing of the condition is left after the menu.
+    assert not any(step.get("type") == "condition" for step in steps)
+
+
+def test_options_after_a_guarded_option_mid_menu_stay_in_that_menu():
+    # Reldo before Shield of Arrav: the Wise Old Man's message option is guarded
+    # in the middle of the one menu its page opens, before "Do you have anything
+    # to trade?" and "What do you do?".
+    value = record(
+        "Reldo",
+        """==Before [[Shield of Arrav]] is started==
+* '''Reldo:''' Hello there.
+* {{tselect|Select an Option}}
+* {{topt|I'm in search of a quest.}}
+** '''Player:''' I'm in search of a quest.
+** {{tact|end}}
+* {{tcond|If the player has a message for him:}}
+** {{topt|The Wise Old Man of Draynor Village sent you this message.}}
+*** '''Player:''' The Wise Old Man of Draynor Village sent you this message.
+*** {{tact|end}}
+* {{topt|Do you have anything to trade?}}
+** '''Player:''' Do you have anything to trade?
+** {{tact|end}}
+* {{tcond|If the player is a member:}}
+** {{topt|Members only.}}
+*** '''Player:''' Members only.
+* {{topt|What do you do?}}
+** '''Player:''' What do you do?
+""",
+    )
+    enrich_records({}, {"Reldo": value}, {}, update.clean)
+    steps = value["variants"]["before-shield-of-arrav-is-started"]
+    menus = [step for step in steps if step.get("type") == "choice"]
+    assert [[option["text"] for option in menu["options"]] for menu in menus] == [
+        [
+            "I'm in search of a quest.",
+            "The Wise Old Man of Draynor Village sent you this message.",
+            "Do you have anything to trade?",
+            "Members only.",
+            "What do you do?",
+        ]
+    ]
+    options = menus[0]["options"]
+    assert [bool(option.get("condition")) for option in options] == [
+        False,
+        True,
+        False,
+        True,
+        False,
+    ]
+    assert follow(value, options[4]["steps"])[0]["player"] == "What do you do?"
+    assert not any(step.get("type") == "condition" for step in steps)
+    assert "_tselect" not in json.dumps(value)
+
+
+def test_a_tselect_after_a_guarded_option_still_opens_its_own_menu():
+    value = record(
+        "X",
+        """==Standard dialogue==
+* '''X:''' Hi.
+* {{topt|A}}
+** '''Player:''' A
+** {{tact|end}}
+* {{tcond|If C:}}
+** {{topt|B}}
+*** '''Player:''' B
+* {{tselect}}
+* {{topt|D}}
+** '''Player:''' D
+""",
+    )
+    enrich_records({}, {"X": value}, {}, update.clean)
+    steps = value["variants"]["standard-dialogue"]
+    menus = [step for step in steps if step.get("type") == "choice"]
+    assert [[option["text"] for option in menu["options"]] for menu in menus] == [
+        ["A", "B"],
+        ["D"],
+    ]
+    assert "_tselect" not in json.dumps(value)

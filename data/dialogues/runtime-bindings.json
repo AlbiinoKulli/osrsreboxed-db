@@ -910,6 +910,14 @@
       }
     }
   },
+  "Key Master": {
+    "navigation": {
+      "Transcript:Key Master#after-bear-your-soul/node:df71e5e1c84faa4d": {
+        "expected": "above",
+        "after": "Transcript:Key Master#standard-dialogue/node:092af74cc254fd17"
+      }
+    }
+  },
   "Ghost (Hopespear)": {
     "navigation": {
       "Transcript:Ghost (Hopespear)#hopespear-s-will-talking-to-hopespear/node:b27b884f0ee72d07": {

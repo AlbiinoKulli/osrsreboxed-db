@@ -17850,22 +17850,27 @@
   ],
   "Transcript:Key Master": [
     {
-      "line": 26,
+      "line": 32,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 38,
+      "line": 44,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 43,
+      "line": 49,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 56,
+      "line": 77,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 89,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     }
@@ -38743,6 +38748,13 @@
       "line": 512,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|initial}}"
+    }
+  ],
+  "Transcript:Bear Your Soul": [
+    {
+      "line": 26,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
     }
   ],
   "Transcript:Below Ice Mountain": [

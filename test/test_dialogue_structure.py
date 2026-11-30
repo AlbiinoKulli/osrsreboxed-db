@@ -691,31 +691,26 @@ def test_one_option_menu_before_a_gating_condition_stays_separate():
     assert steps[2]["type"] == "choice"
 
 
-def test_multi_option_menu_before_a_post_option_condition_is_kept_separate():
-    """Only the reviewed one-option split is rejoined; a wider menu's live shape is unknown."""
-    value = record(
-        "Shield of Arrav",
-        """==Black Arm Gang==
-* '''Charlie the Tramp:''' Spare some change, guv?
-* {{tselect|Select an Option}}
-* {{topt|Who are you?}}
-** '''Charlie the Tramp:''' A friend.
-* {{topt|Any idea where the Phoenix Gang are based?}}
-** '''Player:''' Any idea where the Phoenix Gang are based?
-* {{tcond|If you haven't yet paid Charlie for the information:}}
-** '''Charlie the Tramp:''' Ten coins.
-* {{topt|Okay, here you go.}}
-** '''Player:''' Okay, here you go.
-""",
+def test_holy_grail_cached_transcript_keeps_one_percival_menu():
+    """The real cached page rejoin: the whistle checks stay under "Come with me"."""
+    pages = json.loads(
+        Path("data/dialogues/quest-pages.json").read_text(encoding="utf-8")
     )
-    steps = value["variants"]["black-arm-gang"]
-    assert steps[1]["type"] == "choice"
-    assert [option["text"] for option in steps[1]["options"]] == [
-        "Who are you?",
-        "Any idea where the Phoenix Gang are based?",
+    value = record("Holy Grail", pages["Transcript:Holy Grail"]["wikitext"])
+    steps = value["variants"]["talking-to-sir-percival"]
+    menus = [step for step in steps if step.get("type") == "choice"]
+    assert len(menus) == 1
+    assert [option["text"] for option in menus[0]["options"]] == [
+        "How did you end up in a sack?",
+        "Come with me, I shall make you a king.",
+        "Your father wishes to speak to you.",
     ]
-    assert steps[2]["type"] == "condition"
-    assert steps[3]["type"] == "choice"
+    come = menus[0]["options"][1]
+    conditions = [step for step in come["steps"] if step.get("type") == "condition"]
+    assert [condition["text"] for condition in conditions] == [
+        "If the player does not have the whistle:",
+        "If the player has the magic whistle:",
+    ]
 
 
 def test_random_alternative_does_not_absorb_its_gating_condition():

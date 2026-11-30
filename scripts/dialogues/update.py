@@ -469,14 +469,6 @@ def group_options(nodes, random_options=False):
                             or (step.get("steps") and not clause_holds_option(step))
                             for step in between
                         )
-                        # Rejoin only the reviewed shape: a one-option menu followed
-                        # by a post-option {{tcond}} branch and the rest of the menu.
-                        # A multi-option menu before the condition may be two live
-                        # menus whose shape is not recorded here.
-                        and (
-                            len(option_nodes) == 1
-                            or all(step["type"] != "condition" for step in between)
-                        )
                     ):
                         # Some source pages put an option's action/end body, or a
                         # post-option {{tcond}}, at the same bullet depth before the

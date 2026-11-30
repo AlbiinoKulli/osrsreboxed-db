@@ -127,3 +127,24 @@ def test_unclosed_end_is_only_the_short_tag():
     assert UNCLOSED_END.sub(r"\1}", "** {{tact|end}\r\n*") == "** {{tact|end}}\r\n*"
     for line in ("** {{tact|end}}", "** {{tact|end}}  ", "** {{tact|other}}"):
         assert UNCLOSED_END.sub(r"\1}", line) == line
+
+
+def test_miniquest_page_repair_talk_matches_the_capture(dialogues):
+    source = load(config.DATA_PATH / "dialogues" / "capture-sources.json")[
+        "Bear Your Soul"
+    ]
+    page = load(config.DATA_PATH / "dialogues" / "quest-pages.json")[
+        "Transcript:Bear Your Soul"
+    ]
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines(
+            "Bear Your Soul", "\n" + page["wikitext"], source, page["revision"]
+        )
+    record = dialogues["Bear Your Soul"]
+    repair = record["variants"]["talking-to-the-key-master"]
+    box = next(step for step in repair if step.get("type") == "message")
+    assert box["text"] == "The Key Master repairs your soul bearer."
+    assert texts(repair) == ["What voices?", LISTEN, "Thanks, I will."]
+    listen = json.dumps(option(repair, LISTEN))
+    assert "Keeper of Keys" in listen
+    assert "[adventurers in each cave]" in listen

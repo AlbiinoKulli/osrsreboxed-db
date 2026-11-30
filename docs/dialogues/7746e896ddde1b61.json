@@ -241,9 +241,9 @@
         ]
       },
       {
-        "type": "action",
+        "type": "message",
         "text": "The Key Master repairs your soul bearer.",
-        "id": "KaWSm6"
+        "id": "WQNDQE"
       },
       {
         "type": "line",
@@ -258,6 +258,19 @@
         "options": [
           {
             "text": "What voices?"
+          },
+          {
+            "text": "Can you hear many other people around here?",
+            "steps": [
+              {
+                "player": "Can you hear many other people around here?"
+              },
+              {
+                "type": "line",
+                "speaker": "Keeper of Keys",
+                "text": "[adventurers in each cave]"
+              }
+            ]
           },
           {
             "text": "Thanks, I will.",

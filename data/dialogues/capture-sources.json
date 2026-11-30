@@ -5170,5 +5170,30 @@
         ]
       }
     ]
+  },
+  "Bear Your Soul": {
+    "revision": 15263179,
+    "reason": "The miniquest page's own copy of the repair talk, as the capture plays it: the repair is a box, not stage direction, and the menu after it also offers 'Can you hear many other people around here?', answered as on the Key Master page.",
+    "sources": [
+      "RSProx capture rsprox.net 1702 (revision 226.1, decoded transcript SHA-256 523b81e49a7d8850977ce4a8245bad200d792e06ec3e812d12a92b99959f4caa), ticks 953-965: the repair box and the menu after it",
+      "Transcript:Bear Your Soul revision 15263179 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 52,
+        "sha256": "662449ab0df721fbb0a9b86963a8d5fa50df9d3617ab8674f79df592fede0bd3",
+        "text": "* {{tbox|The Key Master repairs your soul bearer.}}"
+      },
+      {
+        "line": 55,
+        "sha256": "f3981be4a16324d8dc6e1756962daae1a0ebae2d994657a7932e21997d25854a",
+        "insert_before": [
+          "* {{topt|Can you hear many other people around here?}}",
+          "** '''Player:''' Can you hear many other people around here?",
+          "** '''Keeper of Keys:''' [adventurers in each cave]",
+          "** {{tact|end}}"
+        ]
+      }
+    ]
   }
 }

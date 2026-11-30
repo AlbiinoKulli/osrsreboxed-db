@@ -222,66 +222,60 @@
                 "prompt": "Pay 75,000 for a Ring of Shadows?",
                 "options": [
                   {
-                    "text": "Yes."
-                  }
-                ]
-              },
-              {
-                "type": "condition",
-                "text": "If the player does not have enough money:",
-                "steps": [
-                  {
-                    "player": "Seems I don't have enough coins..."
+                    "text": "Yes.",
+                    "steps": [
+                      {
+                        "type": "condition",
+                        "text": "If the player does not have enough money:",
+                        "steps": [
+                          {
+                            "player": "Seems I don't have enough coins..."
+                          },
+                          {
+                            "npc": "Well off you go then."
+                          },
+                          {
+                            "type": "end"
+                          }
+                        ],
+                        "id": "G9SFkf"
+                      },
+                      {
+                        "type": "condition",
+                        "text": "If the player has enough money but no free inventory space:",
+                        "steps": [
+                          {
+                            "npc": "You will need some space to hold it first."
+                          },
+                          {
+                            "type": "end"
+                          }
+                        ],
+                        "id": "VRRlCD"
+                      },
+                      {
+                        "type": "condition",
+                        "text": "If the player has enough money and free inventory space:",
+                        "steps": [
+                          {
+                            "type": "action",
+                            "action": "receive",
+                            "text": "a ring of shadows",
+                            "id": "rOozHf"
+                          },
+                          {
+                            "type": "message",
+                            "text": "The bandit hands you a Ring of Shadows.",
+                            "id": "ii2Zhj"
+                          },
+                          {
+                            "npc": "Take good care of that. It's very poweful."
+                          }
+                        ],
+                        "id": "dZkXZ8"
+                      }
+                    ]
                   },
-                  {
-                    "npc": "Well off you go then."
-                  },
-                  {
-                    "type": "end"
-                  }
-                ],
-                "id": "C9qC6u"
-              },
-              {
-                "type": "condition",
-                "text": "If the player has enough money but no free inventory space:",
-                "steps": [
-                  {
-                    "npc": "You will need some space to hold it first."
-                  },
-                  {
-                    "type": "end"
-                  }
-                ],
-                "id": "OJMxNR"
-              },
-              {
-                "type": "condition",
-                "text": "If the player has enough money and free inventory space:",
-                "steps": [
-                  {
-                    "type": "action",
-                    "action": "receive",
-                    "text": "a ring of shadows",
-                    "id": "mE74N8"
-                  },
-                  {
-                    "type": "message",
-                    "text": "The bandit hands you a Ring of Shadows.",
-                    "id": "u_P0xD"
-                  },
-                  {
-                    "npc": "Take good care of that. It's very poweful."
-                  },
-                  {
-                    "type": "end"
-                  }
-                ],
-                "id": "5J0_SA"
-              },
-              {
-                "type": "choice",
-                "options": [
                   {
                     "text": "No.",
                     "steps": []

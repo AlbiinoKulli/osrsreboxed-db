@@ -145,36 +145,33 @@
         "type": "choice",
         "options": [
           {
-            "text": "I lost the note."
-          }
-        ]
-      },
-      {
-        "type": "condition",
-        "text": "If the player has the note:",
-        "steps": [
-          {
-            "npc": "You already have one. Get on with you!"
+            "text": "I lost the note.",
+            "steps": [
+              {
+                "type": "condition",
+                "text": "If the player has the note:",
+                "steps": [
+                  {
+                    "npc": "You already have one. Get on with you!"
+                  },
+                  {
+                    "type": "end"
+                  }
+                ],
+                "id": "U2X0tc"
+              },
+              {
+                "type": "condition",
+                "text": "If the player does not have the note:",
+                "steps": [
+                  {
+                    "npc": "Here ya go. Take more care of it this time."
+                  }
+                ],
+                "id": "JmUzSg"
+              }
+            ]
           },
-          {
-            "type": "end"
-          }
-        ],
-        "id": "A1c6mI"
-      },
-      {
-        "type": "condition",
-        "text": "If the player does not have the note:",
-        "steps": [
-          {
-            "npc": "Here ya go. Take more care of it this time."
-          }
-        ],
-        "id": "eB6bzB"
-      },
-      {
-        "type": "choice",
-        "options": [
           {
             "text": "Yes, I should get to that.",
             "steps": []

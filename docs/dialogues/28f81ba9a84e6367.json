@@ -803,11 +803,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "M4dZdI",
+                                                "id": "LRNkil",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "jump-92c4f8f6ba680868"
+                                                    "branch": "jump-1914a1c9cf02835c"
                                                   }
                                                 ]
                                               }
@@ -819,7 +819,7 @@
                                               {
                                                 "type": "jump",
                                                 "reference": "below",
-                                                "id": "Y4NRII"
+                                                "id": "mJh8ti"
                                               }
                                             ]
                                           },
@@ -829,7 +829,7 @@
                                               {
                                                 "type": "jump",
                                                 "reference": "below",
-                                                "id": "o189k7"
+                                                "id": "0UpWlV"
                                               }
                                             ]
                                           },
@@ -838,11 +838,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "ui06Tn",
+                                                "id": "z2dZQV",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "jump-42fd9721caad2ee8"
+                                                    "branch": "jump-a3d6df8d55f366d9"
                                                   }
                                                 ]
                                               }
@@ -854,7 +854,7 @@
                                               {
                                                 "type": "jump",
                                                 "reference": "below",
-                                                "id": "kaWMa6"
+                                                "id": "8La5DM"
                                               }
                                             ]
                                           }
@@ -975,10 +975,10 @@
                                   {
                                     "type": "jump",
                                     "reference": "continue",
-                                    "id": "m--9RX"
+                                    "id": "aBO5lV"
                                   }
                                 ],
-                                "id": "rWFT6M"
+                                "id": "vL3Z4r"
                               },
                               {
                                 "type": "line",
@@ -1007,10 +1007,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "HfDW3x"
+                                    "branch": "N0fZx6"
                                   }
                                 ],
-                                "id": "qhi_xe"
+                                "id": "1o4Wsf"
                               },
                               {
                                 "type": "line",
@@ -1063,7 +1063,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "w0N41S"
+                                        "id": "eJaA75"
                                       }
                                     ]
                                   },
@@ -1072,11 +1072,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "SykeRN",
+                                        "id": "_0YZKe",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "PHZDQz"
+                                            "branch": "tiSg_A"
                                           }
                                         ]
                                       }
@@ -1248,7 +1248,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "Ib9sxa"
+                                        "id": "JZe68L"
                                       }
                                     ]
                                   },
@@ -1257,11 +1257,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "HbXkuV",
+                                        "id": "jdBXcA",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "PHZDQz"
+                                            "branch": "tiSg_A"
                                           }
                                         ]
                                       }
@@ -1325,10 +1325,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "Ds2B1E"
+                                    "branch": "NkAU4f"
                                   }
                                 ],
-                                "id": "1rr3uK"
+                                "id": "kFXvXU"
                               },
                               {
                                 "type": "line",
@@ -1360,7 +1360,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "Du1n8G"
+                                        "id": "HXC1jT"
                                       }
                                     ]
                                   },
@@ -1369,11 +1369,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "MEG2E3",
+                                        "id": "9wT9xU",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "PHZDQz"
+                                            "branch": "tiSg_A"
                                           }
                                         ]
                                       }
@@ -1511,10 +1511,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "-wmRzJ"
+                                    "branch": "-xrLMh"
                                   }
                                 ],
-                                "id": "DLmshv"
+                                "id": "hrzqWh"
                               },
                               {
                                 "type": "line",
@@ -1546,7 +1546,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "r_ecp8"
+                                        "id": "QJt7yc"
                                       }
                                     ]
                                   },
@@ -1555,11 +1555,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "VsU4CP",
+                                        "id": "xvnabJ",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "PHZDQz"
+                                            "branch": "tiSg_A"
                                           }
                                         ]
                                       }
@@ -1689,7 +1689,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "L_t4yg"
+                                        "id": "22NDRW"
                                       }
                                     ]
                                   },
@@ -1698,11 +1698,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "zKcagt",
+                                        "id": "leVQRZ",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "PHZDQz"
+                                            "branch": "tiSg_A"
                                           }
                                         ]
                                       }
@@ -1811,7 +1811,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "gP8iLV"
+                                        "id": "DVZNOJ"
                                       }
                                     ]
                                   },
@@ -1820,11 +1820,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "FUKWNN",
+                                        "id": "JYTHCH",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "PHZDQz"
+                                            "branch": "tiSg_A"
                                           }
                                         ]
                                       }
@@ -1933,7 +1933,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "QSjjU5"
+                                        "id": "1nczPj"
                                       }
                                     ]
                                   },
@@ -1942,11 +1942,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "5kRlgc",
+                                        "id": "Uh8fb6",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "PHZDQz"
+                                            "branch": "tiSg_A"
                                           }
                                         ]
                                       }
@@ -2302,11 +2302,11 @@
                                                                     "steps": [
                                                                       {
                                                                         "type": "jump",
-                                                                        "id": "M4dZdI",
+                                                                        "id": "LRNkil",
                                                                         "steps": [
                                                                           {
                                                                             "type": "call",
-                                                                            "branch": "jump-92c4f8f6ba680868"
+                                                                            "branch": "jump-1914a1c9cf02835c"
                                                                           }
                                                                         ]
                                                                       }
@@ -2317,11 +2317,11 @@
                                                                     "steps": [
                                                                       {
                                                                         "type": "jump",
-                                                                        "id": "Y4NRII",
+                                                                        "id": "mJh8ti",
                                                                         "steps": [
                                                                           {
                                                                             "type": "call",
-                                                                            "branch": "jump-d367ffa5ba77e9cf"
+                                                                            "branch": "jump-f239c9e9de2f06fe"
                                                                           }
                                                                         ]
                                                                       }
@@ -2333,7 +2333,7 @@
                                                                       {
                                                                         "type": "jump",
                                                                         "reference": "below",
-                                                                        "id": "o189k7"
+                                                                        "id": "0UpWlV"
                                                                       }
                                                                     ]
                                                                   },
@@ -2342,11 +2342,11 @@
                                                                     "steps": [
                                                                       {
                                                                         "type": "jump",
-                                                                        "id": "ui06Tn",
+                                                                        "id": "z2dZQV",
                                                                         "steps": [
                                                                           {
                                                                             "type": "call",
-                                                                            "branch": "jump-42fd9721caad2ee8"
+                                                                            "branch": "jump-a3d6df8d55f366d9"
                                                                           }
                                                                         ]
                                                                       }
@@ -2358,7 +2358,7 @@
                                                                       {
                                                                         "type": "jump",
                                                                         "reference": "below",
-                                                                        "id": "kaWMa6"
+                                                                        "id": "8La5DM"
                                                                       }
                                                                     ]
                                                                   }
@@ -2479,10 +2479,10 @@
                                                           {
                                                             "type": "jump",
                                                             "reference": "continue",
-                                                            "id": "m--9RX"
+                                                            "id": "aBO5lV"
                                                           }
                                                         ],
-                                                        "id": "rWFT6M"
+                                                        "id": "vL3Z4r"
                                                       },
                                                       {
                                                         "type": "line",
@@ -2511,10 +2511,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "HfDW3x"
+                                                            "branch": "N0fZx6"
                                                           }
                                                         ],
-                                                        "id": "qhi_xe"
+                                                        "id": "1o4Wsf"
                                                       },
                                                       {
                                                         "type": "line",
@@ -2567,7 +2567,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "w0N41S"
+                                                                "id": "eJaA75"
                                                               }
                                                             ]
                                                           },
@@ -2576,11 +2576,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "SykeRN",
+                                                                "id": "_0YZKe",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -2752,7 +2752,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "Ib9sxa"
+                                                                "id": "JZe68L"
                                                               }
                                                             ]
                                                           },
@@ -2761,11 +2761,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "HbXkuV",
+                                                                "id": "jdBXcA",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -2829,10 +2829,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "Ds2B1E"
+                                                            "branch": "NkAU4f"
                                                           }
                                                         ],
-                                                        "id": "1rr3uK"
+                                                        "id": "kFXvXU"
                                                       },
                                                       {
                                                         "type": "line",
@@ -2864,7 +2864,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "Du1n8G"
+                                                                "id": "HXC1jT"
                                                               }
                                                             ]
                                                           },
@@ -2873,11 +2873,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "MEG2E3",
+                                                                "id": "9wT9xU",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -3014,10 +3014,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "-wmRzJ"
+                                                            "branch": "-xrLMh"
                                                           }
                                                         ],
-                                                        "id": "DLmshv"
+                                                        "id": "hrzqWh"
                                                       },
                                                       {
                                                         "type": "line",
@@ -3049,7 +3049,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "r_ecp8"
+                                                                "id": "QJt7yc"
                                                               }
                                                             ]
                                                           },
@@ -3058,11 +3058,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "VsU4CP",
+                                                                "id": "xvnabJ",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -3192,7 +3192,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "L_t4yg"
+                                                                "id": "22NDRW"
                                                               }
                                                             ]
                                                           },
@@ -3201,11 +3201,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "zKcagt",
+                                                                "id": "leVQRZ",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -3314,7 +3314,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "gP8iLV"
+                                                                "id": "DVZNOJ"
                                                               }
                                                             ]
                                                           },
@@ -3323,11 +3323,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "FUKWNN",
+                                                                "id": "JYTHCH",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -3436,7 +3436,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "QSjjU5"
+                                                                "id": "1nczPj"
                                                               }
                                                             ]
                                                           },
@@ -3445,11 +3445,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "5kRlgc",
+                                                                "id": "Uh8fb6",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -3502,10 +3502,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "5nkmDT"
+                                                            "branch": "6_UC9H"
                                                           }
                                                         ],
-                                                        "id": "ICbNfa"
+                                                        "id": "0EKhtF"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -3513,10 +3513,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "EaqhLQ"
+                                                            "branch": "v-o6Jz"
                                                           }
                                                         ],
-                                                        "id": "Ovw6yX"
+                                                        "id": "FFA2g1"
                                                       },
                                                       {
                                                         "type": "line",
@@ -3674,7 +3674,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "LknBLR"
+                                                                "id": "1ClnrX"
                                                               }
                                                             ]
                                                           },
@@ -3683,11 +3683,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "pkG19T",
+                                                                "id": "FsD5Xn",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -3793,10 +3793,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "6XeE0L"
+                                                            "branch": "3LKgdr"
                                                           }
                                                         ],
-                                                        "id": "Kzpsyi"
+                                                        "id": "P8J4uC"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -3804,10 +3804,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "1_KGLw"
+                                                            "branch": "DQNPBj"
                                                           }
                                                         ],
-                                                        "id": "qWO_vD"
+                                                        "id": "8XsccP"
                                                       },
                                                       {
                                                         "type": "line",
@@ -3839,7 +3839,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "WBPVnX"
+                                                                "id": "Dh34Xg"
                                                               }
                                                             ]
                                                           },
@@ -3848,11 +3848,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "iEul__",
+                                                                "id": "JmwvFv",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -3937,10 +3937,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "9kWZ5G"
+                                                            "branch": "0Oza_0"
                                                           }
                                                         ],
-                                                        "id": "XeNVtt"
+                                                        "id": "EYf1Im"
                                                       },
                                                       {
                                                         "type": "line",
@@ -4011,10 +4011,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "vhIqo5"
+                                                            "branch": "qXXHb1"
                                                           }
                                                         ],
-                                                        "id": "1C_9Rs"
+                                                        "id": "tO0Yx7"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -4022,10 +4022,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "2d4O8L"
+                                                            "branch": "yPWZlV"
                                                           }
                                                         ],
-                                                        "id": "WQOqTr"
+                                                        "id": "s7f3GF"
                                                       },
                                                       {
                                                         "type": "line",
@@ -4057,7 +4057,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "sedI4l"
+                                                                "id": "RSU2wm"
                                                               }
                                                             ]
                                                           },
@@ -4066,11 +4066,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "gZuBpg",
+                                                                "id": "k31Gb3",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -4197,10 +4197,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "dsGd7p"
+                                                            "branch": "LiNQBQ"
                                                           }
                                                         ],
-                                                        "id": "7ZW9qz"
+                                                        "id": "U_c7_C"
                                                       },
                                                       {
                                                         "type": "line",
@@ -4253,7 +4253,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "a2wvXc"
+                                                                "id": "y8iiCg"
                                                               }
                                                             ]
                                                           },
@@ -4262,11 +4262,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "tNqzY7",
+                                                                "id": "wKUn85",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -4461,10 +4461,10 @@
                                                                 "branch": "0keLec"
                                                               }
                                                             ],
-                                                            "id": "SEvnfR"
+                                                            "id": "w6P2ok"
                                                           }
                                                         ],
-                                                        "id": "R1Idmz"
+                                                        "id": "_cDQLr"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -4576,7 +4576,7 @@
                                                                 "branch": "8-MPbm"
                                                               }
                                                             ],
-                                                            "id": "rH46G-"
+                                                            "id": "x1ZF5X"
                                                           },
                                                           {
                                                             "type": "condition",
@@ -4588,13 +4588,13 @@
                                                                 "branch": "iPpubb"
                                                               }
                                                             ],
-                                                            "id": "Vj-BZ_"
+                                                            "id": "c6N8kX"
                                                           },
                                                           {
                                                             "type": "condition",
                                                             "text": "If the player has completed Icthlarin's Little Helper but not Desert Treasure I:",
                                                             "action_source": "text",
-                                                            "id": "Kwjkb8"
+                                                            "id": "s7ATsg"
                                                           },
                                                           {
                                                             "player": "How about Tumeken, Elindis, Icthlarin and the Devourer?"
@@ -4812,10 +4812,10 @@
                                                           {
                                                             "type": "jump",
                                                             "reference": "above",
-                                                            "id": "b5qJnR"
+                                                            "id": "PPrMpc"
                                                           }
                                                         ],
-                                                        "id": "jJAv_q"
+                                                        "id": "vzy2z_"
                                                       }
                                                     ]
                                                   },
@@ -4852,10 +4852,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "-HSCKm"
+                                                            "branch": "jb_Oi2"
                                                           }
                                                         ],
-                                                        "id": "QXlq9F"
+                                                        "id": "77MrUc"
                                                       },
                                                       {
                                                         "player": "How did it all end?"
@@ -4911,7 +4911,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "TTtZaL"
+                                                                "id": "46bLiz"
                                                               }
                                                             ]
                                                           },
@@ -4920,11 +4920,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "JnT-jc",
+                                                                "id": "090Jwp",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -5009,10 +5009,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "Tk_IFR"
+                                                            "branch": "Z9S50X"
                                                           }
                                                         ],
-                                                        "id": "QPMTmQ"
+                                                        "id": "yAzzKa"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -5020,10 +5020,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "TlzTsw"
+                                                            "branch": "KUO7E_"
                                                           }
                                                         ],
-                                                        "id": "LfooAd"
+                                                        "id": "ofZCNh"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -5031,10 +5031,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "qBW-6N"
+                                                            "branch": "6e-rIf"
                                                           }
                                                         ],
-                                                        "id": "5z7vMk"
+                                                        "id": "hZGyqB"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -5042,10 +5042,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "pd1cYE"
+                                                            "branch": "HTBLho"
                                                           }
                                                         ],
-                                                        "id": "RjR6Wm"
+                                                        "id": "hm3IzC"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -5056,7 +5056,7 @@
                                                             "branch": "0d0Vy3"
                                                           }
                                                         ],
-                                                        "id": "8icrYl"
+                                                        "id": "xGpHic"
                                                       }
                                                     ]
                                                   },
@@ -5072,10 +5072,10 @@
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "qJjCyL"
+                                                            "branch": "1x4r_H"
                                                           }
                                                         ],
-                                                        "id": "xV-55F"
+                                                        "id": "H3EEKT"
                                                       },
                                                       {
                                                         "type": "condition",
@@ -5086,7 +5086,7 @@
                                                             "branch": "2V8xcR"
                                                           }
                                                         ],
-                                                        "id": "wtrvzK"
+                                                        "id": "Npm-Rz"
                                                       },
                                                       {
                                                         "type": "line",
@@ -5118,7 +5118,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "DSmGaR"
+                                                                "id": "p76awa"
                                                               }
                                                             ]
                                                           },
@@ -5127,11 +5127,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "zUoVth",
+                                                                "id": "bkoqBs",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "PHZDQz"
+                                                                    "branch": "tiSg_A"
                                                                   }
                                                                 ]
                                                               }
@@ -5346,11 +5346,11 @@
                                                         "steps": [
                                                           {
                                                             "type": "jump",
-                                                            "id": "WjU8Tg",
+                                                            "id": "s_rnJd",
                                                             "steps": [
                                                               {
                                                                 "type": "call",
-                                                                "branch": "XD1Tdr"
+                                                                "branch": "UkZfT_"
                                                               }
                                                             ]
                                                           }
@@ -5362,19 +5362,19 @@
                                                           {
                                                             "type": "jump",
                                                             "reference": "above",
-                                                            "id": "_IH4c2"
+                                                            "id": "gwAJZZ"
                                                           }
                                                         ]
                                                       }
                                                     ]
                                                   }
                                                 ],
-                                                "id": "Miom49"
+                                                "id": "C2ATf8"
                                               },
                                               {
                                                 "type": "condition",
                                                 "text": "If the player has seen the recording of the Draynor Bank Robbery:",
-                                                "id": "75mlit"
+                                                "id": "tueYJ3"
                                               },
                                               {
                                                 "type": "choice",
@@ -5642,11 +5642,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "pSWxo0",
+                                                                "id": "lqljlX",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "XD1Tdr"
+                                                                    "branch": "UkZfT_"
                                                                   }
                                                                 ]
                                                               }
@@ -5658,7 +5658,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "xzhhu4"
+                                                                "id": "GLelK6"
                                                               }
                                                             ]
                                                           },
@@ -5668,7 +5668,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "g2mvXl"
+                                                                "id": "Rh883M"
                                                               }
                                                             ]
                                                           }
@@ -5735,11 +5735,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "uM9pQk",
+                                                                "id": "Jhdbgf",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "jump-9ee0a940eb75b54f"
+                                                                    "branch": "jump-28dcb4911752292c"
                                                                   }
                                                                 ]
                                                               }
@@ -5751,7 +5751,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "wYrNFW"
+                                                                "id": "hBjajm"
                                                               }
                                                             ]
                                                           },
@@ -5761,7 +5761,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "QVDhol"
+                                                                "id": "kzRrrw"
                                                               }
                                                             ]
                                                           }
@@ -5828,11 +5828,11 @@
                                                             "steps": [
                                                               {
                                                                 "type": "jump",
-                                                                "id": "qwJUDz",
+                                                                "id": "A3d4bY",
                                                                 "steps": [
                                                                   {
                                                                     "type": "call",
-                                                                    "branch": "XD1Tdr"
+                                                                    "branch": "UkZfT_"
                                                                   }
                                                                 ]
                                                               }
@@ -5844,7 +5844,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "3WCgAU"
+                                                                "id": "Gpgn-e"
                                                               }
                                                             ]
                                                           },
@@ -5854,7 +5854,7 @@
                                                               {
                                                                 "type": "jump",
                                                                 "reference": "above",
-                                                                "id": "17zvM1"
+                                                                "id": "3Xefzk"
                                                               }
                                                             ]
                                                           }
@@ -5867,11 +5867,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "ON8mmm",
+                                                        "id": "6546aC",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "XD1Tdr"
+                                                            "branch": "UkZfT_"
                                                           }
                                                         ]
                                                       }
@@ -5941,10 +5941,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "5nkmDT"
+                                    "branch": "6_UC9H"
                                   }
                                 ],
-                                "id": "ICbNfa"
+                                "id": "0EKhtF"
                               },
                               {
                                 "type": "condition",
@@ -5952,10 +5952,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "EaqhLQ"
+                                    "branch": "v-o6Jz"
                                   }
                                 ],
-                                "id": "Ovw6yX"
+                                "id": "FFA2g1"
                               },
                               {
                                 "type": "line",
@@ -6113,7 +6113,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "LknBLR"
+                                        "id": "1ClnrX"
                                       }
                                     ]
                                   },
@@ -6122,7 +6122,7 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "pkG19T",
+                                        "id": "FsD5Xn",
                                         "steps": [
                                           {
                                             "type": "call",
@@ -6232,10 +6232,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "6XeE0L"
+                                    "branch": "3LKgdr"
                                   }
                                 ],
-                                "id": "Kzpsyi"
+                                "id": "P8J4uC"
                               },
                               {
                                 "type": "condition",
@@ -6243,10 +6243,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "1_KGLw"
+                                    "branch": "DQNPBj"
                                   }
                                 ],
-                                "id": "qWO_vD"
+                                "id": "8XsccP"
                               },
                               {
                                 "type": "line",
@@ -6278,7 +6278,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "WBPVnX"
+                                        "id": "Dh34Xg"
                                       }
                                     ]
                                   },
@@ -6287,7 +6287,7 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "iEul__",
+                                        "id": "JmwvFv",
                                         "steps": [
                                           {
                                             "type": "call",
@@ -6376,10 +6376,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "9kWZ5G"
+                                    "branch": "0Oza_0"
                                   }
                                 ],
-                                "id": "XeNVtt"
+                                "id": "EYf1Im"
                               },
                               {
                                 "type": "line",
@@ -6450,10 +6450,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "vhIqo5"
+                                    "branch": "qXXHb1"
                                   }
                                 ],
-                                "id": "1C_9Rs"
+                                "id": "tO0Yx7"
                               },
                               {
                                 "type": "condition",
@@ -6461,10 +6461,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "2d4O8L"
+                                    "branch": "yPWZlV"
                                   }
                                 ],
-                                "id": "WQOqTr"
+                                "id": "s7f3GF"
                               },
                               {
                                 "type": "line",
@@ -6496,7 +6496,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "sedI4l"
+                                        "id": "RSU2wm"
                                       }
                                     ]
                                   },
@@ -6505,7 +6505,7 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "gZuBpg",
+                                        "id": "k31Gb3",
                                         "steps": [
                                           {
                                             "type": "call",
@@ -6636,10 +6636,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "dsGd7p"
+                                    "branch": "LiNQBQ"
                                   }
                                 ],
-                                "id": "7ZW9qz"
+                                "id": "U_c7_C"
                               },
                               {
                                 "type": "line",
@@ -6692,7 +6692,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "a2wvXc"
+                                        "id": "y8iiCg"
                                       }
                                     ]
                                   },
@@ -6701,7 +6701,7 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "tNqzY7",
+                                        "id": "wKUn85",
                                         "steps": [
                                           {
                                             "type": "call",
@@ -6900,10 +6900,10 @@
                                         "branch": "0keLec"
                                       }
                                     ],
-                                    "id": "SEvnfR"
+                                    "id": "w6P2ok"
                                   }
                                 ],
-                                "id": "R1Idmz"
+                                "id": "_cDQLr"
                               },
                               {
                                 "type": "condition",
@@ -7015,7 +7015,7 @@
                                         "branch": "8-MPbm"
                                       }
                                     ],
-                                    "id": "rH46G-"
+                                    "id": "x1ZF5X"
                                   },
                                   {
                                     "type": "condition",
@@ -7027,13 +7027,13 @@
                                         "branch": "iPpubb"
                                       }
                                     ],
-                                    "id": "Vj-BZ_"
+                                    "id": "c6N8kX"
                                   },
                                   {
                                     "type": "condition",
                                     "text": "If the player has completed Icthlarin's Little Helper but not Desert Treasure I:",
                                     "action_source": "text",
-                                    "id": "Kwjkb8"
+                                    "id": "s7ATsg"
                                   },
                                   {
                                     "player": "How about Tumeken, Elindis, Icthlarin and the Devourer?"
@@ -7250,16 +7250,16 @@
                                   },
                                   {
                                     "type": "jump",
-                                    "id": "b5qJnR",
+                                    "id": "PPrMpc",
                                     "steps": [
                                       {
                                         "type": "call",
-                                        "branch": "jump-756971a0fc52dd57"
+                                        "branch": "jump-24fac927e7b4f423"
                                       }
                                     ]
                                   }
                                 ],
-                                "id": "jJAv_q"
+                                "id": "vzy2z_"
                               }
                             ]
                           },
@@ -7296,10 +7296,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "-HSCKm"
+                                    "branch": "jb_Oi2"
                                   }
                                 ],
-                                "id": "QXlq9F"
+                                "id": "77MrUc"
                               },
                               {
                                 "player": "How did it all end?"
@@ -7355,7 +7355,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "TTtZaL"
+                                        "id": "46bLiz"
                                       }
                                     ]
                                   },
@@ -7364,7 +7364,7 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "JnT-jc",
+                                        "id": "090Jwp",
                                         "steps": [
                                           {
                                             "type": "call",
@@ -7453,10 +7453,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "Tk_IFR"
+                                    "branch": "Z9S50X"
                                   }
                                 ],
-                                "id": "QPMTmQ"
+                                "id": "yAzzKa"
                               },
                               {
                                 "type": "condition",
@@ -7464,10 +7464,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "TlzTsw"
+                                    "branch": "KUO7E_"
                                   }
                                 ],
-                                "id": "LfooAd"
+                                "id": "ofZCNh"
                               },
                               {
                                 "type": "condition",
@@ -7475,10 +7475,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "qBW-6N"
+                                    "branch": "6e-rIf"
                                   }
                                 ],
-                                "id": "5z7vMk"
+                                "id": "hZGyqB"
                               },
                               {
                                 "type": "condition",
@@ -7486,10 +7486,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "pd1cYE"
+                                    "branch": "HTBLho"
                                   }
                                 ],
-                                "id": "RjR6Wm"
+                                "id": "hm3IzC"
                               },
                               {
                                 "type": "condition",
@@ -7500,7 +7500,7 @@
                                     "branch": "0d0Vy3"
                                   }
                                 ],
-                                "id": "8icrYl"
+                                "id": "xGpHic"
                               }
                             ]
                           },
@@ -7516,10 +7516,10 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "qJjCyL"
+                                    "branch": "1x4r_H"
                                   }
                                 ],
-                                "id": "xV-55F"
+                                "id": "H3EEKT"
                               },
                               {
                                 "type": "condition",
@@ -7530,7 +7530,7 @@
                                     "branch": "2V8xcR"
                                   }
                                 ],
-                                "id": "wtrvzK"
+                                "id": "Npm-Rz"
                               },
                               {
                                 "type": "line",
@@ -7562,7 +7562,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "DSmGaR"
+                                        "id": "p76awa"
                                       }
                                     ]
                                   },
@@ -7571,7 +7571,7 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "zUoVth",
+                                        "id": "bkoqBs",
                                         "steps": [
                                           {
                                             "type": "call",
@@ -7790,11 +7790,11 @@
                                 "steps": [
                                   {
                                     "type": "jump",
-                                    "id": "WjU8Tg",
+                                    "id": "s_rnJd",
                                     "steps": [
                                       {
                                         "type": "call",
-                                        "branch": "XD1Tdr"
+                                        "branch": "UkZfT_"
                                       }
                                     ]
                                   }
@@ -7806,19 +7806,19 @@
                                   {
                                     "type": "jump",
                                     "reference": "above",
-                                    "id": "_IH4c2"
+                                    "id": "gwAJZZ"
                                   }
                                 ]
                               }
                             ]
                           }
                         ],
-                        "id": "Miom49"
+                        "id": "C2ATf8"
                       },
                       {
                         "type": "condition",
                         "text": "If the player has seen the recording of the Draynor Bank Robbery:",
-                        "id": "75mlit"
+                        "id": "tueYJ3"
                       },
                       {
                         "type": "choice",
@@ -8086,11 +8086,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "pSWxo0",
+                                        "id": "lqljlX",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "XD1Tdr"
+                                            "branch": "UkZfT_"
                                           }
                                         ]
                                       }
@@ -8102,7 +8102,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "xzhhu4"
+                                        "id": "GLelK6"
                                       }
                                     ]
                                   },
@@ -8112,7 +8112,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "g2mvXl"
+                                        "id": "Rh883M"
                                       }
                                     ]
                                   }
@@ -8179,11 +8179,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "uM9pQk",
+                                        "id": "Jhdbgf",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "jump-9ee0a940eb75b54f"
+                                            "branch": "jump-28dcb4911752292c"
                                           }
                                         ]
                                       }
@@ -8195,7 +8195,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "wYrNFW"
+                                        "id": "hBjajm"
                                       }
                                     ]
                                   },
@@ -8205,7 +8205,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "QVDhol"
+                                        "id": "kzRrrw"
                                       }
                                     ]
                                   }
@@ -8272,11 +8272,11 @@
                                     "steps": [
                                       {
                                         "type": "jump",
-                                        "id": "qwJUDz",
+                                        "id": "A3d4bY",
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "XD1Tdr"
+                                            "branch": "UkZfT_"
                                           }
                                         ]
                                       }
@@ -8288,7 +8288,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "3WCgAU"
+                                        "id": "Gpgn-e"
                                       }
                                     ]
                                   },
@@ -8298,7 +8298,7 @@
                                       {
                                         "type": "jump",
                                         "reference": "above",
-                                        "id": "17zvM1"
+                                        "id": "3Xefzk"
                                       }
                                     ]
                                   }
@@ -8311,11 +8311,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "ON8mmm",
+                                "id": "6546aC",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "XD1Tdr"
+                                    "branch": "UkZfT_"
                                   }
                                 ]
                               }
@@ -8330,42 +8330,7 @@
             ]
           },
           {
-            "text": "Is there anything I can do for you?",
-            "steps": [
-              {
-                "player": "Is there anything I can do for you?"
-              },
-              {
-                "type": "line",
-                "speaker": "Wise Old Man",
-                "text": "I'm sure I can think of a few little jobs. This won't be a quest, mind you, just a little favour...",
-                "speaker_ids": [
-                  2108,
-                  2110,
-                  2111,
-                  2112,
-                  2113,
-                  4306,
-                  4307,
-                  8052,
-                  8154,
-                  8162,
-                  8170,
-                  8407,
-                  8409,
-                  8410
-                ]
-              },
-              {
-                "type": "reference",
-                "target": "Transcript:Wise Old Man",
-                "section": "Wise Old Man Tasks",
-                "text": "Continues to his tasks",
-                "id": "pb4rfy",
-                "resolved": false,
-                "page_available": true
-              }
-            ]
+            "text": "Is there anything I can do for you?"
           },
           {
             "text": "Could you check my items for junk, please?"
@@ -8758,7 +8723,7 @@
     ]
   },
   "branches": {
-    "jump-92c4f8f6ba680868": [
+    "jump-1914a1c9cf02835c": [
       {
         "type": "choice",
         "options": [
@@ -8932,11 +8897,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "M4dZdI",
+                                "id": "LRNkil",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-92c4f8f6ba680868"
+                                    "branch": "jump-1914a1c9cf02835c"
                                   }
                                 ]
                               }
@@ -8947,11 +8912,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "Y4NRII",
+                                "id": "mJh8ti",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-d367ffa5ba77e9cf"
+                                    "branch": "jump-f239c9e9de2f06fe"
                                   }
                                 ]
                               }
@@ -8963,7 +8928,7 @@
                               {
                                 "type": "jump",
                                 "reference": "below",
-                                "id": "o189k7"
+                                "id": "0UpWlV"
                               }
                             ]
                           },
@@ -8972,11 +8937,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "ui06Tn",
+                                "id": "z2dZQV",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-42fd9721caad2ee8"
+                                    "branch": "jump-a3d6df8d55f366d9"
                                   }
                                 ]
                               }
@@ -8988,7 +8953,7 @@
                               {
                                 "type": "jump",
                                 "reference": "below",
-                                "id": "kaWMa6"
+                                "id": "8La5DM"
                               }
                             ]
                           }
@@ -9132,10 +9097,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "m--9RX"
+                    "id": "aBO5lV"
                   }
                 ],
-                "id": "rWFT6M"
+                "id": "vL3Z4r"
               },
               {
                 "type": "line",
@@ -9168,10 +9133,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "DRTNZA"
+                    "id": "VWeyJD"
                   }
                 ],
-                "id": "qhi_xe"
+                "id": "1o4Wsf"
               },
               {
                 "type": "line",
@@ -9224,7 +9189,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "w0N41S"
+                        "id": "eJaA75"
                       }
                     ]
                   },
@@ -9233,11 +9198,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "SykeRN",
+                        "id": "_0YZKe",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -9409,7 +9374,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "Ib9sxa"
+                        "id": "JZe68L"
                       }
                     ]
                   },
@@ -9418,11 +9383,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "HbXkuV",
+                        "id": "jdBXcA",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -9514,10 +9479,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "_yQr4a"
+                    "id": "Jc2Wdc"
                   }
                 ],
-                "id": "1rr3uK"
+                "id": "kFXvXU"
               },
               {
                 "type": "line",
@@ -9549,7 +9514,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "Du1n8G"
+                        "id": "HXC1jT"
                       }
                     ]
                   },
@@ -9558,11 +9523,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "MEG2E3",
+                        "id": "9wT9xU",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -9575,7 +9540,7 @@
         ]
       }
     ],
-    "jump-42fd9721caad2ee8": [
+    "jump-a3d6df8d55f366d9": [
       {
         "type": "choice",
         "options": [
@@ -9777,10 +9742,10 @@
                         "type": "end"
                       }
                     ],
-                    "id": "SEvnfR"
+                    "id": "w6P2ok"
                   }
                 ],
-                "id": "R1Idmz"
+                "id": "_cDQLr"
               },
               {
                 "type": "condition",
@@ -9912,7 +9877,7 @@
                         ]
                       }
                     ],
-                    "id": "rH46G-"
+                    "id": "x1ZF5X"
                   },
                   {
                     "type": "condition",
@@ -9965,13 +9930,13 @@
                         ]
                       }
                     ],
-                    "id": "Vj-BZ_"
+                    "id": "c6N8kX"
                   },
                   {
                     "type": "condition",
                     "text": "If the player has completed Icthlarin's Little Helper but not Desert Treasure I:",
                     "action_source": "text",
-                    "id": "Kwjkb8"
+                    "id": "s7ATsg"
                   },
                   {
                     "player": "How about Tumeken, Elindis, Icthlarin and the Devourer?"
@@ -10188,16 +10153,16 @@
                   },
                   {
                     "type": "jump",
-                    "id": "b5qJnR",
+                    "id": "PPrMpc",
                     "steps": [
                       {
                         "type": "call",
-                        "branch": "jump-756971a0fc52dd57"
+                        "branch": "jump-24fac927e7b4f423"
                       }
                     ]
                   }
                 ],
-                "id": "jJAv_q"
+                "id": "vzy2z_"
               }
             ]
           },
@@ -10256,10 +10221,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "mJB361"
+                    "id": "yo5ZOR"
                   }
                 ],
-                "id": "QXlq9F"
+                "id": "77MrUc"
               },
               {
                 "player": "How did it all end?"
@@ -10315,7 +10280,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "TTtZaL"
+                        "id": "46bLiz"
                       }
                     ]
                   },
@@ -10324,7 +10289,7 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "JnT-jc",
+                        "id": "090Jwp",
                         "steps": [
                           {
                             "type": "call",
@@ -10438,10 +10403,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "2cigwV"
+                    "id": "XP-IIU"
                   }
                 ],
-                "id": "QPMTmQ"
+                "id": "yAzzKa"
               },
               {
                 "type": "condition",
@@ -10474,10 +10439,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "WkFgWv"
+                    "id": "c4add7"
                   }
                 ],
-                "id": "LfooAd"
+                "id": "ofZCNh"
               },
               {
                 "type": "condition",
@@ -10510,10 +10475,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "NYZnsD"
+                    "id": "kP1OGk"
                   }
                 ],
-                "id": "5z7vMk"
+                "id": "hZGyqB"
               },
               {
                 "type": "condition",
@@ -10546,10 +10511,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "oFZtAY"
+                    "id": "mZsCN8"
                   }
                 ],
-                "id": "RjR6Wm"
+                "id": "hm3IzC"
               },
               {
                 "type": "condition",
@@ -10580,7 +10545,7 @@
                     ]
                   }
                 ],
-                "id": "8icrYl"
+                "id": "xGpHic"
               },
               {
                 "type": "end"
@@ -10621,10 +10586,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "oy80LW"
+                    "id": "u0mCpx"
                   }
                 ],
-                "id": "xV-55F"
+                "id": "H3EEKT"
               },
               {
                 "type": "condition",
@@ -10652,7 +10617,7 @@
                     ]
                   }
                 ],
-                "id": "wtrvzK"
+                "id": "Npm-Rz"
               },
               {
                 "type": "line",
@@ -10684,7 +10649,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "DSmGaR"
+                        "id": "p76awa"
                       }
                     ]
                   },
@@ -10693,7 +10658,7 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "zUoVth",
+                        "id": "bkoqBs",
                         "steps": [
                           {
                             "type": "call",
@@ -10710,7 +10675,7 @@
         ]
       }
     ],
-    "jump-c5621a79febd6e4b": [
+    "jump-42c8471f4821ccdc": [
       {
         "player": "Thanks, maybe some other time."
       },
@@ -10739,7 +10704,7 @@
         "type": "end"
       }
     ],
-    "jump-d367ffa5ba77e9cf": [
+    "jump-f239c9e9de2f06fe": [
       {
         "type": "choice",
         "options": [
@@ -10864,10 +10829,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "kn-RiR"
+                    "id": "1QXRu1"
                   }
                 ],
-                "id": "DLmshv"
+                "id": "hrzqWh"
               },
               {
                 "type": "line",
@@ -10899,7 +10864,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "r_ecp8"
+                        "id": "QJt7yc"
                       }
                     ]
                   },
@@ -10908,11 +10873,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "VsU4CP",
+                        "id": "xvnabJ",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -11042,7 +11007,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "L_t4yg"
+                        "id": "22NDRW"
                       }
                     ]
                   },
@@ -11051,11 +11016,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "zKcagt",
+                        "id": "leVQRZ",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -11164,7 +11129,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "gP8iLV"
+                        "id": "DVZNOJ"
                       }
                     ]
                   },
@@ -11173,11 +11138,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "FUKWNN",
+                        "id": "JYTHCH",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -11286,7 +11251,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "QSjjU5"
+                        "id": "1nczPj"
                       }
                     ]
                   },
@@ -11295,11 +11260,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "5kRlgc",
+                        "id": "Uh8fb6",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -11312,7 +11277,7 @@
         ]
       }
     ],
-    "jump-674188d3aea50e4f": [
+    "jump-82e9a5da00287602": [
       {
         "player": "How can I get a hat like that?"
       },
@@ -11369,11 +11334,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "uM9pQk",
+                "id": "Jhdbgf",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-9ee0a940eb75b54f"
+                    "branch": "jump-28dcb4911752292c"
                   }
                 ]
               }
@@ -11385,7 +11350,7 @@
               {
                 "type": "jump",
                 "reference": "above",
-                "id": "wYrNFW"
+                "id": "hBjajm"
               }
             ]
           },
@@ -11395,14 +11360,14 @@
               {
                 "type": "jump",
                 "reference": "above",
-                "id": "QVDhol"
+                "id": "kzRrrw"
               }
             ]
           }
         ]
       }
     ],
-    "jump-9ee0a940eb75b54f": [
+    "jump-28dcb4911752292c": [
       {
         "player": "You should give it back, you know."
       },
@@ -11459,11 +11424,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "qwJUDz",
+                "id": "A3d4bY",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-674188d3aea50e4f"
+                    "branch": "jump-82e9a5da00287602"
                   }
                 ]
               }
@@ -11475,7 +11440,7 @@
               {
                 "type": "jump",
                 "reference": "above",
-                "id": "3WCgAU"
+                "id": "Gpgn-e"
               }
             ]
           },
@@ -11485,7 +11450,7 @@
               {
                 "type": "jump",
                 "reference": "above",
-                "id": "17zvM1"
+                "id": "3Xefzk"
               }
             ]
           }
@@ -11521,11 +11486,11 @@
         "type": "end"
       }
     ],
-    "jump-756971a0fc52dd57": [
+    "jump-24fac927e7b4f423": [
       {
         "type": "jump",
         "reference": "above",
-        "id": "b5qJnR"
+        "id": "PPrMpc"
       }
     ],
     "jump-75d097f9f6afdf7b": [
@@ -11587,23 +11552,23 @@
         ]
       }
     ],
-    "HfDW3x": [
+    "N0fZx6": [
       {
         "player": "I've dealt with them, although there are a few still knocking about."
       },
       {
         "type": "jump",
         "reference": "continue",
-        "id": "DRTNZA"
+        "id": "VWeyJD"
       }
     ],
-    "PHZDQz": [
+    "tiSg_A": [
       {
         "type": "call",
-        "branch": "jump-c5621a79febd6e4b"
+        "branch": "jump-42c8471f4821ccdc"
       }
     ],
-    "Ds2B1E": [
+    "NkAU4f": [
       {
         "player": "I've been through a portal into the lair of some ancient demon. It was in the city of Uzer."
       },
@@ -11634,20 +11599,20 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "_yQr4a"
+        "id": "Jc2Wdc"
       }
     ],
-    "-wmRzJ": [
+    "-xrLMh": [
       {
         "player": "Actually, that one's dead. I've been helping a barmy hunter who'd sworn to kill it."
       },
       {
         "type": "jump",
         "reference": "continue",
-        "id": "kn-RiR"
+        "id": "1QXRu1"
       }
     ],
-    "5nkmDT": [
+    "6_UC9H": [
       {
         "type": "line",
         "speaker": "Wise Old Man",
@@ -11672,10 +11637,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "go8j5N"
+        "id": "6DSRGv"
       }
     ],
-    "EaqhLQ": [
+    "v-o6Jz": [
       {
         "type": "line",
         "speaker": "Wise Old Man",
@@ -11700,10 +11665,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "W80hFA"
+        "id": "zaN1Ko"
       }
     ],
-    "6XeE0L": [
+    "3LKgdr": [
       {
         "type": "line",
         "speaker": "Wise Old Man",
@@ -11728,10 +11693,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "emwMV9"
+        "id": "4MRKav"
       }
     ],
-    "1_KGLw": [
+    "DQNPBj": [
       {
         "type": "line",
         "speaker": "Wise Old Man",
@@ -11759,10 +11724,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "LY0V-1"
+        "id": "gXutBU"
       }
     ],
-    "9kWZ5G": [
+    "0Oza_0": [
       {
         "player": "Yes, I've met them. They're all mad."
       },
@@ -11790,10 +11755,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "DLUSKq"
+        "id": "kvCouo"
       }
     ],
-    "vhIqo5": [
+    "qXXHb1": [
       {
         "player": "He'll be back, just you wait!"
       },
@@ -11821,10 +11786,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "u7Cs2r"
+        "id": "kSWGom"
       }
     ],
-    "2d4O8L": [
+    "yPWZlV": [
       {
         "player": "I've foiled a dastardly Zamorakian plot to have Hazeel resurrected."
       },
@@ -11852,10 +11817,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "Fp2UpN"
+        "id": "EnGNJc"
       }
     ],
-    "dsGd7p": [
+    "LiNQBQ": [
       {
         "player": "That feline statue you've got on your bookshelf there - I'm sure I saw something like that when I was in Sophanem."
       },
@@ -12066,7 +12031,7 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "5o-vbc"
+        "id": "z9_XK2"
       }
     ],
     "0keLec": [
@@ -12171,7 +12136,7 @@
         ]
       }
     ],
-    "-HSCKm": [
+    "jb_Oi2": [
       {
         "type": "line",
         "speaker": "Wise Old Man",
@@ -12196,10 +12161,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "mJB361"
+        "id": "yo5ZOR"
       }
     ],
-    "Tk_IFR": [
+    "Z9S50X": [
       {
         "player": "Hazeel will rise again, you'll see!"
       },
@@ -12227,10 +12192,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "2cigwV"
+        "id": "XP-IIU"
       }
     ],
-    "TlzTsw": [
+    "KUO7E_": [
       {
         "player": "I've foiled a dastardly Zamorakian plot to have Hazeel resurrected."
       },
@@ -12258,10 +12223,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "WkFgWv"
+        "id": "c4add7"
       }
     ],
-    "qBW-6N": [
+    "6e-rIf": [
       {
         "player": "I've defeated Lucien."
       },
@@ -12289,10 +12254,10 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "NYZnsD"
+        "id": "kP1OGk"
       }
     ],
-    "pd1cYE": [
+    "HTBLho": [
       {
         "player": "I've met Lucien. He paid me very nicely for bringing him a staff he wanted."
       },
@@ -12320,7 +12285,7 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "oFZtAY"
+        "id": "mZsCN8"
       }
     ],
     "0d0Vy3": [
@@ -12349,7 +12314,7 @@
         ]
       }
     ],
-    "qJjCyL": [
+    "1x4r_H": [
       {
         "type": "line",
         "speaker": "Wise Old Man",
@@ -12374,7 +12339,7 @@
       {
         "type": "jump",
         "reference": "continue",
-        "id": "oy80LW"
+        "id": "u0mCpx"
       }
     ],
     "2V8xcR": [
@@ -12400,10 +12365,10 @@
         ]
       }
     ],
-    "XD1Tdr": [
+    "UkZfT_": [
       {
         "type": "call",
-        "branch": "jump-674188d3aea50e4f"
+        "branch": "jump-82e9a5da00287602"
       }
     ],
     "o9eUhg": [

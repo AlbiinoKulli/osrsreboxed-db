@@ -13,7 +13,7 @@ a pattern is too tight.
 Template-derived slugs (opens/opens2/receives/gives) are exact and are not
 listed here.
 
-1129 inferred steps, 3371 left as prose.
+1129 inferred steps, 3372 left as prose.
 
 
 INFERRED condition  (228 steps, 90 distinct)
@@ -1228,7 +1228,7 @@ INFERRED teleport  (308 steps, 161 distinct)
         npcs:   Witch's House
 
 
-UNMATCHED  (3371 steps, 2083 distinct) -- still prose, no action key
+UNMATCHED  (3372 steps, 2084 distinct) -- still prose, no action key
 ------------------------------------------------------------------------
   [159] Congratulations! Quest complete!
         npcs:   A Kingdom Divided, A Porcine of Interest, A Ruff Situation, +139 more
@@ -3084,6 +3084,8 @@ UNMATCHED  (3371 steps, 2083 distinct) -- still prose, no action key
         npcs:   Another Slice of H.A.M.
   [  1] Dwarves and goblins are cheering in the crowd faving Ur-tag, Zanik, and the player
         npcs:   Another Slice of H.A.M.
+  [  1] The Key Master repairs your soul bearer.
+        npcs:   Bear Your Soul
   [  1] You have unlocked the flex emote!
         npcs:   Below Ice Mountain
   [  1] Burntof chose [losing sign].

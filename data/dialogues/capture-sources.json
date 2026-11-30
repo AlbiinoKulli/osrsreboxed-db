@@ -4895,5 +4895,280 @@
         "text": "* {{topt|I thought these gauntlets were a family heirloom.}}"
       }
     ]
+  },
+  "Key Master": {
+    "revision": 15294595,
+    "reason": "The Key Master as captures play him around Bear Your Soul. Standard dialogue: 'Who goes there?' leads to a 'Why?' menu, and the Wiki's story and curse options sit under 'Uh-oh! Tell me about those voices.', with the captured punctuation and page breaks. His menus offer 'Can you hear many other people around here?', answered as 'Keeper of Keys' with a count of players in each cave; '[adventurers in each cave]' stands for that line (captured as e.g. 'No adventurers are in the northern cave. One adventurer is in the western cave. ...'). After the miniquest the player thanks him and he goes into the same voices menu. Not captured: the player's line after 'Okay, I'll leave.' (written as the option, like the menu's other options) and the on-task branch, which keeps the Wiki's wording.",
+    "sources": [
+      "RSProx capture rsprox.net 3250 (revision 233.1, decoded transcript SHA-256 fa0074f394060ab96f40bfba5f9e23de3a0645765d9f32160c0dce8b6ce4f73e), ticks 2845-4299: after the miniquest, the voices menu, both story branches and Listen",
+      "RSProx capture rsprox.net 1702 (revision 226.1, decoded transcript SHA-256 523b81e49a7d8850977ce4a8245bad200d792e06ec3e812d12a92b99959f4caa), tick 965: the menu after the repair",
+      "Locally recorded RSProx capture 101126 (revision 227.1, a Leagues V world, decoded transcript SHA-256 fe661d65badae1373bd20e97628e78167014301c82567e56d932275f9f75f0f2), ticks 10287-10302: 'Who goes there?', its three options, 'Why?' and the voices menu",
+      "Transcript:Key Master revision 15294595 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 5,
+        "sha256": "db6755508ec1acd86af2d111afc9df489fb5aeb477d93bc29050a7734a04715c",
+        "text": "* {{topt|Why?}}"
+      },
+      {
+        "line": 6,
+        "sha256": "4a5d4cb2fd0f6ba1af1574727b6f96a339184ba1a9ccae86bfc3014d5156408c",
+        "text": "** '''Player:''' Why?"
+      },
+      {
+        "line": 7,
+        "sha256": "64de80e549c6e35737ee7c9aaf57b7a3672214f8257d54eccbb43290506caef6",
+        "text": "*** {{topt|What do you mean they changed you?}}",
+        "insert_before": [
+          "** '''Key Master:''' The voices! The voices in my head!",
+          "** {{tselect|Select an Option}}",
+          "** {{topt|Uh-oh! Tell me about those voices.}}",
+          "*** '''Player:''' Uh-oh! Tell me about those voices.",
+          "*** '''Key Master:''' They changed me and cursed me to remain here!",
+          "*** {{tselect|Select an Option}}"
+        ]
+      },
+      {
+        "line": 8,
+        "sha256": "eaecbfa367534a2f0b8646652a0f86d89b802af06164e371c4498bc80c4cdc31",
+        "text": "**** '''Player:''' What do you mean they changed you?"
+      },
+      {
+        "line": 9,
+        "sha256": "bfd13f7060bec304a348f05afac0cd71e68303ea7895c71b0b3c431715b3472e",
+        "text": "**** '''Key Master:''' I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+      },
+      {
+        "line": 10,
+        "sha256": "237ee2b534d8aee3868118a4ec38701e404308c0d2eb0f2cd241829679be643e",
+        "text": "**** '''Player:''' What happened?"
+      },
+      {
+        "line": 11,
+        "sha256": "ecc7e997f00d1ff9c3c73ccf740aed99f5be23b3182d00ffa0a7064087916232",
+        "text": "**** '''Key Master:''' One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
+      },
+      {
+        "line": 12,
+        "sha256": "69ce957d7aa00b100d509653d2704d42fd45df366ff383610cf6ec1a9f51a452",
+        "text": "**** '''Key Master:''' the final ingredient."
+      },
+      {
+        "line": 13,
+        "sha256": "f4afaec68b4b7d996b7205fb73f58d25b4cc0856d46cd241d34252370d5f2639",
+        "text": "**** {{tcond|If the player has not travelled to [[Great Kourend]]:}}"
+      },
+      {
+        "line": 14,
+        "sha256": "03781f87167ef6f4e05fd1b454fd1d76168e4d795c3f5f3cc675f70553a98383",
+        "text": "***** '''Player:''' Kourend? Interesting..."
+      },
+      {
+        "line": 15,
+        "sha256": "951a5b7de2655b60fd0acee794214e6420fa0275767ca49b0af17a86397c0332",
+        "text": "**** {{tcond|If the player has travelled to [[Great Kourend]]:}}"
+      },
+      {
+        "line": 16,
+        "sha256": "426e22e9ef0c59e90604626f3887c05835e36c0973ab20d38097ae273b29090c",
+        "text": "***** '''Player:''' Kourend? Oh yeah, I've been there."
+      },
+      {
+        "line": 17,
+        "sha256": "f4292f23f8c30df2219adb2b047e0dba33c0231a89903e36f9d83eb6f5aa30ed",
+        "text": "**** '''Key Master:''' Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
+      },
+      {
+        "line": 18,
+        "sha256": "bb8e1f9e725e180f34a6dd3e08a760b6a23b5eaec1cd132cf68d2c607ed15060",
+        "text": "**** '''Key Master:''' began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
+      },
+      {
+        "line": 19,
+        "sha256": "66942711aa7260bd8645e10d09b8e5cc85426fe4018673bf75473b523e87030d",
+        "text": "**** '''Player:''' Ouch! But, you still haven't said who changed you?"
+      },
+      {
+        "line": 20,
+        "sha256": "732caffd945a564bed6c8457c3cea747135046ebc53d50700e87d57d9a09e673",
+        "text": "**** '''Key Master:''' Will you let me finish?"
+      },
+      {
+        "line": 21,
+        "sha256": "7178a36a55c7c9ae0f392f9400184dd97b2f47d014871c9c4dd964c420539b70",
+        "text": "**** '''Key Master:''' I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders."
+      },
+      {
+        "line": 22,
+        "sha256": "c1dcd0eb32a1587b822045373940f4ab314a1421f064d48ede05d97946adf420",
+        "text": "**** '''Key Master:''' They muttered to each other in Archaic Language. After trying to get up several times, I lost hope and stared at the sky."
+      },
+      {
+        "line": 23,
+        "sha256": "8543bdf09b6a574280ee21e6566a2514445ccaa48359fcd62533a5e3deacee17",
+        "text": "**** '''Key Master:''' I had given up when the tallest of the figures bent over and brought his face right to mine and spoke very softly 'We can save you, but it will come at a cost'."
+      },
+      {
+        "line": 24,
+        "sha256": "1d8bebbc1e30ca6ab4f8fb6d363909124db85660b4e137fc83c75911622433a6",
+        "text": "**** '''Player:''' So they saved you?"
+      },
+      {
+        "line": 25,
+        "sha256": "f8cad1c8fd856ea63b602ba10e7af566308de4c281ebe83eea4f432c0d3443da",
+        "text": "**** '''Key Master:''' Yes, of course they saved me, but look at the cost! I have horns coming out of my head, and I'm still blind and stuck here... forever alone."
+      },
+      {
+        "line": 26,
+        "sha256": "55e4341560a33dc4130387a7342f5c8ee81d75ed000d313b7af054c4aa6817d2",
+        "text": "**** {{tact|other}}"
+      },
+      {
+        "line": 27,
+        "sha256": "d4b405c5ca0e83c4cb5309eb4be1c4f4741a4f799efa2b90d8171395cd8065d9",
+        "text": "*** {{topt|What was the curse?}}"
+      },
+      {
+        "line": 28,
+        "sha256": "4c47d96d865a41851cdb148a2b43136acac727f7534f0c8c447ab2b89c19cf36",
+        "text": "**** '''Player:''' What was the curse?"
+      },
+      {
+        "line": 29,
+        "sha256": "47cf1b33f2548f00bdfe92ee8d02809462dff85aed300a6fccee04751f699310",
+        "text": "**** '''Key Master:''' I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
+      },
+      {
+        "line": 30,
+        "sha256": "c4916ebf605fff48a419480901243451905a1425bae079ba7578f778cda220a8",
+        "text": "**** '''Player:''' What monstrosity? What's behind those gates?"
+      },
+      {
+        "line": 31,
+        "sha256": "2edf02fd4cd3344ad488f0c9406127b8034b30a02bfabf130718fa3d5d4fd066",
+        "text": "**** '''Key Master:''' You really do not want to know. Leave this place, human."
+      },
+      {
+        "line": 32,
+        "sha256": "7f23e1a665441e62d1b4fb86a67868528da30e4f4efee9f63afd2c7dc6d6fddb",
+        "text": "**** '''Player:''' Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
+      },
+      {
+        "line": 33,
+        "sha256": "b9472e5d017b1582157100703ae4b54f45714f71af68379a5ad4dd83f9223112",
+        "text": "**** '''Key Master:''' Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
+      },
+      {
+        "line": 34,
+        "sha256": "0341daac4c772465c33058fdf08110e7a59be357274e2a15b7820e15ebe6a211",
+        "text": "**** '''Player:''' But I can do it!"
+      },
+      {
+        "line": 35,
+        "sha256": "52c1dc1ae253361167dd7a1ec1279c9d4c85b2b9b16fbea4b5b5069b63a9ba07",
+        "text": "**** '''Key Master:''' You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
+      },
+      {
+        "line": 36,
+        "sha256": "28e770046db168a0905b6e3531ee2c4e23ba7f0ba84c980130c1c0b212c655b8",
+        "text": "**** {{tcond|If the player does not have hellhounds or Cerberus herself as a [[slayer task]]:}}"
+      },
+      {
+        "line": 37,
+        "sha256": "e90571b7a083ba109b23bd4c6632829a18cdafda25abbfff71dfd7c110c38d62",
+        "text": "***** '''Key Master:''' THE VOICES! AAAHHHHH! Leave this place, human!"
+      },
+      {
+        "line": 38,
+        "sha256": "6bf1c09e4ad503a91c2fe304c14a92c226166c4f9cd84e5010b037ce0b458059",
+        "text": "***** {{tact|other}}"
+      },
+      {
+        "line": 39,
+        "sha256": "caad8276628d62e15db1e5b084b29ff300a5c2ab6535a4d81bf2d6228a86a68d",
+        "text": "**** {{tcond|If the player has hellhounds or Cerberus herself as a [[slayer task]]:}}"
+      },
+      {
+        "line": 40,
+        "sha256": "e400a92ff104d34bce38f3c1656f0fe56ee2ff7f5a45f420f1e601d7bd93adbd",
+        "text": "***** '''Player:''' I have been charged by the slayer masters to eliminate this type of threat."
+      },
+      {
+        "line": 41,
+        "sha256": "90f6d2bb7e70a463adaaabaeb270e293d48ffa506704e5b1d0bfb1fcde2abdff",
+        "text": "***** '''Key Master:''' Then you may pass... may your soul not end up consumed and forever condemned to the-"
+      },
+      {
+        "line": 42,
+        "sha256": "e90571b7a083ba109b23bd4c6632829a18cdafda25abbfff71dfd7c110c38d62",
+        "text": "***** '''Key Master:''' THE VOICES! AAAHHHHH! Leave this place human!"
+      },
+      {
+        "line": 43,
+        "sha256": "6bf1c09e4ad503a91c2fe304c14a92c226166c4f9cd84e5010b037ce0b458059",
+        "text": "***** {{tact|other}}"
+      },
+      {
+        "line": 44,
+        "sha256": "2d647dfbd7e6fa782956c9919696de8af53a8e00bf85c36356e370ee61784022",
+        "text": "*** {{topt|Goodbye.}}",
+        "insert_before": [
+          "*** {{topt|Can you hear many other people around here?}}",
+          "**** '''Player:''' Can you hear many other people around here?",
+          "**** '''Keeper of Keys:''' [adventurers in each cave]",
+          "**** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 45,
+        "sha256": "3a7cf5b446258fc5b7abd1b8c5785e3a7be788116c1a6a50b5195532e57839ea",
+        "text": "**** '''Player:''' Goodbye."
+      },
+      {
+        "line": 46,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": "**** {{tact|end}}"
+      },
+      {
+        "line": 47,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "insert_before": [
+          "** {{topt|Can you hear many other people around here?}}",
+          "*** '''Player:''' Can you hear many other people around here?",
+          "*** '''Keeper of Keys:''' [adventurers in each cave]",
+          "*** {{tact|end}}",
+          "* {{topt|Can you hear many other people around here?}}",
+          "** '''Player:''' Can you hear many other people around here?",
+          "** '''Keeper of Keys:''' [adventurers in each cave]",
+          "** {{tact|end}}",
+          "* {{topt|Okay, I'll leave.}}",
+          "** '''Player:''' Okay, I'll leave.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 57,
+        "sha256": "f3981be4a16324d8dc6e1756962daae1a0ebae2d994657a7932e21997d25854a",
+        "insert_before": [
+          "* {{topt|Can you hear many other people around here?}}",
+          "** '''Player:''' Can you hear many other people around here?",
+          "** '''Keeper of Keys:''' [adventurers in each cave]",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 61,
+        "sha256": "88ffe04c616f36210d54e41d4dc397e8f3f07d896cc195632f940d0e219c9f87",
+        "insert_before": [
+          "==After Bear your Soul==",
+          "* '''Player:''' Thanks for repairing my soul bearer.",
+          "* '''Key Master:''' The voices! The voices in my head!",
+          "* {{tact|above}}",
+          ""
+        ]
+      }
+    ]
   }
 }

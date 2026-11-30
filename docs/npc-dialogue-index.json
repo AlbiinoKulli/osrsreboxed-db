@@ -63790,6 +63790,13 @@
         "treasure-trails-medium",
         "treasure-trails-medium-when-talked-to-again"
       ]
+    },
+    {
+      "page": "Transcript:Bear Your Soul",
+      "variants": [
+        "talking-to-aretha",
+        "talking-to-aretha-after-recovering-the-damaged-soul-bearer"
+      ]
     }
   ],
   "7044": [
@@ -109090,7 +109097,14 @@
       "variants": [
         "standard-dialogue",
         "during-bear-your-soul",
+        "after-bear-your-soul",
         "treasure-trails-master"
+      ]
+    },
+    {
+      "page": "Transcript:Bear Your Soul",
+      "variants": [
+        "talking-to-the-key-master"
       ]
     }
   ],

@@ -35814,6 +35814,9 @@
       "during-bear-your-soul": [
         "During Bear your Soul"
       ],
+      "after-bear-your-soul": [
+        "After Bear your Soul"
+      ],
       "treasure-trails-master": [
         "Treasure Trails",
         "Master"
@@ -75102,6 +75105,33 @@
       "farming-speaking-to-otto-again-after-fisting-in-a-tree": [
         "Farming",
         "Speaking to Otto again after fisting in a tree"
+      ]
+    }
+  },
+  "Transcript:Bear Your Soul": {
+    "source": {
+      "page": "Transcript:Bear Your Soul",
+      "revision": 15263179
+    },
+    "participants": [
+      "Aretha",
+      "Key Master"
+    ],
+    "sections": {
+      "reading-the-journey-of-souls": [
+        "Reading The Journey of Souls"
+      ],
+      "talking-to-aretha": [
+        "Talking to Aretha"
+      ],
+      "digging-for-the-artefact": [
+        "Digging for the artefact"
+      ],
+      "talking-to-aretha-after-recovering-the-damaged-soul-bearer": [
+        "Talking to Aretha after recovering the damaged soul bearer"
+      ],
+      "talking-to-the-key-master": [
+        "Talking to the Key Master"
       ]
     }
   },

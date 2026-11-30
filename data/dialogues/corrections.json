@@ -5738,5 +5738,411 @@
         }
       }
     ]
+  },
+  "Vampyre Slayer": {
+    "reason": "Live OSRS since the 30 June 2026 rewrite has three Dr Harlow entrypoints the wiki transcript does not write. With a beer already held, his beer request is followed by the menu \"Alright, here you go.|No. I think you've had enough.\". After the beer is handed over and the chat is left, talking again opens on the player's \"So, about Count Draynor...\" and goes on to the stake. Using a beer on him hands it over without the \"Yes, here you go.\" line. The stake speech moves to one shared branch; its words are unchanged. No capture picks either option of the new menu, so what follows them reuses the transcript's own replies to the same choices.",
+    "sources": [
+      "RSProx capture 105341 (rev 240, 2026-08-16): the menu after \"Now, buy ush a beer.\"; a beer used on Dr Harlow, \"Cheersh, matey...\", \"Now, about Count Draynor...\"",
+      "RSProx capture 105579 (rev 241, 2026-10-27): the same menu",
+      "RSProx capture 105381 (rev 241, 2026-10-13): \"So, about Count Draynor...\" opening each talk after the beer",
+      "https://oldschool.runescape.wiki/w/Transcript:Vampyre_Slayer?oldid=15313161"
+    ],
+    "base_sha256": "343242bce169ea7d2c3ccd4a4a0ed3ac6ca28dc92b7b1da508a2aef81711c611",
+    "audited_sha256": "45ace1dec9fdc512217a7fc56ee422d4c7fe9ea35a1c8fdb070462af3a7c467d",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "branches",
+          "harlow-stake"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Yesh, Count Draynor! The evil nashty vampyre that no one's ever sheen! Every nowsh and then, some adventurer... theysh go and try to kill him, but none of 'em ever comesh back."
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "You want to havesh a go? Then don't be likesh them! Be prepared! Vampyres... Theysh hard to kill. Some... maybe imposhible."
+          },
+          {
+            "player": "So how do I make sure I'm prepared?"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Most vampyres regenerate. Yoush need to stop them. I knowsh a few ways, but the easiest ish a stake. Here, You can havesh thish one."
+          },
+          {
+            "type": "message",
+            "text": "Dr Harlow hands you a stake.",
+            "id": "jJK9QV"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Takesh that to Draynor Manor. Find the vampyre inshide and show him what for! When hesh weak, use a hammer to drive the stake in! Mosht general stores have them."
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Oh, and yoush should take some garlic with you as well. Vampyres don't likesh garlic."
+          },
+          {
+            "player": "Garlic? Hmm... I'll see if Morgan knows where I can get some."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "You said no one's ever seen Count Draynor?",
+                "steps": [
+                  {
+                    "player": "You said no one's ever seen Count Draynor?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "No, butsh every now and then someonesh tried to kill him."
+                  },
+                  {
+                    "player": "But they've never come back? Meaning someone or something killed them most likely. Presumably Count Draynor?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Yesh, I'd say so."
+                  },
+                  {
+                    "player": "So why does he never leave his manor?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Who knowsh. Most likely he's grown too weak to do ssho."
+                  },
+                  {
+                    "player": "Weak? So he shouldn't be too hard to kill then?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Even a weak vampyre ish very dangerous. Just go ashk those other adventurers thatsh never came back."
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "What do I need to do again?",
+                        "steps": [
+                          {
+                            "player": "What do I need to do again?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Dr Harlow",
+                            "text": "Go to Draynor Manor. Find the vampyre inshide and show him what for! When hesh weak, use a hammer to drive that stake I gave you in! Mosht general stores have them."
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Dr Harlow",
+                            "text": "Oh, and yoush should take some garlic with you as well. Vampyres don't likesh garlic."
+                          },
+                          {
+                            "player": "Garlic? Hmm... I'll see if Morgan knows where I can get some."
+                          },
+                          {
+                            "type": "jump",
+                            "reference": "other",
+                            "id": "97n8f_"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "So you were once a proper vampyre hunter?",
+                        "steps": [
+                          {
+                            "type": "jump",
+                            "id": "XZpCok",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "jump-a9dda60e951d81d5"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'd best get going.",
+                        "steps": [
+                          {
+                            "type": "jump",
+                            "id": "aZFS0Y",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "jump-566892e7ad89097f"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "So you were once a proper vampyre hunter?",
+                "steps": [
+                  {
+                    "player": "So you were once a proper vampyre hunter?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Yesh! I travelled their homeland to the easht. Morytania! I killed lotsh of vampyres over there!"
+                  },
+                  {
+                    "player": "What was the most dangerous vampyre you killed?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Dangerous? Oh, well... Ish never killed one of the really dangerous ones."
+                  },
+                  {
+                    "player": "Why not?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Can't. Theysh too strong. Nothing cansh hurt them."
+                  },
+                  {
+                    "player": "Oh... But what if Count Draynor's like that?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Yoush don't get many vampyres around here. Pretty much none, actshually. There's speshial magic that stops them coming over here. Any that are here... theysh weak... and trapped."
+                  },
+                  {
+                    "player": "So how come you've never tried to kill him yourself?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Why bother? Hesh not killed anyone in a long time, so no one really caresh about him that much, apart from the odd adventurer thatsh looking to prove themshelves."
+                  },
+                  {
+                    "player": "I see. Fair enough."
+                  },
+                  {
+                    "type": "choice",
+                    "options": []
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "other",
+                    "id": "eu9wZz"
+                  }
+                ]
+              },
+              {
+                "text": "I'd best get going.",
+                "steps": [
+                  {
+                    "player": "I'd best get going."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Harlow",
+                    "text": "Good luck, matey..."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow-talking-to-him-again",
+          1,
+          "options",
+          1,
+          "steps"
+        ],
+        "expected": "b759deecacf3c9a4b79b0574ed5a23e0752389bb7bf169662669b60c80a47621",
+        "value": [
+          {
+            "player": "Yes, here you go."
+          },
+          {
+            "type": "message",
+            "text": "You give a beer to Dr Harlow.",
+            "id": "BokFvm"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Cheersh, matey..."
+          },
+          {
+            "player": "Now, about Count Draynor..."
+          },
+          {
+            "type": "call",
+            "branch": "harlow-stake"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow-after-giving-the-beer"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "So, about Count Draynor..."
+          },
+          {
+            "type": "call",
+            "branch": "harlow-stake"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow-using-a-beer-on-him"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "message",
+            "text": "You give a beer to Dr Harlow.",
+            "id": "BokFvm"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Cheersh, matey..."
+          },
+          {
+            "player": "Now, about Count Draynor..."
+          },
+          {
+            "type": "call",
+            "branch": "harlow-stake"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow",
+          1,
+          "options",
+          0,
+          "steps",
+          6
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player has a beer:",
+          "id": "vampyre-slayer:beer-in-hand",
+          "steps": [
+            {
+              "type": "choice",
+              "options": [
+                {
+                  "text": "Alright, here you go.",
+                  "steps": [
+                    {
+                      "player": "Alright, here you go."
+                    },
+                    {
+                      "type": "message",
+                      "text": "You give a beer to Dr Harlow.",
+                      "id": "BokFvm"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dr Harlow",
+                      "text": "Cheersh, matey..."
+                    },
+                    {
+                      "player": "Now, about Count Draynor..."
+                    },
+                    {
+                      "type": "call",
+                      "branch": "harlow-stake"
+                    }
+                  ]
+                },
+                {
+                  "text": "No. I think you've had enough.",
+                  "steps": [
+                    {
+                      "player": "No. I think you've had enough."
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dr Harlow",
+                      "text": "No help for yoush then."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Vampyre Slayer",
+          "sections",
+          "dr-harlow-after-giving-the-beer"
+        ],
+        "expected": null,
+        "value": [
+          "Dr Harlow",
+          "Talking to him again",
+          "Capture: talking again after the beer"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Vampyre Slayer",
+          "sections",
+          "dr-harlow-using-a-beer-on-him"
+        ],
+        "expected": null,
+        "value": [
+          "Dr Harlow",
+          "Talking to him again",
+          "Capture: using a beer on him"
+        ]
+      }
+    ]
   }
 }

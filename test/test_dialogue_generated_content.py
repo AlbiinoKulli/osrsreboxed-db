@@ -66,11 +66,16 @@ def test_source_derived_dialogues_keep_the_audited_content():
         "Misthalin Mystery",
         "Murder Mystery",
         "Tai Bwo Wannai Trio",
-        "Vampyre Slayer",
         "Rug Merchant",
         "Shantay",
     }
     assert not fixed & corrections.keys()
+    # Vampyre Slayer's warning stays parsed from the source; its correction only adds
+    # captured Dr Harlow entrypoints.
+    assert not any(
+        "starting-off" in change["path"]
+        for change in corrections["Vampyre Slayer"]["changes"]
+    )
 
     night = data["A Night at the Theatre"]
     crystals = [

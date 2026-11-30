@@ -73,11 +73,19 @@ def test_captured_wording_is_layered_over_the_reviewed_revision():
     assert source["revision"] == page["revision"]
     lines = page["wikitext"].splitlines()
     for fix in source["lines"]:
-        assert hashlib.sha256(lines[fix["line"] - 1].encode()).hexdigest() == fix["sha256"]
-    raw = apply_capture_lines("Curse of the Empty Lord", page["wikitext"], source, page["revision"])
-    assert raw == apply_capture_lines("Curse of the Empty Lord", page["wikitext"], source, page["revision"])
+        assert (
+            hashlib.sha256(lines[fix["line"] - 1].encode()).hexdigest() == fix["sha256"]
+        )
+    raw = apply_capture_lines(
+        "Curse of the Empty Lord", page["wikitext"], source, page["revision"]
+    )
+    assert raw == apply_capture_lines(
+        "Curse of the Empty Lord", page["wikitext"], source, page["revision"]
+    )
     with pytest.raises(ValueError, match="Stale dialogue capture source"):
-        apply_capture_lines("Curse of the Empty Lord", page["wikitext"], source, page["revision"] + 1)
+        apply_capture_lines(
+            "Curse of the Empty Lord", page["wikitext"], source, page["revision"] + 1
+        )
 
 
 def test_exported_lines_follow_the_revision_242_capture():
@@ -87,12 +95,18 @@ def test_exported_lines_follow_the_revision_242_capture():
     assert "Ah, yer misunderstand me. I wasn't generalising" in exported
     assert "But the God Wars were another story entirely..." in exported
     # Both of Kharrim's talks give the Entrana directions with the second line (capture tick 2200).
-    for variant in ("talking-to-kharrim", "talking-to-kharrim-talking-to-kharrim-again"):
+    for variant in (
+        "talking-to-kharrim",
+        "talking-to-kharrim-talking-to-kharrim-again",
+    ):
         entrana = [
-            c for c in conditions(record["variants"][variant])
+            c
+            for c in conditions(record["variants"][variant])
             if c["text"] == "If Lennissa is in the Entrana church:"
         ]
         assert len(entrana) == 1
         called = record["branches"][entrana[0]["steps"][0]["branch"]]
-        assert called[1]["text"] == "I suggest you search the larger temples to his honour."
-
+        assert (
+            called[1]["text"]
+            == "I suggest you search the larger temples to his honour."
+        )

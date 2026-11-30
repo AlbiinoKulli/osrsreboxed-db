@@ -111778,7 +111778,7 @@
               ]
             },
             {
-              "player": "Well actually, I heard there might be something I could help you with?"
+              "player": "Well, actually, I heard there might be something I could help you with?"
             },
             {
               "type": "jump",
@@ -111988,7 +111988,7 @@
           ]
         },
         {
-          "player": "Well then I guess the first step is to work out what he went to get. Could I take a look at Kiko's bed?"
+          "player": "Well, then I guess the first step is to work out what he went to get. Could I take a look at Kiko's bed?"
         },
         {
           "type": "line",
@@ -112460,15 +112460,57 @@
                   "player": "I think I've got them both."
                 },
                 {
-                  "type": "line",
-                  "speaker": "Guild Hunter Fox",
-                  "text": "It doesn't look like you do... Who's the one with the head wound again?",
-                  "speaker_ids": [
-                    12931,
-                    12932,
-                    13400,
-                    13426
-                  ]
+                  "type": "condition",
+                  "text": "If the player has both leaves:",
+                  "steps": [
+                    {
+                      "type": "line",
+                      "speaker": "Guild Hunter Fox",
+                      "text": "Yay, Fox will be pleased. I'll let him know right now!",
+                      "speaker_ids": [
+                        12931,
+                        12932,
+                        13400,
+                        13426
+                      ]
+                    },
+                    {
+                      "player": "..."
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Guild Hunter Fox",
+                      "text": "He's very mean... He says you'll have to... tie them up with the cute little jerb tail.",
+                      "speaker_ids": [
+                        12931,
+                        12932,
+                        13400,
+                        13426
+                      ]
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "AW4lzO"
+                },
+                {
+                  "type": "condition",
+                  "text": "If the player does not have both leaves:",
+                  "steps": [
+                    {
+                      "type": "line",
+                      "speaker": "Guild Hunter Fox",
+                      "text": "It doesn't look like you do... Who's the one with the head wound again?",
+                      "speaker_ids": [
+                        12931,
+                        12932,
+                        13400,
+                        13426
+                      ]
+                    }
+                  ],
+                  "id": "U7Wq-I"
                 }
               ]
             },
@@ -112811,7 +112853,7 @@
         {
           "type": "line",
           "speaker": "Guild Hunter Fox",
-          "text": "Well it's your lucky day! Take this sample to a woman called Atza in Outer Fortis. She'll have exactly what we need.",
+          "text": "Well, it's your lucky day! Take this sample to a woman called Atza in Outer Fortis. She'll have exactly what we need.",
           "speaker_ids": [
             12931,
             12932,
@@ -112857,7 +112899,7 @@
           "steps": [
             {
               "type": "call",
-              "branch": "jump-0ea4e3fe1a419ffe"
+              "branch": "jump-72bc9495f9622c32"
             }
           ]
         }
@@ -113030,6 +113072,19 @@
             {
               "text": "I'd better be off."
             }
+          ]
+        }
+      ],
+      "fox-tracking-talking-to-guild-hunter-wolf-for-the-first-time-after-giving-fox-the-poultice": [
+        {
+          "player": "I've found Fox. He's been injured by something out in the savannah, but he's doing okay. He's got me doing a few things for him whilst he recuperates."
+        },
+        {
+          "type": "line",
+          "speaker": "Guild Hunter Wolf (Master)",
+          "text": "Ha! Now that's the Fox I know. I'll have to give him some odd jobs once he's back to make up for ones you're covering!",
+          "speaker_ids": [
+            13126
           ]
         }
       ],
@@ -113601,7 +113656,7 @@
             {
               "type": "line",
               "speaker": "Guild Hunter Kiko",
-              "text": "Well as much as I resent the trickery used, this bed is much comfier now.",
+              "text": "Well, as much as I resent the trickery used, this bed is much comfier now.",
               "speaker_ids": [
                 12934
               ]
@@ -113713,7 +113768,7 @@
           "type": "end"
         }
       ],
-      "jump-0ea4e3fe1a419ffe": [
+      "jump-72bc9495f9622c32": [
         {
           "type": "line",
           "speaker": "Guild Hunter Fox",
@@ -113794,7 +113849,7 @@
         {
           "type": "line",
           "speaker": "Guild Hunter Fox",
-          "text": "Well it's your lucky day! Take this sample to a woman called Atza in Outer Fortis. She'll have exactly what we need.",
+          "text": "Well, it's your lucky day! Take this sample to a woman called Atza in Outer Fortis. She'll have exactly what we need.",
           "speaker_ids": [
             12931,
             12932,
@@ -401376,7 +401431,55 @@
                   "type": "choice",
                   "options": [
                     {
-                      "text": "Well if you gave me a ferret I could take it back for you."
+                      "text": "Well if you gave me a ferret I could take it back for you.",
+                      "steps": [
+                        {
+                          "player": "Well if you gave me a ferret I could take it back for you."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Nickolaus",
+                          "text": "Well that's very kind of you, but I'm afraid all my equipment is down at the camp site.",
+                          "speaker_ids": [
+                            1484,
+                            1485,
+                            1486
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Nickolaus",
+                          "text": "I'd go with you but currently I'm somewhat, er...",
+                          "speaker_ids": [
+                            1484,
+                            1485,
+                            1486
+                          ]
+                        },
+                        {
+                          "player": "Trapped?"
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Nickolaus",
+                          "text": "Well I think trapped is quite a negative way of looking at it.",
+                          "speaker_ids": [
+                            1484,
+                            1485,
+                            1486
+                          ]
+                        },
+                        {
+                          "type": "jump",
+                          "id": "c2E9Cj",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "jump-d41b293ddc712abc"
+                            }
+                          ]
+                        }
+                      ]
                     },
                     {
                       "text": "So it's not that you're trapped then?",
@@ -403003,6 +403106,94 @@
       ]
     },
     "branches": {
+      "jump-d41b293ddc712abc": [
+        {
+          "type": "line",
+          "speaker": "Nickolaus",
+          "text": "I will admit however that getting out of here may be a little tricky. I did have a plan, but unfortunately it didn't involve being stuck in this nest.",
+          "speaker_ids": [
+            1484,
+            1485,
+            1486
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Could I help at all?",
+              "steps": [
+                {
+                  "player": "Could I help at all?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Nickolaus",
+                  "text": "Actually I believe you could. I need to somehow trick the eagles into thinking I'm one of them. Could you fashion some sort of disguise for me?",
+                  "speaker_ids": [
+                    1484,
+                    1485,
+                    1486
+                  ]
+                },
+                {
+                  "player": "What would that involve?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Nickolaus",
+                  "text": "Well, you could go and speak to the fancy dress shop owner in Varrock.  He can make anything if you give him the right materials. In fact you should probably get a couple of disguises, one for each of us.",
+                  "speaker_ids": [
+                    1484,
+                    1485,
+                    1486
+                  ]
+                },
+                {
+                  "player": "That's a good idea. There are plenty of feathers around here. I'll see what I can do."
+                },
+                {
+                  "type": "end"
+                }
+              ]
+            },
+            {
+              "text": "Well it'll give you a lot of time to study the eagles",
+              "steps": [
+                {
+                  "player": "Well it'll give you a lot of time to study the eagles."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Nickolaus",
+                  "text": "Very true, and certainly an opportunity I wouldn't want to miss.",
+                  "speaker_ids": [
+                    1484,
+                    1485,
+                    1486
+                  ]
+                },
+                {
+                  "player": "Well, I'll let you get on with your work then."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Nickolaus",
+                  "text": "It's always a pleasure to discuss my discoveries.",
+                  "speaker_ids": [
+                    1484,
+                    1485,
+                    1486
+                  ]
+                },
+                {
+                  "type": "end"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "jump-4227b2c6210122cc": [
         {
           "player": "Aren't giant eagles mythical?"
@@ -403142,94 +403333,6 @@
           ]
         }
       ],
-      "jump-d41b293ddc712abc": [
-        {
-          "type": "line",
-          "speaker": "Nickolaus",
-          "text": "I will admit however that getting out of here may be a little tricky. I did have a plan, but unfortunately it didn't involve being stuck in this nest.",
-          "speaker_ids": [
-            1484,
-            1485,
-            1486
-          ]
-        },
-        {
-          "type": "choice",
-          "options": [
-            {
-              "text": "Could I help at all?",
-              "steps": [
-                {
-                  "player": "Could I help at all?"
-                },
-                {
-                  "type": "line",
-                  "speaker": "Nickolaus",
-                  "text": "Actually I believe you could. I need to somehow trick the eagles into thinking I'm one of them. Could you fashion some sort of disguise for me?",
-                  "speaker_ids": [
-                    1484,
-                    1485,
-                    1486
-                  ]
-                },
-                {
-                  "player": "What would that involve?"
-                },
-                {
-                  "type": "line",
-                  "speaker": "Nickolaus",
-                  "text": "Well, you could go and speak to the fancy dress shop owner in Varrock.  He can make anything if you give him the right materials. In fact you should probably get a couple of disguises, one for each of us.",
-                  "speaker_ids": [
-                    1484,
-                    1485,
-                    1486
-                  ]
-                },
-                {
-                  "player": "That's a good idea. There are plenty of feathers around here. I'll see what I can do."
-                },
-                {
-                  "type": "end"
-                }
-              ]
-            },
-            {
-              "text": "Well it'll give you a lot of time to study the eagles",
-              "steps": [
-                {
-                  "player": "Well it'll give you a lot of time to study the eagles."
-                },
-                {
-                  "type": "line",
-                  "speaker": "Nickolaus",
-                  "text": "Very true, and certainly an opportunity I wouldn't want to miss.",
-                  "speaker_ids": [
-                    1484,
-                    1485,
-                    1486
-                  ]
-                },
-                {
-                  "player": "Well, I'll let you get on with your work then."
-                },
-                {
-                  "type": "line",
-                  "speaker": "Nickolaus",
-                  "text": "It's always a pleasure to discuss my discoveries.",
-                  "speaker_ids": [
-                    1484,
-                    1485,
-                    1486
-                  ]
-                },
-                {
-                  "type": "end"
-                }
-              ]
-            }
-          ]
-        }
-      ],
       "jump-5231a771c9ccdada": [
         {
           "type": "jump",
@@ -403260,7 +403363,55 @@
           "type": "choice",
           "options": [
             {
-              "text": "Well if you gave me a ferret I could take it back for you."
+              "text": "Well if you gave me a ferret I could take it back for you.",
+              "steps": [
+                {
+                  "player": "Well if you gave me a ferret I could take it back for you."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Nickolaus",
+                  "text": "Well that's very kind of you, but I'm afraid all my equipment is down at the camp site.",
+                  "speaker_ids": [
+                    1484,
+                    1485,
+                    1486
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Nickolaus",
+                  "text": "I'd go with you but currently I'm somewhat, er...",
+                  "speaker_ids": [
+                    1484,
+                    1485,
+                    1486
+                  ]
+                },
+                {
+                  "player": "Trapped?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Nickolaus",
+                  "text": "Well I think trapped is quite a negative way of looking at it.",
+                  "speaker_ids": [
+                    1484,
+                    1485,
+                    1486
+                  ]
+                },
+                {
+                  "type": "jump",
+                  "id": "c2E9Cj",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-d41b293ddc712abc"
+                    }
+                  ]
+                }
+              ]
             },
             {
               "text": "So it's not that you're trapped then?",

@@ -6341,5 +6341,24 @@
         ]
       }
     ]
+  },
+  "Mage of Zamorak": {
+    "revision": 15225425,
+    "reason": "Under 'Can you tell me more about the Abyss?' after Enter the Abyss, a player who has finished Temple of the Eye also hears the Mage say the Z.M.I. handled the discovery safely, before 'Now, did you want something else?'. The Wiki lacks the line. The Temple of the Eye gate is read from the captures: the one finisher gets it, players who have not finished go straight to the follow-up question.",
+    "sources": [
+      "RSProx capture rsprox.net 3218 (revision 232.1, decoded transcript SHA-256 8995514cf215af2c257cbf6d2d06b68a4d4b3928bdc1d00b2662f52a7de6acb6): finisher, tick 2613, between ticks 2612 and 2614",
+      "RSProx captures rsprox.net 105527, 105707 and 105718 (revisions 241.1 and 242.1): not finished, no such line",
+      "Transcript:Mage of Zamorak revision 15225425 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 52,
+        "sha256": "68bfe3e3a19698ffcaa93c04a29c7dc4813d322145713b924dfc2f79ac42f291",
+        "insert_before": [
+          "** {{tcond|After [[Temple of the Eye]]:}}",
+          "*** '''Mage of Zamorak:''' Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!"
+        ]
+      }
+    ]
   }
 }

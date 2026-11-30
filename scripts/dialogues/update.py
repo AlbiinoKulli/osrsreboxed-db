@@ -405,6 +405,8 @@ def group_options(nodes, random_options=False):
             else:
                 if node.get("text"):
                     group["prompt"] = node["text"]
+                # A {{tselect}} opens a menu of its own, even without a prompt.
+                group["_tselect"] = True
                 # Deeper-bullet options parsed as children of the tselect.
                 for child in node.get("steps", []):
                     if child["type"] == "option":
@@ -926,6 +928,7 @@ def gameplay_step(node, name):
                 "_anchors",
                 "_anchor",
                 "_continue_to",
+                "_tselect",
             )
             and value is not None
         }

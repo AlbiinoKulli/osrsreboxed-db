@@ -6581,6 +6581,216 @@
       }
     ]
   },
+  "Troll Romance": {
+    "reason": "Talking to Dunstan: \"I need a sled!!\", the anvil question and \"Nothing, thanks.\" are in the menu that follows \"Talk about a quest.\", not in the opening one. The Wiki page indents them a level short, which also left the follow-up menu with the spikes question alone.",
+    "sources": [
+      "RSProx capture of live OSRS, revision 242.1, world 478, 2026-11-08 (20261108T224006-d73fc6a.bin, sha256 580f1722b5f40d2f23e8743f71fa3d82dccf006eb7b4ab235d8d3941c6cbfb76): the opening menu \"Talk about a quest.|Talk about something else.\" (tick 25405), then \"Can you put some spikes on my Climbing boots?|I need a sled!!|Is it OK if I use your anvil?|Nothing, thanks.\" (tick 25412)"
+    ],
+    "base_sha256": "fc31e145bfef3c2b068a512d136cb95de6c9cc91a4264081d6e9d594b7b333d9",
+    "audited_sha256": "0daed9e75b5ac70a85a875eb4dd6ab9508a7562bf2572063fac8fdf2e69d4d89",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Troll Romance",
+          "variants",
+          "finding-the-flowers-talking-to-dunstan",
+          0,
+          "options"
+        ],
+        "expected": "d955bac76b1b412ce65efebd5822dea388476da35142908fe6599f204534f992",
+        "value": [
+          {
+            "text": "Talk about a quest.",
+            "steps": [
+              {
+                "player": "Hi!"
+              },
+              {
+                "type": "line",
+                "speaker": "Dunstan",
+                "text": "Hi! Did you want something?"
+              },
+              {
+                "type": "choice",
+                "options": [
+                  {
+                    "text": "Can you put some spikes on my Climbing boots?",
+                    "steps": [
+                      {
+                        "player": "Can you put some spikes on my Climbing boots?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Dunstan",
+                        "text": "For you, no problem."
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Dunstan",
+                        "text": "Do you realise that you can only use the Climbing boots right now? The Spiked boots can only be used in the Icelands but no one's been able to get there for years!"
+                      },
+                      {
+                        "type": "choice",
+                        "options": [
+                          {
+                            "text": "Yes, but I still want them.",
+                            "steps": [
+                              {
+                                "player": "Yes, but I still want them."
+                              },
+                              {
+                                "type": "condition",
+                                "text": "If the player doesn't have an iron bar in their inventory:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "KNCrM9"
+                                  }
+                                ],
+                                "id": "BRhCHm"
+                              }
+                            ]
+                          },
+                          {
+                            "text": "Oh OK, I'll leave them thanks.",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "P5tfAL"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "I need a sled!!",
+                    "steps": [
+                      {
+                        "player": "I need a sled!!"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Dunstan",
+                        "text": "Haha, very funny! Aren't you a bit old for rolling around in the snow?",
+                        "steps": [
+                          {
+                            "type": "choice",
+                            "options": [
+                              {
+                                "text": "Yes.",
+                                "steps": [
+                                  {
+                                    "player": "Yes."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "So why do you need a sled then?"
+                                  },
+                                  {
+                                    "player": "I need the sled to get to a certain location in the mountains."
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "id": "b4PZnn",
+                                    "steps": [
+                                      {
+                                        "type": "call",
+                                        "branch": "jump-d2ca828ccbaebaa4"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "text": "No.",
+                                "steps": [
+                                  {
+                                    "player": "No."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Hahahaha."
+                                  },
+                                  {
+                                    "player": "No, I actually still like rolling around in the snow."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Well, I guess some of us never grow up!"
+                                  },
+                                  {
+                                    "player": "I need the sled to get to a certain location in the mountains."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Well, since you've helped my family out a couple of times, I'd be glad to build a sled for you."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Let me think..."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "..."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Yeah, that should do it. I will need some yew or maple logs, a bar of iron and some rope."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "I should have my designs ready by the time you have brought me all the materials."
+                                  },
+                                  {
+                                    "type": "end"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Is it OK if I use your anvil?",
+                    "steps": [
+                      {
+                        "type": "call",
+                        "branch": "Dan08L"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Nothing, thanks.",
+                    "steps": [
+                      {
+                        "player": "Nothing, thanks."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Talk about something else."
+          }
+        ]
+      }
+    ]
+  },
   "Vampyre Slayer": {
     "reason": "Live OSRS since the 30 June 2026 rewrite has three Dr Harlow entrypoints the wiki transcript does not write. With a beer already held, his beer request is followed by the menu \"Alright, here you go.|No. I think you've had enough.\". After the beer is handed over and the chat is left, talking again opens on the player's \"So, about Count Draynor...\" and goes on to the stake. Using a beer on him hands it over without the \"Yes, here you go.\" line. The stake speech moves to one shared branch; its words are unchanged. No capture picks either option of the new menu, so what follows them reuses the transcript's own replies to the same choices. Where the transcript says to show the other options, live offers the other two topics and \"I'd best get going.\", so those menus are written out as calls to the transcript's branches.",
     "sources": [

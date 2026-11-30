@@ -2270,6 +2270,327 @@ def test_the_forsaken_tower_follows_the_revision_242_captures():
     assert again[0]["text"] == "Hello there [laddie/lassie]."
 
 
+def test_creature_of_fenkenstrain_follows_the_revision_243_capture():
+    sources = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(encoding="utf-8")
+    )
+    corrections = json.loads(
+        (config.DATA_PATH / "dialogues" / "corrections.json").read_text(encoding="utf-8")
+    )
+    for name, cache, title in (
+        ("Creature of Fenkenstrain", "quest-pages", "Transcript:Creature of Fenkenstrain"),
+        ("Gardener Ghost", "wiki-pages", "Transcript:Gardener Ghost"),
+        ("Lord Rologarth", "wiki-pages", "Transcript:Lord Rologarth"),
+    ):
+        # Source inputs over the cached revision, not edits of the generated record.
+        assert name not in corrections
+        source = sources[name]
+        page = json.loads((config.DATA_PATH / f"dialogues/{cache}.json").read_text())[title]
+        assert source["revision"] == page["revision"]
+        lines = page["wikitext"].splitlines()
+        for fix in source["lines"]:
+            assert hashlib.sha256(lines[fix["line"] - 1].encode()).hexdigest() == fix["sha256"]
+        raw = apply_capture_lines(name, page["wikitext"], source, page["revision"])
+        assert raw == apply_capture_lines(name, page["wikitext"], source, page["revision"])
+        with pytest.raises(ValueError, match="Stale dialogue capture source"):
+            apply_capture_lines(name, page["wikitext"], source, page["revision"] + 1)
+
+    records = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(),
+        object_hook=lambda node: {k: v for k, v in node.items() if k not in ("speaker_ids", "id")},
+    )
+    variants = records["Creature of Fenkenstrain"]["variants"]
+    branches = records["Creature of Fenkenstrain"]["branches"]
+    words = lambda steps: [step.get("player") or f"{step.get('speaker', step.get('type'))}: {step.get('text')}" for step in steps]
+
+    def flat(steps):
+        out = []
+        for step in steps:
+            if step.get("type") == "call":
+                out.extend(flat(branches[step["branch"]]))
+            else:
+                out.append(step)
+        return out
+
+    # The interview: "What job?" is the third option and the later menus have no full stops (ticks 321-371).
+    interview = variants["dr-fenkenstrain-talking-to-dr-fenkenstrain"]
+    menu = interview[1]["options"]
+    assert [option["text"] for option in menu] == ["Yes.", "No.", "What job?"]
+    assert words(menu[2]["steps"])[:5] == ["What job do you mean, sir?",
+        "Dr Fenkenstrain: Oh, doesn't anybody read signposts anymore???", "What signpost?",
+        "Dr Fenkenstrain: The signpost in the middle of the village nearby! Oh never mind.",
+        "Dr Fenkenstrain: I need a new butler. Would you like to apply?"]
+    one_word = menu[0]["steps"][4]["options"]
+    assert [option["text"] for option in one_word] == ["Stunning", "Awe-inspiring", "Breathtaking", "Braindead"]
+    assert [option["text"] for option in one_word[3]["steps"][2]["options"]] == ["Combat", "Magic", "Cooking", "Grave-digging"]
+    # The gardener: the option's own words, once (ticks 552-604).
+    gardener = variants["decapitated-head-talking-to-the-gardener-ghost"][0]["options"]
+    assert [option["steps"][0]["player"] for option in gardener] == [
+        "Can you tell me anything about Fenkenstrain?", "What happened to your head?", "What's your name?"]
+    # Every part carried, arms first, then "Oh bother!" (ticks 1390-1400).
+    parts = variants["talking-to-dr-fenkenstrain-with-the-body-parts"][0]["options"][0]["steps"]
+    conditions = [step for step in parts if step.get("type") == "condition"]
+    assert [step["text"] for step in conditions][:4] == ["If the player has the arms:", "If the player has the legs:",
+        "If the player has the torso:", "If the player has the decapitated head with the brain:"]
+    assert all(step["steps"][-1].get("type") != "end" for step in conditions[:4])
+    assert "Dr Fenkenstrain: Oh bother! I haven't got a needle or thread!" in words(conditions[4]["steps"])
+    # No Wiki editor's name; the second talk after the conductor (ticks 1863, 1894-1896).
+    after = words(variants["talking-to-dr-fenkenstrain-after-using-the-conductor"])
+    assert after[1] == "Dr Fenkenstrain: Yes, I'm afraid it did, [player name] - all too well."
+    assert words(variants["talking-to-dr-fenkenstrain-after-using-the-conductor-talking-to-dr-fenkenstrain-again"]) == [
+        "Dr Fenkenstrain: So have you destroyed it?!!?", "Not yet.", "Dr Fenkenstrain: Please, hurry - save me!!!!"]
+    rologarth = records["Lord Rologarth"]["variants"]["after-creature-of-fenkenstrain"]
+    assert words(rologarth)[2].startswith("Rologarth: I saw him climb up into the Tower to hide. It doesn't")
+    ghost = json.dumps(records["Gardener Ghost"]["variants"]["after-creature-of-fenkenstrain"])
+    assert "just gettin' on with it regardless" in ghost and "Good for you ... err ... mate." in ghost
+
+
+def test_icthlarins_little_helper_follows_the_revision_243_capture():
+    name, title = "Icthlarin's Little Helper", "Transcript:Icthlarin's Little Helper"
+    sources = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(encoding="utf-8")
+    )
+    corrections = json.loads(
+        (config.DATA_PATH / "dialogues" / "corrections.json").read_text(encoding="utf-8")
+    )
+    # Source inputs over the cached revision, not edits of the generated record.
+    assert name not in corrections
+    source = sources[name]
+    page = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())[title]
+    assert source["revision"] == page["revision"]
+    lines = page["wikitext"].splitlines()
+    for fix in source["lines"]:
+        assert hashlib.sha256(lines[fix["line"] - 1].encode()).hexdigest() == fix["sha256"]
+    # The Wiki itself has "heard"; the capture-source line is what fixes it.
+    assert "I must get to the heard of the pyramid..." in lines[212]
+    raw = apply_capture_lines(name, page["wikitext"], source, page["revision"])
+    assert raw == apply_capture_lines(name, page["wikitext"], source, page["revision"])
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines(name, page["wikitext"], source, page["revision"] + 1)
+
+    record = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())[name]
+    variants = record["variants"]
+    words = lambda steps: [
+        step.get("player") or f"{step.get('speaker', step.get('type'))}: {step.get('text')}"
+        for step in steps
+    ]
+    conditions = lambda steps: {step["text"]: step for step in steps if step.get("type") == "condition"}
+
+    # The flashback ladder (ticks 1064, 1070).
+    ladder = variants[
+        "figuring-out-what-on-gielinor-is-going-on-flashback-1-touching-the-door-of-klenter-s-pyramid"
+        "-attempting-to-climb-up-the-ladder-during-the-flashback"
+    ]
+    assert ladder[0] == {"player": "I must get to the heart of the pyramid..."}
+
+    # The Sphinx with a cat and the token still held (ticks 1498-1509).
+    sphinx = variants["figuring-out-what-on-gielinor-is-going-on-talking-to-the-sphinx-after-receiving-the-sphinx-s-token"]
+    cat = conditions(sphinx)["If the player has a cat follower or in the inventory:"]["steps"]
+    assert words(cat[:3]) == [
+        "Good day.",
+        "message: The Sphinx ignores you.",
+        "Sphinx: Ah, how interesting... a cat. Come here to me, kitty.",
+    ]
+    held, lost = cat[3], cat[4]
+    assert (held["text"], held["id"]) == ("If the player still has the Sphinx's token:", "Lu_-hc")
+    assert words(held["steps"]) == [
+        "Cat: Meow.",
+        "message: Your cat and the Sphinx converse in a yeowling language for a short time.",
+        "Sphinx: Human, your cat tells me that you are yet to speak to the High Priest. I wonder why I tried to help at all.",
+        "Cat: Meow!",
+        "Could you remind me where he is?",
+        "Sphinx: Try the large building in the south west of Sophanem.",
+    ]
+    assert (lost["text"], lost["id"]) == ("If the player has lost the token:", "1V5w9K")
+    assert words(lost["steps"])[2:] == [
+        "I lost that token you gave me. Could I have another please?",
+        "Sphinx: Ah, you humans.",
+        "message: The Sphinx gives you another token.",
+    ]
+    # Both continue into the one menu, whose answers still resolve to the shared bodies.
+    assert cat[5] == {"player": "Thanks."}
+    menu = cat[6]["options"]
+    assert [option["text"] for option in menu] == [
+        "Tell me about yourself.",
+        "What's going on in this city?",
+        "I'll go speak with the High Priest.",
+    ]
+    robbing = variants[
+        "figuring-out-what-on-gielinor-is-going-on-being-accused-of-robbing-a-grave-after-answering-the-sphinx-s-riddle"
+    ][-1]["options"]
+    assert all(option["steps"][0].get("steps", [{}])[0].get("type") == "call" for option in robbing[:2])
+
+    # The High Priest's own spelling (tick 1772).
+    priest = variants["putting-things-right-talking-to-the-high-priest-after-being-told-to-return-the-jar"]
+    assert "High Priest: Please hurry. The people are begining to... well..." in words(
+        conditions(priest)["If the player has the jar:"]["steps"]
+    )
+
+    # The Embalmer takes the salt, then the sap (ticks 2608, 2610), keeping their ids.
+    first = conditions(variants["ceremony-preparations-aiding-the-embalmer"])
+    assert [(text, step["id"]) for text, step in first.items()][:2] == [
+        ("If the player has salt:", "vtJH1G"),
+        ("If the player has a bucket of sap:", "FipZzG"),
+    ]
+    again = variants["ceremony-preparations-aiding-the-embalmer-talking-to-the-embalmer-again"]
+    done = conditions(again)["If the Embalmer now has all the items:"]
+    assert done["id"] == "OX3qHy"
+    # Before the carpenter is met (tick 2767); the Wiki's line stays for a player who met him.
+    assert [(step["text"], step["id"], words(step["steps"])) for step in done["steps"][1:3]] == [
+        ("If the player has not spoken to the carpenter yet:", "nZ6h66",
+         ["Great. I guess I'll go and see the carpenter then."]),
+        ("If the player has spoken to the carpenter:", "snNGyp",
+         ["Great. I guess I should go and see how the carpenter is getting on."]),
+    ]
+    # The linen answer ends with "Okay, I'll get going."; the last option is "I'll get going." (2622-2634).
+    options = next(step for step in again if step.get("type") == "choice")["options"]
+    linen = next(option for option in options if option["text"] == "Where do I get linen?")
+    assert words(linen["steps"]) == [
+        "Where do I get linen?",
+        "Embalmer: The local cloth salesman should have some for sale.",
+        "Okay, I'll get going.",
+    ]
+    assert options[-1]["text"] == "I'll get going."
+    assert options[-1]["steps"][0] == {"player": "I'll get going."}
+
+    # The Carpenter (tick 2842).
+    carpenter = variants["ceremony-preparations-talking-to-the-carpenter-after-aiding-both-him-and-the-embalmer"]
+    assert "Carpenter: Well you should do so as soon as possible. He'll be down in the pyramid by now." in words(
+        conditions(carpenter)["If the player still has the holy symbol:"]["steps"]
+    )
+
+    # After the holy symbol is handed over, only "Hello again..." (tick 3290).
+    after = variants["the-devourer-revealed-talking-to-the-high-priest-after-saving-the-ceremony"]
+    given, ungiven = after[1], after[0]
+    assert (ungiven["text"], ungiven["id"]) == ("If the player has not given the holy symbol yet:", "02uBqg")
+    assert "You give the holy symbol to the High Priest." in json.dumps(ungiven)
+    assert (given["text"], given["id"]) == ("If the player has already given the holy symbol:", "wZeHWh")
+    assert words(given["steps"])[0] == (
+        "High Priest: Hello again. We have a few things to finish here, but then we'll head back up into the city. Please join us there."
+    )
+
+
+def test_at_first_light_follows_the_revision_243_capture():
+    def words(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict):
+                for key in ("player", "npc", "text"):
+                    if isinstance(step.get(key), str):
+                        found.append(step[key])
+                for nested in [step.get("steps") or [], *[o.get("steps") or [] for o in step.get("options") or []]]:
+                    found.extend(words(nested))
+        return found
+
+    variants = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())["At First Light"]["variants"]
+    assert "Well, actually, I heard there might be something I could help you with?" in words(
+        variants["a-missing-fox-talking-to-guild-scribe-verity"]
+    )
+    assert words(variants["a-missing-fox-talking-to-guild-hunter-wolf"]).count(
+        "Well, then I guess the first step is to work out what he went to get. Could I take a look at Kiko's bed?"
+    ) == 1
+    assert "Well, it's your lucky day! Take this sample to a woman called Atza in Outer Fortis. She'll have exactly what we need." in words(
+        variants["fox-tracking-talking-to-fox-with-the-makeshift-poultice"]
+    )
+    # The uncaptured full-inventory line keeps the Wiki's wording.
+    assert "Well it's your lucky day! Make some room and I'll give you the sample needed to fix the bed." in words(
+        variants["fox-tracking-talking-to-fox-with-the-makeshift-poultice"]
+    )
+    assert "Well, as much as I resent the trickery used, this bed is much comfier now." in words(
+        variants["finishing-up-repairing-kiko-s-bed"]
+    )
+
+    both = variants["fox-tracking-talking-to-guild-hunter-fox-talking-to-fox-again"][1]["options"][0]["steps"]
+    assert both[0] == {"player": "I think I've got them both."}
+    assert [step["text"] for step in both[1:]] == ["If the player has both leaves:", "If the player does not have both leaves:"]
+    assert words(both[1]["steps"]) == [
+        "Yay, Fox will be pleased. I'll let him know right now!",
+        "...",
+        "He's very mean... He says you'll have to... tie them up with the cute little jerb tail.",
+    ]
+    assert words(both[2]["steps"]) == ["It doesn't look like you do... Who's the one with the head wound again?"]
+
+    first = variants["fox-tracking-talking-to-guild-hunter-wolf-for-the-first-time-after-giving-fox-the-poultice"]
+    assert words(first) == [
+        "I've found Fox. He's been injured by something out in the savannah, but he's doing okay."
+        " He's got me doing a few things for him whilst he recuperates.",
+        "Ha! Now that's the Fox I know. I'll have to give him some odd jobs once he's back to make up for ones you're covering!",
+    ]
+    assert words(variants["fox-tracking-talking-to-guild-hunter-wolf-after-giving-fox-the-poultice"])[0] == "How's the Fox situation?"
+
+    source = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(encoding="utf-8")
+    )["At First Light"]
+    page = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())["Transcript:At First Light"]
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines("At First Light", page["wikitext"], source, page["revision"] + 1)
+
+
+def test_eagles_peak_ferret_offer_rejoins_the_trapped_branch():
+    source = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(
+            encoding="utf-8"
+        )
+    )["Eagles' Peak"]
+    page = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())[
+        "Transcript:Eagles' Peak"
+    ]
+    assert source["revision"] == page["revision"]
+    raw = apply_capture_lines(
+        "Eagles' Peak", page["wikitext"], source, page["revision"]
+    )
+    assert raw == apply_capture_lines(
+        "Eagles' Peak", page["wikitext"], source, page["revision"]
+    )
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines(
+            "Eagles' Peak", "\n" + page["wikitext"], source, page["revision"]
+        )
+    # The answer is a source input, not a copied output subtree.
+    corrections = json.loads(
+        (config.DATA_PATH / "dialogues" / "corrections.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    assert "Eagles' Peak" not in corrections
+
+    record = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())[
+        "Eagles' Peak"
+    ]
+    branches = record["branches"]
+    variant = record["variants"][
+        "nickolaus-s-camp-approaching-nickolaus-across-the-chasm"
+    ]
+    for menu in (
+        variant[5]["options"][0]["steps"][2],
+        branches["jump-4cc883fc2dd43345"][2],
+    ):
+        ferret, trapped = menu["options"]
+        assert (
+            ferret["text"]
+            == "Well if you gave me a ferret I could take it back for you."
+        )
+        # Capture local 1002312 (revision 243), ticks 465-475.
+        assert [
+            step.get("player") or step.get("text") for step in ferret["steps"][:5]
+        ] == [
+            "Well if you gave me a ferret I could take it back for you.",
+            "Well that's very kind of you, but I'm afraid all my equipment is down at the camp site.",
+            "I'd go with you but currently I'm somewhat, er...",
+            "Trapped?",
+            "Well I think trapped is quite a negative way of looking at it.",
+        ]
+        # Then "I will admit..." and the "Could I help at all?" menu (ticks 477-479): the same
+        # shared branch the transcript's other trapped routes call, not an inline copy.
+        rejoin = ferret["steps"][5]
+        assert len(ferret["steps"]) == 6 and rejoin["type"] == "jump"
+        [call] = rejoin["steps"]
+        assert call["type"] == "call"
+        assert branches[call["branch"]][0]["text"].startswith("I will admit however")
+        assert "I will admit" not in json.dumps(ferret["steps"][:5])
+        assert trapped["text"] == "So it's not that you're trapped then?"
+
+
 def test_family_crest_and_family_pest_follow_the_revision_242_captures():
     sources = json.loads(
         (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(

@@ -546133,8 +546133,13 @@
                                     },
                                     {
                                       "type": "jump",
-                                      "reference": "above",
-                                      "id": "hhepOg"
+                                      "id": "hhepOg",
+                                      "steps": [
+                                        {
+                                          "type": "call",
+                                          "branch": "jump-56d2b960404078af"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -546652,6 +546657,125 @@
           ]
         }
       ],
+      "jump-56d2b960404078af": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "What favour?",
+              "steps": [
+                {
+                  "player": "What favour?"
+                },
+                {
+                  "npc": "High priests in this tomb, when they die they believe they go to Yu'biusk. But their spirits still here."
+                },
+                {
+                  "npc": "If you can go to Yu'biusk, you can take their bones and bury them there. Will you do this for me?"
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "Yes.",
+                      "steps": [
+                        {
+                          "player": "Yes."
+                        },
+                        {
+                          "npc": "Thank you!"
+                        },
+                        {
+                          "player": "How can I get the bones? When I defeated them before, the high priests just spoke to me and then went back into the ground."
+                        },
+                        {
+                          "npc": "Normally, undead goblin high priests cannot be destroyed, but there is ancient goblin combat ritual."
+                        },
+                        {
+                          "npc": "You must defeat high priests without using any weapons, armour or spells. Once you have bones, take them to Yu'biusk and bury them there."
+                        },
+                        {
+                          "type": "choice",
+                          "options": [
+                            {
+                              "text": "I'll do that.",
+                              "steps": [
+                                {
+                                  "player": "I'll do that."
+                                },
+                                {
+                                  "npc": "Thank you, human."
+                                },
+                                {
+                                  "type": "end"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Tell me about the Big High War God.",
+                              "steps": [
+                                {
+                                  "type": "jump",
+                                  "id": "HTFi28",
+                                  "steps": [
+                                    {
+                                      "type": "call",
+                                      "branch": "jump-c0551a8a6e3ba815"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Tell me more about yourself.",
+                              "steps": [
+                                {
+                                  "type": "jump",
+                                  "id": "LLRJxl",
+                                  "steps": [
+                                    {
+                                      "type": "call",
+                                      "branch": "jump-0555f461d7b255fc"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "text": "No.",
+                      "steps": [
+                        {
+                          "type": "jump",
+                          "reference": "below",
+                          "id": "erSTjL"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "No.",
+              "steps": [
+                {
+                  "player": "No."
+                },
+                {
+                  "npc": "Me should know better than to ask human to do favour for dead goblin."
+                },
+                {
+                  "type": "end"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "jump-04a9333bd2bfcec9": [
         {
           "player": "Why are you here?"
@@ -546837,8 +546961,13 @@
                         },
                         {
                           "type": "jump",
-                          "reference": "above",
-                          "id": "hhepOg"
+                          "id": "hhepOg",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "jump-56d2b960404078af"
+                            }
+                          ]
                         }
                       ]
                     }

@@ -917,5 +917,13 @@
         "after": "Transcript:Key Master#standard-dialogue/node:092af74cc254fd17"
       }
     }
+  },
+  "Ghost (Hopespear)": {
+    "navigation": {
+      "Transcript:Ghost (Hopespear)#hopespear-s-will-talking-to-hopespear/node:b27b884f0ee72d07": {
+        "expected": "above",
+        "after": "Transcript:Ghost (Hopespear)#hopespear-s-will-talking-to-hopespear/node:a9c6812cf3fdb2e8"
+      }
+    }
   }
 }

@@ -925,5 +925,13 @@
         "after": "Transcript:Ghost (Hopespear)#hopespear-s-will-talking-to-hopespear/node:a9c6812cf3fdb2e8"
       }
     }
+  },
+  "The Fremennik Trials": {
+    "shared_options": {
+      "Talk about the Murder Mystery Quest": {
+        "page": "Poison Salesman",
+        "variant": "standard-dialogue"
+      }
+    }
   }
 }

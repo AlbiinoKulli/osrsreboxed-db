@@ -31,6 +31,28 @@ def test_stake_speech_is_one_branch_with_the_transcript_words():
     handover(handed[1:])
 
 
+def test_after_a_topic_he_offers_the_other_two_and_the_way_out():
+    branches = record()["branches"]
+    what, seen = "What do I need to do again?", "You said no one's ever seen Count Draynor?"
+    hunter, leave = "So you were once a proper vampyre hunter?", "I'd best get going."
+
+    def offered(menu):
+        assert menu["type"] == "choice"
+        for option in menu["options"]:
+            call = option["steps"][0]
+            assert call["type"] == "call"
+            assert spoken(branches[call["branch"]][0]) == option["text"]
+        return [option["text"] for option in menu["options"]]
+
+    stake = offered(branches["harlow-stake"][-1])
+    assert stake == [seen, hunter, leave]
+    follow = {o["text"]: o["steps"][0]["branch"] for o in branches["harlow-stake"][-1]["options"]}
+    again = next(s for s in branches[follow[seen]] if s.get("type") == "choice")
+    what_branch = next(o for o in again["options"] if o["text"] == what)["steps"][0]["branch"]
+    assert offered(branches[what_branch][-1]) == [seen, hunter, leave]
+    assert offered(branches[follow[hunter]][-1]) == [what, seen, leave]
+
+
 def test_holding_a_beer_when_he_asks_for_one_offers_it():
     first = record()["variants"]["dr-harlow"][1]["options"][0]["steps"]
     asked, offer = first[-2], first[-1]

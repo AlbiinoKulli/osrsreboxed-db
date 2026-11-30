@@ -117980,11 +117980,11 @@
       ],
       "standard-dialogue-after-completing-family-pest": [
         {
-          "npc": "I have received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
+          "npc": "I received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
         },
         {
           "type": "condition",
-          "text": "If this is the first time the player has talked to Avan after completing Family Pest:",
+          "text": "If this is the first time the player has talked to Avan after completing Family Pest and they do not have the goldsmith gauntlets Avan made for them during Family Pest:",
           "steps": [
             {
               "npc": "As a token of my appreciation, I will happily forge you as many pairs of Goldsmith gauntlets as you desire."
@@ -117992,7 +117992,7 @@
             {
               "type": "message",
               "text": "Avan hands you a pair of Goldsmith gauntlets.",
-              "id": "gqV59f"
+              "id": "vD-A9c"
             },
             {
               "npc": "You will find the rate you gain experience when smelting gold much improved whilst wearing these gauntlets."
@@ -118004,11 +118004,11 @@
               "type": "end"
             }
           ],
-          "id": "eAVLMa"
+          "id": "NX370X"
         },
         {
           "type": "condition",
-          "text": "If the player has already talked to Avan at least once after completing Family Pest:",
+          "text": "If the player has already talked to Avan at least once after completing Family Pest, or has the goldsmith gauntlets Avan made for them during Family Pest:",
           "steps": [
             {
               "type": "choice",
@@ -118022,12 +118022,12 @@
                     {
                       "type": "input",
                       "text": "How many would you like to take?",
-                      "id": "LC9cAS"
+                      "id": "goNf0k"
                     },
                     {
                       "type": "message",
                       "text": "Avan hands you some goldsmith gauntlets.",
-                      "id": "RuHqrs"
+                      "id": "snCTDx"
                     },
                     {
                       "npc": "You will find the rate you gain experience when smelting gold much improved whilst wearing these gauntlets."
@@ -118048,7 +118048,7 @@
               ]
             }
           ],
-          "id": "pWAsiT"
+          "id": "B4YNvs"
         }
       ]
     }
@@ -138091,6 +138091,355 @@
             }
           ],
           "id": "kkNGQC"
+        }
+      ]
+    }
+  },
+  "Bear Your Soul": {
+    "default": null,
+    "variants": {
+      "reading-the-journey-of-souls": [
+        {
+          "type": "message",
+          "text": "The book referred to an artefact being buried in Kourend, but the author did not specify where it was buried. Maybe you could persuade her to change her mind.",
+          "id": "PcgTh5"
+        }
+      ],
+      "talking-to-aretha": [
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "Respect the souls, traveller.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Why are all these souls here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "OL67AT"
+                }
+              ]
+            },
+            {
+              "text": "Why are you here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "nJv1m9"
+                }
+              ]
+            },
+            {
+              "text": "I've been reading your book...",
+              "steps": [
+                {
+                  "player": "I've been reading your book: 'The Journey of Souls'"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "Let me guess, traveller... did you come to ask me where the soul bearer was buried? Every mortal who reads my book seems to want to get their hands on it.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "Yes please.",
+                      "steps": [
+                        {
+                          "player": "Yes please."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "Mortals are so predictable. This is the kind of thinking that led that adventurer to break into the Guardian's cave and damage the soul bearer in the first place.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "It occurs to me, though, that even if you dig it up, the artefact is damaged. Although the Elders of Arceuus never had the knowledge to repair it, there is one who may be able to help.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "I speak of the Key Master, he who watches over the cave of the three-headed Guardian of the River. He has been there for countless years, and will have absorbed power from the River in that time.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "Now, we buried the artefact in the crypt of the Arceuus church. As I have revealed this secret to you, you will no longer be affected by the spells that prevent unwary explorers from stumbling across it.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "player": "Thanks! I'll be off now."
+                        }
+                      ]
+                    },
+                    {
+                      "text": "No, I don't want your smelly soul bearer.",
+                      "steps": [
+                        {
+                          "player": "No, I don't want your smelly soul bearer."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Aretha",
+                          "text": "Hmmph! So what do you want? I trust you will respect the souls while you are in this hallowed place.",
+                          "speaker_ids": [
+                            7042
+                          ]
+                        },
+                        {
+                          "type": "jump",
+                          "reference": "other",
+                          "id": "fVUX3_"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Okay, I'm respecting the souls.",
+              "steps": [
+                {
+                  "player": "Okay, I'm respecting the souls."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "digging-for-the-artefact": [
+        {
+          "type": "message",
+          "text": "You have found the soul bearer.",
+          "id": "7MEK2-"
+        }
+      ],
+      "talking-to-aretha-after-recovering-the-damaged-soul-bearer": [
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "Respect the souls, traveller.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Why are all these souls here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "OL67AT"
+                }
+              ]
+            },
+            {
+              "text": "Why are you here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "nJv1m9"
+                }
+              ]
+            },
+            {
+              "text": "About the soul bearer again...",
+              "steps": [
+                {
+                  "player": "About the soul bearer again... I've dug it up, but it's damaged."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "This should be of no surprise to you, adventurer, if you paid attention to my book. Indeed, I even spoke of this matter when I first told you where the artefact was buried.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "Although the Elders of Arceuus never had the knowledge to repair it, I told you of one who may be able to help.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aretha",
+                  "text": "I spoke of the Key Master, he who watches over the cave of the three-headed Guardian of the River. He has been there for countless years, and will have absorbed power from the River in that time.",
+                  "speaker_ids": [
+                    7042
+                  ]
+                },
+                {
+                  "player": "Oh yes, I see."
+                }
+              ]
+            },
+            {
+              "text": "Okay, I'm respecting the souls.",
+              "steps": [
+                {
+                  "player": "Okay, I'm respecting the souls."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "talking-to-the-key-master": [
+        {
+          "player": "Aretha said you might be able to repair the soul bearer for me."
+        },
+        {
+          "type": "line",
+          "speaker": "Key Master",
+          "text": "The soul bearer! You have the soul bearer! The voices speak of it often. It is from this place, yet it is not of this place.",
+          "speaker_ids": [
+            12599
+          ]
+        },
+        {
+          "player": "Will you repair it?"
+        },
+        {
+          "type": "line",
+          "speaker": "Key Master",
+          "text": "The voices tell me I can. They speak to me!",
+          "speaker_ids": [
+            12599
+          ]
+        },
+        {
+          "type": "message",
+          "text": "The Key Master repairs your soul bearer.",
+          "id": "WQNDQE"
+        },
+        {
+          "type": "line",
+          "speaker": "Key Master",
+          "text": "The voices say you must use it wisely.",
+          "speaker_ids": [
+            12599
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "What voices?"
+            },
+            {
+              "text": "Can you hear many other people around here?",
+              "steps": [
+                {
+                  "player": "Can you hear many other people around here?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Keeper of Keys",
+                  "text": "[adventurers in each cave]"
+                }
+              ]
+            },
+            {
+              "text": "Thanks, I will.",
+              "steps": [
+                {
+                  "player": "Thanks, I will."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "branches": {
+      "OL67AT": [
+        {
+          "player": "Why are all these souls here?"
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "A corporeal body is a mere flesh-temple in which the soul dwells. As the body fails, the soul loses its home. Without guidance, it would drift into oblivion.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "However, the Soul Altar provides a beacon, drawing the souls to this place where they may join the River.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "The River leads the souls through unchartable realms, transcending the plane of the world as you see it, but the three-headed Guardian keeps them safe.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "The souls are the dead of Kourend - ensure you respect the souls.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "jump",
+          "reference": "other",
+          "id": "mBH5uz"
+        }
+      ],
+      "nJv1m9": [
+        {
+          "player": "Why are you here?"
+        },
+        {
+          "type": "line",
+          "speaker": "Aretha",
+          "text": "I am here to salute the dead of Kourend whose souls are joining the River. Ensure you respect the souls.",
+          "speaker_ids": [
+            7042
+          ]
+        },
+        {
+          "type": "jump",
+          "reference": "other",
+          "id": "HOrrhX"
         }
       ]
     }
@@ -185638,9 +185987,6 @@
               },
               {
                 "npc": "Here you go. One starter pack. Enjoy."
-              },
-              {
-                "type": "end"
               }
             ],
             "id": "nj39-u"
@@ -185666,112 +186012,92 @@
                 "id": "OYjQdU"
               }
             ]
-          }
-        ]
-      },
-      {
-        "type": "condition",
-        "text": "If the player is on a Deadman Mode world:",
-        "steps": [
+          },
           {
-            "type": "choice",
-            "options": [
+            "text": "Let's talk about where I respawn when I die.",
+            "steps": [
               {
-                "text": "Let's talk about where I respawn when I die.",
+                "player": "Let's talk about where I respawn when I die."
+              },
+              {
+                "type": "condition",
+                "text": "If the player's respawn location is not at the Grand Exchange:",
                 "steps": [
                   {
-                    "player": "Let's talk about where I respawn when I die."
+                    "npc": "You're currently due to respawn somewhere else. Would you rather respawn here, at the Grand Exchange, instead."
                   },
                   {
-                    "type": "condition",
-                    "text": "If the player's respawn location is not at the Grand Exchange:",
-                    "steps": [
+                    "type": "choice",
+                    "options": [
                       {
-                        "npc": "You're currently due to respawn somewhere else. Would you rather respawn here, at the Grand Exchange, instead."
-                      },
-                      {
-                        "type": "choice",
-                        "options": [
+                        "text": "Yes, I'd like to respawn at the Grand Exchange.",
+                        "steps": [
                           {
-                            "text": "Yes, I'd like to respawn at the Grand Exchange.",
-                            "steps": [
-                              {
-                                "player": "Yes, I'd like to respawn at the Grand Exchange."
-                              },
-                              {
-                                "npc": "Okay, you can respawn here when you die. Let me know if you change your mind."
-                              },
-                              {
-                                "type": "end"
-                              }
-                            ]
+                            "player": "Yes, I'd like to respawn at the Grand Exchange."
                           },
                           {
-                            "text": "No thanks, leave me alone.",
-                            "steps": [
-                              {
-                                "player": "No thanks, leave me alone."
-                              },
-                              {
-                                "type": "end"
-                              }
-                            ]
+                            "npc": "Okay, you can respawn here when you die. Let me know if you change your mind."
+                          },
+                          {
+                            "type": "end"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "No thanks, leave me alone.",
+                        "steps": [
+                          {
+                            "player": "No thanks, leave me alone."
+                          },
+                          {
+                            "type": "end"
                           }
                         ]
                       }
-                    ],
-                    "id": "9sbF_i"
-                  },
-                  {
-                    "type": "condition",
-                    "text": "If the player's respawn location is at the Grand Exchange:",
-                    "steps": [
-                      {
-                        "npc": "You're currently due to respawn here, at the Grand Exchange."
-                      },
-                      {
-                        "type": "choice",
-                        "options": [
-                          {
-                            "text": "I'd rather respawn in Lumbridge.",
-                            "steps": [
-                              {
-                                "player": "I'd rather respawn in Lumbridge."
-                              },
-                              {
-                                "npc": "Please yourself. You will now respawn in Lumbridge when you die. Let me know if you change your mind."
-                              },
-                              {
-                                "type": "end"
-                              }
-                            ]
-                          },
-                          {
-                            "text": "Okay, respawning here sounds great.",
-                            "steps": [
-                              {
-                                "player": "Okay, respawning here sounds great."
-                              },
-                              {
-                                "type": "end"
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ],
-                    "id": "eKDWRT"
+                    ]
                   }
-                ]
+                ],
+                "id": "9sbF_i"
+              },
+              {
+                "type": "condition",
+                "text": "If the player's respawn location is at the Grand Exchange:",
+                "steps": [
+                  {
+                    "npc": "You're currently due to respawn here, at the Grand Exchange."
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I'd rather respawn in Lumbridge.",
+                        "steps": [
+                          {
+                            "player": "I'd rather respawn in Lumbridge."
+                          },
+                          {
+                            "npc": "Please yourself. You will now respawn in Lumbridge when you die. Let me know if you change your mind."
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Okay, respawning here sounds great.",
+                        "steps": [
+                          {
+                            "player": "Okay, respawning here sounds great."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "id": "eKDWRT"
               }
-            ]
-          }
-        ],
-        "id": "l_rAR3"
-      },
-      {
-        "type": "choice",
-        "options": [
+            ],
+            "id": "31HhC1",
+            "condition": "If the player is on a Deadman Mode world:",
+            "condition_id": "l_rAR3"
+          },
           {
             "text": "Can you tell me the price of an item?",
             "steps": [
@@ -194573,13 +194899,13 @@
               ]
             },
             {
-              "text": "I see you are a chef, will you cook me anything?",
+              "text": "I see you are a chef. Can you cook me anything?",
               "steps": [
                 {
-                  "player": "I see you are a chef... Could you cook me something?"
+                  "player": "I see you are a chef. Can you cook me anything?"
                 },
                 {
-                  "npc": "I would, but I am very busy. I am trying to increase my reknown as one of the worlds' leading chefs by preparing a special and unique fish salad."
+                  "npc": "I would, but I am very busy. I am trying to increase my reknown as one of the world's leading chefs by preparing a special and unique fish salad."
                 }
               ]
             }
@@ -194653,7 +194979,7 @@
               "text": "Gauntlets",
               "steps": [
                 {
-                  "npc": "I hear you have brought the completed crest to my father. I must say, that was awfully impressive work."
+                  "npc": "I heard you brought the completed crest to my father. I must say, that was awfully impressive work."
                 },
                 {
                   "player": "It was easy really."
@@ -194761,19 +195087,24 @@
       ],
       "standard-dialogue-after-completing-family-pest": [
         {
-          "npc": "I have received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
+          "npc": "I received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
         },
         {
           "type": "condition",
           "text": "If this is the first time the player has talked to Caleb after completing Family Pest:",
           "steps": [
             {
-              "npc": "As thanks, I'll provide you with as many pairs of Cooking gauntlets as you wish."
+              "npc": "As thanks, I'll provide you with as many pairs of cooking gauntlets as you wish."
+            },
+            {
+              "type": "input",
+              "text": "How many would you like to take?",
+              "id": "Dkvlsw"
             },
             {
               "type": "message",
-              "text": "Caleb hands you a pair of Cooking gauntlets.",
-              "id": "Jsoiaj"
+              "text": "Caleb hands you some cooking gauntlets.",
+              "id": "Tj45hY"
             },
             {
               "npc": "You will find the rate you burn certain foods is much reduced whilst wearing these gauntlets."
@@ -262502,7 +262833,7 @@
                 {
                   "type": "line",
                   "speaker": "Mysterious ghost",
-                  "text": "Ah, yer misunderstand me [lad/lass], I wasn't generalising about the whole dwarf species, I had just stolen a bundle of jewels from a very specific group of dwarves who happened to have an odious stench about them!"
+                  "text": "Ah, yer misunderstand me. I wasn't generalising about the whole dwarf species, I had just stolen a bundle of jewels from a very specific group of dwarves who happened to have an odious stench about them!"
                 },
                 {
                   "player": "Oh. Well I guess that's okay then. Please continue."
@@ -262934,7 +263265,7 @@
                   "steps": [
                     {
                       "type": "call",
-                      "branch": "WBDQro"
+                      "branch": "p8droL"
                     }
                   ],
                   "id": "O5o4S0"
@@ -262993,7 +263324,7 @@
           "steps": [
             {
               "type": "call",
-              "branch": "WBDQro"
+              "branch": "p8droL"
             }
           ],
           "id": "M9_fir"
@@ -264016,7 +264347,7 @@
                 {
                   "type": "line",
                   "speaker": "Mysterious ghost",
-                  "text": "But the god wars were another story entirely..."
+                  "text": "But the God Wars were another story entirely..."
                 },
                 {
                   "player": "But... I don't understand... If it was Zamorak who used the weapon, then why was it only you who were cursed?"
@@ -264315,11 +264646,16 @@
           "type": "end"
         }
       ],
-      "WBDQro": [
+      "p8droL": [
         {
           "type": "line",
           "speaker": "Mysterious ghost",
           "text": "Well, she was always sickeningly obedient to Saradomin, so I would expect her to have run to some great place of worship of him if she was affected by the curse to try and gain his blessing."
+        },
+        {
+          "type": "line",
+          "speaker": "Mysterious ghost",
+          "text": "I suggest you search the larger temples to his honour."
         },
         {
           "player": "Okay, well I'll try and find her for you then."
@@ -319097,7 +319433,7 @@
                   ]
                 },
                 {
-                  "text": "The gauntlets are a family heirloom?",
+                  "text": "I thought these gauntlets were a family heirloom.",
                   "steps": [
                     {
                       "player": "I thought these gauntlets were a family heirloom. How do you have several of them?"
@@ -319144,7 +319480,7 @@
                             {
                               "type": "jump",
                               "reference": "above",
-                              "id": "zokRtm"
+                              "id": "hk0U76"
                             }
                           ]
                         },
@@ -319265,7 +319601,7 @@
                   ]
                 },
                 {
-                  "text": "The gauntlets are a family heirloom?",
+                  "text": "I thought these gauntlets were a family heirloom.",
                   "steps": [
                     {
                       "player": "I thought these gauntlets were a family heirloom. How do you have several of them?"
@@ -319312,7 +319648,7 @@
                             {
                               "type": "jump",
                               "reference": "above",
-                              "id": "zokRtm"
+                              "id": "hk0U76"
                             }
                           ]
                         },
@@ -353007,6 +353343,19 @@
                 },
                 {
                   "type": "condition",
+                  "text": "If the player has their goldsmith gauntlets:",
+                  "steps": [
+                    {
+                      "npc": "You asked Avan to convert them into goldsmithing gauntlets, didn't you? I think you must still have them somewhere."
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "6oqHtM"
+                },
+                {
+                  "type": "condition",
                   "text": "If the player has their gauntlets:",
                   "steps": [
                     {
@@ -353094,7 +353443,7 @@
               ]
             },
             {
-              "text": "The gauntlets are a family heirloom?",
+              "text": "I thought these gauntlets were a family heirloom.",
               "steps": [
                 {
                   "player": "I thought these gauntlets were a family heirloom. How do you have several of them?"
@@ -353122,7 +353471,7 @@
                       "steps": [
                         {
                           "type": "jump",
-                          "id": "zokRtm",
+                          "id": "hk0U76",
                           "steps": [
                             {
                               "type": "call",
@@ -413932,7 +414281,7 @@
         },
         {
           "type": "choice",
-          "prompt": "What do you want to ask?",
+          "prompt": "What would you like to say?",
           "options": [
             {
               "text": "Where is this place?",
@@ -414024,9 +414373,114 @@
                   "npc": "Also, beware. Those imps walking around the maze do not like the fact that their kindred spirits are being captured and will attempt to steal any full jars you have on you, setting the implings free."
                 },
                 {
-                  "type": "jump",
-                  "reference": "other",
-                  "id": "kCxvOd"
+                  "type": "choice",
+                  "prompt": "What would you like to say?",
+                  "options": [
+                    {
+                      "text": "Tell me more about these jars.",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "elnock:jars"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Tell me more about these thieving imps.",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "elnock:imps"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "So what's this equipment you can give me then?",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "elnock:equipment"
+                        },
+                        {
+                          "type": "choice",
+                          "prompt": "What would you like to say?",
+                          "options": [
+                            {
+                              "text": "Tell me more about these jars.",
+                              "steps": [
+                                {
+                                  "type": "call",
+                                  "branch": "elnock:jars"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Tell me more about these thieving imps.",
+                              "steps": [
+                                {
+                                  "type": "call",
+                                  "branch": "elnock:imps"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Do you have some spare equipment I can use?",
+                              "steps": [
+                                {
+                                  "type": "call",
+                                  "branch": "elnock:ask-equipment"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Can I buy a few impling jars?",
+                              "steps": [
+                                {
+                                  "type": "call",
+                                  "branch": "elnock:buy-jars"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Thanks, I'll get going.",
+                              "steps": [
+                                {
+                                  "type": "end"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Do you have some spare equipment I can use?",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "elnock:ask-equipment"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Can I buy a few impling jars?",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "elnock:buy-jars"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Can you tell me about the wheat?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "elnock:wheat"
                 }
               ]
             },
@@ -414214,38 +414668,14 @@
                       "text": "Do you have some spare equipment I can use?",
                       "steps": [
                         {
-                          "type": "condition",
-                          "text": "If the player has not recieved free equipment from Elnock before:",
-                          "steps": [
-                            {
-                              "npc": "Yes! I have some spare equipment for you."
-                            },
-                            {
-                              "npc": "There you go. You have everything you need now."
-                            },
-                            {
-                              "type": "action",
-                              "text": "(Elnock gives the player one Butterfly net and seven Impling jars.)",
-                              "id": "YbxoJ0"
-                            }
-                          ],
-                          "id": "lGubNC"
+                          "player": "Do you have some spare equipment I can use?"
                         },
                         {
-                          "type": "condition",
-                          "text": "If the player has already recieved free equiment from Elnock before:",
-                          "steps": [
-                            {
-                              "npc": "I have already given you some equipment."
-                            }
-                          ],
-                          "id": "pthpXb"
+                          "type": "call",
+                          "branch": "elnock:free-equipment"
                         },
                         {
-                          "npc": "If you are ready to start hunting implings, then enter the main part of the maze."
-                        },
-                        {
-                          "npc": "Just push through the wheat that surrounds the centre of the maze and get catching!"
+                          "type": "end"
                         }
                       ]
                     }
@@ -414287,13 +414717,14 @@
               "text": "Do you have some spare equipment I can use?",
               "steps": [
                 {
-                  "npc": "I have already given you some equipment."
+                  "player": "Do you have some spare equipment I can use?"
                 },
                 {
-                  "npc": "If you are ready to start hunting implings, then enter the main part of the maze."
+                  "type": "call",
+                  "branch": "elnock:free-equipment"
                 },
                 {
-                  "npc": "Just push through the wheat that surrounds the centre of the maze and get catching!"
+                  "type": "end"
                 }
               ]
             },
@@ -414515,6 +414946,366 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    "branches": {
+      "elnock:jars": [
+        {
+          "npc": "You cannot use an ordinary butterfly jar as a container as the implings will escape from them with ease. However, I have done some investigation and have come up with a solution - if a butterfly jar is coated"
+        },
+        {
+          "npc": "with a thin layer of a substance noxious to them they become incapable of escape."
+        },
+        {
+          "player": "What substance is that, then?"
+        },
+        {
+          "npc": "I have tried a few experiments with the help of a friend back home, and it turns out that a combination of anchovy oil and flowers - marigolds, rosemary or nasturtiums - will work."
+        },
+        {
+          "player": "How do you make anchovy oil then?"
+        },
+        {
+          "npc": "I'd grind up some cooked anchovies and pass them through a sieve."
+        },
+        {
+          "player": "Where do I make these jars?"
+        },
+        {
+          "npc": "Well, I believe there is a chemist in Rimmington that has a small still that you could use."
+        },
+        {
+          "player": "Is there anywhere I can buy these jars?"
+        },
+        {
+          "npc": "Well I may be able to let you have a few - if it means you will start hunting these implings - although I do not have an infinite supply."
+        }
+      ],
+      "elnock:imps": [
+        {
+          "player": "Tell me more about these thieving imps."
+        },
+        {
+          "npc": "Imps and implings appear to be related, and the imps here are quite protective of their smaller relations. If you allow them to get too close then they will attempt to steal jarred implings from your pack, if you have them."
+        },
+        {
+          "npc": "They will then set them free, dropping your jar on the floor. So, if you're quick, you may be able to catch it again."
+        },
+        {
+          "npc": "I have some impling deterrent which I may trade if you prove that you can catch implings well."
+        }
+      ],
+      "elnock:equipment": [
+        {
+          "player": "So what's this equipment you can give me, then?"
+        },
+        {
+          "npc": "I have been given permission by my clients to give three pieces of equipment to able hunters."
+        },
+        {
+          "npc": "Firstly, I have some imp deterrent. If you bring me three baby implings, two young implings and one gourmet impling already jarred, I will give you a vial. Imps don't like the smell, so they will be less likely to"
+        },
+        {
+          "npc": "steal jarred implings from you."
+        },
+        {
+          "npc": "Secondly, I have magical butterfly nets. If you bring me three gourmet implings, two earth implings and one essence impling I will give you a new net. It will help you catch both implings and butterflies."
+        },
+        {
+          "npc": "Lastly, I have magical jar generators. If you bring me three essence implings, two eclectic implings and one nature impling I will give you a jar generator. This object will create either butterfly or impling jars (up to"
+        },
+        {
+          "npc": "a limited number of charges) without having to carry a pack full of them."
+        }
+      ],
+      "elnock:wheat": [
+        {
+          "player": "Can you tell me about the wheat?"
+        },
+        {
+          "npc": "The wheat here can be hard to push through and pushing through it definitely makes you stronger. I found it easier to push through it for about half an hour just after coming through a temporary crop circle."
+        },
+        {
+          "npc": "I call it the Farmer's Affinity."
+        },
+        {
+          "type": "condition",
+          "text": "If the player turned Strengh XP on for pushing wheat:",
+          "steps": [
+            {
+              "player": "What if I didn't want to become stronger pushing through the wheat?"
+            },
+            {
+              "npc": "I could give you oil to rub on you to reduce friction. Still as hard to push but you don't get stronger."
+            },
+            {
+              "type": "choice",
+              "prompt": "Turn wheat Strengh XP OFF?",
+              "options": [
+                {
+                  "text": "Yes",
+                  "steps": [
+                    {
+                      "type": "action",
+                      "text": "You will no longer get Strength XP pushing through the wheat.",
+                      "id": "0SHgjt"
+                    }
+                  ]
+                },
+                {
+                  "text": "No",
+                  "steps": [
+                    {
+                      "type": "end"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "sGUF9g"
+        },
+        {
+          "type": "condition",
+          "text": "If the player turned Strengh XP off for pushing wheat:",
+          "steps": [
+            {
+              "player": "You gave me oil to stop me getting stronger. What if I changed my mind?"
+            },
+            {
+              "npc": "I could lend you a cloth to wipe it off. That should let you become strong while pushing through the wheat."
+            },
+            {
+              "type": "unavailable",
+              "id": "-azHS5"
+            },
+            {
+              "type": "choice",
+              "options": [
+                {
+                  "text": "Yes",
+                  "steps": [
+                    {
+                      "type": "action",
+                      "text": "You will once again get Strength XP pushing through the wheat.",
+                      "id": "tkBmXQ"
+                    }
+                  ]
+                },
+                {
+                  "text": "No",
+                  "steps": []
+                }
+              ]
+            }
+          ],
+          "id": "AttdzK"
+        }
+      ],
+      "elnock:free-equipment": [
+        {
+          "type": "condition",
+          "text": "If the player has already recieved free equiment from Elnock before:",
+          "steps": [
+            {
+              "npc": "I have already given you some equipment."
+            }
+          ],
+          "id": "pthpXb"
+        },
+        {
+          "type": "condition",
+          "text": "If the player has not recieved free equipment from Elnock before and does not have enough inventory space:",
+          "steps": [
+            {
+              "npc": "You'd better clear some space in your inventory for a butterfly net and 7 jars and a collector's scroll, then."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "elnock:no-room"
+        },
+        {
+          "type": "condition",
+          "text": "If the player has not recieved free equipment from Elnock before:",
+          "steps": [
+            {
+              "type": "action",
+              "text": "(Elnock gives the player one Butterfly net and seven Impling jars.)",
+              "id": "YbxoJ0"
+            },
+            {
+              "npc": "There you go. You have everything you need now."
+            }
+          ],
+          "id": "lGubNC"
+        },
+        {
+          "npc": "If you are ready to start hunting implings, then enter the main part of the maze."
+        },
+        {
+          "npc": "Just push through the wheat that surrounds the centre of the maze and get catching!"
+        }
+      ],
+      "elnock:ask-equipment": [
+        {
+          "player": "Do you have some spare equipment I can use?"
+        },
+        {
+          "type": "call",
+          "branch": "elnock:free-equipment"
+        },
+        {
+          "type": "choice",
+          "prompt": "What would you like to say?",
+          "options": [
+            {
+              "text": "Can you tell me about the wheat?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "elnock:wheat"
+                }
+              ]
+            },
+            {
+              "text": "Thanks, I'll get going.",
+              "steps": [
+                {
+                  "type": "end"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "elnock:buy-jars": [
+        {
+          "player": "Can I buy a few impling jars?"
+        },
+        {
+          "type": "condition",
+          "text": "If the player already purchased 10 jars for the day:",
+          "steps": [
+            {
+              "npc": "You've already purchased 10 jars today, that's enough. Please come back tomorrow if you'd like to buy more."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "_D5iJJ"
+        },
+        {
+          "npc": "I usually prefer trading these jars for implings, but if you desperately need them I'm willing to sell you up to 10 jars per day."
+        },
+        {
+          "npc": "I will sell these jars for 2,000 coins each. How many would you like to purchase?"
+        },
+        {
+          "type": "input",
+          "text": "How many jars would you like to purchase? (1-[number of available jars])",
+          "id": "nXXs7J"
+        },
+        {
+          "type": "condition",
+          "text": "If the input is 0:",
+          "steps": [
+            {
+              "npc": "My time is valuable, please give me a serious offer next time."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "53Ut-5"
+        },
+        {
+          "type": "condition",
+          "text": "If the input is between 1 and the number of available jars:",
+          "steps": [
+            {
+              "npc": "So you would like to purchase [number] [jar/jars], costing you a total of [number] coins. Is that correct?"
+            },
+            {
+              "type": "choice",
+              "options": [
+                {
+                  "text": "Yes",
+                  "steps": [
+                    {
+                      "type": "condition",
+                      "text": "If the player does not have enough coins:",
+                      "steps": [
+                        {
+                          "npc": "You don't seem to have brought enough coins, please come back with [number] coins if you'd like to buy the jars."
+                        },
+                        {
+                          "type": "end"
+                        }
+                      ],
+                      "id": "HTtzLX"
+                    },
+                    {
+                      "type": "condition",
+                      "text": "If the player has enough coins:",
+                      "steps": [
+                        {
+                          "npc": "Here you go. You can come back if you need more and tomorrow I will have another 10 jars ready for purchase."
+                        },
+                        {
+                          "type": "end"
+                        }
+                      ],
+                      "id": "S43wnV"
+                    },
+                    {
+                      "type": "condition",
+                      "text": "If the input is the amount of jars available:",
+                      "steps": [
+                        {
+                          "npc": "Here you go. If you need some more I'll have 10 new jars ready for purchase tomorrow."
+                        },
+                        {
+                          "type": "end"
+                        }
+                      ],
+                      "id": "P-dOXi"
+                    }
+                  ]
+                },
+                {
+                  "text": "No",
+                  "steps": [
+                    {
+                      "npc": "My time is valuable, please give me a serious offer next time."
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "RAupkr"
+        },
+        {
+          "type": "condition",
+          "text": "If the input is more than the amount of jars available:",
+          "steps": [
+            {
+              "npc": "That's too many, I can let you purchase a maximum of [number] jars for a total of [number] coins today."
+            },
+            {
+              "type": "action",
+              "text": "(Continues from input prompt above.)",
+              "id": "HFK9OP"
+            }
+          ],
+          "id": "gY5Fr3"
         }
       ]
     }
@@ -466000,7 +466791,7 @@
                   ]
                 },
                 {
-                  "player": "I have been sent by your father. He wishes the Fitzharmon Crest be restored."
+                  "player": "I have been sent by your father. He wishes the Fitzharmon Crest to be restored."
                 },
                 {
                   "type": "line",
@@ -466151,15 +466942,15 @@
               ]
             },
             {
-              "text": "I see you are a chef, will you cook me anything?",
+              "text": "I see you are a chef. Can you cook me anything?",
               "steps": [
                 {
-                  "player": "I see you are a chef... Could you cook me something?"
+                  "player": "I see you are a chef. Can you cook me anything?"
                 },
                 {
                   "type": "line",
                   "speaker": "Caleb",
-                  "text": "I would, but I am very busy. I am trying to increase my reknown as one of the worlds' leading chefs by preparing a special and unique fish salad.",
+                  "text": "I would, but I am very busy. I am trying to increase my reknown as one of the world's leading chefs by preparing a special and unique fish salad.",
                   "speaker_ids": [
                     4317,
                     5433
@@ -466221,64 +467012,8 @@
                   "text": "Uh... what happened to the rest of it?",
                   "steps": [
                     {
-                      "player": "Uh... what happened to the rest of it?"
-                    },
-                    {
-                      "type": "line",
-                      "speaker": "Caleb",
-                      "text": "Well... my brothers and I had a slight disagreement about it... we all wanted to be heir to my fathers' lands, and we each ended up with a piece of the crest.",
-                      "speaker_ids": [
-                        4317,
-                        5433
-                      ]
-                    },
-                    {
-                      "type": "line",
-                      "speaker": "Caleb",
-                      "text": "None of us wanted to give up our rights to our brothers, so we didn't want to give up our pieces of the crest, but none of us wanted to face our father by",
-                      "speaker_ids": [
-                        4317,
-                        5433
-                      ]
-                    },
-                    {
-                      "type": "line",
-                      "speaker": "Caleb",
-                      "text": "returning to him with an incomplete crest... We each went our seperate ways many years past, none of us seeing our father or willing to give up our fragments.",
-                      "speaker_ids": [
-                        4317,
-                        5433
-                      ]
-                    },
-                    {
-                      "player": "So do you know where I could find any of your brothers?"
-                    },
-                    {
-                      "type": "line",
-                      "speaker": "Caleb",
-                      "text": "Well, we haven't really kept in touch... what with the dispute over the crest and all... I did hear from my brother Avan a while ago though.",
-                      "speaker_ids": [
-                        4317,
-                        5433
-                      ]
-                    },
-                    {
-                      "type": "line",
-                      "speaker": "Caleb",
-                      "text": "He said he was on some kind of search for treasure, or gold, or something out in the desert east of Lumbridge. You might want to ask the traders there about him.",
-                      "speaker_ids": [
-                        4317,
-                        5433
-                      ]
-                    },
-                    {
-                      "type": "line",
-                      "speaker": "Caleb",
-                      "text": "Avan always did have expensive tastes however. You may find he is not prepared to hand over his crest piece to you as easily as I have.",
-                      "speaker_ids": [
-                        4317,
-                        5433
-                      ]
+                      "type": "call",
+                      "branch": "QoYeTQ"
                     }
                   ]
                 },
@@ -466303,6 +467038,39 @@
             }
           ],
           "id": "rCeyS0"
+        }
+      ],
+      "caleb-talking-to-caleb-after-getting-his-crest-piece": [
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "Hello again. I'm just putting the finishing touches to my masterful salad.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Uh.. what happened to the rest of the crest?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "QoYeTQ"
+                }
+              ]
+            },
+            {
+              "text": "Good luck with that then.",
+              "steps": [
+                {
+                  "player": "Good luck with that then."
+                }
+              ]
+            }
+          ]
         }
       ],
       "caleb-talking-to-caleb-again-after-obtaining-the-first-crest-piece": [
@@ -467099,7 +467867,7 @@
           "type": "choice",
           "options": [
             {
-              "text": "Why are you hanging around a in a scorpion pit?",
+              "text": "Why are you hanging around in a scorpion pit?",
               "steps": [
                 {
                   "player": "Why are you lurking around a scorpion pit?"
@@ -467117,7 +467885,7 @@
               ]
             },
             {
-              "text": "I'm looking for a man named Avan Fitzharmon",
+              "text": "I'm looking for a man named Avan Fitzharmon.",
               "steps": [
                 {
                   "player": "I'm looking for a man... his name is Avan Fitzharmon."
@@ -467315,19 +468083,6 @@
               "steps": [
                 {
                   "player": "Hello short person."
-                },
-                {
-                  "type": "line",
-                  "speaker": "Boot",
-                  "text": "Hello tall person.",
-                  "speaker_ids": [
-                    4985
-                  ]
-                },
-                {
-                  "type": "jump",
-                  "reference": "initial",
-                  "id": "YnSmT9"
                 }
               ]
             },
@@ -468026,7 +468781,7 @@
         {
           "type": "line",
           "speaker": "Avan",
-          "text": "I have received word from my father of your assistance to our family in this matter. You have my thanks for restoring our honour.",
+          "text": "I received word from my father of your assistance to our family. You have my thanks for restoring our honour.",
           "speaker_ids": [
             385,
             386,
@@ -468063,7 +468818,7 @@
               "text": "That sounds good, improve them for me.",
               "steps": [
                 {
-                  "player": "That sounds good, improve them for me!"
+                  "player": "That sounds good, improve them for me."
                 },
                 {
                   "type": "message",
@@ -468109,7 +468864,7 @@
         {
           "type": "line",
           "speaker": "Johnathon",
-          "text": "And right he is at that. Although my skill with Death Rune magiks was not great enough to defeat Chronozon, I am adequately skilled at Chaos Rune magiks.",
+          "text": "And right he is at that. Although my skill with Death Rune magicks was not great enough to defeat Chronozon, I am adequately skilled at Chaos Rune magicks.",
           "speaker_ids": [
             5443,
             5445
@@ -468331,6 +469086,1103 @@
         },
         {
           "type": "end"
+        }
+      ],
+      "QoYeTQ": [
+        {
+          "player": "Uh... what happened to the rest of it?"
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "Well... my brothers and I had a slight disagreement about it... we all wanted to be heir to my fathers' lands, and we each ended up with a piece of the crest.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "None of us wanted to give up our rights to our brothers, so we didn't want to give up our pieces of the crest, but none of us wanted to face our father by",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "returning to him with an incomplete crest... We each went our seperate ways many years past, none of us seeing our father or willing to give up our fragments.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "player": "So do you know where I could find any of your brothers?"
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "Well, we haven't really kept in touch... what with the dispute over the crest and all... I did hear from my brother Avan a while ago though.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "He said he was on some kind of search for treasure, or gold, or something out in the desert east of Lumbridge. You might want to ask the traders there about him.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "Avan always did have expensive tastes however. You may find he is not prepared to hand over his crest piece to you as easily as I have.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        }
+      ]
+    }
+  },
+  "Family Pest": {
+    "default": "starting-out-talking-to-dimintheis",
+    "variants": {
+      "starting-out-talking-to-dimintheis": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Have you got any quests for me?",
+              "steps": [
+                {
+                  "player": "Do you have any quests for me? I really want one. I really want to help out!"
+                },
+                {
+                  "type": "message",
+                  "text": "You murmur under your breath something about how great the rewards were last time you did a quest for Dimintheis.",
+                  "id": "ol-6ye"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "My family consider what you did for us a great service. We couldn't possibly trouble you further.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "There must be SOMETHING you need help with. I am a great adventurer after all."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "There really isn't anything, I am very content with life right now.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "I guess money does buy happiness.",
+                      "steps": [
+                        {
+                          "player": "I guess money really does buy happiness."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Dimintheis",
+                          "text": "What was that? I didn't quite catch that.",
+                          "speaker_ids": [
+                            4984,
+                            12629
+                          ]
+                        },
+                        {
+                          "player": "Nothing..."
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Oh come on, however menial, I want to help!",
+                      "steps": [
+                        {
+                          "player": "Oh come on, surely there's something I can help out with! I want to help, however menial it is."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Dimintheis",
+                          "text": "Okay okay. Fine then. Whilst I don't have anything for you, how about you try my sons, they are always wanting something done.",
+                          "speaker_ids": [
+                            4984,
+                            12629
+                          ]
+                        },
+                        {
+                          "player": "Fantastic! I'll get straight to it!"
+                        },
+                        {
+                          "type": "message",
+                          "text": "You smell the sweet smell of the great rewards that may soon come.",
+                          "id": "bWguXE"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Other"
+            }
+          ]
+        }
+      ],
+      "starting-out-talking-to-dimintheis-again": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "Have you spoke to Avan, Caleb and Johnathon yet?",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "Nope, not yet!"
+                }
+              ]
+            },
+            {
+              "text": "Other"
+            }
+          ]
+        }
+      ],
+      "avan-talking-to-avan": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "player": "Hello there Avan, I've had a bit of spare time lately, and I was wondering whether you had anything I could help you out with, like a quest or something?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Avan",
+                  "text": "Honestly [player name], everything is fantastic! What you did for me and my family is amazing. My lady was very impressed with the perfect jewellery you obtained for me!",
+                  "speaker_ids": [
+                    385,
+                    386,
+                    387
+                  ]
+                },
+                {
+                  "player": "You know, I really have a LOT of spare time right now. Anything, I will help out with anything."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Avan",
+                  "text": "I couldn't bring myself to trouble you any further [player name]. Thank you for everything, but I am content.",
+                  "speaker_ids": [
+                    385,
+                    386,
+                    387
+                  ]
+                },
+                {
+                  "type": "condition",
+                  "text": "If Avan is the first brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "Very well, I'll go and see if your other brothers need anything..."
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come fades slightly.",
+                      "id": "vO9Msy"
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "0Z2G5M"
+                },
+                {
+                  "type": "condition",
+                  "text": "If Avan is the second brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "Very well, I'll go and see if your other brothers need anything..."
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come fades even more.",
+                      "id": "MKsgWG"
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "-BnNZh"
+                },
+                {
+                  "type": "condition",
+                  "text": "If Avan is the last brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "I do one quest for you all and it solves all of your problems? Amazing... I'll go and tell your father how happy you all are!"
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come has almost faded completely.",
+                      "id": "W78NPP"
+                    }
+                  ],
+                  "id": "5896B7"
+                }
+              ]
+            },
+            {
+              "text": "Gauntlets"
+            }
+          ]
+        }
+      ],
+      "avan-talking-to-avan-again": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "player": "Are you absolutely sure there is nothing I can help you out with?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Avan",
+                  "text": "Look, I really just want to get on with my life, your insistence on wanting another quest is getting annoying!",
+                  "speaker_ids": [
+                    385,
+                    386,
+                    387
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gauntlets"
+            }
+          ]
+        }
+      ],
+      "caleb-talking-to-caleb": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "player": "Caleb! As an adventurer, I am ready to help you with whatever you need... again! What can I help you with?"
+                },
+                {
+                  "type": "message",
+                  "text": "You daydream briefly of what the rich family could offer you this time as a reward.",
+                  "id": "Ztw3Dv"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Caleb",
+                  "text": "... and that's when I found the broken lamping stick. Maybe you could help me investigate?",
+                  "speaker_ids": [
+                    4317,
+                    5433
+                  ]
+                },
+                {
+                  "player": "Sorry, I didn't quite catch that, my mind was erm... elsewhere."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Caleb",
+                  "text": "Well if you aren't going to listen to the problem, it's fine, don't worry about it. Nothing an experienced chef can't solve himself!",
+                  "speaker_ids": [
+                    4317,
+                    5433
+                  ]
+                },
+                {
+                  "player": "I'm sorry! Please let me help."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Caleb",
+                  "text": "No! Not every problem in my life needs an adventurer to come solve it for me anyway. I'm happy and there's nothing else either!",
+                  "speaker_ids": [
+                    4317,
+                    5433
+                  ]
+                },
+                {
+                  "type": "condition",
+                  "text": "If Caleb is the first brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "Very well, I'll go and see if your other brothers need anything..."
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come fades slightly.",
+                      "id": "8u1FT1"
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "VKMk-e"
+                },
+                {
+                  "type": "condition",
+                  "text": "If Caleb is the second brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "Very well, I'll go and see if your other brothers need anything..."
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come fades even more.",
+                      "id": "X77A3l"
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "69zQoo"
+                },
+                {
+                  "type": "condition",
+                  "text": "If Caleb is the last brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "I do one quest for you all and it solves all of your problems? Amazing... I'll go and tell your father how happy you all are!"
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come has almost faded completely.",
+                      "id": "du3UlA"
+                    }
+                  ],
+                  "id": "I4h7VD"
+                }
+              ]
+            },
+            {
+              "text": "Gauntlets"
+            }
+          ]
+        }
+      ],
+      "caleb-talking-to-caleb-again": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "player": "Are you sure there's nothing I can do, a chef can always do with help in their kitchen right?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Caleb",
+                  "text": "I'm a very competent cook! I do not need your assistance [player name]. Please leave me be.",
+                  "speaker_ids": [
+                    4317,
+                    5433
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gauntlets"
+            }
+          ]
+        }
+      ],
+      "johnathon-talking-to-johnathon": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "player": "I killed demons, I cured your poison and restored your family's honour! What can I help you with next Johnathon?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Johnathon",
+                  "text": "Actually, come to think of it...",
+                  "speaker_ids": [
+                    5443,
+                    5445
+                  ]
+                },
+                {
+                  "type": "message",
+                  "text": "Your eyes light up.",
+                  "id": "utXHum"
+                },
+                {
+                  "player": "Yes..."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Johnathon",
+                  "text": "I've been having this issue. You see the lady I seek is trapped up the top of a very large tower of a very large castle, and has been for all of her life so far.",
+                  "speaker_ids": [
+                    5443,
+                    5445
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Johnathon",
+                  "text": "There is but one problem, a fierce dragon circles the castle, breathing fire at anyone who dares go near.",
+                  "speaker_ids": [
+                    5443,
+                    5445
+                  ]
+                },
+                {
+                  "type": "message",
+                  "text": "The sweet smell of the great rewards sweeps over you with incredible speed.",
+                  "id": "4imv5i"
+                },
+                {
+                  "player": "This is sounding like a great opportunity to be heroic, shall I go get her for you?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Johnathon",
+                  "text": "Ha ha! You would believe anything. That was just a children's story!",
+                  "speaker_ids": [
+                    5443,
+                    5445
+                  ]
+                },
+                {
+                  "player": "Very funny Johnathon, I can't help but laugh..."
+                },
+                {
+                  "player": "So do you actually have any problems I can help you with?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Johnathon",
+                  "text": "Everything is fantastic [player name]! You adventurers really do seem to love quests, but I do not have one for you today.",
+                  "speaker_ids": [
+                    5443,
+                    5445
+                  ]
+                },
+                {
+                  "type": "condition",
+                  "text": "If Johnathon is the first brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "Very well, I'll go and see if your other brothers need anything..."
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come fades slightly.",
+                      "id": "pBJrAt"
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "UBpmo9"
+                },
+                {
+                  "type": "condition",
+                  "text": "If Johnathon is the second brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "Very well, I'll go and see if your other brothers need anything..."
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come fades even more.",
+                      "id": "qSGdup"
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "lCw8u9"
+                },
+                {
+                  "type": "condition",
+                  "text": "If Johnathon is the last brother the player talks to:",
+                  "steps": [
+                    {
+                      "player": "I do one quest for you all and it solves all of your problems? Amazing... I'll go and tell your father how happy you all are!"
+                    },
+                    {
+                      "type": "message",
+                      "text": "The sweet smell of the great rewards that may come has almost faded completely.",
+                      "id": "H1XDlA"
+                    }
+                  ],
+                  "id": "tgqBpd"
+                }
+              ]
+            },
+            {
+              "text": "Gauntlets"
+            }
+          ]
+        }
+      ],
+      "johnathon-talking-to-johnathon-again": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "player": "Are you sure there's nothing I can do, perhaps even teach you about Death Rune magicks, where your skills do not live up to mine."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Johnathon",
+                  "text": "I find that very insulting [player name]. You do not need to remind me of your superior skills. Leave me be.",
+                  "speaker_ids": [
+                    5443,
+                    5445
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gauntlets"
+            }
+          ]
+        }
+      ],
+      "returning-to-dimintheis-talking-to-dimintheis": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "player": "I have been and spoken to Avan, Caleb and Johnathon and none of them need anything from me!"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "That is excellent news [player name]. It's good to hear they are doing well.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "message",
+                  "text": "The sweet smell of great rewards is a distant memory.",
+                  "id": "93fYWN"
+                },
+                {
+                  "player": "Yeah... you're welcome."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "Come to think of it, there is something you can help me out with!",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "Yes! I accept your quest!"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "Slow down. I haven't told you what it is yet!",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "I need 500,000 coins. Can you help me out with that?",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "You just want coins?! Aren't you wealthy! Why do you need coins from me?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "Okay, I suppose there will be no time better than this to tell you the truth.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "Go on..."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "Our family just pretends to be rich [player name]. We gave ourselves a fancy surname, pretended the gauntlets are a family heirloom and asked adventurers to solve our family issues.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "Wait, so all of this was for nothing? You just lied to me!"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "No no, your work was indeed very helpful, the crest is important to us, it helps to portray that we are indeed wealthy, despite the fact we are not.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "I mean, if you were wealthy, would you live in a tiny house in the darkest corner of Varrock? Not a chance. This is your chance to do us a final favour, may I have 500,000 coins from you?",
+                  "steps": [
+                    {
+                      "type": "condition",
+                      "text": "If the player does not have enough coins:",
+                      "id": "ekpb2Q"
+                    },
+                    {
+                      "player": "I don't have enough coins on me."
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "choice",
+                  "prompt": "Hand Dimintheis 500,000 coins?",
+                  "options": [
+                    {
+                      "text": "Yes",
+                      "steps": [
+                        {
+                          "type": "message",
+                          "text": "You hand over 500,000 coins to Dimintheis.",
+                          "id": "zSiAsd"
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Dimintheis",
+                          "text": "Thank you very much. In appreciation, I will inform Avan, Caleb and Johnathon that you did yet another great deed for the family, and that you would find more pairs of those gauntlets useful.",
+                          "speaker_ids": [
+                            4984,
+                            12629
+                          ]
+                        },
+                        {
+                          "player": "Well this didn't feel very heroic..."
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Refuse",
+                      "steps": [
+                        {
+                          "player": "You don't need 500,000 coins from me! I don't believe you! You can keep your rewards."
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Dimintheis",
+                          "text": "I will be here if you change your mind.",
+                          "speaker_ids": [
+                            4984,
+                            12629
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Other"
+            }
+          ]
+        }
+      ],
+      "returning-to-dimintheis-talking-to-dimintheis-again-before-handing-out-the-money": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Family Pest",
+              "steps": [
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "I need 500,000 coins. Can you help me out with that?",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "You just want coins?! Aren't you wealthy! Why do you need coins from me?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "Okay, I suppose there will be no time better than this to tell you the truth.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "Go on..."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "Our family just pretends to be rich [player name]. We gave ourselves a fancy surname, pretended the gauntlets are a family heirloom and asked adventurers to solve our family issues.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "Wait, so all of this was for nothing? You just lied to me!"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "No no, your work was indeed very helpful, the crest is important to us, it helps to portray that we are indeed wealthy, despite the fact we are not.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "I mean, if you were wealthy, would you live in a tiny house in the darkest corner of Varrock? Not a chance. This is your chance to do us a final favour, may I have 500,000 coins from you?",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "choice",
+                  "prompt": "Hand Dimintheis 500,000 coins?",
+                  "options": [
+                    {
+                      "text": "Yes",
+                      "steps": [
+                        {
+                          "type": "jump",
+                          "reference": "above",
+                          "id": "awx8Pt"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Refuse",
+                      "steps": [
+                        {
+                          "type": "jump",
+                          "reference": "above",
+                          "id": "sUsTdM"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Other"
+            }
+          ]
+        }
+      ],
+      "post-miniquest-dialogue-dimintheis": [
+        {
+          "player": "Hello Dimintheis."
+        },
+        {
+          "type": "line",
+          "speaker": "Dimintheis",
+          "text": "I will not forget what you did for my family [player name]. Those 500,000 coins have allowed us to put food on the table.",
+          "speaker_ids": [
+            4984,
+            12629
+          ]
+        },
+        {
+          "player": "That's no problem."
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Could I get another pair of gauntlets?",
+              "steps": [
+                {
+                  "player": "Anyway, I was wondering if I could get more of those gauntlets?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "You may, but you'll have to ask my sons for them, unless you just want a pair of the Steel gauntlets.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "Yes please!",
+                      "steps": [
+                        {
+                          "player": "Yes, I do want a pair of steel gauntlets please."
+                        },
+                        {
+                          "type": "message",
+                          "text": "Dimintheis hands you a pair of Steel gauntlets.",
+                          "id": "Ra0R7_"
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Dimintheis",
+                          "text": "Here you go.",
+                          "speaker_ids": [
+                            4984,
+                            12629
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "text": "No thanks!",
+                      "steps": [
+                        {
+                          "player": "No thanks Dimintheis."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "The gauntlets are a family heirloom?",
+              "steps": [
+                {
+                  "player": "I thought these gauntlets were a family heirloom, how come you have several of them?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "I'm sorry for lying to you [player name], it was just all part of the ploy to make our family seem wealthy.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "They're not heirlooms at all, we have crates full of the things hidden away in the basement.",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "And you still think that these are an acceptable reward for what I have done for your family?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Dimintheis",
+                  "text": "It's all I have to give...",
+                  "speaker_ids": [
+                    4984,
+                    12629
+                  ]
+                },
+                {
+                  "player": "Very well, I do admit, they are useful."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "post-miniquest-dialogue-avan": [
+        {
+          "type": "line",
+          "speaker": "Avan",
+          "text": "I have received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though.",
+          "speaker_ids": [
+            385,
+            386,
+            387
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Avan",
+          "text": "As a token of my appreciation, I will happily forge you as many pairs of Goldsmith gauntlets as you desire.",
+          "speaker_ids": [
+            385,
+            386,
+            387
+          ]
+        },
+        {
+          "type": "message",
+          "text": "Avan hands you a pair of Goldsmith gauntlets.",
+          "id": "iU8xSL"
+        },
+        {
+          "type": "line",
+          "speaker": "Avan",
+          "text": "You will find the rate you gain experience when smelting gold much improved whilst wearing these gauntlets.",
+          "speaker_ids": [
+            385,
+            386,
+            387
+          ]
+        },
+        {
+          "player": "Thank you."
+        }
+      ],
+      "post-miniquest-dialogue-caleb": [
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "I have received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "As thanks, I'll provide you with as many pairs of Cooking gauntlets as you wish.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "type": "message",
+          "text": "Caleb hands you a pair of Cooking gauntlets.",
+          "id": "PO-GM2"
+        },
+        {
+          "type": "line",
+          "speaker": "Caleb",
+          "text": "You will find the rate you burn certain foods is much reduced whilst wearing these gauntlets.",
+          "speaker_ids": [
+            4317,
+            5433
+          ]
+        },
+        {
+          "player": "Thank you."
+        }
+      ],
+      "post-miniquest-dialogue-johnathon": [
+        {
+          "type": "line",
+          "speaker": "Johnathon",
+          "text": "I have received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though.",
+          "speaker_ids": [
+            5443,
+            5445
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Johnathon",
+          "text": "If you want, I'll provide you with as many pairs of Chaos gauntlets as you wish to say thanks!",
+          "speaker_ids": [
+            5443,
+            5445
+          ]
+        },
+        {
+          "type": "message",
+          "text": "Johnathon hands you a pair of Chaos gauntlets.",
+          "id": "Uwmot-"
+        },
+        {
+          "type": "line",
+          "speaker": "Johnathon",
+          "text": "You will find the power of bolt spells increases substantially whilst wearing these gauntlets.",
+          "speaker_ids": [
+            5443,
+            5445
+          ]
+        },
+        {
+          "player": "Thank you."
         }
       ]
     }
@@ -544281,8 +546133,13 @@
                                     },
                                     {
                                       "type": "jump",
-                                      "reference": "above",
-                                      "id": "hhepOg"
+                                      "id": "hhepOg",
+                                      "steps": [
+                                        {
+                                          "type": "call",
+                                          "branch": "jump-56d2b960404078af"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -544800,6 +546657,125 @@
           ]
         }
       ],
+      "jump-56d2b960404078af": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "What favour?",
+              "steps": [
+                {
+                  "player": "What favour?"
+                },
+                {
+                  "npc": "High priests in this tomb, when they die they believe they go to Yu'biusk. But their spirits still here."
+                },
+                {
+                  "npc": "If you can go to Yu'biusk, you can take their bones and bury them there. Will you do this for me?"
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "Yes.",
+                      "steps": [
+                        {
+                          "player": "Yes."
+                        },
+                        {
+                          "npc": "Thank you!"
+                        },
+                        {
+                          "player": "How can I get the bones? When I defeated them before, the high priests just spoke to me and then went back into the ground."
+                        },
+                        {
+                          "npc": "Normally, undead goblin high priests cannot be destroyed, but there is ancient goblin combat ritual."
+                        },
+                        {
+                          "npc": "You must defeat high priests without using any weapons, armour or spells. Once you have bones, take them to Yu'biusk and bury them there."
+                        },
+                        {
+                          "type": "choice",
+                          "options": [
+                            {
+                              "text": "I'll do that.",
+                              "steps": [
+                                {
+                                  "player": "I'll do that."
+                                },
+                                {
+                                  "npc": "Thank you, human."
+                                },
+                                {
+                                  "type": "end"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Tell me about the Big High War God.",
+                              "steps": [
+                                {
+                                  "type": "jump",
+                                  "id": "HTFi28",
+                                  "steps": [
+                                    {
+                                      "type": "call",
+                                      "branch": "jump-c0551a8a6e3ba815"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Tell me more about yourself.",
+                              "steps": [
+                                {
+                                  "type": "jump",
+                                  "id": "LLRJxl",
+                                  "steps": [
+                                    {
+                                      "type": "call",
+                                      "branch": "jump-0555f461d7b255fc"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "text": "No.",
+                      "steps": [
+                        {
+                          "type": "jump",
+                          "reference": "below",
+                          "id": "erSTjL"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "No.",
+              "steps": [
+                {
+                  "player": "No."
+                },
+                {
+                  "npc": "Me should know better than to ask human to do favour for dead goblin."
+                },
+                {
+                  "type": "end"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "jump-04a9333bd2bfcec9": [
         {
           "player": "Why are you here?"
@@ -544985,8 +546961,13 @@
                         },
                         {
                           "type": "jump",
-                          "reference": "above",
-                          "id": "hhepOg"
+                          "id": "hhepOg",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "jump-56d2b960404078af"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -619594,9 +621575,6 @@
                   "type": "message",
                   "text": "Sir Galahad gives you a cup of tea.",
                   "id": "UM_Nt9"
-                },
-                {
-                  "type": "end"
                 }
               ]
             },
@@ -619670,9 +621648,6 @@
                           "speaker_ids": [
                             4064
                           ]
-                        },
-                        {
-                          "type": "end"
                         }
                       ]
                     },
@@ -619700,9 +621675,6 @@
                           "action": "receive",
                           "text": "a cup of tea",
                           "id": "7SPxqF"
-                        },
-                        {
-                          "type": "end"
                         }
                       ]
                     },
@@ -619792,55 +621764,43 @@
                   "type": "message",
                   "text": "Sir Galahad gives you a cup of tea.",
                   "id": "lIuD4R"
+                }
+              ]
+            },
+            {
+              "text": "I seek an item from the realm of the Fisher King.",
+              "steps": [
+                {
+                  "player": "I seek an item from the realm of the Fisher King."
                 },
                 {
-                  "type": "end"
+                  "type": "line",
+                  "speaker": "Galahad",
+                  "text": "Funny you should mention that, but when I left there I took this small cloth from the table as a keepsake.",
+                  "speaker_ids": [
+                    4064
+                  ]
+                },
+                {
+                  "player": "I don't suppose I could borrow that? It could come in useful on my quest."
+                },
+                {
+                  "type": "message",
+                  "text": "Galahad reluctantly passes you a small cloth.",
+                  "id": "TCOaoy"
+                },
+                {
+                  "type": "action",
+                  "action": "receive",
+                  "text": "a Holy table napkin",
+                  "id": "IWEKeT"
                 }
-              ]
+              ],
+              "id": "PpNsXe",
+              "condition": "If the player talked to the High Priest of Entrana first:",
+              "condition_id": "4-e5Br"
             }
           ]
-        },
-        {
-          "type": "condition",
-          "text": "If the player talked to the High Priest of Entrana first:",
-          "steps": [
-            {
-              "type": "choice",
-              "options": [
-                {
-                  "text": "I seek an item from the realm of the Fisher King.",
-                  "steps": [
-                    {
-                      "player": "I seek an item from the realm of the Fisher King."
-                    },
-                    {
-                      "type": "line",
-                      "speaker": "Galahad",
-                      "text": "Funny you should mention that, but when I left there I took this small cloth from the table as a keepsake.",
-                      "speaker_ids": [
-                        4064
-                      ]
-                    },
-                    {
-                      "player": "I don't suppose I could borrow that? It could come in useful on my quest."
-                    },
-                    {
-                      "type": "message",
-                      "text": "Galahad reluctantly passes you a small cloth.",
-                      "id": "TCOaoy"
-                    },
-                    {
-                      "type": "action",
-                      "action": "receive",
-                      "text": "a Holy table napkin",
-                      "id": "IWEKeT"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "id": "4-e5Br"
         }
       ],
       "talking-to-sir-galahad-blowing-on-the-magic-whistle": [
@@ -663493,19 +665453,24 @@
       ],
       "standard-dialogue-after-completing-family-pest": [
         {
-          "npc": "I have received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
+          "npc": "I received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
         },
         {
           "type": "condition",
           "text": "If this is the first time the player has talked to Johnathon after completing Family Pest:",
           "steps": [
             {
-              "npc": "If you want, I'll provide you with as many pairs of Chaos gauntlets as you wish to say thanks!"
+              "npc": "If you want, I'll provide you with as many pairs of chaos gauntlets as you wish, to say thanks."
+            },
+            {
+              "type": "input",
+              "text": "How many would you like to take?",
+              "id": "9bws-b"
             },
             {
               "type": "message",
-              "text": "Johnathon hands you a pair of Chaos gauntlets.",
-              "id": "eNdtqa"
+              "text": "Johnathon hands you some chaos gauntlets.",
+              "id": "xIoYqJ"
             },
             {
               "npc": "You will find the power of bolt spells increases substantially whilst wearing these gauntlets."
@@ -676246,156 +678211,217 @@
           "npc": "Who goes there? This is no place for a human. You need to leave."
         },
         {
-          "player": "You're starting to scare me man..."
-        },
-        {
-          "npc": "I am no man! They changed me and cursed me to remain here..."
-        },
-        {
           "type": "choice",
           "options": [
             {
-              "text": "What do you mean they changed you?",
+              "text": "Why?",
               "steps": [
                 {
-                  "player": "What do you mean they changed you?"
+                  "player": "Why?"
                 },
                 {
-                  "npc": "I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+                  "npc": "The voices! The voices in my head!"
                 },
                 {
-                  "player": "What happened?"
-                },
-                {
-                  "npc": "One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
-                },
-                {
-                  "npc": "the final ingredient."
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player has not travelled to Great Kourend:",
-                  "steps": [
+                  "type": "choice",
+                  "options": [
                     {
-                      "player": "Kourend? Interesting..."
-                    }
-                  ],
-                  "id": "nXLCtQ"
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player has travelled to Great Kourend:",
-                  "steps": [
+                      "text": "Uh-oh! Tell me about those voices.",
+                      "steps": [
+                        {
+                          "player": "Uh-oh! Tell me about those voices."
+                        },
+                        {
+                          "npc": "They changed me and cursed me to remain here!"
+                        },
+                        {
+                          "type": "choice",
+                          "options": [
+                            {
+                              "text": "What do you mean they changed you?",
+                              "steps": [
+                                {
+                                  "player": "What do you mean they changed you?"
+                                },
+                                {
+                                  "npc": "I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+                                },
+                                {
+                                  "player": "What happened?"
+                                },
+                                {
+                                  "npc": "One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
+                                },
+                                {
+                                  "npc": "the final ingredient."
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player has not travelled to Great Kourend:",
+                                  "steps": [
+                                    {
+                                      "player": "Kourend? Interesting..."
+                                    }
+                                  ],
+                                  "id": "zje9rn"
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player has travelled to Great Kourend:",
+                                  "steps": [
+                                    {
+                                      "player": "Kourend? Oh yeah, I've been there."
+                                    }
+                                  ],
+                                  "id": "6GQAt0"
+                                },
+                                {
+                                  "npc": "Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
+                                },
+                                {
+                                  "npc": "began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
+                                },
+                                {
+                                  "player": "Ouch! But, you still haven't said who changed you?"
+                                },
+                                {
+                                  "npc": "Will you let me finish?"
+                                },
+                                {
+                                  "npc": "I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders."
+                                },
+                                {
+                                  "npc": "They muttered to each other in Archaic Language. After trying to get up several times, I lost hope and stared at the sky."
+                                },
+                                {
+                                  "npc": "I had given up when the tallest of the figures bent over and brought his face right to mine and spoke very softly 'We can save you, but it will come at a cost'."
+                                },
+                                {
+                                  "player": "So they saved you?"
+                                },
+                                {
+                                  "npc": "Yes, of course they saved me, but look at the cost! I have horns coming out of my head, and I'm still blind and stuck here... forever alone."
+                                },
+                                {
+                                  "type": "jump",
+                                  "reference": "other",
+                                  "id": "Efjg8H"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "What was the curse?",
+                              "steps": [
+                                {
+                                  "player": "What was the curse?"
+                                },
+                                {
+                                  "npc": "I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
+                                },
+                                {
+                                  "player": "What monstrosity? What's behind those gates?"
+                                },
+                                {
+                                  "npc": "You really do not want to know. Leave this place, human."
+                                },
+                                {
+                                  "player": "Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
+                                },
+                                {
+                                  "npc": "Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
+                                },
+                                {
+                                  "player": "But I can do it!"
+                                },
+                                {
+                                  "npc": "You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player does not have hellhounds or Cerberus herself as a slayer task:",
+                                  "steps": [
+                                    {
+                                      "npc": "THE VOICES! AAAHHHHH! Leave this place, human!"
+                                    },
+                                    {
+                                      "type": "jump",
+                                      "reference": "other",
+                                      "id": "e0QRKB"
+                                    }
+                                  ],
+                                  "id": "DoOeSZ"
+                                },
+                                {
+                                  "type": "condition",
+                                  "text": "If the player has hellhounds or Cerberus herself as a slayer task:",
+                                  "steps": [
+                                    {
+                                      "player": "I have been charged by the slayer masters to eliminate this type of threat."
+                                    },
+                                    {
+                                      "npc": "Then you may pass... may your soul not end up consumed and forever condemned to the-"
+                                    },
+                                    {
+                                      "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
+                                    },
+                                    {
+                                      "type": "jump",
+                                      "reference": "other",
+                                      "id": "5PJJYS"
+                                    }
+                                  ],
+                                  "id": "CspKCd"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Can you hear many other people around here?",
+                              "steps": [
+                                {
+                                  "type": "call",
+                                  "branch": "4r-3Pw"
+                                }
+                              ]
+                            },
+                            {
+                              "text": "Goodbye.",
+                              "steps": [
+                                {
+                                  "player": "Goodbye."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
                     {
-                      "player": "Kourend? Oh yeah, I've been there."
+                      "text": "Can you hear many other people around here?",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "4r-3Pw"
+                        }
+                      ]
                     }
-                  ],
-                  "id": "uJ_uAV"
-                },
-                {
-                  "npc": "Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
-                },
-                {
-                  "npc": "began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
-                },
-                {
-                  "player": "Ouch! But, you still haven't said who changed you?"
-                },
-                {
-                  "npc": "Will you let me finish?"
-                },
-                {
-                  "npc": "I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders. They"
-                },
-                {
-                  "npc": "muttered to each other in Archaic Language after trying to get up several times. I lost hope and stared at the sky. I had given up when the tallest of the figures bent over and brought his face right to mine and spoke"
-                },
-                {
-                  "npc": "very softly 'We can save you, but it will come at a cost'."
-                },
-                {
-                  "player": "So they saved you?"
-                },
-                {
-                  "npc": "Yes of course they saved me but look at the cost! I have horns coming out of my head and I'm still blind and stuck here... forever alone."
-                },
-                {
-                  "type": "jump",
-                  "reference": "other",
-                  "id": "0fh6BH"
+                  ]
                 }
               ]
             },
             {
-              "text": "What was the curse?",
+              "text": "Can you hear many other people around here?",
               "steps": [
                 {
-                  "player": "What was the curse?"
-                },
-                {
-                  "npc": "I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
-                },
-                {
-                  "player": "What monstrosity? What's behind those gates?"
-                },
-                {
-                  "npc": "You really do not want to know. Leave this place human."
-                },
-                {
-                  "player": "Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
-                },
-                {
-                  "npc": "Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
-                },
-                {
-                  "player": "But I can do it!"
-                },
-                {
-                  "npc": "You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player does not have hellhounds or Cerberus herself as a slayer task:",
-                  "steps": [
-                    {
-                      "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
-                    },
-                    {
-                      "type": "jump",
-                      "reference": "other",
-                      "id": "NrZYmZ"
-                    }
-                  ],
-                  "id": "eLHU2R"
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player has hellhounds or Cerberus herself as a slayer task:",
-                  "steps": [
-                    {
-                      "player": "I have been charged by the slayer masters to eliminate this type of threat."
-                    },
-                    {
-                      "npc": "Then you may pass... may your soul not end up consumed and forever condemned to the-"
-                    },
-                    {
-                      "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
-                    },
-                    {
-                      "type": "jump",
-                      "reference": "other",
-                      "id": "nCeX3N"
-                    }
-                  ],
-                  "id": "2429x7"
+                  "type": "call",
+                  "branch": "4r-3Pw"
                 }
               ]
             },
             {
-              "text": "Goodbye.",
+              "text": "Okay, I'll leave.",
               "steps": [
                 {
-                  "player": "Goodbye."
+                  "player": "Okay, I'll leave."
                 }
               ]
             }
@@ -676437,12 +678463,39 @@
               ]
             },
             {
+              "text": "Can you hear many other people around here?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "4r-3Pw"
+                }
+              ]
+            },
+            {
               "text": "Thanks, I will.",
               "steps": [
                 {
                   "player": "Thanks, I will."
                 }
               ]
+            }
+          ]
+        }
+      ],
+      "after-bear-your-soul": [
+        {
+          "player": "Thanks for repairing my soul bearer."
+        },
+        {
+          "npc": "The voices! The voices in my head!"
+        },
+        {
+          "type": "jump",
+          "id": "a5zHLw",
+          "steps": [
+            {
+              "type": "call",
+              "branch": "jump-70e95b6f428fc959"
             }
           ]
         }
@@ -676474,6 +678527,221 @@
           "type": "message",
           "text": "You are handed a torn part of a clue scroll.",
           "id": "b9JJl-"
+        }
+      ]
+    },
+    "branches": {
+      "jump-70e95b6f428fc959": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Uh-oh! Tell me about those voices.",
+              "steps": [
+                {
+                  "player": "Uh-oh! Tell me about those voices."
+                },
+                {
+                  "npc": "They changed me and cursed me to remain here!"
+                },
+                {
+                  "type": "choice",
+                  "options": [
+                    {
+                      "text": "What do you mean they changed you?",
+                      "steps": [
+                        {
+                          "player": "What do you mean they changed you?"
+                        },
+                        {
+                          "npc": "I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+                        },
+                        {
+                          "player": "What happened?"
+                        },
+                        {
+                          "npc": "One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
+                        },
+                        {
+                          "npc": "the final ingredient."
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player has not travelled to Great Kourend:",
+                          "steps": [
+                            {
+                              "player": "Kourend? Interesting..."
+                            }
+                          ],
+                          "id": "zje9rn"
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player has travelled to Great Kourend:",
+                          "steps": [
+                            {
+                              "player": "Kourend? Oh yeah, I've been there."
+                            }
+                          ],
+                          "id": "6GQAt0"
+                        },
+                        {
+                          "npc": "Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
+                        },
+                        {
+                          "npc": "began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
+                        },
+                        {
+                          "player": "Ouch! But, you still haven't said who changed you?"
+                        },
+                        {
+                          "npc": "Will you let me finish?"
+                        },
+                        {
+                          "npc": "I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders."
+                        },
+                        {
+                          "npc": "They muttered to each other in Archaic Language. After trying to get up several times, I lost hope and stared at the sky."
+                        },
+                        {
+                          "npc": "I had given up when the tallest of the figures bent over and brought his face right to mine and spoke very softly 'We can save you, but it will come at a cost'."
+                        },
+                        {
+                          "player": "So they saved you?"
+                        },
+                        {
+                          "npc": "Yes, of course they saved me, but look at the cost! I have horns coming out of my head, and I'm still blind and stuck here... forever alone."
+                        },
+                        {
+                          "type": "jump",
+                          "reference": "other",
+                          "id": "Efjg8H"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "What was the curse?",
+                      "steps": [
+                        {
+                          "player": "What was the curse?"
+                        },
+                        {
+                          "npc": "I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
+                        },
+                        {
+                          "player": "What monstrosity? What's behind those gates?"
+                        },
+                        {
+                          "npc": "You really do not want to know. Leave this place, human."
+                        },
+                        {
+                          "player": "Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
+                        },
+                        {
+                          "npc": "Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
+                        },
+                        {
+                          "player": "But I can do it!"
+                        },
+                        {
+                          "npc": "You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player does not have hellhounds or Cerberus herself as a slayer task:",
+                          "steps": [
+                            {
+                              "npc": "THE VOICES! AAAHHHHH! Leave this place, human!"
+                            },
+                            {
+                              "type": "jump",
+                              "reference": "other",
+                              "id": "e0QRKB"
+                            }
+                          ],
+                          "id": "DoOeSZ"
+                        },
+                        {
+                          "type": "condition",
+                          "text": "If the player has hellhounds or Cerberus herself as a slayer task:",
+                          "steps": [
+                            {
+                              "player": "I have been charged by the slayer masters to eliminate this type of threat."
+                            },
+                            {
+                              "npc": "Then you may pass... may your soul not end up consumed and forever condemned to the-"
+                            },
+                            {
+                              "npc": "THE VOICES! AAAHHHHH! Leave this place human!"
+                            },
+                            {
+                              "type": "jump",
+                              "reference": "other",
+                              "id": "5PJJYS"
+                            }
+                          ],
+                          "id": "CspKCd"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Can you hear many other people around here?",
+                      "steps": [
+                        {
+                          "player": "Can you hear many other people around here?"
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Keeper of Keys",
+                          "text": "[adventurers in each cave]"
+                        },
+                        {
+                          "type": "end"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Goodbye.",
+                      "steps": [
+                        {
+                          "player": "Goodbye."
+                        },
+                        {
+                          "type": "end"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Can you hear many other people around here?",
+              "steps": [
+                {
+                  "player": "Can you hear many other people around here?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "Keeper of Keys",
+                  "text": "[adventurers in each cave]"
+                },
+                {
+                  "type": "end"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "4r-3Pw": [
+        {
+          "player": "Can you hear many other people around here?"
+        },
+        {
+          "type": "line",
+          "speaker": "Keeper of Keys",
+          "text": "[adventurers in each cave]"
         }
       ]
     }
@@ -813266,6 +815534,17 @@
         {
           "type": "line",
           "speaker": "Sir Kay",
+          "text": "'Tis a magick most powerful and foul.",
+          "speaker_ids": [
+            3521,
+            4349,
+            4352,
+            4355
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Sir Kay",
           "text": "The only person I know of who would possibly have been of help is Merlin...",
           "speaker_ids": [
             3521,
@@ -813449,7 +815728,17 @@
         {
           "type": "line",
           "speaker": "Sir Tristram",
-          "text": "Funnily enough...absolutely nothing.",
+          "text": "Funnily enough...",
+          "speaker_ids": [
+            3523,
+            4346,
+            4359
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Sir Tristram",
+          "text": "Absolutely nothing.",
           "speaker_ids": [
             3523,
             4346,
@@ -813540,18 +815829,8 @@
                       "text": "Any idea how to get into Morgan Le Faye's stronghold?",
                       "steps": [
                         {
-                          "player": "Any idea how to get into Morgan Le Faye's stronghold?"
-                        },
-                        {
-                          "type": "line",
-                          "speaker": "Sir Gawain",
-                          "text": "No, you've got me stumped there...",
-                          "speaker_ids": [
-                            3520,
-                            4348,
-                            4351,
-                            4356
-                          ]
+                          "type": "call",
+                          "branch": "Hu5XBH"
                         }
                       ]
                     },
@@ -813768,6 +816047,41 @@
             3523,
             4346,
             4359
+          ]
+        }
+      ],
+      "investigating-keep-le-faye-sir-gawain": [
+        {
+          "type": "line",
+          "speaker": "Sir Gawain",
+          "text": "Good day to you!",
+          "speaker_ids": [
+            3520,
+            4348,
+            4351,
+            4356
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Any idea how to get into Morgan Le Faye's stronghold?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "Hu5XBH"
+                }
+              ]
+            },
+            {
+              "text": "Hello again.",
+              "steps": [
+                {
+                  "player": "Hello again."
+                }
+              ]
+            }
           ]
         }
       ],
@@ -814341,12 +816655,7 @@
                           "id": "kOxDPU"
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "choice",
-                  "options": [
+                    },
                     {
                       "text": "OK I will do all that.",
                       "steps": [
@@ -814356,7 +816665,7 @@
                         {
                           "type": "message",
                           "text": "Morgan Le Faye vanishes.",
-                          "id": "N1Z186"
+                          "id": "62Y8K5"
                         }
                       ]
                     },
@@ -814387,7 +816696,7 @@
                         {
                           "type": "jump",
                           "reference": "other",
-                          "id": "TLmhNn"
+                          "id": "Pwa7Rx"
                         }
                       ]
                     }
@@ -814473,6 +816782,14 @@
                   "type": "line",
                   "speaker": "Candle maker",
                   "text": "I still dunno...",
+                  "speaker_ids": [
+                    3199
+                  ]
+                },
+                {
+                  "type": "line",
+                  "speaker": "Candle maker",
+                  "text": "Tell you what. I'll supply you with a black candle...",
                   "speaker_ids": [
                     3199
                   ]
@@ -814772,7 +817089,20 @@
           "type": "choice",
           "options": [
             {
-              "text": "Who are you?"
+              "text": "Who are you?",
+              "steps": [
+                {
+                  "player": "Who are you?"
+                },
+                {
+                  "type": "line",
+                  "speaker": "The Lady of the Lake",
+                  "text": "I am the Lady of the Lake.",
+                  "speaker_ids": [
+                    3530
+                  ]
+                }
+              ]
             },
             {
               "text": "Good day.",
@@ -814860,84 +817190,78 @@
           "type": "choice",
           "options": [
             {
-              "text": "Yes certainly."
-            }
-          ]
-        },
-        {
-          "type": "condition",
-          "text": "If the player has bread in their inventory:",
-          "steps": [
-            {
-              "player": "Yes, certainly."
-            },
-            {
-              "type": "message",
-              "text": "You give the bread to the beggar.",
-              "id": "emEYqa"
-            },
-            {
-              "type": "line",
-              "speaker": "Beggar",
-              "text": "Thank you very much!",
-              "speaker_ids": [
-                3532
+              "text": "Yes certainly.",
+              "steps": [
+                {
+                  "type": "condition",
+                  "text": "If the player has bread in their inventory:",
+                  "steps": [
+                    {
+                      "player": "Yes, certainly."
+                    },
+                    {
+                      "type": "message",
+                      "text": "You give the bread to the beggar.",
+                      "id": "nwLfk0"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Beggar",
+                      "text": "Thank you very much!",
+                      "speaker_ids": [
+                        3532
+                      ]
+                    },
+                    {
+                      "type": "message",
+                      "text": "The beggar has turned into the Lady of the Lake!",
+                      "id": "BVKMHf"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "The Lady of the Lake",
+                      "text": "Well done. You have passed my test.",
+                      "speaker_ids": [
+                        3530
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "The Lady of the Lake",
+                      "text": "Here is Excalibur, guard it well.",
+                      "speaker_ids": [
+                        3530
+                      ]
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "f2nU4m"
+                },
+                {
+                  "type": "condition",
+                  "text": "If the player has no bread in their inventory:",
+                  "steps": [
+                    {
+                      "player": "Yes, certainly."
+                    },
+                    {
+                      "player": "... except I don't have any bread on me at the moment..."
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Beggar",
+                      "text": "Well, if you get some, you know where to come.",
+                      "speaker_ids": [
+                        3532
+                      ]
+                    }
+                  ],
+                  "id": "TTqIpl"
+                }
               ]
             },
-            {
-              "type": "message",
-              "text": "The beggar has turned into the Lady of the Lake!",
-              "id": "4DJqdx"
-            },
-            {
-              "type": "line",
-              "speaker": "The Lady of the Lake",
-              "text": "Well done. You have passed my test.",
-              "speaker_ids": [
-                3530
-              ]
-            },
-            {
-              "type": "line",
-              "speaker": "The Lady of the Lake",
-              "text": "Here is Excalibur, guard it well.",
-              "speaker_ids": [
-                3530
-              ]
-            },
-            {
-              "type": "end"
-            }
-          ],
-          "id": "Ab4k10"
-        },
-        {
-          "type": "condition",
-          "text": "If the player has no bread in their inventory:",
-          "steps": [
-            {
-              "player": "Yes, certainly."
-            },
-            {
-              "player": "... except I don't have any bread on me at the moment..."
-            },
-            {
-              "type": "line",
-              "speaker": "Beggar",
-              "text": "Well, if you get some, you know where to come.",
-              "speaker_ids": [
-                3532
-              ]
-            },
-            {
-              "type": "end"
-            }
-          ],
-          "id": "yXizE3"
-        },
-        {
-          "type": "choice",
-          "options": [
             {
               "text": "No I don't have any bread with me.",
               "steps": [
@@ -814970,76 +817294,70 @@
           "type": "choice",
           "options": [
             {
-              "text": "Yes, here you go."
-            }
-          ]
-        },
-        {
-          "type": "condition",
-          "text": "If the player has bread in their inventory:",
-          "steps": [
-            {
-              "player": "Yes, here you go."
-            },
-            {
-              "type": "message",
-              "text": "You give the bread to the beggar.",
-              "id": "aS5Xkw"
-            },
-            {
-              "type": "line",
-              "speaker": "Beggar",
-              "text": "Thank you very much!",
-              "speaker_ids": [
-                3532
+              "text": "Yes, here you go.",
+              "steps": [
+                {
+                  "type": "condition",
+                  "text": "If the player has bread in their inventory:",
+                  "steps": [
+                    {
+                      "player": "Yes, here you go."
+                    },
+                    {
+                      "type": "message",
+                      "text": "You give the bread to the beggar.",
+                      "id": "l56X2t"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Beggar",
+                      "text": "Thank you very much!",
+                      "speaker_ids": [
+                        3532
+                      ]
+                    },
+                    {
+                      "type": "message",
+                      "text": "The beggar has turned into the Lady of the Lake!",
+                      "id": "UTsfYc"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "The Lady of the Lake",
+                      "text": "Well done. You have passed my test.",
+                      "speaker_ids": [
+                        3530
+                      ]
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "The Lady of the Lake",
+                      "text": "Here is Excalibur, guard it well.",
+                      "speaker_ids": [
+                        3530
+                      ]
+                    },
+                    {
+                      "type": "end"
+                    }
+                  ],
+                  "id": "Z5t9Wk"
+                },
+                {
+                  "type": "condition",
+                  "text": "If the player has no bread in their inventory:",
+                  "steps": [
+                    {
+                      "player": "Yes, here you go."
+                    },
+                    {
+                      "player": "Actually, I'm wrong. I still don't have any bread. Sorry."
+                    }
+                  ],
+                  "id": "5CjN_l"
+                }
               ]
             },
-            {
-              "type": "message",
-              "text": "The beggar has turned into the Lady of the Lake!",
-              "id": "IgIzfo"
-            },
-            {
-              "type": "line",
-              "speaker": "The Lady of the Lake",
-              "text": "Well done. You have passed my test.",
-              "speaker_ids": [
-                3530
-              ]
-            },
-            {
-              "type": "line",
-              "speaker": "The Lady of the Lake",
-              "text": "Here is Excalibur, guard it well.",
-              "speaker_ids": [
-                3530
-              ]
-            },
-            {
-              "type": "end"
-            }
-          ],
-          "id": "nxaoXZ"
-        },
-        {
-          "type": "condition",
-          "text": "If the player has no bread in their inventory:",
-          "steps": [
-            {
-              "player": "Yes, here you go."
-            },
-            {
-              "player": "Actually, I'm wrong. I still don't have any bread. Sorry."
-            },
-            {
-              "type": "end"
-            }
-          ],
-          "id": "m_1ATt"
-        },
-        {
-          "type": "choice",
-          "options": [
             {
               "text": "No, I still have none.",
               "steps": [
@@ -815403,6 +817721,22 @@
             3519,
             4344,
             4354
+          ]
+        }
+      ],
+      "Hu5XBH": [
+        {
+          "player": "Any idea how to get into Morgan Le Faye's stronghold?"
+        },
+        {
+          "type": "line",
+          "speaker": "Sir Gawain",
+          "text": "No, you've got me stumped there...",
+          "speaker_ids": [
+            3520,
+            4348,
+            4351,
+            4356
           ]
         }
       ]
@@ -948748,9 +951082,6 @@
                                         }
                                       ],
                                       "id": "wpVFFv"
-                                    },
-                                    {
-                                      "type": "end"
                                     }
                                   ]
                                 },
@@ -948759,9 +951090,6 @@
                                   "steps": [
                                     {
                                       "player": "Oh, I'll not bother then."
-                                    },
-                                    {
-                                      "type": "end"
                                     }
                                   ]
                                 }
@@ -948786,42 +951114,30 @@
                             14984,
                             14985
                           ]
+                        }
+                      ]
+                    },
+                    {
+                      "text": "(Charm) You don't need to look through my things.",
+                      "steps": [
+                        {
+                          "player": "You don't need to look through my things."
                         },
                         {
-                          "type": "end"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "condition",
-                  "text": "If the player is wearing the Ring of Charos(a):",
-                  "steps": [
-                    {
-                      "type": "choice",
-                      "options": [
-                        {
-                          "text": "(Charm) You don't need to look through my things.",
-                          "steps": [
-                            {
-                              "player": "You don't need to look through my things."
-                            },
-                            {
-                              "type": "line",
-                              "speaker": "Customs officer",
-                              "text": "Oh, I think I do. If you don't want to let me search your possessions, then you're not coming aboard this ship.",
-                              "speaker_ids": [
-                                14984,
-                                14985
-                              ]
-                            }
+                          "type": "line",
+                          "speaker": "Customs officer",
+                          "text": "Oh, I think I do. If you don't want to let me search your possessions, then you're not coming aboard this ship.",
+                          "speaker_ids": [
+                            14984,
+                            14985
                           ]
                         }
-                      ]
+                      ],
+                      "id": "DDoK7v",
+                      "condition": "If the player is wearing the Ring of Charos(a):",
+                      "condition_id": "Ytnuk6"
                     }
-                  ],
-                  "id": "Ytnuk6"
+                  ]
                 }
               ]
             },
@@ -1030379,9 +1032695,6 @@
                         },
                         {
                           "player": "Great! Thank you."
-                        },
-                        {
-                          "type": "end"
                         }
                       ],
                       "hook": "quest:shield-of-arrav:start",
@@ -1030392,138 +1032705,112 @@
                       "steps": [
                         {
                           "player": "Actually, I don't think I am. Goodbye."
-                        },
-                        {
-                          "type": "end"
                         }
                       ]
                     }
                   ]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "condition",
-          "text": "If the player has a message for him:",
-          "steps": [
+            },
             {
-              "type": "choice",
-              "options": [
+              "text": "The Wise Old Man of Draynor Village sent you this message.",
+              "steps": [
                 {
-                  "text": "The Wise Old Man of Draynor Village sent you this message.",
+                  "player": "The Wise Old Man of Draynor Village sent you this message."
+                },
+                {
+                  "npc": "Ah, I am always delighted to hear from him. You would not imagine the depths of his wisdom!"
+                },
+                {
+                  "type": "condition",
+                  "text": "If the player has no inventory space for a reward:",
                   "steps": [
                     {
-                      "player": "The Wise Old Man of Draynor Village sent you this message."
+                      "npc": "I'd give you a reward, but you don't seem to have any space for it. Come back when you do."
                     },
                     {
-                      "npc": "Ah, I am always delighted to hear from him. You would not imagine the depths of his wisdom!"
-                    },
+                      "type": "end"
+                    }
+                  ],
+                  "id": "8-sbDP"
+                },
+                {
+                  "type": "condition",
+                  "text": "If the player has at least one inventory space for a reward:",
+                  "steps": [
                     {
-                      "type": "condition",
-                      "text": "If the player has no inventory space for a reward:",
-                      "steps": [
+                      "type": "random",
+                      "options": [
                         {
-                          "npc": "I'd give you a reward, but you don't seem to have any space for it. Come back when you do."
+                          "text": "If the player receives coins:",
+                          "steps": [
+                            {
+                              "type": "message",
+                              "text": "Reldo gives you some coins.",
+                              "styled": "<col=000080>Reldo gives you some coins</col>.",
+                              "id": "BfjLdv"
+                            },
+                            {
+                              "type": "action",
+                              "action": "receive",
+                              "text": "some coins",
+                              "id": "f5CkYf"
+                            },
+                            {
+                              "npc": "King Roald has been very generous with my salary, so I can spare you some coins for your trouble."
+                            }
+                          ]
                         },
                         {
-                          "type": "end"
-                        }
-                      ],
-                      "id": "8-sbDP"
-                    },
-                    {
-                      "type": "condition",
-                      "text": "If the player has at least one inventory space for a reward:",
-                      "steps": [
+                          "text": "If the player receives seeds:",
+                          "steps": [
+                            {
+                              "type": "message",
+                              "text": "Reldo gives you some seeds.",
+                              "styled": "<col=000080>Reldo gives you some seeds.</col>",
+                              "id": "dUlBWy"
+                            },
+                            {
+                              "type": "action",
+                              "action": "receive",
+                              "text": "assorted seeds",
+                              "id": "FMeJg4"
+                            },
+                            {
+                              "npc": "These little things seem to be everywhere these days! Perhaps you'd like them?"
+                            }
+                          ]
+                        },
                         {
-                          "type": "random",
-                          "options": [
+                          "text": "If the player receives runes:",
+                          "steps": [
                             {
-                              "text": "If the player receives coins:",
-                              "steps": [
-                                {
-                                  "type": "message",
-                                  "text": "Reldo gives you some coins.",
-                                  "styled": "<col=000080>Reldo gives you some coins</col>.",
-                                  "id": "BfjLdv"
-                                },
-                                {
-                                  "type": "action",
-                                  "action": "receive",
-                                  "text": "some coins",
-                                  "id": "f5CkYf"
-                                },
-                                {
-                                  "npc": "King Roald has been very generous with my salary, so I can spare you some coins for your trouble."
-                                },
-                                {
-                                  "type": "end"
-                                }
-                              ]
+                              "type": "message",
+                              "text": "Reldo gives you some runes.",
+                              "styled": "<col=000080>Reldo gives you some runes.</col>",
+                              "id": "SzA69R"
                             },
                             {
-                              "text": "If the player receives seeds:",
-                              "steps": [
-                                {
-                                  "type": "message",
-                                  "text": "Reldo gives you some seeds.",
-                                  "styled": "<col=000080>Reldo gives you some seeds.</col>",
-                                  "id": "dUlBWy"
-                                },
-                                {
-                                  "type": "action",
-                                  "action": "receive",
-                                  "text": "assorted seeds",
-                                  "id": "FMeJg4"
-                                },
-                                {
-                                  "npc": "These little things seem to be everywhere these days! Perhaps you'd like them?"
-                                },
-                                {
-                                  "type": "end"
-                                }
-                              ]
+                              "type": "action",
+                              "action": "receive",
+                              "text": "assorted runes",
+                              "id": "nTuSuc"
                             },
                             {
-                              "text": "If the player receives runes:",
-                              "steps": [
-                                {
-                                  "type": "message",
-                                  "text": "Reldo gives you some runes.",
-                                  "styled": "<col=000080>Reldo gives you some runes.</col>",
-                                  "id": "SzA69R"
-                                },
-                                {
-                                  "type": "action",
-                                  "action": "receive",
-                                  "text": "assorted runes",
-                                  "id": "nTuSuc"
-                                },
-                                {
-                                  "npc": "My old friend Aubury sent me some runes in return for some books he wanted. Perhaps you'd like them?"
-                                },
-                                {
-                                  "type": "end"
-                                }
-                              ]
+                              "npc": "My old friend Aubury sent me some runes in return for some books he wanted. Perhaps you'd like them?"
                             }
                           ]
                         }
-                      ],
-                      "id": "s8c04w"
+                      ]
                     }
-                  ]
+                  ],
+                  "id": "s8c04w"
                 }
-              ]
-            }
-          ],
-          "id": "FeOKl3"
-        },
-        {
-          "type": "choice",
-          "options": [
+              ],
+              "id": "b6-VeS",
+              "condition": "If the player has a message for him:",
+              "condition_id": "FeOKl3"
+            },
             {
               "text": "Do you have anything to trade?",
               "steps": [
@@ -1410868,9 +1413155,6 @@
                       "branch": "jump-1378b4bf47817c03"
                     }
                   ]
-                },
-                {
-                  "type": "end"
                 }
               ]
             },
@@ -1410888,81 +1413172,72 @@
                   ]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "condition",
-          "text": "If the player does not have Excalibur in their bank or inventory:",
-          "steps": [
+            },
             {
-              "type": "choice",
-              "options": [
+              "text": "I seek the sword Excalibur.",
+              "steps": [
                 {
-                  "text": "I seek the sword Excalibur.",
+                  "player": "I seek the sword Excalibur."
+                },
+                {
+                  "npc": "Aye, I have that artefact in my possession."
+                },
+                {
+                  "npc": "'Tis very valuable, and not an artefact to be given away lightly."
+                },
+                {
+                  "npc": "...But you have already proved thyself to be worthy of wielding it once already. I shall return it to you if you can prove yourself to still be worthy."
+                },
+                {
+                  "player": "...And how can I do that?"
+                },
+                {
+                  "npc": "Why, by proving yourself to be above material goods."
+                },
+                {
+                  "npc": "500 gold coins ought to do it."
+                },
+                {
+                  "type": "condition",
+                  "text": "If the player has at least 500 coins in their inventory:",
                   "steps": [
                     {
-                      "player": "I seek the sword Excalibur."
+                      "player": "Ok, here you go."
                     },
                     {
-                      "npc": "Aye, I have that artefact in my possession."
+                      "npc": "You are still worthy to wield Excalibur! And thanks for the cash! I felt like getting a new haircut!"
                     },
                     {
-                      "npc": "'Tis very valuable, and not an artefact to be given away lightly."
+                      "type": "action",
+                      "action": "receive",
+                      "text": "Excalibur",
+                      "id": "eytHdp"
                     },
                     {
-                      "npc": "...But you have already proved thyself to be worthy of wielding it once already. I shall return it to you if you can prove yourself to still be worthy."
-                    },
-                    {
-                      "player": "...And how can I do that?"
-                    },
-                    {
-                      "npc": "Why, by proving yourself to be above material goods."
-                    },
-                    {
-                      "npc": "500 gold coins ought to do it."
-                    },
-                    {
-                      "type": "condition",
-                      "text": "If the player has at least 500 coins in their inventory:",
-                      "steps": [
-                        {
-                          "player": "Ok, here you go."
-                        },
-                        {
-                          "npc": "You are still worthy to wield Excalibur! And thanks for the cash! I felt like getting a new haircut!"
-                        },
-                        {
-                          "type": "action",
-                          "action": "receive",
-                          "text": "Excalibur",
-                          "id": "eytHdp"
-                        },
-                        {
-                          "type": "end"
-                        }
-                      ],
-                      "id": "7SJ4CH"
-                    },
-                    {
-                      "type": "condition",
-                      "text": "If the player does not have at least 500 coins in their inventory:",
-                      "steps": [
-                        {
-                          "player": "I don't have that kind of money..."
-                        },
-                        {
-                          "npc": "Well, come back when you do."
-                        }
-                      ],
-                      "id": "Q9DcHQ"
+                      "type": "end"
                     }
-                  ]
+                  ],
+                  "id": "7SJ4CH"
+                },
+                {
+                  "type": "condition",
+                  "text": "If the player does not have at least 500 coins in their inventory:",
+                  "steps": [
+                    {
+                      "player": "I don't have that kind of money..."
+                    },
+                    {
+                      "npc": "Well, come back when you do."
+                    }
+                  ],
+                  "id": "Q9DcHQ"
                 }
-              ]
+              ],
+              "id": "kJpG5a",
+              "condition": "If the player does not have Excalibur in their bank or inventory:",
+              "condition_id": "59whJB"
             }
-          ],
-          "id": "59whJB"
+          ]
         }
       ],
       "treasure-trails-easy": [

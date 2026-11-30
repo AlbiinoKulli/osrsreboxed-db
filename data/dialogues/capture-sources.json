@@ -6360,5 +6360,32 @@
         ]
       }
     ]
+  },
+  "What Lies Below": {
+    "revision": 15263377,
+    "reason": "Wording as the revision 242 capture of a full playthrough sends it: Rat says the 'Varrock Palace Library' (tick 15704), says 'A letter for me? Let me see.' before taking Surok's letter (tick 16565), and Surok's delivery has the player say 'I have the things you wanted!' once (tick 16351).",
+    "sources": [
+      "RSProx capture 20261107T143932-d73fc6a (revision 242, SHA-256 e7ab2f5e0e83fbc90703416729bb8a1e556690da13495cdd3493443282ab93f8)",
+      "Transcript:What Lies Below revision 15263377 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 142,
+        "sha256": "dc526537ec54142cc6d8dde9f4691374afc0b968aef7e86f1361cad051f5e6d1",
+        "text": "* '''Rat Burgiss:''' Take it to a wizard named Surok Magis who resides in the Varrock Palace Library. I'll see about some sort of reward for your work when I get myself sorted out here."
+      },
+      {
+        "line": 466,
+        "sha256": "48fcfd5e3e84e44d89df6fe1282f715c5cb0314fbfcda7448340d26ac1cf9e9b",
+        "text": ""
+      },
+      {
+        "line": 560,
+        "sha256": "fb18b306d6bf6dd4fb74f07217c329f3900273fda5aba85444e36c3e888a90d3",
+        "insert_before": [
+          "** '''Rat Burgiss:''' A letter for me? Let me see."
+        ]
+      }
+    ]
   }
 }

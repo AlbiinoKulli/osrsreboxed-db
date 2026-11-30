@@ -540,6 +540,9 @@ PAGING_OPTION = re.compile(
 )
 # A submenu's way back, whatever opened it: Monkey Madness I's "Return to previous menu".
 MENU_BACK_OPTION = re.compile(r"return to (?:the )?previous menu\.?", re.I)
+# "{{tact|end}" with a brace short (Transcript:Bear Your Soul): the Wiki prints it as
+# text, so unrepaired it became an "unavailable" step where the conversation ends.
+UNCLOSED_END = re.compile(r"(\{\{tact\|end\})(?=[ \t\r]*$)", re.M)
 
 
 def resolve_back_options(steps, issues, opened_by=None):
@@ -810,6 +813,7 @@ def parse_npc(name, raw, nav_templates=None):
     raw = re.sub(
         r"<!--.*?-->", lambda match: "\n" * match[0].count("\n"), raw, flags=re.S
     )
+    raw = UNCLOSED_END.sub(r"\1}", raw)
     # Seasonal pages share NPC identities, but only their activity may select
     # them. Item transcripts are played by their item's option, even when they
     # list NPC participants (Secret santa present's deliveries). Preserve that

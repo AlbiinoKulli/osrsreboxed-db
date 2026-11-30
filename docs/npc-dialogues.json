@@ -1555203,7 +1555203,7 @@
         {
           "type": "line",
           "speaker": "Rat Burgiss",
-          "text": "Take it to a wizard named Surok Magis who resides in the Varrock Place Library. I'll see about some sort of reward for your work when I get myself sorted out here.",
+          "text": "Take it to a wizard named Surok Magis who resides in the Varrock Palace Library. I'll see about some sort of reward for your work when I get myself sorted out here.",
           "speaker_ids": [
             4158
           ]
@@ -1556954,9 +1556954,6 @@
                   "text": "If the player has a bowl in their inventory:",
                   "steps": [
                     {
-                      "player": "I have the things you wanted!"
-                    },
-                    {
                       "type": "line",
                       "speaker": "Surok Magis",
                       "text": "Excellent! Well done! I knew that you would not let me down.",
@@ -1557504,6 +1557501,14 @@
               "steps": [
                 {
                   "player": "Yes! I have a letter for you."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Rat Burgiss",
+                  "text": "A letter for me? Let me see.",
+                  "speaker_ids": [
+                    4158
+                  ]
                 },
                 {
                   "type": "action",

@@ -1442,11 +1442,12 @@
   },
   "The Fremennik Trials": {
     "revision": 15263294,
-    "reason": "The Fremennik Trials as the captures play it: Brundt's opening greeting, and his seven-vote acceptance before the reminder lines with its own end (the Wiki puts it after their end, so it could never play); Manni's 'Ah, I see', 'As you wish outerlander;' and 'I alsho' lines and the longhall's 'What was THAT?'; the tuning's 'Doh Ray Me So.' and 'Your lyre is perfectly tuned.'; the Champions' Guild ballad as sung; the performance's messages and Olaf's two separate lines in live's order; Koschei's overheads ('you made a mistake', 'What kind of person', the missing 'Hey outerlander! Let's see what you have!'); Thorvald's two missing lines after the fight; and the unicorn head's 'It's unusual because you removed it already!'.",
+    "reason": "The Fremennik Trials as the captures play it: Brundt's opening greeting, and his seven-vote acceptance before the reminder lines with its own end (the Wiki puts it after their end, so it could never play); Manni's 'Ah, I see', 'As you wish outerlander;' and 'I alsho' lines and the longhall's 'What was THAT?'; the tuning's 'Doh Ray Me So.' and 'Your lyre is perfectly tuned.'; the Champions' Guild ballad as sung; the performance's messages and Olaf's two separate lines in live's order; Koschei's overheads ('you made a mistake', 'What kind of person', the missing 'Hey outerlander! Let's see what you have!'); Thorvald's two missing lines after the fight; and the unicorn head's 'It's unusual because you removed it already!'. From the revision 243 run 1002313: Bjorn's and Eldgrim's '(hic) Washa counshil wha?' as a random answer beside the Wiki's; the Sailor's, Yrsa's and Agnar's council answers; the workman's 'I wasn't planning on it, no.'; Olaf's short reminder later in his trial and his reminder menus without the reminder just given (they returned to the full menu); Sigli's vote question after the hunt; Brundt's and Sigli's reminders during the Merchant's trial and Thorvald's token reminder as live words it; every captured answer to the question about Askeladden's written promise; Thorvald's ladder after the quest; Swensen's 'Hello!'; and Brundt's answer with no votes, which has no 'Remember:' line.",
     "sources": [
       "RSProx capture local 1002236 (revision 242, SHA-256 3d50bf4cf26f6ae2187a4d18ca421271dc16c8685a056470735ca6fbca9a0bee, ticks 3093, 3266-3300, 5726-5752, 5812, 8412, 10284-10305)",
       "RSProx capture local 1001646 (revision 241, SHA-256 2084c0ff0cc3b29b49d9536592340a3acca38d8cf2a296037f65c5dc283e7409, ticks 2331, 2440, 2703-2709, 3145, 3163)",
       "RSProx capture local 1001364 (revision 241, SHA-256 b11b798e5c81ba86cffc56d6017262f21bde524e7fa44ef68e5f22fda5fed7e2, ticks 2714-2728)",
+      "rsprox capture local 1002313 (rev 243), transcript SHA-256 68706cf790ac8148b7e3c71763f5aeca6290f8bb2309d504198dff06ba18b0f7, a run from the Bard's trial to the quest's end and after: tick 642-673 (Olaf's short reminder and menus), tick 692-698 and 782-785 (Brundt, no votes), tick 701 and 707 (Bjorn, Eldgrim), tick 1071 (workman), tick 1987, 2029 and 2036 (Sigli), tick 2178 and 3630 (Sailor), tick 2363 (Yrsa), tick 2390-2396 (Agnar), tick 2457 (Brundt), tick 2485 (Sigli), tick 2744 (Thorvald), tick 3069, 3143, 3204, 3247, 3314, 3378, 3437, 3482, 3541 and 3600 (the written promise), tick 6885 (Swensen), tick 7860 (Thorvald's ladder)",
       "Transcript:The Fremennik Trials revision 15263294 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
@@ -1455,6 +1456,95 @@
         "sha256": "25058031293ac911baf431e5411ba39a5d6b18d57097c95d3c1855fdf8ad723e",
         "insert_before": [
           "* '''Brundt the Chieftain:''' Greetings outerlander!"
+        ]
+      },
+      {
+        "line": 109,
+        "sha256": "6af8fb3a7f9d73542872c332bf25e28fb9df5e0e437b4441290652329a7069e9",
+        "insert_before": [
+          "* {{trandom}}",
+          "* {{topt|Dialogue 1}}"
+        ],
+        "text": "** '''Bjorn:''' I'm now a member of the counshil of eblars? Thanksh a lot buddy! (hic) Letsh have a drink to celebrate!"
+      },
+      {
+        "line": 110,
+        "sha256": "78f530bc8260dd1855c32bf4e426c10497480eb38e1375448415d8cdf8aaedd3",
+        "text": "** '''Player:''' Uh... I'll take that as a no."
+      },
+      {
+        "line": 111,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 112,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|Dialogue 2}}",
+          "** '''Bjorn:''' (hic) Washa counshil wha?",
+          "** '''Player:''' I guess not.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 121,
+        "sha256": "73ee4987369c96907b830659cc2852e5e9d45a08f0a0169be9c7cadfaffb6dcf",
+        "insert_before": [
+          "* {{trandom}}",
+          "* {{topt|Dialogue 1}}"
+        ],
+        "text": "** '''Eldgrim:''' Counshil alwaysh meshing up my drinksh 'do thish, do that, pass this tesht something something something something'.. man I hate that counshil."
+      },
+      {
+        "line": 122,
+        "sha256": "23a5f629e28129916d6ad6ef438adc9e515f3d086a1921b77385b8a001e37556",
+        "text": "** '''Player:''' I guess you're not then."
+      },
+      {
+        "line": 123,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 124,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|Dialogue 2}}",
+          "** '''Eldgrim:''' (hic) Washa counshil wha?",
+          "** '''Player:''' I guess not.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 219,
+        "sha256": "2d10f391cce6c7bb8483fdc59bb3a0639f7e5c36490606d2a032ac527fcae8b1",
+        "insert_before": [
+          "===Sailor===",
+          "* '''Player:''' Hi. Are you a member of the council?",
+          "* '''Sailor:''' Nope. I'm just a sailor.",
+          "* '''Player:''' Fair enough.",
+          "* {{tact|end}}",
+          "",
+          "====Travelling to Miscellania during the trials====",
+          "* '''Player:''' Hi. Are you a member of the council?",
+          "* '''Sailor:''' Nope. I'm just a sailor.",
+          "* '''Player:''' Fair enough.",
+          "* {{tact|end}}",
+          "",
+          "===Yrsa===",
+          "* '''Player:''' Are you a member of the council of elders?",
+          "* '''Yrsa:''' No, sorry, I'm not. Best look elsewhere outerlander.",
+          "* '''Player:''' Okay, thanks.",
+          "* {{tact|end}}",
+          "",
+          "===Agnar===",
+          "* '''Player:''' Hello. Are you a council member?",
+          "* '''Agnar:''' Could be. Who wants to know?",
+          "* '''Player:''' Er... I do.",
+          "* '''Agnar:''' Well, yes I am. Why do you want to find a council member?",
+          "* {{tmissing}}",
+          ""
         ]
       },
       {
@@ -1473,9 +1563,99 @@
         "text": "*** '''Player:''' Ish no' fair! (hic) I canna drink another drop! I alsho feel veddy, veddy ill..."
       },
       {
+        "line": 295,
+        "sha256": "0a83d155cf6857e140042629fd309faa8c97f2fc69f1dbc5cbf5fe1d4f42777c",
+        "insert_before": [
+          "** '''Player:''' I wasn't planning on it, no."
+        ]
+      },
+      {
         "line": 397,
         "sha256": "187cf26e4a3f6b11207d05e8589de025e89ba8b4a5a2ea8a662d72b18a83c60c",
         "text": "** '''Everyone in the longhall:''' {{overhead|What was THAT?}}"
+      },
+      {
+        "line": 461,
+        "sha256": "ef0abc18aedb567bfbd884f0fa8e5fa33460e84d62e20581931998369a2029b2",
+        "text": "* {{topt|Remind me about crafting a lyre}}{{anchor|Olaf-lyre-reminder}}"
+      },
+      {
+        "line": 467,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "insert_before": [
+          "** {{tselect|Select an option}}",
+          "** {{topt|Remind me about Fossegrimen}}",
+          "*** {{tact|below|Olaf-Fossegrimen-reminder}}",
+          "** {{topt|Remind me about playing on stage}}",
+          "*** {{tact|below|Olaf-stage-reminder}}",
+          "** {{topt|I don't need another reminder}}",
+          "*** '''Player:''' No thanks, I think that's all pretty straight forward. I'll go and make my lyre now."
+        ],
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 468,
+        "sha256": "1cc1d16cdae63f001e89294d17d3855b0497b43b69536754093f986033c91d72",
+        "text": "* {{topt|Remind me about Fossegrimen}}{{anchor|Olaf-Fossegrimen-reminder}}"
+      },
+      {
+        "line": 472,
+        "sha256": "da741c50fddf775c62adb5f74196604bf31bfba7c5ee642e27b1d1bfa1f05e0a",
+        "text": "** '''Olaf the Bard:''' the amount of time you will be blessed for. You will not be able to perform on stage without the blessing of Fossegrimen."
+      },
+      {
+        "line": 474,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "insert_before": [
+          "** {{tselect|Select an option}}",
+          "** {{topt|Remind me about crafting a lyre}}",
+          "*** {{tact|above|Olaf-lyre-reminder}}",
+          "** {{topt|Remind me about playing on stage}}",
+          "*** {{tact|below|Olaf-stage-reminder}}",
+          "** {{topt|I don't need another reminder}}",
+          "*** '''Player:''' No thanks, I think that's all pretty straight forward. I'll go and make my lyre now."
+        ],
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 475,
+        "sha256": "c62b3e173f9f6f20f312c0f222357239a1765f8dc712ca369a28ba0408d50b31",
+        "text": "* {{topt|Remind me about playing on stage}}{{anchor|Olaf-stage-reminder}}"
+      },
+      {
+        "line": 482,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "insert_before": [
+          "** {{tselect|Select an option}}",
+          "** {{topt|Remind me about crafting a lyre}}",
+          "*** {{tact|above|Olaf-lyre-reminder}}",
+          "** {{topt|Remind me about Fossegrimen}}",
+          "*** {{tact|above|Olaf-Fossegrimen-reminder}}",
+          "** {{topt|I don't need a reminder}}",
+          "*** '''Player:''' No thanks, I think that's all pretty straight forward. I'll go and make my lyre now."
+        ],
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 487,
+        "sha256": "d4051c5950d91c2bcafa924713156fbf092c18439061128d3967c7ad4a0ae217",
+        "insert_before": [
+          "=====Talking to him again afterwards=====",
+          "* '''Player:''' What do I have to do to earn your vote at the council of elders again?",
+          "* '''Olaf the Bard:''' Ah, it but a small thing outerlander. Simply make yourself an instrument, get the blessing of Fossegrimen, and then sing your own ballad at the longhall.",
+          "* '''Olaf the Bard:''' Is that clear enough, outerlander? Would you like me to repeat anything?",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Remind me about crafting a lyre}}",
+          "** {{tact|above|Olaf-lyre-reminder}}",
+          "* {{topt|Remind me about Fossegrimen}}",
+          "** {{tact|above|Olaf-Fossegrimen-reminder}}",
+          "* {{topt|Remind me about playing on stage}}",
+          "** {{tact|above|Olaf-stage-reminder}}",
+          "* {{topt|I don't need a reminder}}",
+          "** '''Player:''' No thanks, I think that's all pretty straight forward. I'll go and make my lyre now.",
+          "** {{tact|end}}",
+          ""
+        ]
       },
       {
         "line": 675,
@@ -1530,6 +1710,157 @@
         ]
       },
       {
+        "line": 846,
+        "sha256": "5aa98cb8ff22f1155b33b84e140ee4f60df2d522b35d896d7141df6a45b51606",
+        "insert_before": [
+          "* '''Player:''' So can I rely on your vote with the council of elders in my favour?"
+        ]
+      },
+      {
+        "line": 1061,
+        "sha256": "6eebc5f7cf8aca523130f6708df176c4f7ef236f5490d2b505e45a4e94d09eb3",
+        "insert_before": [
+          "======Talking to Brundt again======",
+          "* '''Brundt the Chieftain:''' Greetings again outerlander! How goes your attempts to gain votes with the council of elders?",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a map to unspoiled hunting grounds, do you?",
+          "** '''Brundt the Chieftain:''' Ah, outerlander... if you wish to become a Fremennik you should try and pay more attention to what people tell you...",
+          "** '''Brundt the Chieftain:''' Sigli the hunter is the only one who knows of such hunting grounds. Go and request his knowledge.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          ""
+        ]
+      },
+      {
+        "line": 1078,
+        "sha256": "baf0e7b63e5d2ff4b9194c05fb3f4517ba4b05e798b212a49579aea761b006aa",
+        "insert_before": [
+          "======Talking to Sigli again======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Sigli the Huntsman:''' Greetings outerlander.",
+          "** '''Player:''' I don't suppose you have any idea where I could find a finely balanced custom bowstring, do you?",
+          "** '''Sigli the Huntsman:''' If I knew I would not have asked you to go and get me one, now would I?",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          ""
+        ]
+      },
+      {
+        "line": 1279,
+        "sha256": "e5bc05d55891e62e2bff1279092f8838d05ea08d8bf60d7d05b5c380359e2c72",
+        "text": "** '''Player:''' I don't suppose you have any idea where I could find the token to allow your seat at the champions table?"
+      },
+      {
+        "line": 1280,
+        "sha256": "70fc85251dcacdd3a55f5e04b7d8add001d73c9ec0ca945c5bc76b0d832a819d",
+        "text": "** '''Thorvald the Warrior:''' You will need to persuade one of the revellers in the Long Hall to give up their token, and their place, in deference to my own worthiness somehow."
+      },
+      {
+        "line": 1670,
+        "sha256": "7e38beed70521b3eb88ce0059b2179ef404002940583f5bbd1eba8c132005e17",
+        "insert_before": [
+          "=====Finding Askeladden's written promise=====",
+          "======Talking to Manni======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Manni the Reveller:''' Uh... call it a crazy hunch, but did you even try asking Askeladden about that?",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Thorvald======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Thorvald the Warrior:''' Not in the slightest.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Peer the Seer======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Peer the Seer:''' I'm afraid not, outerlander.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Swensen======",
+          "* '''Player:''' Hello!",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Swensen the Navigator:''' Greetings outerlander.",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Swensen the Navigator:''' Er... from Askeladden, maybe?",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to the Fisherman======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Fisherman:''' I never saw anything like that in my store before.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Skulgrimen======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Skulgrimen:''' I never saw anything like that in my store before.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Sigli======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Sigli the Huntsman:''' Greetings outerlander.",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Sigli the Huntsman:''' Did you even ASK Askeladden?",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Brundt======",
+          "* '''Brundt the Chieftain:''' Greetings again outerlander! How goes your attempts to gain votes with the council of elders?",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Brundt the Chieftain:''' Not really my affair, outerlander.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Yrsa======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Yrsa:''' No... sorry, I don't.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          "",
+          "======Talking to Olaf======",
+          "* {{tselect|Select an option}}",
+          "* {{topt|Ask about the Merchant's trial}}",
+          "** '''Player:''' I don't suppose you have any idea where I could find a written promise from Askeladden to stay out of the Longhall?",
+          "** '''Olaf the Bard:''' I'm sorry, no I don't.",
+          "** {{tact|end}}",
+          "* {{topt|Ask about becoming a Fremennik}}",
+          "** {{tact|above}}",
+          ""
+        ]
+      },
+      {
         "line": 1837,
         "sha256": "35306d25c107d5b7cb8981acd26b00ad0a3fd3de4cd771e00590599c2c702042",
         "text": "** '''Koschei the deathless:''' {{overhead|Outerlander... you made a mistake coming down here!}}"
@@ -1557,14 +1888,48 @@
         ]
       },
       {
+        "line": 1863,
+        "sha256": "4a68a081195e028b0eab8906f0d98642732919e349ec9141cddc07a6a07aa9b0",
+        "insert_before": [
+          "* {{tcond|Before completing the quest:}}"
+        ],
+        "text": "** '''Player:''' I'd really rather not go back down there again, now that I have Thorvald's vote at the council of elders."
+      },
+      {
+        "line": 1864,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 1865,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{tcond|After completing the quest:}}",
+          "** '''Player:''' I'd really rather not go back down there again, now that I have been accepted as a member of the Fremennik clan.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
         "line": 2005,
         "sha256": "56a7fa52c8fff89551dfac0a7d22f2d3bd9d3115c7dfb6e86e202f3ad3bf58dc",
         "text": "** {{mes|It's unusual because you removed it already!}}"
       },
       {
+        "line": 2319,
+        "sha256": "c4f5987d5de0e3a07b4ef2b1dfe2bae2f8cc1be55f14ec210f7de12f1022fdc2",
+        "insert_before": [
+          "* '''Player:''' Hello!"
+        ]
+      },
+      {
         "line": 2337,
         "sha256": "bc1ede0a86dce9e0602b3d9efa6f62c93b77416a50a5fd75759c20180923c423",
         "insert_before": [
+          "* {{tcond|If the player has no votes:}}",
+          "** '''Player:''' I don't have any votes yet.",
+          "** '''Brundt the Chieftain:''' Go and speak to the twelve members of the council of elders who live in this village. I am sure at least a few will be prepared to vote for you.",
+          "** '''Brundt the Chieftain:''' If you need any help with your trials, I suggest you speak to Askeladden. He is currently doing his own trials of manhood to become a true Fremennik.",
+          "** {{tact|end}}",
           "* {{tcond|If the player has gotten all 7 votes:}}",
           "** '''Player:''' I have seven members of the council prepared to vote in my favour now!",
           "** '''Brundt the Chieftain:''' I know outerlander, for I have been closely monitoring your progress so far!",
@@ -4893,6 +5258,1087 @@
         "line": 127,
         "sha256": "c2ac37c8ab5088a39fff14295e78a5414c148ed6d07765afb2ad68b97b948d97",
         "text": "* {{topt|I thought these gauntlets were a family heirloom.}}"
+      }
+    ]
+  },
+  "Key Master": {
+    "revision": 15294595,
+    "reason": "The Key Master as captures play him around Bear Your Soul. Standard dialogue: 'Who goes there?' leads to a 'Why?' menu, and the Wiki's story and curse options sit under 'Uh-oh! Tell me about those voices.', with the captured punctuation and page breaks. His menus offer 'Can you hear many other people around here?', answered as 'Keeper of Keys' with a count of players in each cave; '[adventurers in each cave]' stands for that line (captured as e.g. 'No adventurers are in the northern cave. One adventurer is in the western cave. ...'). After the miniquest the player thanks him and he goes into the same voices menu. Not captured: the player's line after 'Okay, I'll leave.' (written as the option, like the menu's other options) and the on-task branch, which keeps the Wiki's wording.",
+    "sources": [
+      "RSProx capture rsprox.net 3250 (revision 233.1, decoded transcript SHA-256 fa0074f394060ab96f40bfba5f9e23de3a0645765d9f32160c0dce8b6ce4f73e), ticks 2845-4299: after the miniquest, the voices menu, both story branches and Listen",
+      "RSProx capture rsprox.net 1702 (revision 226.1, decoded transcript SHA-256 523b81e49a7d8850977ce4a8245bad200d792e06ec3e812d12a92b99959f4caa), tick 965: the menu after the repair",
+      "Locally recorded RSProx capture 101126 (revision 227.1, a Leagues V world, decoded transcript SHA-256 fe661d65badae1373bd20e97628e78167014301c82567e56d932275f9f75f0f2), ticks 10287-10302: 'Who goes there?', its three options, 'Why?' and the voices menu",
+      "Transcript:Key Master revision 15294595 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 5,
+        "sha256": "db6755508ec1acd86af2d111afc9df489fb5aeb477d93bc29050a7734a04715c",
+        "text": "* {{topt|Why?}}"
+      },
+      {
+        "line": 6,
+        "sha256": "4a5d4cb2fd0f6ba1af1574727b6f96a339184ba1a9ccae86bfc3014d5156408c",
+        "text": "** '''Player:''' Why?"
+      },
+      {
+        "line": 7,
+        "sha256": "64de80e549c6e35737ee7c9aaf57b7a3672214f8257d54eccbb43290506caef6",
+        "text": "*** {{topt|What do you mean they changed you?}}",
+        "insert_before": [
+          "** '''Key Master:''' The voices! The voices in my head!",
+          "** {{tselect|Select an Option}}",
+          "** {{topt|Uh-oh! Tell me about those voices.}}",
+          "*** '''Player:''' Uh-oh! Tell me about those voices.",
+          "*** '''Key Master:''' They changed me and cursed me to remain here!",
+          "*** {{tselect|Select an Option}}"
+        ]
+      },
+      {
+        "line": 8,
+        "sha256": "eaecbfa367534a2f0b8646652a0f86d89b802af06164e371c4498bc80c4cdc31",
+        "text": "**** '''Player:''' What do you mean they changed you?"
+      },
+      {
+        "line": 9,
+        "sha256": "bfd13f7060bec304a348f05afac0cd71e68303ea7895c71b0b3c431715b3472e",
+        "text": "**** '''Key Master:''' I was once a free man, powerful and wealthy. I owned several apothecaries across Kourend and sold the tastiest potions in the land."
+      },
+      {
+        "line": 10,
+        "sha256": "237ee2b534d8aee3868118a4ec38701e404308c0d2eb0f2cd241829679be643e",
+        "text": "**** '''Player:''' What happened?"
+      },
+      {
+        "line": 11,
+        "sha256": "ecc7e997f00d1ff9c3c73ccf740aed99f5be23b3182d00ffa0a7064087916232",
+        "text": "**** '''Key Master:''' One of my greatest inventions, it was going so well. I spent days finding the right herbs, I travelled across all of Kourend to find the most exotic weeds. Once I had gathered them all, I put them in a potion and mixed in"
+      },
+      {
+        "line": 12,
+        "sha256": "69ce957d7aa00b100d509653d2704d42fd45df366ff383610cf6ec1a9f51a452",
+        "text": "**** '''Key Master:''' the final ingredient."
+      },
+      {
+        "line": 13,
+        "sha256": "f4afaec68b4b7d996b7205fb73f58d25b4cc0856d46cd241d34252370d5f2639",
+        "text": "**** {{tcond|If the player has not travelled to [[Great Kourend]]:}}"
+      },
+      {
+        "line": 14,
+        "sha256": "03781f87167ef6f4e05fd1b454fd1d76168e4d795c3f5f3cc675f70553a98383",
+        "text": "***** '''Player:''' Kourend? Interesting..."
+      },
+      {
+        "line": 15,
+        "sha256": "951a5b7de2655b60fd0acee794214e6420fa0275767ca49b0af17a86397c0332",
+        "text": "**** {{tcond|If the player has travelled to [[Great Kourend]]:}}"
+      },
+      {
+        "line": 16,
+        "sha256": "426e22e9ef0c59e90604626f3887c05835e36c0973ab20d38097ae273b29090c",
+        "text": "***** '''Player:''' Kourend? Oh yeah, I've been there."
+      },
+      {
+        "line": 17,
+        "sha256": "f4292f23f8c30df2219adb2b047e0dba33c0231a89903e36f9d83eb6f5aa30ed",
+        "text": "**** '''Key Master:''' Yes, yes... The potion tasted delicious but it was missing a tiny something so I added Magic roots to the potion. It started to pulsate and glow! I took a sip and I felt like a million gold! A few seconds later my eye sight"
+      },
+      {
+        "line": 18,
+        "sha256": "bb8e1f9e725e180f34a6dd3e08a760b6a23b5eaec1cd132cf68d2c607ed15060",
+        "text": "**** '''Key Master:''' began to blur, my brain was throbbing. I fell and hit my head on my worktop, then it all went black."
+      },
+      {
+        "line": 19,
+        "sha256": "66942711aa7260bd8645e10d09b8e5cc85426fe4018673bf75473b523e87030d",
+        "text": "**** '''Player:''' Ouch! But, you still haven't said who changed you?"
+      },
+      {
+        "line": 20,
+        "sha256": "732caffd945a564bed6c8457c3cea747135046ebc53d50700e87d57d9a09e673",
+        "text": "**** '''Key Master:''' Will you let me finish?"
+      },
+      {
+        "line": 21,
+        "sha256": "7178a36a55c7c9ae0f392f9400184dd97b2f47d014871c9c4dd964c420539b70",
+        "text": "**** '''Key Master:''' I woke up screaming in pain. Blue foam streaming out of my mouth, my eye sight worse than before, the only things I could make out were 3 tall figures with green banners - they were of the Arceuus Elders."
+      },
+      {
+        "line": 22,
+        "sha256": "c1dcd0eb32a1587b822045373940f4ab314a1421f064d48ede05d97946adf420",
+        "text": "**** '''Key Master:''' They muttered to each other in Archaic Language. After trying to get up several times, I lost hope and stared at the sky."
+      },
+      {
+        "line": 23,
+        "sha256": "8543bdf09b6a574280ee21e6566a2514445ccaa48359fcd62533a5e3deacee17",
+        "text": "**** '''Key Master:''' I had given up when the tallest of the figures bent over and brought his face right to mine and spoke very softly 'We can save you, but it will come at a cost'."
+      },
+      {
+        "line": 24,
+        "sha256": "1d8bebbc1e30ca6ab4f8fb6d363909124db85660b4e137fc83c75911622433a6",
+        "text": "**** '''Player:''' So they saved you?"
+      },
+      {
+        "line": 25,
+        "sha256": "f8cad1c8fd856ea63b602ba10e7af566308de4c281ebe83eea4f432c0d3443da",
+        "text": "**** '''Key Master:''' Yes, of course they saved me, but look at the cost! I have horns coming out of my head, and I'm still blind and stuck here... forever alone."
+      },
+      {
+        "line": 26,
+        "sha256": "55e4341560a33dc4130387a7342f5c8ee81d75ed000d313b7af054c4aa6817d2",
+        "text": "**** {{tact|other}}"
+      },
+      {
+        "line": 27,
+        "sha256": "d4b405c5ca0e83c4cb5309eb4be1c4f4741a4f799efa2b90d8171395cd8065d9",
+        "text": "*** {{topt|What was the curse?}}"
+      },
+      {
+        "line": 28,
+        "sha256": "4c47d96d865a41851cdb148a2b43136acac727f7534f0c8c447ab2b89c19cf36",
+        "text": "**** '''Player:''' What was the curse?"
+      },
+      {
+        "line": 29,
+        "sha256": "47cf1b33f2548f00bdfe92ee8d02809462dff85aed300a6fccee04751f699310",
+        "text": "**** '''Key Master:''' I have been charged to stay here to prevent the Monstrosity from escaping. Those gates and the winches that operate them are the only thing that stops it breaking free."
+      },
+      {
+        "line": 30,
+        "sha256": "c4916ebf605fff48a419480901243451905a1425bae079ba7578f778cda220a8",
+        "text": "**** '''Player:''' What monstrosity? What's behind those gates?"
+      },
+      {
+        "line": 31,
+        "sha256": "2edf02fd4cd3344ad488f0c9406127b8034b30a02bfabf130718fa3d5d4fd066",
+        "text": "**** '''Key Master:''' You really do not want to know. Leave this place, human."
+      },
+      {
+        "line": 32,
+        "sha256": "7f23e1a665441e62d1b4fb86a67868528da30e4f4efee9f63afd2c7dc6d6fddb",
+        "text": "**** '''Player:''' Hey now, I'm no wimp. What's to stop me from just turning the winch to open the gate and going in?"
+      },
+      {
+        "line": 33,
+        "sha256": "b9472e5d017b1582157100703ae4b54f45714f71af68379a5ad4dd83f9223112",
+        "text": "**** '''Key Master:''' Me. And of course your quick demise at the mercy of Cerberus, guardian of the river of souls."
+      },
+      {
+        "line": 34,
+        "sha256": "0341daac4c772465c33058fdf08110e7a59be357274e2a15b7820e15ebe6a211",
+        "text": "**** '''Player:''' But I can do it!"
+      },
+      {
+        "line": 35,
+        "sha256": "52c1dc1ae253361167dd7a1ec1279c9d4c85b2b9b16fbea4b5b5069b63a9ba07",
+        "text": "**** '''Key Master:''' You are obviously passionate at trying. But only those with great skill at slaying these types of beast may enter."
+      },
+      {
+        "line": 36,
+        "sha256": "28e770046db168a0905b6e3531ee2c4e23ba7f0ba84c980130c1c0b212c655b8",
+        "text": "**** {{tcond|If the player does not have hellhounds or Cerberus herself as a [[slayer task]]:}}"
+      },
+      {
+        "line": 37,
+        "sha256": "e90571b7a083ba109b23bd4c6632829a18cdafda25abbfff71dfd7c110c38d62",
+        "text": "***** '''Key Master:''' THE VOICES! AAAHHHHH! Leave this place, human!"
+      },
+      {
+        "line": 38,
+        "sha256": "6bf1c09e4ad503a91c2fe304c14a92c226166c4f9cd84e5010b037ce0b458059",
+        "text": "***** {{tact|other}}"
+      },
+      {
+        "line": 39,
+        "sha256": "caad8276628d62e15db1e5b084b29ff300a5c2ab6535a4d81bf2d6228a86a68d",
+        "text": "**** {{tcond|If the player has hellhounds or Cerberus herself as a [[slayer task]]:}}"
+      },
+      {
+        "line": 40,
+        "sha256": "e400a92ff104d34bce38f3c1656f0fe56ee2ff7f5a45f420f1e601d7bd93adbd",
+        "text": "***** '''Player:''' I have been charged by the slayer masters to eliminate this type of threat."
+      },
+      {
+        "line": 41,
+        "sha256": "90f6d2bb7e70a463adaaabaeb270e293d48ffa506704e5b1d0bfb1fcde2abdff",
+        "text": "***** '''Key Master:''' Then you may pass... may your soul not end up consumed and forever condemned to the-"
+      },
+      {
+        "line": 42,
+        "sha256": "e90571b7a083ba109b23bd4c6632829a18cdafda25abbfff71dfd7c110c38d62",
+        "text": "***** '''Key Master:''' THE VOICES! AAAHHHHH! Leave this place human!"
+      },
+      {
+        "line": 43,
+        "sha256": "6bf1c09e4ad503a91c2fe304c14a92c226166c4f9cd84e5010b037ce0b458059",
+        "text": "***** {{tact|other}}"
+      },
+      {
+        "line": 44,
+        "sha256": "2d647dfbd7e6fa782956c9919696de8af53a8e00bf85c36356e370ee61784022",
+        "text": "*** {{topt|Goodbye.}}",
+        "insert_before": [
+          "*** {{topt|Can you hear many other people around here?}}",
+          "**** '''Player:''' Can you hear many other people around here?",
+          "**** '''Keeper of Keys:''' [adventurers in each cave]",
+          "**** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 45,
+        "sha256": "3a7cf5b446258fc5b7abd1b8c5785e3a7be788116c1a6a50b5195532e57839ea",
+        "text": "**** '''Player:''' Goodbye."
+      },
+      {
+        "line": 46,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": "**** {{tact|end}}"
+      },
+      {
+        "line": 47,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "insert_before": [
+          "** {{topt|Can you hear many other people around here?}}",
+          "*** '''Player:''' Can you hear many other people around here?",
+          "*** '''Keeper of Keys:''' [adventurers in each cave]",
+          "*** {{tact|end}}",
+          "* {{topt|Can you hear many other people around here?}}",
+          "** '''Player:''' Can you hear many other people around here?",
+          "** '''Keeper of Keys:''' [adventurers in each cave]",
+          "** {{tact|end}}",
+          "* {{topt|Okay, I'll leave.}}",
+          "** '''Player:''' Okay, I'll leave.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 57,
+        "sha256": "f3981be4a16324d8dc6e1756962daae1a0ebae2d994657a7932e21997d25854a",
+        "insert_before": [
+          "* {{topt|Can you hear many other people around here?}}",
+          "** '''Player:''' Can you hear many other people around here?",
+          "** '''Keeper of Keys:''' [adventurers in each cave]",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 61,
+        "sha256": "88ffe04c616f36210d54e41d4dc397e8f3f07d896cc195632f940d0e219c9f87",
+        "insert_before": [
+          "==After Bear your Soul==",
+          "* '''Player:''' Thanks for repairing my soul bearer.",
+          "* '''Key Master:''' The voices! The voices in my head!",
+          "* {{tact|above}}",
+          ""
+        ]
+      }
+    ]
+  },
+  "Bear Your Soul": {
+    "revision": 15263179,
+    "reason": "The miniquest page's own copy of the repair talk, as the capture plays it: the repair is a box, not stage direction, and the menu after it also offers 'Can you hear many other people around here?', answered as on the Key Master page.",
+    "sources": [
+      "RSProx capture rsprox.net 1702 (revision 226.1, decoded transcript SHA-256 523b81e49a7d8850977ce4a8245bad200d792e06ec3e812d12a92b99959f4caa), ticks 953-965: the repair box and the menu after it",
+      "Transcript:Bear Your Soul revision 15263179 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 52,
+        "sha256": "662449ab0df721fbb0a9b86963a8d5fa50df9d3617ab8674f79df592fede0bd3",
+        "text": "* {{tbox|The Key Master repairs your soul bearer.}}"
+      },
+      {
+        "line": 55,
+        "sha256": "f3981be4a16324d8dc6e1756962daae1a0ebae2d994657a7932e21997d25854a",
+        "insert_before": [
+          "* {{topt|Can you hear many other people around here?}}",
+          "** '''Player:''' Can you hear many other people around here?",
+          "** '''Keeper of Keys:''' [adventurers in each cave]",
+          "** {{tact|end}}"
+        ]
+      }
+    ]
+  },
+  "Curse of the Empty Lord": {
+    "revision": 15354024,
+    "reason": "Wording as the revision 242 capture sends it: Rennard says no 'lad/lass' (tick 1792), Kharrim's Entrana directions end with a second line (tick 2200; the repeat talk uses the same directions) and Viggora capitalises 'God Wars' (tick 3515).",
+    "sources": [
+      "RSProx capture 20261113T055333-d73fc6a (revision 242, SHA-256 c6c83817233007b7bae61ea27875c1673f91d7c5bd187ce5eda34a4de44270ed)",
+      "Transcript:Curse of the Empty Lord revision 15354024 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 236,
+        "sha256": "b9753276700b0fc9767a645091fd13721fa89e7f6c3b7f7944b64a53553e1f65",
+        "text": "** '''Mysterious ghost:''' Ah, yer misunderstand me. I wasn't generalising about the whole dwarf species, I had just stolen a bundle of jewels from a very specific group of dwarves who happened to have an odious stench about them!"
+      },
+      {
+        "line": 353,
+        "sha256": "69c3d7db5feff8582d42c093b6b553b22b55a73995aa53199ad7639ea97bef80",
+        "insert_before": [
+          "*** '''Mysterious ghost:''' I suggest you search the larger temples to his honour."
+        ]
+      },
+      {
+        "line": 374,
+        "sha256": "080092af77423766506a019912a14c92924ee9c748e8ca17e95aacd022836365",
+        "insert_before": [
+          "** '''Mysterious ghost:''' I suggest you search the larger temples to his honour."
+        ]
+      },
+      {
+        "line": 638,
+        "sha256": "c505782a2f9411a7b6c3299caedf5f08465e22dfc32385074dc73ab56232044c",
+        "text": "** '''Mysterious ghost:''' But the God Wars were another story entirely..."
+      }
+    ]
+  },
+  "Eagles' Peak": {
+    "revision": 15263366,
+    "reason": "Nickolaus's answer to \"Well if you gave me a ferret I could take it back for you.\", which the Wiki leaves without lines (line 86), as the revision 243 capture sends it: his two lines and the player's \"Trapped?\", then \"Well I think trapped...\" and {{tact|below}}, so the option continues into the trapped branch's \"I will admit...\" and its menu as live does (tick 477-479) instead of a copied subtree.",
+    "sources": [
+      "RSProx capture local 1002312 (revision 243, SHA-256 cf49b19c3e7271308f58a0f4e966febf6eff1aa52dafe68c6768f9259d79467d, ticks 459-479: menu at 459, option 1 at 464, the lines at 465, 467, 471, 473, 475, then 'I will admit...' at 477 and the 'Could I help at all?' menu at 479)",
+      "Transcript:Eagles' Peak revision 15263366 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 87,
+        "sha256": "b26011c57450f658fa0134331a5df4769c27a6d0887f7035db106df3d1632aa9",
+        "insert_before": [
+          "*** '''Player:''' Well if you gave me a ferret I could take it back for you.",
+          "*** '''Nickolaus:''' Well that's very kind of you, but I'm afraid all my equipment is down at the camp site.",
+          "*** '''Nickolaus:''' I'd go with you but currently I'm somewhat, er...",
+          "*** '''Player:''' Trapped?",
+          "*** '''Nickolaus:''' Well I think trapped is quite a negative way of looking at it.",
+          "*** {{tact|below}}"
+        ]
+      }
+    ]
+  },
+  "At First Light": {
+    "revision": 15104140,
+    "reason": "At First Light as the user's revision 243 capture of the whole quest plays it: four lines worded with the comma live shows (Verity's 'Well, actually', the player's 'Well, then' to Wolf, Fox's 'Well, it's your lucky day!' and Kiko's 'Well, as much as'), Fox's answer to 'I think I've got them both.' when the player holds both leaves, and the player's single line to Wolf when they first talk to her after giving Fox the poultice. The Wiki's own wording is kept everywhere else, including the uncaptured full-inventory 'Well it's your lucky day! Make some room' line.",
+    "sources": [
+      "RSProx capture AtFirstLight.bin (revision 243, SHA-256 924537d4bc0e77afa81f4f538f344c453c58533a512c7108084b56e46463aa7e, a whole run of the quest, afl 0 -> 12): Verity at tick 259, Wolf at 296, Fox's menu with both leaves held at 692-699 (the jerboa tail was also held; without the leaves at 593-594 he gives the Wiki's answer), Fox at 746, Wolf at 860-861 (afl 7, afl_wolf_dialogue 0 -> 1, never having talked to her since finding Fox), Kiko at 1253",
+      "Transcript:At First Light revision 15104140 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 68,
+        "sha256": "0f09c33f6f70b4a6ba5945ed9230a1ed96e1df20ab4db2cb422ffd52a150c24c",
+        "text": "** '''Player:''' Well, actually, I heard there might be something I could help you with?"
+      },
+      {
+        "line": 113,
+        "sha256": "6009c1be3d79d0aaa9beefb9b1c04dc301d9bb99b99910dac49ee56010363d79",
+        "text": "* '''Player:''' Well, then I guess the first step is to work out what he went to get. Could I take a look at Kiko's bed?"
+      },
+      {
+        "line": 227,
+        "sha256": "e522bc74703ea4eed9b5204e0a3c27b7ecb626bb7503a811acd60af7643914c1",
+        "insert_before": [
+          "** {{tcond|If the player has both leaves:}}",
+          "*** '''Guild Hunter Fox:''' Yay, Fox will be pleased. I'll let him know right now!",
+          "*** '''Player:''' ...",
+          "*** '''Guild Hunter Fox:''' He's very mean... He says you'll have to... tie them up with the cute little jerb tail.",
+          "*** {{tact|end}}",
+          "** {{tcond|If the player does not have both leaves:}}"
+        ],
+        "text": "*** '''Guild Hunter Fox:''' It doesn't look like you do... Who's the one with the head wound again?"
+      },
+      {
+        "line": 228,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 307,
+        "sha256": "31992a0002a955e44f5adefa7fe7b293c330fb33db876d5f41ecbfccf2676d4d",
+        "text": "* '''Guild Hunter Fox:''' Well, it's your lucky day! Take this sample to a woman called Atza in Outer Fortis. She'll have exactly what we need."
+      },
+      {
+        "line": 353,
+        "sha256": "0ede3c120aac8aa7a44810dd08a6e1b3f5aacc5660fc90977f0922459fcafcc3",
+        "insert_before": [
+          "===Talking to Guild Hunter Wolf for the first time after giving Fox the poultice===",
+          "* '''Player:''' I've found Fox. He's been injured by something out in the savannah, but he's doing okay. He's got me doing a few things for him whilst he recuperates.",
+          "* '''Guild Hunter Wolf (Master):''' Ha! Now that's the Fox I know. I'll have to give him some odd jobs once he's back to make up for ones you're covering!",
+          "* {{tact|end}}",
+          ""
+        ]
+      },
+      {
+        "line": 502,
+        "sha256": "8d3d1675408d6f46cb8eb452de213ee6bc402a4f672c8a7e1806b3774e753630",
+        "text": "** '''Guild Hunter Kiko:''' Well, as much as I resent the trickery used, this bed is much comfier now."
+      }
+    ]
+  },
+  "Icthlarin's Little Helper": {
+    "revision": 15285199,
+    "reason": "Icthlarin's Little Helper as the user's revision 243 capture of the quest plays it. The flashback line reads \"heart of the pyramid\" (the Wiki has \"heard\"); the High Priest says \"begining\" in live's own spelling; the Carpenter says \"you should do so as soon as possible\". The Embalmer takes the salt before the sap, the player answers \"Great. I guess I'll go and see the carpenter then.\" when the carpenter has not been met yet (the Wiki's line, which asks how he is getting on, stays for a player who has met him), the menu ends with \"I'll get going.\", and after \"Where do I get linen?\" the player ends the talk with \"Okay, I'll get going.\". With a cat and the token still held, the player greets the Sphinx with \"Good day.\" and the Sphinx sends them back to the High Priest instead of giving another token; the cat's \"Meow.\" and the conversing box open both token branches, so the Sphinx stays the speaker of the shared menu that follows and its references still resolve. Once the holy symbol has been handed over, the High Priest only says \"Hello again...\".",
+    "sources": [
+      "The user's rsprox capture local 1002310 (revision 243, a run of the quest; see https://rsprox.net/database for the archive): the flashback ladder at ticks 1064 and 1070, the Sphinx with the token at 1498-1509, the High Priest at 1772, the Embalmer at 2608-2610, 2622-2634 and 2763-2767, the Carpenter at 2842, the High Priest after the symbol at 3290",
+      "Transcript:Icthlarin's Little Helper revision 15285199 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 213,
+        "sha256": "ee56e7354bdbd096630966404f6bfe05f90e227f3f9c097cc0e5999334281b52",
+        "text": "* '''Player:''' I must get to the heart of the pyramid..."
+      },
+      {
+        "line": 334,
+        "sha256": "c99800b094b3acb1f614c9c9d60482c039c9e9b7719f53e66cf50beb53dda7b6",
+        "insert_before": [
+          "** '''Player:''' Good day."
+        ]
+      },
+      {
+        "line": 336,
+        "sha256": "38e2713960679f769855d076fff2dd9d6d194714dce166a5f01ec85b2f9cc60a",
+        "insert_before": [
+          "** {{tcond|If the player still has the Sphinx's token:}}"
+        ],
+        "text": "*** '''Cat:''' Meow."
+      },
+      {
+        "line": 337,
+        "sha256": "41afd89e09b45da0aea3abeb40558079942307c1a898bc986bf9e589e43b43c3",
+        "text": "*** {{tbox|Your cat and the Sphinx converse in a yeowling language for a short time.}}"
+      },
+      {
+        "line": 338,
+        "sha256": "5880603c9df0f312a23852c13e02ab4bf931a421c8c914a38eec111bbf1313e3",
+        "insert_before": [
+          "*** '''Sphinx:''' Human, your cat tells me that you are yet to speak to the High Priest. I wonder why I tried to help at all.",
+          "*** '''Cat:''' Meow!",
+          "*** '''Player:''' Could you remind me where he is?",
+          "*** '''Sphinx:''' Try the large building in the south west of Sophanem.",
+          "** {{tcond|If the player has lost the token:}}",
+          "*** '''Cat:''' Meow.",
+          "*** {{tbox|Your cat and the Sphinx converse in a yeowling language for a short time.}}"
+        ],
+        "text": "*** '''Player:''' I lost that token you gave me. Could I have another please?"
+      },
+      {
+        "line": 339,
+        "sha256": "4e2bc68e9dc8299a670da8f753da9c93785f79708ddd9213694c166057a8fc2f",
+        "text": "*** '''Sphinx:''' Ah, you humans."
+      },
+      {
+        "line": 340,
+        "sha256": "0a1364d95cc3ee84721fcf90bd6864865074938d69f73ae2d34b44932fc50469",
+        "text": "*** {{tbox|pic=Sphinx's_token_detail.png|The Sphinx gives you another token.}}"
+      },
+      {
+        "line": 461,
+        "sha256": "4fbfa28566da274087d1f420d2f26b108daf8230355e08a40e07f5ef4cc3a8ab",
+        "text": "** '''High Priest:''' Please hurry. The people are begining to... well..."
+      },
+      {
+        "line": 681,
+        "sha256": "090b84d4f7aacdf3b944d3f6f71d483a4fe5d1b5b9df477963f3d0bad7a9dff9",
+        "text": "* {{tcond|If the player has salt:}}"
+      },
+      {
+        "line": 682,
+        "sha256": "3ea3fd337830a65ecf8f7addf7de52e896a57c98166a998e1e1af431185978c0",
+        "text": "** {{tbox|pic=Pile_of_salt_detail.png|You hand some salt to the embalmer.}}"
+      },
+      {
+        "line": 684,
+        "sha256": "49c33a02b1882ec7f397ae8b660033d4dfaad4554412274f1f1a135c3e4e981d",
+        "text": "* {{tcond|If the player has a bucket of sap:}}"
+      },
+      {
+        "line": 685,
+        "sha256": "a6dd30684dafd210d028b31f08eaa5b903c561a3a4eb399a3c977c6d1905a79c",
+        "text": "** {{tbox|pic=Bucket_of_sap_detail.png|You hand a bucket of sap to the embalmer.}}"
+      },
+      {
+        "line": 738,
+        "sha256": "caf56c879ddff5c3026063f4de6410337a3e639d8cb4e152cb35e1f7fa9c7279",
+        "insert_before": [
+          "** {{tcond|If the player has not spoken to the carpenter yet:}}",
+          "*** '''Player:''' Great. I guess I'll go and see the carpenter then.",
+          "** {{tcond|If the player has spoken to the carpenter:}}"
+        ],
+        "text": "*** '''Player:''' Great. I guess I should go and see how the carpenter is getting on."
+      },
+      {
+        "line": 759,
+        "sha256": "55e4341560a33dc4130387a7342f5c8ee81d75ed000d313b7af054c4aa6817d2",
+        "text": "** '''Player:''' Okay, I'll get going."
+      },
+      {
+        "line": 760,
+        "sha256": "7b408f42ca7c2c4c3df08b9f232828ebcc64bed1b2529258dfe4d4a8b8a3944e",
+        "insert_before": [
+          "** {{tact|end}}"
+        ],
+        "text": "* {{topt|I'll get going.}}"
+      },
+      {
+        "line": 761,
+        "sha256": "199dcd9b1b47ff9ed82f03fbad2b51a8df6768d616383f060a5c4048a4cfe7c1",
+        "text": "** '''Player:''' I'll get going."
+      },
+      {
+        "line": 832,
+        "sha256": "9ceaefcae8376bbbb13f9e04043bb30402be35743fc10cea1ea88c782d785a7e",
+        "text": "** '''Carpenter:''' Well you should do so as soon as possible. He'll be down in the pyramid by now."
+      },
+      {
+        "line": 915,
+        "sha256": "e4beebb01c87eeb4545579ec1eef1932bcf8b83ba25565e4f8c14cedd04fa4cd",
+        "insert_before": [
+          "* {{tcond|If the player has not given the holy symbol yet:}}"
+        ],
+        "text": "** '''High Priest:''' Thank you so much, adventurer. Thanks to you, we were able to complete the ceremony."
+      },
+      {
+        "line": 916,
+        "sha256": "beb36505bf8cda45ada8391f55c763a2f44121b8645bbb0ed11b2b81c2ecb73e",
+        "text": "** '''Player:''' Well it was the least I could do. After all, it was sort of my fault all this happened."
+      },
+      {
+        "line": 917,
+        "sha256": "cacd906dfa0fb3809b3206d95cc999cc7216c59db993e05c6a556d8532539b25",
+        "text": "** '''High Priest:''' Well on that note, what exactly did happen there? That was the Devourer!"
+      },
+      {
+        "line": 918,
+        "sha256": "176cbe4863e09842bc28b01a64607f66afb0e02eadc5c05b12d9b40d94475cac",
+        "text": "** '''Player:''' It seems the wanderer that hypnotised me was actually the Devourer all along."
+      },
+      {
+        "line": 919,
+        "sha256": "7a0b403d0422ce366138ed65f49d0d0629b8f784017c288a53414731fd53a1b1",
+        "text": "** '''Player:''' I'm guessing the reason she had me steal that burial jar was because she knew you'd have to gather here to reconsecrate the tomb again."
+      },
+      {
+        "line": 920,
+        "sha256": "f96eaf3399cd269002c7b99a2036647009c08aa0f35486331af6943e749b3186",
+        "text": "** '''High Priest:''' She wanted to kill us all in one go?"
+      },
+      {
+        "line": 921,
+        "sha256": "3638d0b1a6e95830612a53c237c0ae39938ad508f9ace53a01f8c67b6f14eaa0",
+        "text": "** '''Player:''' Yes, and she had me plant an unholy symbol here to allow her to teleport right in."
+      },
+      {
+        "line": 922,
+        "sha256": "88dd08a7c5cf71964d5cf5571dfe0e17890c9f52fdf84ca4c8e498a1e10dcfbc",
+        "text": "** '''High Priest:''' Well once again, thank you. Without you, the Devourer would have struck a devastating blow against Icthlarin."
+      },
+      {
+        "line": 923,
+        "sha256": "4c3c7e228b42c5419e4d7d0ab89f203c43805659df4ecdbd36b7d80e01cd55ad",
+        "text": "** '''Player:''' Here's that holy symbol, by the way."
+      },
+      {
+        "line": 924,
+        "sha256": "1e0f65bc78cf58edf265eb9d19983c88147974061cba0c37a65b63a247023962",
+        "text": "** {{tbox|pic=Holy_symbol_(Icthlarin's_Little_Helper)_detail.png|You give the holy symbol to the High Priest.}}"
+      },
+      {
+        "line": 925,
+        "sha256": "175019de702f4b2580e329ed34b01542ffa2751e5c6cc9ab2e4fdecaec53ed16",
+        "text": "** '''High Priest:''' Thank you. We wouldn't have been able to complete the ceremony without that in our presence."
+      },
+      {
+        "line": 926,
+        "sha256": "dcc2f927c960b3cc9c1340039a6839a293c843c6e0bc92aaaa84aaa9905672ba",
+        "text": "** '''Player:''' So what now?"
+      },
+      {
+        "line": 927,
+        "sha256": "1271f31a39adecdf437e6a10ec65ba734655ec0934b3ddb5118f6de22afa5f31",
+        "text": "** '''High Priest:''' We have a few things to finish here, but then we'll head back up into the city. Please join us there."
+      },
+      {
+        "line": 928,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 929,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{tcond|If the player has already given the holy symbol:}}",
+          "** '''High Priest:''' Hello again. We have a few things to finish here, but then we'll head back up into the city. Please join us there.",
+          "** {{tact|end}}"
+        ]
+      }
+    ]
+  },
+  "Gardener Ghost": {
+    "revision": 15079119,
+    "reason": "The gardener's talk after Creature of Fenkenstrain, as the revision 243 capture plays it: \"gettin'\" and \"Good for you ... err ... mate.\"",
+    "sources": [
+      "RSProx capture CreatureOfFenkenstrain+Unlock.bin (revision 243, SHA-256 e76b2546c78c1a143b612e2ed428c58b61993b7b69826a29f14d6bbb5a82124a, a whole run of the quest, varp 399 0 -> 8): the gardener at ticks 2240-2245, after the quest",
+      "Transcript:Gardener Ghost revision 15079119 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 18,
+        "sha256": "9e5c01f52787e81ee1d2874d9a2712437a5a9072a15d5fc8dcbddc9ed93bbea1",
+        "text": "** '''Gardener Ghost:''' Same as ever, mate, just gettin' on with it regardless."
+      },
+      {
+        "line": 19,
+        "sha256": "9e20dedb851564fed4627c1a8eb8bb7a84cf5adaa552c563c019cd452f9d7b8a",
+        "text": "** '''Player:''' Good for you ... err ... mate."
+      }
+    ]
+  },
+  "Creature of Fenkenstrain": {
+    "revision": 15343498,
+    "reason": "Creature of Fenkenstrain as the revision 243 capture of a whole run plays it. The interview's opening menu has a third option, \"What job?\" (the signpost lines and a second Yes./No. menu, whose Yes. is taken to carry on as the first Yes. does: the run picked No.), and its one-word and skill menus have no full stops. Asking the gardener, the player says the option's own words once, and does not repeat them after the amulet's box; without the amulet each question gets the neck-twitch box. The north-west bookcase's three other books each answer with a box, and the north-east compartment's find ends the search. Every body part carried is handed over in one talk, in the order arms, legs, torso, head, and Fenkenstrain adds \"Oh bother! I haven't got a needle or thread!\"; the needle and the thread are likewise handed over in one talk. A Wiki editor's name stands in for the player's in one line. Talking to Fenkenstrain before the creature is dealt with has its own three lines. The gardener's post-conductor talk reads \"gettin'\" and \"Good for you ... err ... mate.\", and Rologarth saw Fenkenstrain climb up \"to hide.\"",
+    "sources": [
+      "RSProx capture CreatureOfFenkenstrain+Unlock.bin (revision 243, SHA-256 e76b2546c78c1a143b612e2ed428c58b61993b7b69826a29f14d6bbb5a82124a, a whole run of the quest, varp 399 0 -> 8): the interview at ticks 319-394, the gardener at 549-610 and 2240-2245, the books at 452-517, the hand-in at 1384-1400, the needle and thread at 1412-1432, the conductor talk at 1858-1885, the second talk at 1894-1896, Rologarth at 2255-2266",
+      "Transcript:Creature of Fenkenstrain revision 15343498 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 29,
+        "sha256": "165aec2918cc37b6b90aa649a2caff0d71ac0b04c670b3b65ca1a4154144ff62",
+        "text": "** {{topt|Stunning}}"
+      },
+      {
+        "line": 33,
+        "sha256": "d2ca9533e6ec596c34888e0364b2588631214076ec87d767ff1ad8437c93f8b3",
+        "text": "** {{topt|Awe-inspiring}}"
+      },
+      {
+        "line": 35,
+        "sha256": "e9e52347bc3bc337fdedf6dc6ae9f7c7fb84f685c22fbe936d1e3a4a8a08231c",
+        "text": "** {{topt|Breathtaking}}"
+      },
+      {
+        "line": 37,
+        "sha256": "4a15c377659be670c1ae1e691433839f0f9abde164aea8ce7b42f9fa2dba0abe",
+        "text": "** {{topt|Braindead}}"
+      },
+      {
+        "line": 41,
+        "sha256": "84c5c0ac4a3de93669f72af3658e86308994d33c9f751a65e206c151f6fac372",
+        "text": "*** {{topt|Combat}}"
+      },
+      {
+        "line": 46,
+        "sha256": "6c61b70d985fcf0aa9a17ee41e1453b3fafafe8a8d417b91e8adc27c70722978",
+        "text": "*** {{topt|Magic}}"
+      },
+      {
+        "line": 48,
+        "sha256": "a4cd24c3e74d7fccd9ed241e616bd3291427eac3db7fbac7381b021ae66e44f9",
+        "text": "*** {{topt|Cooking}}"
+      },
+      {
+        "line": 50,
+        "sha256": "9d7925cd260e3049b2633ff27be13dda923093654dab30c552545ddd609cfcf4",
+        "text": "*** {{topt|Grave-digging}}"
+      },
+      {
+        "line": 70,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|What job?}}",
+          "** '''Player:''' What job do you mean, sir?",
+          "** '''Dr Fenkenstrain:''' Oh, doesn't anybody read signposts anymore???",
+          "** '''Player:''' What signpost?",
+          "** '''Dr Fenkenstrain:''' The signpost in the middle of the village nearby! Oh never mind.",
+          "** '''Dr Fenkenstrain:''' I need a new butler. Would you like to apply?",
+          "** {{tselect|Select an option}}",
+          "** {{topt|Yes.}}",
+          "*** {{tact|Continues from \"Yes, if it pays well.\"}}",
+          "** {{topt|No.}}",
+          "*** '''Player:''' No thanks, I wouldn't work here if you paid me.",
+          "*** '''Dr Fenkenstrain:''' Charming.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 109,
+        "sha256": "d40cb032941a6d73b5f414434017d89ea4acefb8cd9ea51b8cc0d136b017c768",
+        "text": ""
+      },
+      {
+        "line": 123,
+        "sha256": "db7bd8bc812d79e6d2000cd0ff7964a5e8a65516d9fa25459466366676df6fa4",
+        "text": "** '''Player:''' What happened to your head?"
+      },
+      {
+        "line": 125,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": "*** {{tbox|The Headless Gardener's neck twitches at you, but the lack of any head prevents him from speaking.}}"
+      },
+      {
+        "line": 128,
+        "sha256": "f48a43b5d1d481905fcf79ec4856ac0bdebb3002113efe6c2216a38c88560923",
+        "text": ""
+      },
+      {
+        "line": 141,
+        "sha256": "db7bd8bc812d79e6d2000cd0ff7964a5e8a65516d9fa25459466366676df6fa4",
+        "text": "** '''Player:''' What's your name?"
+      },
+      {
+        "line": 143,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": "*** {{tbox|The Headless Gardener's neck twitches at you, but the lack of any head prevents him from speaking.}}"
+      },
+      {
+        "line": 296,
+        "sha256": "3e1970eabb8056da904bfe0ea16ad570223b8ab11f63f7441aa9ee07c667b438",
+        "insert_before": [
+          "**** {{tbox|This book leaves you contemplating vegetarianism.}}"
+        ]
+      },
+      {
+        "line": 297,
+        "sha256": "e7c172a86eb23064310b74cb8e21a5ba47a76f4c17e361545a5a1e47f1416f4e",
+        "insert_before": [
+          "**** {{tbox|This book has some very enlightening points to make, but you are at a loss to know how anyone without a head could possibly read it.}}"
+        ]
+      },
+      {
+        "line": 298,
+        "sha256": "a93896e8acdaf4e9089bdf2171e058605cf1547fbd8480cfe28df52d0bdffb9d",
+        "insert_before": [
+          "**** {{tbox|This book seems to have been read hundreds of times, and has scribbles and formulae on every page. One such scribble says 'None good enough - have had to lock them in the caverns...'}}"
+        ]
+      },
+      {
+        "line": 315,
+        "sha256": "3366195e0d7c8a989b869127aadf67a2c539366eeee6169452507a5b75a0214b",
+        "insert_before": [
+          "***** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 318,
+        "sha256": "72d3d8aa38bb928513732df9a6f242d8a296a418d3df5afe60983dd42b114f80",
+        "insert_before": [
+          "**** {{tbox|The book is appallingly dull.}}"
+        ]
+      },
+      {
+        "line": 382,
+        "sha256": "0b8966b60f0a2af9de2eba1d2e3b5999dc35fbba54e1248a5416ccfbf361f360",
+        "text": "** {{tcond|If the player has the arms:}}"
+      },
+      {
+        "line": 383,
+        "sha256": "8693de077a1eee89648e92f21e013795d93910cedc11ffc2408f52c94e7bb72b",
+        "text": "*** '''Dr Fenkenstrain:''' Great, you've brought me some arms."
+      },
+      {
+        "line": 384,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": ""
+      },
+      {
+        "line": 385,
+        "sha256": "4b60d6f8131b1bb82f8632b42e366614bf87be5522333383eb9e5ca0822620ab",
+        "text": "** {{tcond|If the player has the legs:}}"
+      },
+      {
+        "line": 386,
+        "sha256": "cf1235c819c50dd373582ff9c255ed24c936ba4740c6863e8118bd045fcfc231",
+        "text": "*** '''Dr Fenkenstrain:''' Excellent, you've brought me some legs."
+      },
+      {
+        "line": 387,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": ""
+      },
+      {
+        "line": 388,
+        "sha256": "ba66ef3f511abeceae132f932ecbf6f3867ce1e38e9eb38db62628e0a35a0c9c",
+        "text": "** {{tcond|If the player has the torso:}}"
+      },
+      {
+        "line": 389,
+        "sha256": "1bd43934c0c255d5a1d5229bdf5c926873e2cd44f899432f76aeb6e2bd188c02",
+        "text": "*** '''Dr Fenkenstrain:''' Splendid, you've brought me a torso."
+      },
+      {
+        "line": 390,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": ""
+      },
+      {
+        "line": 391,
+        "sha256": "f7dd7c40dbb8b04766d5036e589434c8e11b6c9391629e8001aefd1e0fa486a0",
+        "text": "** {{tcond|If the player has the decapitated head with the brain:}}"
+      },
+      {
+        "line": 392,
+        "sha256": "118e4b20d98e09222b0a3d7fbe9b2b45f98dc465c5f1ca0e410e6c181e4454bf",
+        "text": "*** '''Dr Fenkenstrain:''' Fantastic, you've brought me a head."
+      },
+      {
+        "line": 393,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": ""
+      },
+      {
+        "line": 396,
+        "sha256": "a86959ee66f3bd2333e947dcbff0e0c85d01ebcca1b039da232eb935fda340b2",
+        "insert_before": [
+          "*** '''Dr Fenkenstrain:''' Oh bother! I haven't got a needle or thread!"
+        ]
+      },
+      {
+        "line": 415,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": ""
+      },
+      {
+        "line": 418,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": ""
+      },
+      {
+        "line": 579,
+        "sha256": "6a6a7f613e4c3d41b3b109dd31f31f703479c7e209f3c31a1f7461c4b34c7d5d",
+        "text": "* '''Dr Fenkenstrain:''' Yes, I'm afraid it did, [player name] - all too well."
+      },
+      {
+        "line": 591,
+        "sha256": "6e48e2d0b518be8096e87b6c03c4d15c7edbb3f458cb3e3d6a0381d0fa78d355",
+        "insert_before": [
+          "===Talking to Dr Fenkenstrain again===",
+          "* '''Dr Fenkenstrain:''' So have you destroyed it?!!?",
+          "* '''Player:''' Not yet.",
+          "* '''Dr Fenkenstrain:''' Please, hurry - save me!!!!",
+          "* {{tact|end}}",
+          ""
+        ]
+      },
+      {
+        "line": 593,
+        "sha256": "602e79fb71200bfe9e79bffd7f487f43747fa8fb88e25143f644475e43d6eefe",
+        "text": "* '''Gardener Ghost:''' Same as ever, mate, just gettin' on with it regardless."
+      },
+      {
+        "line": 594,
+        "sha256": "05028c54528d44959891fff06b6a6313db9232c289ef689620afd8a81ec5c26b",
+        "text": "* '''Player:''' Good for you ... err ... mate."
+      },
+      {
+        "line": 648,
+        "sha256": "d09aad6161022394c2c37af3aec2222d645464b0678f1e261763c8041095f1c1",
+        "text": "* '''Rologarth:''' I saw him climb up into the Tower to hide. It doesn't matter - soon the werewolves will come for him, and his experiments will be forever ceased."
+      }
+    ]
+  },
+  "Lord Rologarth": {
+    "revision": 14888004,
+    "reason": "Rologarth after Creature of Fenkenstrain, as the revision 243 capture plays it: he saw Fenkenstrain climb up into the Tower \"to hide.\"",
+    "sources": [
+      "RSProx capture CreatureOfFenkenstrain+Unlock.bin (revision 243, SHA-256 e76b2546c78c1a143b612e2ed428c58b61993b7b69826a29f14d6bbb5a82124a, a whole run of the quest, varp 399 0 -> 8): Rologarth at ticks 2255-2266, after the quest",
+      "Transcript:Lord Rologarth revision 14888004 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 6,
+        "sha256": "d09aad6161022394c2c37af3aec2222d645464b0678f1e261763c8041095f1c1",
+        "text": "* '''Rologarth:''' I saw him climb up into the Tower to hide. It doesn't matter - soon the werewolves will come for him, and his experiments will be forever ceased."
+      }
+    ]
+  },
+  "The Forsaken Tower": {
+    "revision": 14761144,
+    "reason": "Undor's briefing as the revision 242 captures play it: 'Hello there, laddie.', 'Have you now, laddie?', 'You're right with that one, laddie.' and 'Repair the damage of course, laddie.' with the comma the Wiki leaves out before the blank, and the player's 'So the Doors aren't failing?' with the capital the rest of the page gives the Doors. The Wiki's own wording is kept everywhere else, including Undor's later greetings, which no capture plays.",
+    "sources": [
+      "RSProx capture local 1002135 (revision 242, a whole run of the quest: Undor's briefing at ticks 26980-27280)",
+      "RSProx capture local 1002193 (revision 242, the same route: the briefing at ticks 520-760)",
+      "Transcript:The Forsaken Tower revision 14761144 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 75,
+        "sha256": "114fb53371df41b5c86b2e7312090175956fe45c9b21e61475bbd43232ba603f",
+        "text": "* '''Undor:''' Hello there, [laddie/lass]."
+      },
+      {
+        "line": 82,
+        "sha256": "e894bf72b82c4e0e5dfd9d9cccfc34b7efe9ded51d77d029a6cec5e38166f594",
+        "text": "** '''Undor:''' Have you now, [laddie/lassie]? I was wondering when they'd send someone."
+      },
+      {
+        "line": 85,
+        "sha256": "5ce803d5466aff153640a4a4155cce5af06fd4d5b744aaf58f87289859b9c351",
+        "text": "** '''Player:''' So the Doors aren't failing?"
+      },
+      {
+        "line": 90,
+        "sha256": "ec9297771792f4438f64dfaa86f2e6cfdfb83d65cd7b5f28847d169b9eeab896",
+        "text": "** '''Undor:''' You're right with that one, [laddie/lassie]. Someone or something has made a small hole in the Doors."
+      },
+      {
+        "line": 93,
+        "sha256": "562f2c8c2d12c6a7ac5ba90ab38228e895f57ad590dfbcf2303b2528294855d4",
+        "text": "** '''Undor:''' Repair the damage of course, [laddie/lassie]. Now I should be able to fix the issue no problem. The only thing I'm missing is the right tools. That's where you come in."
+      }
+    ]
+  },
+  "Jarvald": {
+    "revision": 15257757,
+    "reason": "Jarvald's line on arrival at Waterbirth Island after The Fremennik Trials, which the Wiki's 'YES' branch lacks, as the revision 243 capture plays it.",
+    "sources": [
+      "rsprox capture local 1002313 (rev 243), tick 8081-8088",
+      "Transcript:Jarvald revision 15257757 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 98,
+        "sha256": "77939fcee6cc9e13d63eae6260c1c5b55bdf0ac9eeb08260e2ae8b5728d22116",
+        "insert_before": [
+          "**** '''Jarvald:''' I would head straight for the cave and not tarry too long [Fremennik name], the cold winds on this island can cut right through you should you spend too long in them.",
+          "**** {{tact|end}}"
+        ]
+      }
+    ]
+  },
+  "Council workman": {
+    "revision": 15138235,
+    "reason": "The Council workman as the revision 243 capture plays him: 'The workman winks at you.' ends with a period, and using a beer on him goes straight to 'Ta very much, like...' with no 'A bit early in the day fer that ain't it?' first.",
+    "sources": [
+      "rsprox capture local 1002313 (rev 243), tick 1075 and 1124 (the message box), tick 1104-1105 (a beer used on the workman during the quest)",
+      "Transcript:Council workman revision 15138235 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 12,
+        "sha256": "992f7a43da875c6b686d9517591dea79e6efbbe0f9df737f43b2c49d920a3710",
+        "text": "** {{tbox|The workman winks at you.}}"
+      },
+      {
+        "line": 19,
+        "sha256": "992f7a43da875c6b686d9517591dea79e6efbbe0f9df737f43b2c49d920a3710",
+        "text": "** {{tbox|The workman winks at you.}}"
+      },
+      {
+        "line": 24,
+        "sha256": "54e6086873bc209cf64f2dd69275b56f758837cc640639084ef1685abb0ed99b",
+        "text": ""
+      }
+    ]
+  },
+  "The Fremennik Isles": {
+    "revision": 15314068,
+    "reason": "The Fremennik Isles' openers as the revision 243 capture plays them: Mord's 'Hello, are you [Fremennik name] by any chance?' without the Wiki's stray question mark, and Maria's 'You should speak with my husband...' spoken by Maria Gunnars (the Wiki misspells the speaker).",
+    "sources": [
+      "rsprox capture local 1002313 (rev 243), tick 7998 and 8004",
+      "Transcript:The Fremennik Isles revision 15314068 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 12,
+        "sha256": "aecd07d23224bca3184678fa1293dfb1f9f91470da95d374c0093b366066768a",
+        "text": "** '''Maria Gunnars:''' You should speak with my husband. He has been looking for you."
+      },
+      {
+        "line": 22,
+        "sha256": "6dbef1c1b80440a6c04fb886f319c25f8b04c7c31b194acc17400a5dc02e5d6a",
+        "text": "** '''Mord Gunnars:''' Hello, are you [Fremennik name] by any chance?"
+      }
+    ]
+  },
+  "Maria Gunnars": {
+    "revision": 15079326,
+    "reason": "Maria Gunnars' Neitiznot option after The Fremennik Trials but before The Fremennik Isles, as the revision 243 capture shows it: a message box, no travel.",
+    "sources": [
+      "rsprox capture local 1002313 (rev 243), tick 7989 and 8014",
+      "Transcript:Maria Gunnars revision 15079326 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 9,
+        "sha256": "3e3543d3a868b8ea4fd6bd3325ce976a6740f6c0ff5e87f42a95e79c43207af8",
+        "insert_before": [
+          "==Travelling to Neitiznot before The Fremennik Isles==",
+          "* {{tbox|You'll have to talk to Mord before Maria will let you travel with her.}}",
+          "* {{tact|end}}",
+          ""
+        ]
+      }
+    ]
+  },
+  "Lunar Diplomacy": {
+    "revision": 15263347,
+    "reason": "Lokar Searunner's opener as the revision 243 capture plays it after The Fremennik Trials: the player's 'Hello there.' is followed straight by 'Hey! Don't call me outerlander!...', with no 'Don't talk to me outerlander!' from Lokar between them.",
+    "sources": [
+      "rsprox capture local 1002313 (rev 243), tick 8154-8156 (chat_right 'Hello there.', then chat_right 'Hey! Don't call me outerlander!...', then Lokar's 'Can't say I've heard of you...')",
+      "Transcript:Lunar Diplomacy revision 15263347 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 8,
+        "sha256": "79876133245fd5e4ab29751ee7812ac23c6375e2e207f12a34982f854635498b",
+        "text": ""
+      }
+    ]
+  },
+  "Brundt the Chieftain": {
+    "revision": 15275527,
+    "reason": "Brundt after The Fremennik Trials as the revision 243 capture plays him: 'Hello again, [Fremennik name]!', 'Well met, [Fremennik name].' and 'Aye, that it is, [Fremennik name].' with no 'brother', and 'icy' where the Wiki marks 'icey'.",
+    "sources": [
+      "rsprox capture local 1002313 (rev 243), tick 7562, 7566 and 7580 (the greeting, hello and hat answers), tick 7597 and 7604 (the Koschei history)",
+      "Transcript:Brundt the Chieftain revision 15275527 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 186,
+        "sha256": "0659ff379c7fc8e892e844f5b0e57f55b8085b666b2dcfeb0f172e488f394271",
+        "text": "** '''Brundt the Chieftain:''' Hello again, [Fremennik name]! I hope your travels have brought you wealth and joy! What compels you to visit me on this day?"
+      },
+      {
+        "line": 189,
+        "sha256": "b24093e04730e7b0a210acd1ed886070bafe4f2c55235203ea555a573af4da05",
+        "text": "*** '''Brundt the Chieftain:''' Well met, [Fremennik name]. It is always good to see your face in glorious Rellekka once more!"
+      },
+      {
+        "line": 197,
+        "sha256": "cb1005e4cfe22e80bdea107bf4f046fd3fb58b16a59c0ae733d8507bb75ccd50",
+        "text": "*** '''Brundt the Chieftain:''' Aye, that it is, [Fremennik name]. Should you desire one of your own, you should go to Skulgrimen's shop and see what they have available!"
+      },
+      {
+        "line": 208,
+        "sha256": "2c1f7a679737732252f8180eb0709aa32f7dab087eba307e4ab10f3ba18a8748",
+        "text": "**** '''Brundt the Chieftain:''' when we saw a figure in the icy waters. As we were at least a 3 week sail from any port, and saw no other ships nearby, he must have been there some time."
+      },
+      {
+        "line": 215,
+        "sha256": "60d3f1402a0a018a19a64011824e49c02aa4be23acc4e36a925256e8f575680a",
+        "text": "**** '''Brundt the Chieftain:''' He still had no recollection of how he had come to be in the icy ocean, or of who he was, or where he had come from, but this did not matter to us or him."
+      }
+    ]
+  },
+  "Mord Gunnars": {
+    "revision": 15101865,
+    "reason": "Mord Gunnars' Jatizso option after The Fremennik Trials but before The Fremennik Isles, as the revision 243 capture shows it: a message box, no travel.",
+    "sources": [
+      "rsprox capture local 1002313 (rev 243), tick 8001",
+      "Transcript:Mord Gunnars revision 15101865 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 9,
+        "sha256": "a482218ad9ac3a0a5cdf9ac6c4ef723b8b86cd887238c434fbb969977cb8a2bf",
+        "insert_before": [
+          "==Travelling to Jatizso before The Fremennik Isles==",
+          "* {{tbox|You'll have to get to know Mord a little better before you can travel with him.}}",
+          "* {{tact|end}}",
+          ""
+        ]
       }
     ]
   },

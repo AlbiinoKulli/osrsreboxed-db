@@ -5230,6 +5230,28 @@
       }
     ]
   },
+  "Eagles' Peak": {
+    "revision": 15263366,
+    "reason": "Nickolaus's answer to \"Well if you gave me a ferret I could take it back for you.\", which the Wiki leaves without lines (line 86), as the revision 243 capture sends it: his two lines and the player's \"Trapped?\", then \"Well I think trapped...\" and {{tact|below}}, so the option continues into the trapped branch's \"I will admit...\" and its menu as live does (tick 477-479) instead of a copied subtree.",
+    "sources": [
+      "RSProx capture local 1002312 (revision 243, SHA-256 cf49b19c3e7271308f58a0f4e966febf6eff1aa52dafe68c6768f9259d79467d, ticks 459-479: menu at 459, option 1 at 464, the lines at 465, 467, 471, 473, 475, then 'I will admit...' at 477 and the 'Could I help at all?' menu at 479)",
+      "Transcript:Eagles' Peak revision 15263366 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 87,
+        "sha256": "b26011c57450f658fa0134331a5df4769c27a6d0887f7035db106df3d1632aa9",
+        "insert_before": [
+          "*** '''Player:''' Well if you gave me a ferret I could take it back for you.",
+          "*** '''Nickolaus:''' Well that's very kind of you, but I'm afraid all my equipment is down at the camp site.",
+          "*** '''Nickolaus:''' I'd go with you but currently I'm somewhat, er...",
+          "*** '''Player:''' Trapped?",
+          "*** '''Nickolaus:''' Well I think trapped is quite a negative way of looking at it.",
+          "*** {{tact|below}}"
+        ]
+      }
+    ]
+  },
   "At First Light": {
     "revision": 15104140,
     "reason": "At First Light as the user's revision 243 capture of the whole quest plays it: four lines worded with the comma live shows (Verity's 'Well, actually', the player's 'Well, then' to Wolf, Fox's 'Well, it's your lucky day!' and Kiko's 'Well, as much as'), Fox's answer to 'I think I've got them both.' when the player holds both leaves, and the player's single line to Wolf when they first talk to her after giving Fox the poultice. The Wiki's own wording is kept everywhere else, including the uncaptured full-inventory 'Well it's your lucky day! Make some room' line.",

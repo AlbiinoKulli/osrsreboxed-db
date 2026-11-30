@@ -25,6 +25,23 @@ STAT_NAMES = ("combat", "hitpoints", "att", "def", "str", "range", "mage")
 _TRAILING_NUMBER = re.compile(r"^(.*?)\s*(\d+)$")
 # Numbered keys versions may differ in while a shared id list still maps to them by position.
 _APPEARANCE_KEYS = ("version", "image")
+# Infobox bonuses the cache stats don't cover.
+_BONUS_KEYS = (
+    "attbns",
+    "strbns",
+    "amagic",
+    "mbns",
+    "arange",
+    "rngbns",
+    "dstab",
+    "dslash",
+    "dcrush",
+    "dmagic",
+    "dlight",
+    "dstandard",
+    "dheavy",
+    "flatarmour",
+)
 
 
 @dataclass(frozen=True)
@@ -117,6 +134,31 @@ def template_version_numbers(params: Dict[str, str]) -> set:
 
 def _normal_title(title: str) -> str:
     return re.sub(r"\s+", " ", title.replace("_", " ")).strip().lower()
+
+
+def _forms_of_one_npc(npc_id: int, variants: list) -> bool:
+    """True when the variants are forms of one NPC that only their bonuses tell apart.
+
+    One infobox lists this id on each of them, and their bonuses differ. Earthen Nagua gives
+    ``id1 = 14420``, ``id2 = 14421``, ``id3 = 14420``: 14420 is both the Normal form it spawns
+    as and the Weakened form a special attack leaves it in, with no melee defence.
+    """
+    if any(npc_id not in variant.ids for variant in variants):
+        return False
+    if len({(variant.page_name, variant.block_index) for variant in variants}) != 1:
+        return False
+    bonuses = set()
+    for variant in variants:
+        params = template_params(variant.template)
+        bonuses.add(
+            tuple(
+                _as_number(
+                    params.get(f"{key}{variant.version_number}", params.get(key))
+                )
+                for key in _BONUS_KEYS
+            )
+        )
+    return len(bonuses) > 1
 
 
 def cache_stats(cache_entry: dict) -> Tuple[Optional[float], ...]:
@@ -228,7 +270,8 @@ def resolve(
     """Pick the wiki variant for one NPC id, or return None with the reason it could not.
 
     ``previous`` is the (page name, version number) the builder would have used without the
-    resolver. It only breaks ties between variants with identical stats.
+    resolver. It only breaks ties between variants with identical stats, except forms of one
+    NPC (``_forms_of_one_npc``), which take the first version: the form it spawns as.
 
     1. One variant lists the id: use it if its page is named after the NPC or its stats match
        the cache. Otherwise return None, so the previous choice stands.
@@ -274,6 +317,11 @@ def resolve(
         if len(narrowed) == 1:
             return narrowed[0], f"{origin}; cache stats match and page name matches"
         if all(variant.stats == matches[0].stats for variant in matches):
+            if _forms_of_one_npc(npc_id, matches):
+                return matches[0], (
+                    f"ambiguous: {origin}; {len(matches)} forms share this id and the cache "
+                    "stats, the first one is used"
+                )
             # Identical stats across variants (e.g. "Level 24, 1" to "Level 24, 9"): the cache
             # pins the stats, not the variant name. Keep the previous choice when it is one of
             # them, otherwise the first is used. Either way the name is ambiguous.

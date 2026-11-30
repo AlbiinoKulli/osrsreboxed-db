@@ -184,6 +184,8 @@ def test_cached_full_hfs_page_parses_claim_later_reclaim_nodes():
         {"player": "Thanks."},
         {
             "type": "choice",
+            # Opened by `{{tselect|Select an Option}}`, a menu of its own.
+            "_tselect": True,
             "options": [
                 {
                     "text": "Can you tell me more about the brothers?",

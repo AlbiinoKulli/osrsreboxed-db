@@ -994,5 +994,13 @@
       "Category:Navbox templates",
       "Category:Quest navboxes"
     ]
+  },
+  "Template:Bear Your Soul": {
+    "revision": 15311838,
+    "wikitext": "{{navbox\n|title = [[Bear Your Soul]]\n|name = Bear Your Soul\n|gtitle1 = NPCs\n|group1 =\n * {{chatl|Aretha}}\n * {{chatl|Key Master}}\n|gtitle2 = Items\n|group2 =\n * {{plink|Damaged soul bearer}}\n * {{plink|Soul Journey}}\n|gtitle3 = Reward\n|group3 =\n * {{plink|Soul bearer}}\n|gtitle4= Related\n|group4=\n * {{QGLink|Bear Your Soul}}\n * [[Transcript:Bear Your Soul|Transcript]]\n}}{{Ctg|Bear Your Soul}}<noinclude>[[Category:Quest navboxes]]</noinclude>",
+    "categories": [
+      "Category:Navbox templates",
+      "Category:Quest navboxes"
+    ]
   }
 }

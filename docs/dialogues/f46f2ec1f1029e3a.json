@@ -4824,7 +4824,7 @@
                 ]
               },
               {
-                "text": "The gauntlets are a family heirloom?",
+                "text": "I thought these gauntlets were a family heirloom.",
                 "steps": [
                   {
                     "player": "I thought these gauntlets were a family heirloom. How do you have several of them?"
@@ -4871,7 +4871,7 @@
                           {
                             "type": "jump",
                             "reference": "above",
-                            "id": "zokRtm"
+                            "id": "hk0U76"
                           }
                         ]
                       },
@@ -4992,7 +4992,7 @@
                 ]
               },
               {
-                "text": "The gauntlets are a family heirloom?",
+                "text": "I thought these gauntlets were a family heirloom.",
                 "steps": [
                   {
                     "player": "I thought these gauntlets were a family heirloom. How do you have several of them?"
@@ -5039,7 +5039,7 @@
                           {
                             "type": "jump",
                             "reference": "above",
-                            "id": "zokRtm"
+                            "id": "hk0U76"
                           }
                         ]
                       },

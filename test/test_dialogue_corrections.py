@@ -2296,3 +2296,318 @@ def test_at_first_light_follows_the_revision_243_capture():
     page = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())["Transcript:At First Light"]
     with pytest.raises(ValueError, match="Stale dialogue capture source"):
         apply_capture_lines("At First Light", page["wikitext"], source, page["revision"] + 1)
+
+
+def test_family_crest_and_family_pest_follow_the_revision_242_captures():
+    sources = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    corrections = json.loads(
+        (config.DATA_PATH / "dialogues" / "corrections.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    quests = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())
+    # Family Pest's miniquest transcript is a cached source page, so the export has the page.
+    assert "Transcript:Family Pest" in quests
+    for name, cache, title in (
+        ("Family Crest", "quest-pages", "Transcript:Family Crest"),
+        ("Family Pest", "quest-pages", "Transcript:Family Pest"),
+        ("Dimintheis", "wiki-pages", "Transcript:Dimintheis"),
+        ("Caleb", "wiki-pages", "Transcript:Caleb"),
+        ("Avan", "wiki-pages", "Transcript:Avan"),
+        ("Johnathon", "wiki-pages", "Transcript:Johnathon"),
+        ("Defender of Varrock", "quest-pages", "Transcript:Defender of Varrock"),
+    ):
+        # Source inputs over the cached revision, not edits of the generated record.
+        assert name not in corrections
+        source = sources[name]
+        page = json.loads((config.DATA_PATH / f"dialogues/{cache}.json").read_text())[
+            title
+        ]
+        assert source["revision"] == page["revision"]
+        lines = page["wikitext"].splitlines()
+        for fix in source["lines"]:
+            assert (
+                hashlib.sha256(lines[fix["line"] - 1].encode()).hexdigest()
+                == fix["sha256"]
+            )
+        raw = apply_capture_lines(name, page["wikitext"], source, page["revision"])
+        assert raw == apply_capture_lines(
+            name, page["wikitext"], source, page["revision"]
+        )
+        with pytest.raises(ValueError, match="Stale dialogue capture source"):
+            apply_capture_lines(name, page["wikitext"], source, page["revision"] + 1)
+
+    records = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(),
+        object_hook=lambda node: {
+            k: v for k, v in node.items() if k not in ("speaker_ids", "id")
+        },
+    )
+    words = lambda steps: [
+        step.get("player")
+        or step.get("npc")
+        or f"{step.get('speaker', step.get('type'))}: {step.get('text')}"
+        for step in steps
+    ]
+    crest = records["Family Crest"]["variants"]
+    # Caleb's cook option and the player's "to be restored" (ticks 330, 339).
+    assert [option["text"] for option in crest["caleb"][1]["options"]][
+        2
+    ] == "I see you are a chef. Can you cook me anything?"
+    assert crest["caleb"][1]["options"][0]["steps"][2] == {
+        "player": "I have been sent by your father. He wishes the Fitzharmon Crest to be restored."
+    }
+    # Caleb between handing over his piece and telling you about Avan (ticks 385-392).
+    after_piece = crest["caleb-talking-to-caleb-after-getting-his-crest-piece"]
+    assert words(after_piece[:1]) == [
+        "Caleb: Hello again. I'm just putting the finishing touches to my masterful salad."
+    ]
+    assert [option["text"] for option in after_piece[1]["options"]] == [
+        "Uh.. what happened to the rest of the crest?",
+        "Good luck with that then.",
+    ]
+    # Avan's menu (615) and Boot's "Hello short person." ending the talk during the quest (797-798).
+    assert [
+        option["text"] for option in crest["avan-talking-to-avan"][0]["options"]
+    ] == [
+        "Why are you hanging around in a scorpion pit?",
+        "I'm looking for a man named Avan Fitzharmon.",
+    ]
+    short = crest["avan-boot"][1]["options"][1]
+    assert short["text"] == "Hello short person." and words(short["steps"]) == [
+        "Hello short person."
+    ]
+    assert (
+        "magicks"
+        in crest["post-quest-dialogue-talking-to-johnathon-after-the-quest"][2]["text"]
+    )
+    pest = records["Family Pest"]["variants"]
+    # The smell after a son goes by how many have been asked (3232, 3349), and "Gauntlets" stays beside "Family Pest".
+    johnathon = pest["johnathon-talking-to-johnathon"][0]["options"][0]["steps"]
+    branches = [step for step in johnathon if step.get("type") == "condition"]
+    assert [branch["text"] for branch in branches] == [
+        f"If Johnathon is the {n} brother the player talks to:"
+        for n in ("first", "second", "last")
+    ]
+    assert (
+        words(branches[0]["steps"])[1]
+        == "message: The sweet smell of the great rewards that may come fades slightly."
+    )
+    assert (
+        words(branches[1]["steps"])[1]
+        == "message: The sweet smell of the great rewards that may come fades even more."
+    )
+    assert [
+        option["text"]
+        for option in pest["johnathon-talking-to-johnathon-again"][0]["options"]
+    ] == ["Family Pest", "Gauntlets"]
+    # After Family Pest: the first hand-out asks how many, as live does (6026-6029).
+    post = records["Johnathon"]["variants"][
+        "standard-dialogue-after-completing-family-pest"
+    ]
+    assert words(post[:1]) == [
+        "I received word from my father that you assisted us again! I get the feeling you weren't going to stop trying until you did though."
+    ]
+    first = post[1]["steps"]
+    assert words(first[:3]) == [
+        "If you want, I'll provide you with as many pairs of chaos gauntlets as you wish, to say thanks.",
+        "input: How many would you like to take?",
+        "message: Johnathon hands you some chaos gauntlets.",
+    ]
+    # Dimintheis names goldsmith gauntlets (3800).
+    other = records["Dimintheis"]["variants"][
+        "standard-dialogue-after-completing-family-crest"
+    ][0]["options"][1]["steps"]
+    named = [
+        step
+        for step in other
+        if step.get("type") == "condition"
+        and step["text"] == "If the player has their goldsmith gauntlets:"
+    ]
+    assert (
+        words(named[0]["steps"])[0]
+        == "You asked Avan to convert them into goldsmithing gauntlets, didn't you? I think you must still have them somewhere."
+    )
+    # Dimintheis's heirloom option in Defender of Varrock carries the recorded text
+    # (3845) and borrows its body from his page again, in both quest-time menus.
+    defender = records["Defender of Varrock"]["variants"]
+    for variant in (
+        "the-true-descendant-talking-to-dimintheis-fitzharmon",
+        "the-true-descendant-talking-to-dimintheis-before-completing-the-cutscene",
+    ):
+        heirloom = [
+            option
+            for node in defender[variant]
+            for option in node["steps"][-1].get("options", [])
+            if "heirloom" in option["text"]
+        ]
+        assert [option["text"] for option in heirloom] == [
+            "I thought these gauntlets were a family heirloom."
+        ]
+        assert words(heirloom[0]["steps"][:2]) == [
+            "I thought these gauntlets were a family heirloom. How do you have several of them?",
+            "Dimintheis: I'm sorry for lying to you, [player name], it was just all part of the ploy to make our family seem wealthy.",
+        ]
+    # Avan's only recorded first talk after Family Pest, with his goldsmith gauntlets
+    # held, goes straight to the repeat menu (6199-6207); the first-talk hand-out has
+    # no Avan recording and stays the Wiki's.
+    avan = records["Avan"]["variants"]["standard-dialogue-after-completing-family-pest"]
+    first, repeat = (step for step in avan if step.get("type") == "condition")
+    assert first["text"].endswith(
+        "and they do not have the goldsmith gauntlets Avan made for them during Family Pest:"
+    )
+    assert words(first["steps"])[:2] == [
+        "As a token of my appreciation, I will happily forge you as many pairs of Goldsmith gauntlets as you desire.",
+        "message: Avan hands you a pair of Goldsmith gauntlets.",
+    ]
+    assert repeat["text"].endswith(
+        "or has the goldsmith gauntlets Avan made for them during Family Pest:"
+    )
+    assert [option["text"] for option in repeat["steps"][0]["options"]] == [
+        "Could I have some more goldsmith gauntlets, please?",
+        "You're welcome.",
+    ]
+
+
+def test_merlins_crystal_follows_the_revision_242_capture():
+    # speaker_ids is derived identity metadata, not part of the captured wording.
+    variants = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(),
+        object_hook=lambda node: {k: v for k, v in node.items() if k != "speaker_ids"},
+    )["Merlin's Crystal"]["variants"]
+    kay = variants["investigating-merlin-s-entrapment-sir-kay"]
+    # Sir Kay's second line on the crystal (capture ticks 477 and 485).
+    assert [step.get("text") for step in kay[2:5]] == [
+        "Unfortunately not, Sirrah.",
+        "'Tis a magick most powerful and foul.",
+        "The only person I know of who would possibly have been of help is Merlin...",
+    ]
+    # Sir Tristram's answer as live's two boxes (567-568).
+    assert [step.get("text") for step in variants["investigating-merlin-s-entrapment-sir-tristram"][3:5]] == [
+        "Funnily enough...",
+        "Absolutely nothing.",
+    ]
+    # Sir Gawain's own talk once he has named Morgan Le Faye (656-660).
+    gawain = variants["investigating-keep-le-faye-sir-gawain"]
+    assert gawain[0]["text"] == "Good day to you!"
+    assert [option["text"] for option in gawain[1]["options"]] == [
+        "Any idea how to get into Morgan Le Faye's stronghold?",
+        "Hello again.",
+    ]
+    # Morgan Le Faye's three questions in one menu (1216-1229).
+    morgan = variants["inside-keep-le-faye-defeating-sir-mordred"]
+    untrap = morgan[2]["options"][0]["steps"]
+    menus = [step for step in untrap if step.get("type") == "choice"]
+    assert len(menus) == 1
+    assert [option["text"] for option in menus[0]["options"]] == [
+        "So where can I find Excalibur?",
+        "OK I will do all that.",
+        "What are the magic words?",
+    ]
+    # The candle maker's line before his terms (1348; local 1001994 tick 17618).
+    candle = variants["obtaining-the-black-candle-talking-to-the-candle-maker"][1]["options"][0]["steps"]
+    assert [step.get("text") for step in candle[-2:]] == [
+        "Tell you what. I'll supply you with a black candle...",
+        "IF you can bring me a bucket FULL of wax.",
+    ]
+    # The beggar's bread conditions belong to the option that offers the bread (structure annotation).
+    for variant, offer, refuse in (
+        ("searching-for-excalibur-attempting-to-enter-the-jewellery-shop", "Yes certainly.", "No I don't have any bread with me."),
+        ("searching-for-excalibur-talking-to-the-beggar-again-if-they-were-not-given-bread-initially", "Yes, here you go.", "No, I still have none."),
+    ):
+        menu = next(step for step in variants[variant] if step.get("type") == "choice")
+        assert [option["text"] for option in menu["options"]] == [offer, refuse]
+        assert [step["type"] for step in menu["options"][0]["steps"]] == ["condition", "condition"]
+
+    # The Lady's "Who are you?" during the quest is her own page's answer (capture tick 1461).
+    lady = variants["searching-for-excalibur-the-lady-of-the-lake"][1]["options"][0]
+    assert lady["text"] == "Who are you?"
+    assert [step.get("player") or step.get("text") for step in lady["steps"]] == [
+        "Who are you?",
+        "I am the Lady of the Lake.",
+    ]
+
+    # Source inputs over the cached revision, not edits of the generated record.
+    corrections = json.loads(
+        (config.DATA_PATH / "dialogues" / "corrections.json").read_text(encoding="utf-8")
+    )
+    assert "Merlin's Crystal" not in corrections
+    source = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(encoding="utf-8")
+    )["Merlin's Crystal"]
+    page = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())[
+        "Transcript:Merlin's Crystal"
+    ]
+    assert source["revision"] == page["revision"]
+    lines = page["wikitext"].splitlines()
+    for fix in source["lines"]:
+        assert hashlib.sha256(lines[fix["line"] - 1].encode()).hexdigest() == fix["sha256"]
+    raw = apply_capture_lines("Merlin's Crystal", page["wikitext"], source, page["revision"])
+    assert raw == apply_capture_lines("Merlin's Crystal", page["wikitext"], source, page["revision"])
+    with pytest.raises(ValueError, match="Stale dialogue capture source"):
+        apply_capture_lines("Merlin's Crystal", page["wikitext"], source, page["revision"] + 1)
+
+
+def test_elnock_follow_up_menus_and_kit_follow_captures_67_and_1104():
+    path = config.DOCS_PATH / "npc-dialogues.json"
+    record = json.loads(path.read_text(encoding="utf-8"))["Elnock Inquisitor"]
+    branches = record["branches"]
+    before = record["variants"][
+        "standard-dialogue-before-learning-how-to-catch-implings-from-elnock"
+    ]
+
+    def texts(menu):
+        return [option["text"] for option in menu["options"]]
+
+    ask = "Do you have some spare equipment I can use?"
+    wheat = "Can you tell me about the wheat?"
+    thanks = "Thanks, I'll get going."
+    jars = "Tell me more about these jars."
+    imps = "Tell me more about these thieving imps."
+    equipment = "So what's this equipment you can give me then?"
+
+    opening = before[6]
+    assert texts(opening)[2:4] == ["Can I catch these implings then?", wheat]
+    follow_up = opening["options"][2]["steps"][-1]
+    buy = "Can I buy a few impling jars?"
+    assert texts(follow_up) == [jars, imps, equipment, ask, buy]
+    after_equipment = follow_up["options"][2]["steps"][-1]
+    assert texts(after_equipment) == [jars, imps, ask, buy, thanks]
+    for option in (follow_up["options"][4], after_equipment["options"][3]):
+        assert option["steps"] == [{"type": "call", "branch": "elnock:buy-jars"}]
+    # The same purchase steps as the later menu's own option.
+    later = record["variants"][
+        "standard-dialogue-after-learning-how-to-catch-implings-from-elnock"
+    ][2]["options"][5]
+    assert later["text"] == buy
+    assert branches["elnock:buy-jars"] == later["steps"]
+    asked = branches["elnock:ask-equipment"]
+    assert asked[0] == {"player": ask}
+    assert texts(asked[-1]) == [wheat, thanks]
+
+    kit = branches["elnock:free-equipment"]
+    conditions = [step for step in kit if step.get("type") == "condition"]
+    # The condition that hands the kit over is last: later siblings are re-read after a chosen one.
+    assert [step["id"] for step in conditions] == ["pthpXb", "elnock:no-room", "lGubNC"]
+    assert conditions[1]["steps"][-1] == {"type": "end"}
+    # The kit arrives with the line, so the hand-over step comes first.
+    assert conditions[2]["steps"][0]["id"] == "YbxoJ0"
+    assert conditions[2]["steps"][1] == {
+        "npc": "There you go. You have everything you need now."
+    }
+    assert "Yes! I have some spare equipment for you." not in json.dumps(record)
+
+    after = record["variants"][
+        "standard-dialogue-after-learning-how-to-catch-implings-from-elnock"
+    ][2]
+    remind = after["options"][0]["steps"][-1]
+    for option in (after["options"][3], remind["options"][3]):
+        assert option["text"] == ask
+        assert {"type": "call", "branch": "elnock:free-equipment"} in option["steps"]
+    # Every call names a branch of this record.
+    for node in json.dumps(record).split('"branch": "')[1:]:
+        assert node.split('"')[0] in branches

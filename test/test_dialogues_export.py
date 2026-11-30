@@ -623,3 +623,37 @@ def test_moved_shops_resolve_in_the_export():
     walk(dialogues["Raum Urda-Stein"])
     assert targets == {"Armour Shop"}
     assert "Armour Shop" in shops
+
+
+def test_hopespear_favour_after_a_hoped_for_yubiusk_reaches_the_same_request():
+    # "In meantime, will you do me favour?" ends in a bare {{tact|above}}: it must reach the
+    # "What favour?" menu of the other answer, not replay that answer.
+    dialogues = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())
+    record = dialogues["Ghost (Hopespear)"]
+    found = []
+
+    def walk(node):
+        if isinstance(node, dict):
+            if node.get("text") == "It was everything you hope for.":
+                found.append(node["steps"])
+            for value in node.values():
+                walk(value)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item)
+
+    walk(record)
+    assert found
+    for steps in found:
+        asked = next(i for i, s in enumerate(steps) if s.get("npc") == "In meantime, will you do me favour?")
+        jump = steps[asked + 1]
+        assert jump["type"] == "jump"
+        # The destination may be inline or one of the record's shared branches.
+        after = json.dumps(
+            [
+                record["branches"][step["branch"]] if step.get("type") == "call" else step
+                for step in jump["steps"]
+            ]
+        )
+        assert "It was a wasteland." not in after
+        assert "What favour?" in after

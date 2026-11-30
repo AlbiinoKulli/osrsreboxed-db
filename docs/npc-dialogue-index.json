@@ -1183,6 +1183,14 @@
         "avan-talking-to-avan-after-assembling-the-family-crest",
         "post-quest-dialogue-talking-to-avan-after-the-quest"
       ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "avan-talking-to-avan",
+        "avan-talking-to-avan-again",
+        "post-miniquest-dialogue-avan"
+      ]
     }
   ],
   "386": [
@@ -1207,6 +1215,14 @@
         "avan-talking-to-avan-after-assembling-the-family-crest",
         "post-quest-dialogue-talking-to-avan-after-the-quest"
       ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "avan-talking-to-avan",
+        "avan-talking-to-avan-again",
+        "post-miniquest-dialogue-avan"
+      ]
     }
   ],
   "387": [
@@ -1230,6 +1246,14 @@
         "avan-talking-to-avan-after-obtaining-all-crest-pieces",
         "avan-talking-to-avan-after-assembling-the-family-crest",
         "post-quest-dialogue-talking-to-avan-after-the-quest"
+      ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "avan-talking-to-avan",
+        "avan-talking-to-avan-again",
+        "post-miniquest-dialogue-avan"
       ]
     }
   ],
@@ -26729,6 +26753,7 @@
       "page": "Transcript:Merlin's Crystal",
       "variants": [
         "investigating-merlin-s-entrapment-sir-gawain",
+        "investigating-keep-le-faye-sir-gawain",
         "searching-for-excalibur-asking-the-knights-sir-gawain"
       ]
     }
@@ -39882,9 +39907,18 @@
       "variants": [
         "caleb",
         "caleb-talking-to-caleb-again",
+        "caleb-talking-to-caleb-after-getting-his-crest-piece",
         "caleb-talking-to-caleb-again-after-obtaining-the-first-crest-piece",
         "caleb-talking-to-caleb-after-assembling-the-family-crest",
         "post-quest-dialogue-talking-to-caleb-after-the-quest"
+      ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "caleb-talking-to-caleb",
+        "caleb-talking-to-caleb-again",
+        "post-miniquest-dialogue-caleb"
       ]
     }
   ],
@@ -40941,6 +40975,7 @@
       "page": "Transcript:Merlin's Crystal",
       "variants": [
         "investigating-merlin-s-entrapment-sir-gawain",
+        "investigating-keep-le-faye-sir-gawain",
         "searching-for-excalibur-asking-the-knights-sir-gawain"
       ]
     }
@@ -41044,6 +41079,7 @@
       "page": "Transcript:Merlin's Crystal",
       "variants": [
         "investigating-merlin-s-entrapment-sir-gawain",
+        "investigating-keep-le-faye-sir-gawain",
         "searching-for-excalibur-asking-the-knights-sir-gawain"
       ]
     }
@@ -41200,6 +41236,7 @@
       "page": "Transcript:Merlin's Crystal",
       "variants": [
         "investigating-merlin-s-entrapment-sir-gawain",
+        "investigating-keep-le-faye-sir-gawain",
         "searching-for-excalibur-asking-the-knights-sir-gawain"
       ]
     }
@@ -48748,6 +48785,16 @@
         "starting-off-dimintheis-talking-to-dimintheis-again-after-obtaining-a-crest-piece",
         "the-crest-reassembled-talking-to-dimintheis"
       ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "starting-out-talking-to-dimintheis",
+        "starting-out-talking-to-dimintheis-again",
+        "returning-to-dimintheis-talking-to-dimintheis",
+        "returning-to-dimintheis-talking-to-dimintheis-again-before-handing-out-the-money",
+        "post-miniquest-dialogue-dimintheis"
+      ]
     }
   ],
   "4985": [
@@ -54252,9 +54299,18 @@
       "variants": [
         "caleb",
         "caleb-talking-to-caleb-again",
+        "caleb-talking-to-caleb-after-getting-his-crest-piece",
         "caleb-talking-to-caleb-again-after-obtaining-the-first-crest-piece",
         "caleb-talking-to-caleb-after-assembling-the-family-crest",
         "post-quest-dialogue-talking-to-caleb-after-the-quest"
+      ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "caleb-talking-to-caleb",
+        "caleb-talking-to-caleb-again",
+        "post-miniquest-dialogue-caleb"
       ]
     }
   ],
@@ -54351,6 +54407,14 @@
         "johnathon-returning-after-defeating-chronozon",
         "post-quest-dialogue-talking-to-johnathon-after-the-quest"
       ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "johnathon-talking-to-johnathon",
+        "johnathon-talking-to-johnathon-again",
+        "post-miniquest-dialogue-johnathon"
+      ]
     }
   ],
   "5444": [
@@ -54379,6 +54443,14 @@
         "johnathon-talking-to-johnathon-again-2",
         "johnathon-returning-after-defeating-chronozon",
         "post-quest-dialogue-talking-to-johnathon-after-the-quest"
+      ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "johnathon-talking-to-johnathon",
+        "johnathon-talking-to-johnathon-again",
+        "post-miniquest-dialogue-johnathon"
       ]
     }
   ],
@@ -63623,6 +63695,13 @@
         "standard-dialogue",
         "treasure-trails-medium",
         "treasure-trails-medium-when-talked-to-again"
+      ]
+    },
+    {
+      "page": "Transcript:Bear Your Soul",
+      "variants": [
+        "talking-to-aretha",
+        "talking-to-aretha-after-recovering-the-damaged-soul-bearer"
       ]
     }
   ],
@@ -108816,7 +108895,14 @@
       "variants": [
         "standard-dialogue",
         "during-bear-your-soul",
+        "after-bear-your-soul",
         "treasure-trails-master"
+      ]
+    },
+    {
+      "page": "Transcript:Bear Your Soul",
+      "variants": [
+        "talking-to-the-key-master"
       ]
     }
   ],
@@ -109166,6 +109252,16 @@
         "starting-off-dimintheis-talking-to-dimintheis-again",
         "starting-off-dimintheis-talking-to-dimintheis-again-after-obtaining-a-crest-piece",
         "the-crest-reassembled-talking-to-dimintheis"
+      ]
+    },
+    {
+      "page": "Transcript:Family Pest",
+      "variants": [
+        "starting-out-talking-to-dimintheis",
+        "starting-out-talking-to-dimintheis-again",
+        "returning-to-dimintheis-talking-to-dimintheis",
+        "returning-to-dimintheis-talking-to-dimintheis-again-before-handing-out-the-money",
+        "post-miniquest-dialogue-dimintheis"
       ]
     }
   ],

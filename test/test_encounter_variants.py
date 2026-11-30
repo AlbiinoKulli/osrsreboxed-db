@@ -24,6 +24,21 @@ def test_all_nine_encounters_and_roles(data):
     assert data["bosses"]["amoxliatl"]["profiles"]["boss"]["source_id"] == "override13685"
 
 
+def test_echo_guardians_have_their_own_definitely_not_dusk_profile(data):
+    # The third Echo gargoyle is summoned mid-fight with a page and infobox of its own; it must
+    # not fall back to Dawn (Echo)'s magic defence (+80) and earth weakness (70%).
+    profiles = data["bosses"]["grotesque-guardians"]["profiles"]
+    assert set(profiles) == {"dawn", "definitely-not-dusk", "dusk"}
+    dnd = profiles["definitely-not-dusk"]
+    assert dnd["source_page"] == "Definitely Not Dusk"
+    assert dnd["source_id"] == "override7882"
+    assert (dnd["combat_level"], dnd["hitpoints"], dnd["size"], dnd["max_hit"]) == (248, 450, 4, 17)
+    assert (dnd["attack_level"], dnd["strength_level"], dnd["defence_level"]) == (200, 140, 100)
+    assert (dnd["magic_level"], dnd["ranged_level"]) == (140, 140)
+    assert dnd["defence_magic"] == 0 and profiles["dawn"]["defence_magic"] == 80
+    assert dnd["elemental_weakness_percent"] == 40
+
+
 def test_versioned_queen_profiles_do_not_overwrite_each_other(data):
     profiles = data["bosses"]["kalphite-queen"]["profiles"]
     assert profiles["ground"]["source_version"] == "1"

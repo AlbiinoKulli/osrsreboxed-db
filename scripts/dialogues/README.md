@@ -247,7 +247,7 @@ nesting and destination prerequisites now come from those cached revisions.
 | Murder Mystery | Editorial footnote stripped by the cleaner. |
 | Tai Bwo Wannai Trio | Shared follow-up menus resolved from the source. |
 | The Restless Ghost | Shared skull-recovery continuation resolved from the source. |
-| Vampyre Slayer | Plain warning parsed as a message, retaining the previous placeholder's binding ID. |
+| Vampyre Slayer | Plain warning parsed as a message, retaining the previous placeholder's binding ID. A later capture-only correction adds Dr Harlow's beer menu and entrypoints, which the source does not write. |
 | The Ides of Milk | Resume binding selects the original source suffix; no duplicated conversation text. |
 | Rug Merchant | Refreshed source, annotated prerequisites and explicit follow-up-menu instructions. |
 | Shantay | Refreshed source, resolved fine/jail references and a source-based arrest resume binding. |

@@ -1,0 +1,349 @@
+{
+  "default": null,
+  "variants": {
+    "reading-the-journey-of-souls": [
+      {
+        "type": "message",
+        "text": "The book referred to an artefact being buried in Kourend, but the author did not specify where it was buried. Maybe you could persuade her to change her mind.",
+        "id": "PcgTh5"
+      }
+    ],
+    "talking-to-aretha": [
+      {
+        "type": "line",
+        "speaker": "Aretha",
+        "text": "Respect the souls, traveller.",
+        "speaker_ids": [
+          7042
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "Why are all these souls here?",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "OL67AT"
+              }
+            ]
+          },
+          {
+            "text": "Why are you here?",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "nJv1m9"
+              }
+            ]
+          },
+          {
+            "text": "I've been reading your book...",
+            "steps": [
+              {
+                "player": "I've been reading your book: 'The Journey of Souls'"
+              },
+              {
+                "type": "line",
+                "speaker": "Aretha",
+                "text": "Let me guess, traveller... did you come to ask me where the soul bearer was buried? Every mortal who reads my book seems to want to get their hands on it.",
+                "speaker_ids": [
+                  7042
+                ]
+              },
+              {
+                "type": "choice",
+                "options": [
+                  {
+                    "text": "Yes please.",
+                    "steps": [
+                      {
+                        "player": "Yes please."
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Aretha",
+                        "text": "Mortals are so predictable. This is the kind of thinking that led that adventurer to break into the Guardian's cave and damage the soul bearer in the first place.",
+                        "speaker_ids": [
+                          7042
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Aretha",
+                        "text": "It occurs to me, though, that even if you dig it up, the artefact is damaged. Although the Elders of Arceuus never had the knowledge to repair it, there is one who may be able to help.",
+                        "speaker_ids": [
+                          7042
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Aretha",
+                        "text": "I speak of the Key Master, he who watches over the cave of the three-headed Guardian of the River. He has been there for countless years, and will have absorbed power from the River in that time.",
+                        "speaker_ids": [
+                          7042
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Aretha",
+                        "text": "Now, we buried the artefact in the crypt of the Arceuus church. As I have revealed this secret to you, you will no longer be affected by the spells that prevent unwary explorers from stumbling across it.",
+                        "speaker_ids": [
+                          7042
+                        ]
+                      },
+                      {
+                        "player": "Thanks! I'll be off now."
+                      }
+                    ]
+                  },
+                  {
+                    "text": "No, I don't want your smelly soul bearer.",
+                    "steps": [
+                      {
+                        "player": "No, I don't want your smelly soul bearer."
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Aretha",
+                        "text": "Hmmph! So what do you want? I trust you will respect the souls while you are in this hallowed place.",
+                        "speaker_ids": [
+                          7042
+                        ]
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "other",
+                        "id": "fVUX3_"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Okay, I'm respecting the souls.",
+            "steps": [
+              {
+                "player": "Okay, I'm respecting the souls."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "digging-for-the-artefact": [
+      {
+        "type": "message",
+        "text": "You have found the soul bearer.",
+        "id": "7MEK2-"
+      }
+    ],
+    "talking-to-aretha-after-recovering-the-damaged-soul-bearer": [
+      {
+        "type": "line",
+        "speaker": "Aretha",
+        "text": "Respect the souls, traveller.",
+        "speaker_ids": [
+          7042
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "Why are all these souls here?",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "OL67AT"
+              }
+            ]
+          },
+          {
+            "text": "Why are you here?",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "nJv1m9"
+              }
+            ]
+          },
+          {
+            "text": "About the soul bearer again...",
+            "steps": [
+              {
+                "player": "About the soul bearer again... I've dug it up, but it's damaged."
+              },
+              {
+                "type": "line",
+                "speaker": "Aretha",
+                "text": "This should be of no surprise to you, adventurer, if you paid attention to my book. Indeed, I even spoke of this matter when I first told you where the artefact was buried.",
+                "speaker_ids": [
+                  7042
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Aretha",
+                "text": "Although the Elders of Arceuus never had the knowledge to repair it, I told you of one who may be able to help.",
+                "speaker_ids": [
+                  7042
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Aretha",
+                "text": "I spoke of the Key Master, he who watches over the cave of the three-headed Guardian of the River. He has been there for countless years, and will have absorbed power from the River in that time.",
+                "speaker_ids": [
+                  7042
+                ]
+              },
+              {
+                "player": "Oh yes, I see."
+              }
+            ]
+          },
+          {
+            "text": "Okay, I'm respecting the souls.",
+            "steps": [
+              {
+                "player": "Okay, I'm respecting the souls."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "talking-to-the-key-master": [
+      {
+        "player": "Aretha said you might be able to repair the soul bearer for me."
+      },
+      {
+        "type": "line",
+        "speaker": "Key Master",
+        "text": "The soul bearer! You have the soul bearer! The voices speak of it often. It is from this place, yet it is not of this place.",
+        "speaker_ids": [
+          12599
+        ]
+      },
+      {
+        "player": "Will you repair it?"
+      },
+      {
+        "type": "line",
+        "speaker": "Key Master",
+        "text": "The voices tell me I can. They speak to me!",
+        "speaker_ids": [
+          12599
+        ]
+      },
+      {
+        "type": "message",
+        "text": "The Key Master repairs your soul bearer.",
+        "id": "WQNDQE"
+      },
+      {
+        "type": "line",
+        "speaker": "Key Master",
+        "text": "The voices say you must use it wisely.",
+        "speaker_ids": [
+          12599
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "What voices?"
+          },
+          {
+            "text": "Can you hear many other people around here?",
+            "steps": [
+              {
+                "player": "Can you hear many other people around here?"
+              },
+              {
+                "type": "line",
+                "speaker": "Keeper of Keys",
+                "text": "[adventurers in each cave]"
+              }
+            ]
+          },
+          {
+            "text": "Thanks, I will.",
+            "steps": [
+              {
+                "player": "Thanks, I will."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "branches": {
+    "OL67AT": [
+      {
+        "player": "Why are all these souls here?"
+      },
+      {
+        "type": "line",
+        "speaker": "Aretha",
+        "text": "A corporeal body is a mere flesh-temple in which the soul dwells. As the body fails, the soul loses its home. Without guidance, it would drift into oblivion.",
+        "speaker_ids": [
+          7042
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Aretha",
+        "text": "However, the Soul Altar provides a beacon, drawing the souls to this place where they may join the River.",
+        "speaker_ids": [
+          7042
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Aretha",
+        "text": "The River leads the souls through unchartable realms, transcending the plane of the world as you see it, but the three-headed Guardian keeps them safe.",
+        "speaker_ids": [
+          7042
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Aretha",
+        "text": "The souls are the dead of Kourend - ensure you respect the souls.",
+        "speaker_ids": [
+          7042
+        ]
+      },
+      {
+        "type": "jump",
+        "reference": "other",
+        "id": "mBH5uz"
+      }
+    ],
+    "nJv1m9": [
+      {
+        "player": "Why are you here?"
+      },
+      {
+        "type": "line",
+        "speaker": "Aretha",
+        "text": "I am here to salute the dead of Kourend whose souls are joining the River. Ensure you respect the souls.",
+        "speaker_ids": [
+          7042
+        ]
+      },
+      {
+        "type": "jump",
+        "reference": "other",
+        "id": "HOrrhX"
+      }
+    ]
+  }
+}

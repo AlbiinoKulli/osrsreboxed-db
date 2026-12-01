@@ -3006,7 +3006,7 @@
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-190961f2e4d126bc"
+                            "branch": "jump-780e1e36c859d7c1"
                           }
                         ]
                       }
@@ -3162,7 +3162,7 @@
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "jump-190961f2e4d126bc"
+                                            "branch": "jump-780e1e36c859d7c1"
                                           }
                                         ]
                                       }
@@ -3244,30 +3244,29 @@
                     ]
                   },
                   {
-                    "text": "Tell me about the life of a guard."
-                  }
-                ]
-              },
-              {
-                "type": "jump",
-                "reference": "above",
-                "id": "8WRANo"
-              },
-              {
-                "type": "choice",
-                "options": [
+                    "text": "Tell me about the life of a guard.",
+                    "steps": [
+                      {
+                        "type": "jump",
+                        "id": "JbdHUP",
+                        "steps": [
+                          {
+                            "type": "call",
+                            "branch": "jump-f5ef1fc1e18a5507"
+                          }
+                        ]
+                      }
+                    ]
+                  },
                   {
-                    "text": "I'd better go."
-                  }
-                ]
-              },
-              {
-                "type": "jump",
-                "id": "m-b3Gb",
-                "steps": [
-                  {
-                    "type": "call",
-                    "branch": "jump-1508e8684263f7fd"
+                    "text": "I'd better go.",
+                    "steps": [
+                      {
+                        "type": "jump",
+                        "reference": "below",
+                        "id": "_JLzLJ"
+                      }
+                    ]
                   }
                 ]
               }
@@ -4930,7 +4929,7 @@
         ]
       }
     ],
-    "jump-190961f2e4d126bc": [
+    "jump-780e1e36c859d7c1": [
       {
         "player": "What did you want to be when you were a boy?"
       },
@@ -5064,7 +5063,7 @@
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-190961f2e4d126bc"
+                                    "branch": "jump-780e1e36c859d7c1"
                                   }
                                 ]
                               }
@@ -5146,30 +5145,29 @@
             ]
           },
           {
-            "text": "Tell me about the life of a guard."
-          }
-        ]
-      },
-      {
-        "type": "jump",
-        "reference": "above",
-        "id": "8WRANo"
-      },
-      {
-        "type": "choice",
-        "options": [
+            "text": "Tell me about the life of a guard.",
+            "steps": [
+              {
+                "type": "jump",
+                "id": "JbdHUP",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "jump-f5ef1fc1e18a5507"
+                  }
+                ]
+              }
+            ]
+          },
           {
-            "text": "I'd better go."
-          }
-        ]
-      },
-      {
-        "type": "jump",
-        "id": "m-b3Gb",
-        "steps": [
-          {
-            "type": "call",
-            "branch": "jump-1508e8684263f7fd"
+            "text": "I'd better go.",
+            "steps": [
+              {
+                "type": "jump",
+                "reference": "below",
+                "id": "_JLzLJ"
+              }
+            ]
           }
         ]
       }
@@ -5293,7 +5291,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-190961f2e4d126bc"
+                    "branch": "jump-780e1e36c859d7c1"
                   }
                 ]
               }
@@ -5310,19 +5308,6 @@
             ]
           }
         ]
-      }
-    ],
-    "jump-1508e8684263f7fd": [
-      {
-        "type": "line",
-        "speaker": "Joe",
-        "text": "Thanks, I appreciate that. Talking on duty can be punished by having your mouth stitched up. These are tough people, make no mistake.",
-        "speaker_ids": [
-          11577
-        ]
-      },
-      {
-        "type": "end"
       }
     ],
     "jump-153a34f6e96a09f5": [

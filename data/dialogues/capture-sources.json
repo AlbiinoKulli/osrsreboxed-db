@@ -6423,5 +6423,21 @@
         "text": "* '''Wizard Cromperty:''' Hello there. My name is Cromperty. I am a wizard, and an inventor."
       }
     ]
+  },
+  "Temple of the Eye": {
+    "revision": 15330441,
+    "reason": "The closing report to Sedridor as revision 242 sends it: 'accidentally', where the Wiki keeps the older 'accidently' (still sent in 2024's revision 226 capture 1693). The Mage of Zamorak's post-quest 'accidently' is left as captured.",
+    "sources": [
+      "RSProx capture 20261105T185452-d6b0139 (revision 242, SHA-256 3867169c65886f775c9d6e8f711f03d2a700d9214d8b4b8559fc3dffa3301096), tick 5766; a local recording, not on rsprox.net",
+      "The same line in three more local revision 242 recordings of the quest",
+      "Transcript:Temple of the Eye revision 15330441 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 1376,
+        "sha256": "413db73a817c7fd2982c4c6b38c2c1d793a0607666f2d4d53b675b4a37e7f681",
+        "text": "* '''Player:''' Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidentally opened it again..."
+      }
+    ]
   }
 }

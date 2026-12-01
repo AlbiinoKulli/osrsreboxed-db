@@ -13,7 +13,7 @@ a pattern is too tight.
 Template-derived slugs (opens/opens2/receives/gives) are exact and are not
 listed here.
 
-1129 inferred steps, 3372 left as prose.
+1129 inferred steps, 3373 left as prose.
 
 
 INFERRED condition  (228 steps, 90 distinct)
@@ -1228,7 +1228,7 @@ INFERRED teleport  (308 steps, 161 distinct)
         npcs:   Witch's House
 
 
-UNMATCHED  (3372 steps, 2084 distinct) -- still prose, no action key
+UNMATCHED  (3373 steps, 2084 distinct) -- still prose, no action key
 ------------------------------------------------------------------------
   [159] Congratulations! Quest complete!
         npcs:   A Kingdom Divided, A Porcine of Interest, A Ruff Situation, +139 more
@@ -1542,6 +1542,8 @@ UNMATCHED  (3372 steps, 2084 distinct) -- still prose, no action key
         npcs:   Swan Song
   [  3] Shows initial brother queries
         npcs:   Tai Bwo Wannai Trio
+  [  3] The player is telported to the entrance of the Wizards' Tower.
+        npcs:   Temple of the Eye
   [  3] Incantation cutscene begins below.
         npcs:   Temple of the Eye
   [  3] Colin uses the telescope again.
@@ -1996,8 +1998,6 @@ UNMATCHED  (3372 steps, 2084 distinct) -- still prose, no action key
         npcs:   Sins of the Father
   [  2] Continues below
         npcs:   Tai Bwo Wannai Trio
-  [  2] The player is telported to the entrance of the Wizards' Tower.
-        npcs:   Temple of the Eye
   [  2] Temple of the Eye cutscene continues below.
         npcs:   Temple of the Eye
   [  2] Abyssal rift cutscene continues below.

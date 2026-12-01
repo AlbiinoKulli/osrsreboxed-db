@@ -5007,27 +5007,36 @@
             "prompt": "Teleport to the Wizards' Tower? You can only use this teleport once.",
             "options": [
               {
-                "text": "Yes."
-              }
-            ]
-          },
-          {
-            "type": "jump",
-            "reference": "above",
-            "id": "33IkEi"
-          },
-          {
-            "type": "choice",
-            "options": [
+                "text": "Yes.",
+                "steps": [
+                  {
+                    "type": "jump",
+                    "id": "AI23x3",
+                    "steps": [
+                      {
+                        "type": "call",
+                        "branch": "jump-e442a7435d75b65e"
+                      }
+                    ]
+                  }
+                ]
+              },
               {
-                "text": "No."
+                "text": "No.",
+                "steps": [
+                  {
+                    "type": "jump",
+                    "id": "lrRO-a",
+                    "steps": [
+                      {
+                        "type": "call",
+                        "branch": "jump-2285b295c466020d"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
-          },
-          {
-            "type": "jump",
-            "reference": "above",
-            "id": "Q35vw3"
           }
         ],
         "id": "d1t8nh"
@@ -11208,7 +11217,7 @@
         "player": "Kind of, but not really. The portal took us to the Temple of the Eye, an ancient Saradominist temple built to house a powerful artefact."
       },
       {
-        "player": "Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidently opened it again..."
+        "player": "Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidentally opened it again..."
       },
       {
         "player": "She was sucked into the Abyss, and all these abyssal creatures came out!"
@@ -13088,6 +13097,35 @@
             ]
           }
         ]
+      }
+    ],
+    "jump-e442a7435d75b65e": [
+      {
+        "type": "action",
+        "text": "The player is telported to the entrance of the Wizards' Tower.",
+        "id": "ZOWKkY"
+      }
+    ],
+    "jump-2285b295c466020d": [
+      {
+        "player": "I think I'll walk."
+      },
+      {
+        "type": "line",
+        "speaker": "Wizard Persten",
+        "text": "Well let me know if you change your mind.",
+        "speaker_ids": [
+          11436,
+          11437,
+          11438,
+          11439,
+          12380,
+          12381,
+          12382
+        ]
+      },
+      {
+        "type": "end"
       }
     ],
     "jump-4085a6935095beb2": [

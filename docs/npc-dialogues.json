@@ -969188,7 +969188,7 @@
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-190961f2e4d126bc"
+                              "branch": "jump-780e1e36c859d7c1"
                             }
                           ]
                         }
@@ -969344,7 +969344,7 @@
                                           "steps": [
                                             {
                                               "type": "call",
-                                              "branch": "jump-190961f2e4d126bc"
+                                              "branch": "jump-780e1e36c859d7c1"
                                             }
                                           ]
                                         }
@@ -969426,30 +969426,29 @@
                       ]
                     },
                     {
-                      "text": "Tell me about the life of a guard."
-                    }
-                  ]
-                },
-                {
-                  "type": "jump",
-                  "reference": "above",
-                  "id": "8WRANo"
-                },
-                {
-                  "type": "choice",
-                  "options": [
+                      "text": "Tell me about the life of a guard.",
+                      "steps": [
+                        {
+                          "type": "jump",
+                          "id": "JbdHUP",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "jump-f5ef1fc1e18a5507"
+                            }
+                          ]
+                        }
+                      ]
+                    },
                     {
-                      "text": "I'd better go."
-                    }
-                  ]
-                },
-                {
-                  "type": "jump",
-                  "id": "m-b3Gb",
-                  "steps": [
-                    {
-                      "type": "call",
-                      "branch": "jump-1508e8684263f7fd"
+                      "text": "I'd better go.",
+                      "steps": [
+                        {
+                          "type": "jump",
+                          "reference": "below",
+                          "id": "_JLzLJ"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -971112,7 +971111,7 @@
           ]
         }
       ],
-      "jump-190961f2e4d126bc": [
+      "jump-780e1e36c859d7c1": [
         {
           "player": "What did you want to be when you were a boy?"
         },
@@ -971246,7 +971245,7 @@
                                   "steps": [
                                     {
                                       "type": "call",
-                                      "branch": "jump-190961f2e4d126bc"
+                                      "branch": "jump-780e1e36c859d7c1"
                                     }
                                   ]
                                 }
@@ -971328,30 +971327,29 @@
               ]
             },
             {
-              "text": "Tell me about the life of a guard."
-            }
-          ]
-        },
-        {
-          "type": "jump",
-          "reference": "above",
-          "id": "8WRANo"
-        },
-        {
-          "type": "choice",
-          "options": [
+              "text": "Tell me about the life of a guard.",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "JbdHUP",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-f5ef1fc1e18a5507"
+                    }
+                  ]
+                }
+              ]
+            },
             {
-              "text": "I'd better go."
-            }
-          ]
-        },
-        {
-          "type": "jump",
-          "id": "m-b3Gb",
-          "steps": [
-            {
-              "type": "call",
-              "branch": "jump-1508e8684263f7fd"
+              "text": "I'd better go.",
+              "steps": [
+                {
+                  "type": "jump",
+                  "reference": "below",
+                  "id": "_JLzLJ"
+                }
+              ]
             }
           ]
         }
@@ -971475,7 +971473,7 @@
                   "steps": [
                     {
                       "type": "call",
-                      "branch": "jump-190961f2e4d126bc"
+                      "branch": "jump-780e1e36c859d7c1"
                     }
                   ]
                 }
@@ -971492,19 +971490,6 @@
               ]
             }
           ]
-        }
-      ],
-      "jump-1508e8684263f7fd": [
-        {
-          "type": "line",
-          "speaker": "Joe",
-          "text": "Thanks, I appreciate that. Talking on duty can be punished by having your mouth stitched up. These are tough people, make no mistake.",
-          "speaker_ids": [
-            11577
-          ]
-        },
-        {
-          "type": "end"
         }
       ],
       "jump-153a34f6e96a09f5": [
@@ -1278225,27 +1278210,36 @@
               "prompt": "Teleport to the Wizards' Tower? You can only use this teleport once.",
               "options": [
                 {
-                  "text": "Yes."
-                }
-              ]
-            },
-            {
-              "type": "jump",
-              "reference": "above",
-              "id": "33IkEi"
-            },
-            {
-              "type": "choice",
-              "options": [
+                  "text": "Yes.",
+                  "steps": [
+                    {
+                      "type": "jump",
+                      "id": "AI23x3",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "jump-e442a7435d75b65e"
+                        }
+                      ]
+                    }
+                  ]
+                },
                 {
-                  "text": "No."
+                  "text": "No.",
+                  "steps": [
+                    {
+                      "type": "jump",
+                      "id": "lrRO-a",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "jump-2285b295c466020d"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
-            },
-            {
-              "type": "jump",
-              "reference": "above",
-              "id": "Q35vw3"
             }
           ],
           "id": "d1t8nh"
@@ -1284426,7 +1284420,7 @@
           "player": "Kind of, but not really. The portal took us to the Temple of the Eye, an ancient Saradominist temple built to house a powerful artefact."
         },
         {
-          "player": "Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidently opened it again..."
+          "player": "Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidentally opened it again..."
         },
         {
           "player": "She was sucked into the Abyss, and all these abyssal creatures came out!"
@@ -1286306,6 +1286300,35 @@
               ]
             }
           ]
+        }
+      ],
+      "jump-e442a7435d75b65e": [
+        {
+          "type": "action",
+          "text": "The player is telported to the entrance of the Wizards' Tower.",
+          "id": "ZOWKkY"
+        }
+      ],
+      "jump-2285b295c466020d": [
+        {
+          "player": "I think I'll walk."
+        },
+        {
+          "type": "line",
+          "speaker": "Wizard Persten",
+          "text": "Well let me know if you change your mind.",
+          "speaker_ids": [
+            11436,
+            11437,
+            11438,
+            11439,
+            12380,
+            12381,
+            12382
+          ]
+        },
+        {
+          "type": "end"
         }
       ],
       "jump-4085a6935095beb2": [
@@ -1343492,7 +1343515,13 @@
                         {
                           "type": "jump",
                           "reference": "continue",
-                          "id": "yuUuLg"
+                          "id": "yuUuLg",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "zn8yGm"
+                            }
+                          ]
                         }
                       ]
                     },
@@ -1343519,7 +1343548,13 @@
                         {
                           "type": "jump",
                           "reference": "continue",
-                          "id": "d_hDQo"
+                          "id": "d_hDQo",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "zn8yGm"
+                            }
+                          ]
                         }
                       ]
                     },
@@ -1343547,19 +1343582,20 @@
                           "type": "message",
                           "text": "Translation: Kuli - Five",
                           "id": "ZiLcu7"
+                        },
+                        {
+                          "type": "jump",
+                          "reference": "continue",
+                          "id": "BmcXkJ",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "zn8yGm"
+                            }
+                          ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "jump",
-                  "reference": "continue",
-                  "id": "FsaQez"
-                },
-                {
-                  "type": "choice",
-                  "options": [
+                    },
                     {
                       "text": "Chaki",
                       "steps": [
@@ -1343583,16 +1343619,16 @@
                         {
                           "type": "message",
                           "text": "Translation: Chaki - Six",
-                          "id": "qMg8qC"
+                          "id": "5PAfJA"
                         },
                         {
                           "type": "jump",
                           "reference": "continue",
-                          "id": "nTDApr",
+                          "id": "Y8u81j",
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-4b8754ffbab8ac53"
+                              "branch": "zn8yGm"
                             }
                           ]
                         }
@@ -1343621,16 +1343657,16 @@
                         {
                           "type": "message",
                           "text": "Translation: Koma - Seven",
-                          "id": "7MaU_q"
+                          "id": "G-asYR"
                         },
                         {
                           "type": "jump",
                           "reference": "continue",
-                          "id": "t6oBhR",
+                          "id": "Mg8nVu",
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-4b8754ffbab8ac53"
+                              "branch": "zn8yGm"
                             }
                           ]
                         }
@@ -1343659,16 +1343695,16 @@
                         {
                           "type": "message",
                           "text": "Translation: Ueai - Eight",
-                          "id": "NrVgE3"
+                          "id": "-pzBLY"
                         },
                         {
                           "type": "jump",
                           "reference": "continue",
-                          "id": "Cv68VE",
+                          "id": "4HmPU1",
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-4b8754ffbab8ac53"
+                              "branch": "zn8yGm"
                             }
                           ]
                         }
@@ -1343697,16 +1343733,16 @@
                         {
                           "type": "message",
                           "text": "Translation: Makti - Ten",
-                          "id": "4CtPxH"
+                          "id": "mvAjs9"
                         },
                         {
                           "type": "jump",
                           "reference": "continue",
-                          "id": "_v2YmY",
+                          "id": "bS85NL",
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-4b8754ffbab8ac53"
+                              "branch": "zn8yGm"
                             }
                           ]
                         }
@@ -1343735,11 +1343771,11 @@
                         {
                           "type": "jump",
                           "reference": "continue",
-                          "id": "PYRsWn",
+                          "id": "nJbj_z",
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-4b8754ffbab8ac53"
+                              "branch": "zn8yGm"
                             }
                           ]
                         }
@@ -1343797,7 +1343833,7 @@
                                 {
                                   "type": "jump",
                                   "reference": "previous",
-                                  "id": "xsvu4q"
+                                  "id": "bMVFo9"
                                 }
                               ]
                             },
@@ -1347127,7 +1347163,7 @@
           "type": "end"
         }
       ],
-      "jump-4b8754ffbab8ac53": [
+      "jump-7491091cca0062ae": [
         {
           "type": "choice",
           "options": [
@@ -1347157,7 +1347193,7 @@
                 {
                   "type": "jump",
                   "reference": "previous",
-                  "id": "xsvu4q"
+                  "id": "bMVFo9"
                 }
               ]
             },
@@ -1347379,6 +1347415,12 @@
           "type": "jump",
           "reference": "previous",
           "id": "M-7gJ5"
+        }
+      ],
+      "zn8yGm": [
+        {
+          "type": "call",
+          "branch": "jump-7491091cca0062ae"
         }
       ]
     }

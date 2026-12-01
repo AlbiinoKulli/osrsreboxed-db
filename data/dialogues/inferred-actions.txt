@@ -13,7 +13,7 @@ a pattern is too tight.
 Template-derived slugs (opens/opens2/receives/gives) are exact and are not
 listed here.
 
-1129 inferred steps, 3373 left as prose.
+1130 inferred steps, 3373 left as prose.
 
 
 INFERRED condition  (228 steps, 90 distinct)
@@ -646,12 +646,12 @@ INFERRED open_interface  (312 steps, 116 distinct)
         target: The gate
         npcs:   Watchtower
 
-INFERRED open_shop  (54 steps, 28 distinct)
+INFERRED open_shop  (55 steps, 28 distinct)
 ------------------------------------------------------------------------
   [  8] Ramarno's Shard Exchange opens.
         target: Ramarno's Shard Exchange
         npcs:   Defender of Varrock, Desert Treasure II - The Fallen Empire, Ramarno
-  [  3] Auburn Pub shop opens.
+  [  4] Auburn Pub shop opens.
         target: Auburn Pub
         npcs:   Bartender (Auburn Pub), Shadows of Custodia
   [  3] Miscellanian General Store opens.

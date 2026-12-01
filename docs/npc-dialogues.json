@@ -1083722,14 +1083722,12 @@
                 12049,
                 12095
               ]
-            }
-          ],
-          "id": "VyAH1m"
-        },
-        {
-          "type": "action",
-          "text": "Khazard appears before Hazeel, Clivet, and the player.",
-          "steps": [
+            },
+            {
+              "type": "action",
+              "text": "Khazard appears before Hazeel, Clivet, and the player.",
+              "id": "KXz4-6"
+            },
             {
               "type": "line",
               "speaker": "General Khazard",
@@ -1083888,10 +1083886,10 @@
             {
               "type": "jump",
               "reference": "continue",
-              "id": "v6jXwW"
+              "id": "WDXK2i"
             }
           ],
-          "id": "Ci5SW8"
+          "id": "VyAH1m"
         },
         {
           "type": "condition",
@@ -1083988,14 +1083986,12 @@
                 12093,
                 12094
               ]
-            }
-          ],
-          "id": "v7KeXY"
-        },
-        {
-          "type": "action",
-          "text": "Hazeel appears.",
-          "steps": [
+            },
+            {
+              "type": "action",
+              "text": "Hazeel appears.",
+              "id": "3S6uAp"
+            },
             {
               "type": "line",
               "speaker": "Hazeel",
@@ -1084175,14 +1084171,12 @@
                 12049,
                 12095
               ]
-            }
-          ],
-          "id": "ZFwohZ"
-        },
-        {
-          "type": "action",
-          "text": "Khazard appears before Hazeel, Alomone, and the player.",
-          "steps": [
+            },
+            {
+              "type": "action",
+              "text": "Khazard appears before Hazeel, Alomone, and the player.",
+              "id": "iUrSUc"
+            },
             {
               "type": "line",
               "speaker": "General Khazard",
@@ -1084283,10 +1084277,10 @@
             {
               "type": "jump",
               "reference": "continues",
-              "id": "oFsNVV"
+              "id": "K4zy-F"
             }
           ],
-          "id": "IWDZjw"
+          "id": "v7KeXY"
         },
         {
           "type": "line",
@@ -1084641,13 +1084635,8 @@
         },
         {
           "type": "jump",
-          "id": "PDi7_i",
-          "steps": [
-            {
-              "type": "call",
-              "branch": "jump-db840d0cee80762b"
-            }
-          ]
+          "reference": "above",
+          "id": "PDi7_i"
         }
       ],
       "on-the-trail-talking-to-alomone-after-he-summons-khazard": [
@@ -1086215,12 +1086204,18 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Given the secrecy of our task here, we felt it appropriate to shapeshift into less conspicuous forms."
+          "text": "Given the secrecy of our task here, we felt it appropriate to shapeshift into less conspicuous forms.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "We? This foolish idea was yours alone."
+          "text": "We? This foolish idea was yours alone.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "player": "Right... So what are we doing here?"
@@ -1086228,7 +1086223,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Based on your discovery, it is likely our mysterious killer will have travelled here."
+          "text": "Based on your discovery, it is likely our mysterious killer will have travelled here.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "To Weiss? What would they want with the trolls?"
@@ -1086236,12 +1086234,18 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "Ha! They will have no interest in trolls."
+          "text": "Ha! They will have no interest in trolls.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "This troll settlement is a relatively new addition to the area. It is what was here before that will be of interest to the killer."
+          "text": "This troll settlement is a relatively new addition to the area. It is what was here before that will be of interest to the killer.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "Which is?"
@@ -1086249,27 +1086253,42 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "Which is none of your business. Now, can we get to work?"
+          "text": "Which is none of your business. Now, can we get to work?",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Indeed. Adventurer, while our disguises will work up to a point, I imagine any troll would soon see through them if we were to converse with them."
+          "text": "Indeed. Adventurer, while our disguises will work up to a point, I imagine any troll would soon see through them if we were to converse with them.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "I doubt that. Trolls are as dumb as they come."
+          "text": "I doubt that. Trolls are as dumb as they come.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Our first step here is to gather information. As you claim to be friends with these trolls, you will be well placed to do so."
+          "text": "Our first step here is to gather information. As you claim to be friends with these trolls, you will be well placed to do so.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Speak with their leader and find out if anything of note has occurred here recently."
+          "text": "Speak with their leader and find out if anything of note has occurred here recently.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "Alright, I'll be back soon."
@@ -1086279,7 +1086298,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Adventurer, speak with the leader of these trolls and find out if anything of note has occurred here recently. That will determine our next move."
+          "text": "Adventurer, speak with the leader of these trolls and find out if anything of note has occurred here recently. That will determine our next move.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "Alright, I'll be back soon."
@@ -1086656,17 +1086678,26 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "We're blind here. My senses do nothing this close to the ritual marker."
+          "text": "We're blind here. My senses do nothing this close to the ritual marker.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Nor mine, but there is no alternative."
+          "text": "Nor mine, but there is no alternative.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "We wouldn't have this problem if we were in the Shadow Realm!"
+          "text": "We wouldn't have this problem if we were in the Shadow Realm!",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "player": "What are you two on about now?"
@@ -1086674,7 +1086705,10 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "Nothing! Stop eavesdropping!"
+          "text": "Nothing! Stop eavesdropping!",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "player": "It's hardly eavesdropping if you're having the conversation right in front of me."
@@ -1086682,7 +1086716,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Adventurer, did you discover anything?"
+          "text": "Adventurer, did you discover anything?",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "I did, but before we go any further, I think it's time for some answers."
@@ -1086690,7 +1086727,10 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "You're in no place to make demands!"
+          "text": "You're in no place to make demands!",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "player": "Well maybe I just won't tell you what I've learnt."
@@ -1086698,7 +1086738,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "You waste time we may not have, adventurer, but very well. Ask your questions, but do so quickly."
+          "text": "You waste time we may not have, adventurer, but very well. Ask your questions, but do so quickly.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "choice",
@@ -1086713,7 +1086756,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "Now you tell us what you have discovered."
+                  "text": "Now you tell us what you have discovered.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "There's been a cave-in down in the mine. One of the trolls apparently saw a strange shadow near it."
@@ -1086721,7 +1086767,10 @@
                 {
                   "type": "line",
                   "speaker": "Dead Wolf (General Khazard)",
-                  "text": "A shadow? Could just be troll superstition."
+                  "text": "A shadow? Could just be troll superstition.",
+                  "speaker_ids": [
+                    12060
+                  ]
                 },
                 {
                   "player": "The cook at the Carnillean Mansion also mentioned seeing a shadow. That doesn't feel like a coincidence."
@@ -1086729,7 +1086778,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "It sounds like we should investigate for ourselves. Adventurer, meet us down in this mine."
+                  "text": "It sounds like we should investigate for ourselves. Adventurer, meet us down in this mine.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "type": "message",
@@ -1086748,7 +1086800,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "Before the God Wars, a settlement of the old empire was found here. The fortress to the east is all that remains on the surface, but there is much still hidden below."
+                  "text": "Before the God Wars, a settlement of the old empire was found here. The fortress to the east is all that remains on the surface, but there is much still hidden below.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "Like what?"
@@ -1086756,7 +1086811,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "A great prison, sealed long ago. Half of the crest used to do so came into my possession, but it was seemingly taken by the Carnilleans after my defeat."
+                  "text": "A great prison, sealed long ago. Half of the crest used to do so came into my possession, but it was seemingly taken by the Carnilleans after my defeat.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "And the killer stole it from the Carnilleans? You think they mean to open the prison?"
@@ -1086764,7 +1086822,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "That is our assumption."
+                  "text": "That is our assumption.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "Where's the other half of the crest?"
@@ -1086772,7 +1086833,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "It was held by one of our kin, but we haven't felt his presence for some time. It's possible the killer already has it."
+                  "text": "It was held by one of our kin, but we haven't felt his presence for some time. It's possible the killer already has it.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "But why would someone want to open this prison? What's inside?"
@@ -1086780,7 +1086844,10 @@
                 {
                   "type": "line",
                   "speaker": "Dead Wolf (General Khazard)",
-                  "text": "You've been told enough, human. Finish your questions and let us get back to work."
+                  "text": "You've been told enough, human. Finish your questions and let us get back to work.",
+                  "speaker_ids": [
+                    12060
+                  ]
                 },
                 {
                   "type": "jump",
@@ -1086798,7 +1086865,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "What do you know of our kind?"
+                  "text": "What do you know of our kind?",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "The Mahjarrat? Not a lot to be honest."
@@ -1086806,7 +1086876,10 @@
                 {
                   "type": "line",
                   "speaker": "Dead Wolf (General Khazard)",
-                  "text": "Then let's keep it that way. This question has no relevance to our purpose here, Hazeel. It doesn't warrant an answer."
+                  "text": "Then let's keep it that way. This question has no relevance to our purpose here, Hazeel. It doesn't warrant an answer.",
+                  "speaker_ids": [
+                    12060
+                  ]
                 },
                 {
                   "player": "If it's not relevant, why do you two keep talking about it?"
@@ -1086814,7 +1086887,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "It may be relevant, it may not be. It depends on who this killer is."
+                  "text": "It may be relevant, it may not be. It depends on who this killer is.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "Well assuming it is relevant, what can you tell me about it?"
@@ -1086822,7 +1086898,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "The ritual is used by our kind to ensure our survival, and the next one is fast approaching. If the killer is one of our kin, their actions may be a means of preparing for it."
+                  "text": "The ritual is used by our kind to ensure our survival, and the next one is fast approaching. If the killer is one of our kin, their actions may be a means of preparing for it.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "player": "Preparing how?"
@@ -1086830,12 +1086909,18 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "For the rest of us to live, one of us must die. Many will go to great lengths to ensure they are not the one who is sacrificed."
+                  "text": "For the rest of us to live, one of us must die. Many will go to great lengths to ensure they are not the one who is sacrificed.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 },
                 {
                   "type": "line",
                   "speaker": "Dead Wolf (General Khazard)",
-                  "text": "That's enough! You've already shared too much."
+                  "text": "That's enough! You've already shared too much.",
+                  "speaker_ids": [
+                    12060
+                  ]
                 },
                 {
                   "type": "jump",
@@ -1086853,7 +1086938,10 @@
                 {
                   "type": "line",
                   "speaker": "Big Fish (Hazeel)",
-                  "text": "We have work to do, adventurer. Don't be gone too long."
+                  "text": "We have work to do, adventurer. Don't be gone too long.",
+                  "speaker_ids": [
+                    12053
+                  ]
                 }
               ]
             }
@@ -1086864,7 +1086952,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Ask your questions, adventurer, but do so quickly."
+          "text": "Ask your questions, adventurer, but do so quickly.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "choice",
@@ -1089174,177 +1089265,6 @@
           "id": "55mz7l"
         }
       ],
-      "jump-db840d0cee80762b": [
-        {
-          "player": "I assure you, this is important."
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "Then speak.",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "A member of the Khazard Army called Evelot was hired to steal your restoration scroll from the Carnillean Mansion. She was meant to deliver it here, but of course, it had already been taken."
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "And?",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "During her escape, Ceril Carnillean was killed, but not by her. Someone else was there, but she doesn't know who."
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "Curious. Alomone, I trust this was not our work?",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "type": "line",
-          "speaker": "Alomone",
-          "text": "Not to my knowledge, my lord. Your loyal servant, Jones, was still stationed at the mansion, but he would not have acted without instruction.",
-          "speaker_ids": [
-            11976,
-            12092,
-            12093,
-            12094
-          ]
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "Where is Jones now?",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "He fled after the murder took place. The guards are still searching for him."
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "The actions of a coward. He will come to regret that.",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "There's something else as well. The evidence I've found so far suggests that the killer was trying to frame Evelot."
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "And you believe they were attempting to frame my followers and I as well?",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "That's what I'm wondering."
-        },
-        {
-          "type": "line",
-          "speaker": "Alomone",
-          "text": "Forgive me, my lord, but if they aimed to frame us, why would they also try to have your restoration scroll delivered here?",
-          "speaker_ids": [
-            11976,
-            12092,
-            12093,
-            12094
-          ]
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "A question with many possible answers, my faithful servant.",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "Adventurer, you say this Evelot is part of the Khazard Army?",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "That's right."
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "Then let us see what my Mahjarrat kin has to say about this. Alomone, summon Khazard.",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "Er... is now a bad time to mention that Khazard and I have a... complicated history?"
-        },
-        {
-          "type": "line",
-          "speaker": "Hazeel",
-          "text": "Well then, I suggest you prepare yourself.",
-          "speaker_ids": [
-            1205,
-            12050,
-            12051,
-            12052
-          ]
-        },
-        {
-          "player": "Oh boy..."
-        },
-        {
-          "type": "line",
-          "speaker": "Clivet",
-          "text": "Vanar! Septinar! Filinar!",
-          "speaker_ids": [
-            1206,
-            12049,
-            12095
-          ]
-        }
-      ],
       "jump-5ce1338c3b2bb3e8": [
         {
           "player": "Why should I help you?"
@@ -1089755,7 +1089675,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Now you tell us what you have discovered."
+          "text": "Now you tell us what you have discovered.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "There's been a cave-in down in the mine. One of the trolls apparently saw a strange shadow near it."
@@ -1089763,7 +1089686,10 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "A shadow? Could just be troll superstition."
+          "text": "A shadow? Could just be troll superstition.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "player": "The cook at the Carnillean Mansion also mentioned seeing a shadow. That doesn't feel like a coincidence."
@@ -1089771,7 +1089697,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "It sounds like we should investigate for ourselves. Adventurer, meet us down in this mine."
+          "text": "It sounds like we should investigate for ourselves. Adventurer, meet us down in this mine.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "message",
@@ -1089789,7 +1089718,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "Before the God Wars, a settlement of the old empire was found here. The fortress to the east is all that remains on the surface, but there is much still hidden below."
+          "text": "Before the God Wars, a settlement of the old empire was found here. The fortress to the east is all that remains on the surface, but there is much still hidden below.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "Like what?"
@@ -1089797,7 +1089729,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "A great prison, sealed long ago. Half of the crest used to do so came into my possession, but it was seemingly taken by the Carnilleans after my defeat."
+          "text": "A great prison, sealed long ago. Half of the crest used to do so came into my possession, but it was seemingly taken by the Carnilleans after my defeat.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "And the killer stole it from the Carnilleans? You think they mean to open the prison?"
@@ -1089805,7 +1089740,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "That is our assumption."
+          "text": "That is our assumption.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "Where's the other half of the crest?"
@@ -1089813,7 +1089751,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "It was held by one of our kin, but we haven't felt his presence for some time. It's possible the killer already has it."
+          "text": "It was held by one of our kin, but we haven't felt his presence for some time. It's possible the killer already has it.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "But why would someone want to open this prison? What's inside?"
@@ -1089821,7 +1089762,10 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "You've been told enough, human. Finish your questions and let us get back to work."
+          "text": "You've been told enough, human. Finish your questions and let us get back to work.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "type": "jump",
@@ -1089836,7 +1089780,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "What do you know of our kind?"
+          "text": "What do you know of our kind?",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "The Mahjarrat? Not a lot to be honest."
@@ -1089844,7 +1089791,10 @@
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "Then let's keep it that way. This question has no relevance to our purpose here, Hazeel. It doesn't warrant an answer."
+          "text": "Then let's keep it that way. This question has no relevance to our purpose here, Hazeel. It doesn't warrant an answer.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "player": "If it's not relevant, why do you two keep talking about it?"
@@ -1089852,7 +1089802,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "It may be relevant, it may not be. It depends on who this killer is."
+          "text": "It may be relevant, it may not be. It depends on who this killer is.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "Well assuming it is relevant, what can you tell me about it?"
@@ -1089860,7 +1089813,10 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "The ritual is used by our kind to ensure our survival, and the next one is fast approaching. If the killer is one of our kin, their actions may be a means of preparing for it."
+          "text": "The ritual is used by our kind to ensure our survival, and the next one is fast approaching. If the killer is one of our kin, their actions may be a means of preparing for it.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "player": "Preparing how?"
@@ -1089868,12 +1089824,18 @@
         {
           "type": "line",
           "speaker": "Big Fish (Hazeel)",
-          "text": "For the rest of us to live, one of us must die. Many will go to great lengths to ensure they are not the one who is sacrificed."
+          "text": "For the rest of us to live, one of us must die. Many will go to great lengths to ensure they are not the one who is sacrificed.",
+          "speaker_ids": [
+            12053
+          ]
         },
         {
           "type": "line",
           "speaker": "Dead Wolf (General Khazard)",
-          "text": "That's enough! You've already shared too much."
+          "text": "That's enough! You've already shared too much.",
+          "speaker_ids": [
+            12060
+          ]
         },
         {
           "type": "jump",

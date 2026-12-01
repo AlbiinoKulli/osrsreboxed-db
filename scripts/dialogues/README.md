@@ -253,7 +253,7 @@ nesting and destination prerequisites now come from those cached revisions.
 | Shantay | Refreshed source, resolved fine/jail references and a source-based arrest resume binding. |
 | Prince Ali Rescue | Shared-dialogue machinery works generally, but Ned has conflicting quest-state responses. The existing rope branch remains a guarded content correction. |
 | Shield of Arrav | Recruitment navigation is generated. Only the captured greeting absent from the relevant source variant remains a correction. |
-| Demon Slayer, Getting Ahead, Kovac, Meat and Greet, Sheep Shearer, The Corsair Curse, The Garden of Death, X Marks the Spot | Retain captured wording, menu/timing changes or gameplay conditions the source does not supply. |
+| Demon Slayer, Getting Ahead, Kovac, Meat and Greet, Sheep Shearer, The Corsair Curse, The Garden of Death, Tribal Totem, X Marks the Spot | Retain captured wording, menu/timing changes or gameplay conditions the source does not supply. |
 | Prospector Percy, While Guthix Sleeps | Retain the remaining mixed content/gameplay fixes; Silif's repeated armour and follow-up conversation now comes from source navigation. |
 
 This removes conversation-text patches for **11 records**, and reduces other

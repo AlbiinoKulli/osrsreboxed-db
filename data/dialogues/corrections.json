@@ -7529,5 +7529,101 @@
         "value": "Can you teleport me to the Rune Essence Mine?"
       }
     ]
+  },
+  "Scrambled!": {
+    "reason": "Scrambled!: give King's direct talk its greeting, shop option, third reply and recorded wording, and use the recorded jaguar egg warning.",
+    "sources": [
+      "RSProx database recording 1106 (rsprox.net, revision 237), tick 4706 on: King asked without a citizen first greets with 'Welcome, iknami. What can I get you?', offers 'Let's see what you have.', the egg line and 'Nothing, thanks.', and says 'Still, putting a broken egg back together again... Unfortunately, I also need to stay here and man the bar. However...'.",
+      "RSProx database recordings 3072 (tick 1548) and 1106 (tick 5324): 'A nearby jaguar doesn't take kindly to you trying to take one of the eggs.'"
+    ],
+    "base_sha256": "5079aaeb3551dfc9db7116424c42cc83feaf29f91cd21d6456d68a9f4eb0d47f",
+    "audited_sha256": "9accfefaea4b38ee390624f3afa3efcc5babf0b5830c4ee2077e29854c739670",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0
+        ],
+        "expected": "21723487a830434b510e272c9a6aa01d6dcaa2f6248728299a56b0eaa67731d7",
+        "insert": {
+          "type": "line",
+          "speaker": "King",
+          "text": "Welcome, iknami. What can I get you?"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0,
+          "options",
+          0,
+          "steps"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "call",
+            "branch": "sch_s0"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0,
+          "options",
+          1,
+          "steps",
+          8,
+          "text"
+        ],
+        "expected": "526229355a547b77cb520375bfe2ab675ba90cfaeba463799e7aa257969bad6f",
+        "value": "Still, putting a broken egg back together again... That does sound like quite the challenge. Unfortunately, I also need to stay here and man the bar. However..."
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0,
+          "options",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "text": "Nothing, thanks.",
+          "steps": [
+            {
+              "type": "call",
+              "branch": "5sVo6r"
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "talking-to-king-after-gathering-all-her-men-interacting-with-the-pile-of-eggs-jaguar-s-egg-pile",
+          0,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "5669ba1e8c582f5c75b578ea533fda678d7212d507063d3fcc63a9b06ec5f2be",
+        "value": "A nearby jaguar doesn't take kindly to you trying to take one of the eggs."
+      }
+    ]
   }
 }

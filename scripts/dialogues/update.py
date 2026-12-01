@@ -395,6 +395,9 @@ def group_options(nodes, random_options=False):
                 else "choice"
             )
             group = dict(type=kind, options=[])
+            # An {{anchor}} on the menu line names the whole menu; on an option, only it.
+            if node["type"] != "option" and node.get("_anchors"):
+                group["_anchors"] = node["_anchors"]
             if node["type"] == "random_marker" and node.get("count"):
                 group["count"] = node["count"]
                 group["non_repeating"] = bool(node.get("non_repeating"))

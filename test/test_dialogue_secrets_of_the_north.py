@@ -86,3 +86,42 @@ def test_a_disguise_needs_both_names_to_be_participants():
     assert speaker_ids("Dead Wolf (General Khazard)", participants, identities) == [2]
     assert speaker_ids("Dead Wolf (Hazeel)", participants, identities) == []
     assert speaker_ids("Big Fish (General Khazard)", participants, identities) == []
+
+
+REPORT = "a-death-in-the-family-talking-to-the-carnillean-guard-after-inspecting-the-crime-scene"
+
+
+def test_the_report_menu_is_one_menu_of_five_options():
+    choices = [
+        node
+        for node in walk(record()["variants"][REPORT])
+        if node.get("type") == "choice"
+    ]
+    menu = choices[0]
+    assert [option["text"] for option in menu["options"]] == [
+        "I think that's everything.",
+        "The window was broken from the outside.",
+        "Ceril was stabbed from behind.",
+        "A hidden room above us was broken into.",
+        "I have to go.",
+    ]
+    assert (
+        menu["options"][0]["condition"]
+        == "If the player has gone through the three options:"
+    )
+    # Every option has its own words; none only points at another's.
+    assert all(option["steps"][0].get("type") != "jump" for option in menu["options"])
+    for option in menu["options"][1:4]:
+        assert option["steps"][-1] == {
+            "type": "jump",
+            "reference": "other",
+            "id": option["steps"][-1]["id"],
+        }
+
+
+def test_the_guard_asked_again_before_the_family_says_the_captured_line():
+    steps = record()["variants"][
+        "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-being-allowed-to-question-the-family"
+    ]
+    assert steps[0]["text"].startswith("Hello there. If you wish to ask some questions")
+    assert "Claus, who's down in the kitchen." in steps[0]["text"]

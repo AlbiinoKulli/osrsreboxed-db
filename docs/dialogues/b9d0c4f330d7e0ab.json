@@ -1029,41 +1029,6 @@
             "text": "The window was broken from the outside.",
             "steps": [
               {
-                "type": "jump",
-                "reference": "above",
-                "id": "FV3JFY"
-              }
-            ]
-          },
-          {
-            "text": "Ceril was stabbed from behind.",
-            "steps": [
-              {
-                "type": "jump",
-                "reference": "above",
-                "id": "PJ395a"
-              }
-            ]
-          },
-          {
-            "text": "I have to go.",
-            "steps": [
-              {
-                "type": "jump",
-                "id": "4JQGlo",
-                "steps": [
-                  {
-                    "type": "call",
-                    "branch": "jump-dc3a3b326de67381"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "text": "The window was broken from the outside.",
-            "steps": [
-              {
                 "player": "The window was broken from the outside."
               },
               {
@@ -1094,7 +1059,7 @@
               {
                 "type": "jump",
                 "reference": "other",
-                "id": "QSpJIX"
+                "id": "VykAbD"
               }
             ]
           },
@@ -1157,7 +1122,7 @@
               {
                 "type": "jump",
                 "reference": "other",
-                "id": "GqUqcD"
+                "id": "0OKDWA"
               }
             ]
           },
@@ -1325,7 +1290,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-42bce5f9a98292ab"
+                    "branch": "jump-b0eee5fcd8c7acc0"
                   }
                 ]
               }
@@ -1340,7 +1305,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-87289c8ef7843302"
+                    "branch": "jump-7c734b24dc6a1886"
                   }
                 ]
               }
@@ -4465,6 +4430,19 @@
     "the-mysterious-benefactor-reading-the-scroll": [
       {
         "player": "Interesting... I wonder what Hazeel will make of this."
+      }
+    ],
+    "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-being-allowed-to-question-the-family": [
+      {
+        "type": "line",
+        "speaker": "Guard",
+        "text": "Hello there. If you wish to ask some questions, you'll find Lady Carnillean and Philipe just inside. There's also Claus, who's down in the kitchen.",
+        "speaker_ids": [
+          1200,
+          12045,
+          12087,
+          12088
+        ]
       }
     ],
     "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-obtaining-the-dusty-scroll": [
@@ -7783,39 +7761,7 @@
     ]
   },
   "branches": {
-    "jump-dc3a3b326de67381": [
-      {
-        "type": "line",
-        "speaker": "Guard",
-        "text": "I didn't see anyone leave or enter from the front of the building last night, so that makes sense. The window must have been their way in and out.",
-        "speaker_ids": [
-          1200,
-          12045,
-          12087,
-          12088
-        ]
-      },
-      {
-        "player": "So it was likely someone who didn't have any other way to access the mansion. We can probably rule out staff and family members."
-      },
-      {
-        "type": "line",
-        "speaker": "Guard",
-        "text": "Agreed. Did you find anything else?",
-        "speaker_ids": [
-          1200,
-          12045,
-          12087,
-          12088
-        ]
-      },
-      {
-        "type": "jump",
-        "reference": "other",
-        "id": "QSpJIX"
-      }
-    ],
-    "jump-42bce5f9a98292ab": [
+    "jump-b0eee5fcd8c7acc0": [
       {
         "player": "The window was broken from the outside."
       },
@@ -7847,10 +7793,10 @@
       {
         "type": "jump",
         "reference": "other",
-        "id": "QSpJIX"
+        "id": "VykAbD"
       }
     ],
-    "jump-87289c8ef7843302": [
+    "jump-7c734b24dc6a1886": [
       {
         "player": "Ceril was stabbed from behind."
       },
@@ -7907,7 +7853,7 @@
       {
         "type": "jump",
         "reference": "other",
-        "id": "GqUqcD"
+        "id": "0OKDWA"
       }
     ],
     "jump-90d88d415c4078ec": [

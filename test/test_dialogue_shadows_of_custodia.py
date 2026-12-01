@@ -49,18 +49,25 @@ def test_both_hand_ins_reach_both_endings():
         assert not [step for step in steps if step.get("type") == "jump"]
 
 
-def test_bartender_repeat_offers_the_second_menu():
+def test_bartender_repeat_offers_the_first_drink_menu_and_its_answers():
     page = record()
+    branches = page.get("branches", {})
     variant = page["variants"]["parents-anguish-talking-to-the-bartender"]
-    steps = list(walk(variant, page.get("branches", {})))
-    assert not [step for step in steps if step.get("type") == "jump"]
-    menus = [
-        [option["text"] for option in step["options"]]
-        for step in steps
-        if step.get("type") == "choice"
+    repeat = next(
+        step
+        for step in walk(variant, branches)
+        if step.get("text") == "Repeat conversations:"
+    )
+    steps = list(walk(repeat["steps"], branches))
+    assert all(step.get("steps") for step in steps if step.get("type") == "jump")
+    (menu,) = [step for step in steps if step.get("type") == "choice"]
+    options = {option["text"]: option for option in menu["options"]}
+    assert list(options) == ["Let's see what you have.", "No thanks."]
+    declined = list(walk(options["No thanks."].get("steps"), branches))
+    assert [step.get("player") or step.get("text") for step in declined] == [
+        "No thanks.",
+        "As you wish.",
     ]
-    assert menus.count(["Let's see what you have.", "No thanks."]) == 2
-    assert {"player": "No thanks."} in steps
 
 
 def test_the_reinforced_wall_longbow_answer_sits_under_reinforced():

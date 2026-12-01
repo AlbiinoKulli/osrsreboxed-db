@@ -6454,7 +6454,7 @@
   },
   "Shadows of Custodia": {
     "revision": 15303787,
-    "reason": "Wording as the captures send it; both endings of Captain Ariadna's longbow hand-in (revision 242 with the wall still to do, revisions 232 and 238 with it done); the bartender's answer to 'No thanks.'; and two navigation faults in the cached page: the hand-in's 'below' and the bartender repeat's 'above' resolved to nothing, and the parents' reinforced-wall longbow case sat under 'not reinforced'.",
+    "reason": "Wording as the captures send it; both endings of Captain Ariadna's longbow hand-in (revision 242 with the wall still to do, revisions 232 and 238 with it done); the bartender's answer to 'No thanks.'; and two navigation faults in the cached page: the hand-in's 'below' and the bartender repeat's 'above' resolved to nothing (the repeat's now names the first drink menu with an anchor), and the parents' reinforced-wall longbow case sat under 'not reinforced'.",
     "sources": [
       "RSProx capture 106074 (revision 242, SHA-256 a528767058bb5ad818339f2bea8ab9c582d2cf8e5b5752856e5f54c04892bf8d)",
       "RSProx capture 4190 (revision 238, SHA-256 4620f5759171953f9d9ac21ca4670fcc703c376f41af2053cd1216425809aac7)",
@@ -6462,6 +6462,11 @@
       "Transcript:Shadows of Custodia revision 15303787 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
+      {
+        "line": 58,
+        "sha256": "5849809ffa39fb4556f84af582f58c5113bc14657a73302578e5b52ba8e12fa0",
+        "text": "*** {{anchor|soc-bartender-drink}}{{tselect|Select an option}}"
+      },
       {
         "line": 61,
         "sha256": "a0385da7e72910cca7806f29d6a32f118653cb94d828a2c5a31c32aedce4d2a3",
@@ -6473,11 +6478,7 @@
       {
         "line": 63,
         "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
-        "text": "*** {{topt|quest=no|No thanks.}}",
-        "insert_before": [
-          "*** {{tselect|Select an option}}",
-          "*** {{topt|quest=no|Let's see what you have.}}"
-        ]
+        "text": "*** {{tact|above|soc-bartender-drink}}"
       },
       {
         "line": 72,

@@ -1104368,19 +1104368,12 @@
                       ]
                     },
                     {
-                      "type": "choice",
-                      "options": [
+                      "type": "jump",
+                      "id": "wqPx0h",
+                      "steps": [
                         {
-                          "text": "Let's see what you have.",
-                          "steps": [
-                            {
-                              "type": "call",
-                              "branch": "IcsRnt"
-                            }
-                          ]
-                        },
-                        {
-                          "text": "No thanks."
+                          "type": "call",
+                          "branch": "jump-80e057d45871e337"
                         }
                       ]
                     }
@@ -1106216,6 +1106209,53 @@
       ]
     },
     "branches": {
+      "jump-80e057d45871e337": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Let's see what you have.",
+              "steps": [
+                {
+                  "type": "line",
+                  "speaker": "Bartender (Auburn Pub)",
+                  "text": "Welcome to the Auburn Pub. Are you here to buy a drink?",
+                  "speaker_ids": [
+                    14660
+                  ]
+                },
+                {
+                  "player": "Let's see what you have."
+                },
+                {
+                  "type": "action",
+                  "text": "Auburn Pub shop opens.",
+                  "action": "open_shop",
+                  "action_source": "text",
+                  "target": "Auburn Pub",
+                  "id": "HYLNzN"
+                }
+              ]
+            },
+            {
+              "text": "No thanks.",
+              "steps": [
+                {
+                  "player": "No thanks."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Bartender",
+                  "text": "As you wish.",
+                  "speaker_ids": [
+                    14660
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "jump-23a96be8f77e1f43": [
         {
           "type": "condition",

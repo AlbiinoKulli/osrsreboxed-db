@@ -55690,23 +55690,13 @@
   ],
   "Transcript:Shadows of Custodia": [
     {
-      "line": 63,
+      "line": 174,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 172,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 310,
+      "line": 316,
       "reason": "Transcript missing"
-    },
-    {
-      "line": 358,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|below}}"
     }
   ],
   "Transcript:Sheep Herder": [

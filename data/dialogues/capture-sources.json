@@ -6451,5 +6451,142 @@
         "text": "** '''Player:''' Well maybe you should have asked first! Besides, you wouldn't have got anything useful out of it. In tracing that amulet, we accidentally managed to open an uncontrollable rift to the Abyss."
       }
     ]
+  },
+  "Shadows of Custodia": {
+    "revision": 15303787,
+    "reason": "Wording as the captures send it; both endings of Captain Ariadna's longbow hand-in (revision 242 with the wall still to do, revisions 232 and 238 with it done); the bartender's answer to 'No thanks.'; and two navigation faults in the cached page: the hand-in's 'below' and the bartender repeat's 'above' resolved to nothing (the repeat's now names the first drink menu with an anchor), and the parents' reinforced-wall longbow case sat under 'not reinforced'.",
+    "sources": [
+      "RSProx capture 106074 (revision 242, SHA-256 a528767058bb5ad818339f2bea8ab9c582d2cf8e5b5752856e5f54c04892bf8d)",
+      "RSProx capture 4190 (revision 238, SHA-256 4620f5759171953f9d9ac21ca4670fcc703c376f41af2053cd1216425809aac7)",
+      "RSProx capture 3127 (revision 232, SHA-256 7313823bdcb9cce6870712c31ff93b907c0a240be4de69c312dcfc1b42ad4834)",
+      "Transcript:Shadows of Custodia revision 15303787 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 58,
+        "sha256": "5849809ffa39fb4556f84af582f58c5113bc14657a73302578e5b52ba8e12fa0",
+        "text": "*** {{anchor|soc-bartender-drink}}{{tselect|Select an option}}"
+      },
+      {
+        "line": 61,
+        "sha256": "a0385da7e72910cca7806f29d6a32f118653cb94d828a2c5a31c32aedce4d2a3",
+        "insert_before": [
+          "**** '''Player:''' No thanks.",
+          "**** '''Bartender:''' As you wish."
+        ]
+      },
+      {
+        "line": 63,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": "*** {{tact|above|soc-bartender-drink}}"
+      },
+      {
+        "line": 72,
+        "sha256": "cd10b8fa63f4b6cea1feb81fd60c3fcca45d7d4f11f155c55b5d201c1a5b038d",
+        "text": "* '''Player:''' Could that not just be a dog scratching at a post?"
+      },
+      {
+        "line": 75,
+        "sha256": "3c7ac0340d9288dd237ddeda3c1e28238f00e185dbc66823b60561f80364f9a3",
+        "text": "* '''Ictus:''' An ent wouldn't go around scraping against things! They're far too careful for that!"
+      },
+      {
+        "line": 152,
+        "sha256": "b48893a8664abae3e238052cf1699174fbfdc2db6fc1d3fdc60b0e0dfeb4d30d",
+        "text": "** '''Player:''' However, there are some who think something more sinister is going on. If that's the case, I intend to find out. I'm [player name] and I promise I'm here to help."
+      },
+      {
+        "line": 157,
+        "sha256": "a1ddca3e41fb19e193a36fa2e58a85993d8564f938e0c3acefedc888759b140f",
+        "text": "** '''Player:''' First up, what can you tell me about the disappearance of your sons?"
+      },
+      {
+        "line": 158,
+        "sha256": "b594749e9503ae34ab288fc5d632347a61bef4acbd575c57eae2b059f03bdde1",
+        "text": "** '''Aemilia:''' That's the thing... They just seemed to vanish! One moment they were playing upstairs, but the next, they'd gone."
+      },
+      {
+        "line": 197,
+        "sha256": "f22d4c8ae2cde6b59cbbfea68ff2d09e81b7f84aa359b10ae3c8a27e29d1c7da",
+        "text": "* '''Player:''' That's odd... There are some scratches going up the wall, along with a strange sticky red substance. It's not blood... What is it?"
+      },
+      {
+        "line": 279,
+        "sha256": "d02a669d8020884d997a899c640eaeaf49967e9161fcab88d1ed68459b4d1b0a",
+        "text": "* '''Francis:''' In the meantime, you should go and see Ariadna, the guard captain. People can't ignore this now. If something did take our boys, she needs to know about it. You'll find her by the main entrance into town."
+      },
+      {
+        "line": 281,
+        "sha256": "ebcbc501bbd64742b5d270b11358cabd7f2d3685781b562e9148a6d4cd33abeb",
+        "text": "* '''Aemilia:''' The boys were upstairs when they disappeared. What if whatever took them climbed our wall and came through the window? If that's the case, we need to stop it happening again!"
+      },
+      {
+        "line": 295,
+        "sha256": "2dc79d4cf37bba0b67704bde2bf399d726af81b179375a2836e4eab00fac97b1",
+        "insert_before": [
+          "** {{tcond|If the player has agreed to get some longbows:}}",
+          "*** '''Player:''' I've got your wall all sorted. Now I'm helping Captain Ariadna source some new bows to equip the guards a bit better.",
+          "*** '''Aemilia:''' Thank you so much for doing all this, iknami. It means everything to us.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 300,
+        "sha256": "b3eb939ea885480f55ee38d4b77ccfa2d671a97f1048df3fa8a7ec6d1b206d39",
+        "text": ""
+      },
+      {
+        "line": 301,
+        "sha256": "c671d053272566fab23ba016a1084741be76e5474ade2ff476eb0d438371fbbb",
+        "text": ""
+      },
+      {
+        "line": 302,
+        "sha256": "74538b0a053e4bc6b006b04c7bcd9cf1127eb75747689785a3176a50a9e2c72c",
+        "text": ""
+      },
+      {
+        "line": 303,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": ""
+      },
+      {
+        "line": 337,
+        "sha256": "647fcab7198379fc587763b6638c663f22ce9d5c7b320a3ac46bb15bc54ea699",
+        "text": "* '''Captain Ariadna:''' Yes, I saw you bringing those boys back into town. Where did you find them?"
+      },
+      {
+        "line": 339,
+        "sha256": "0bbe36a8b5c030f8a715fa70cf84e6682e6974cfa6db764bcfd3bef67b0309eb",
+        "text": "* '''Captain Ariadna:''' Did you see any sign of the other missing people?"
+      },
+      {
+        "line": 358,
+        "sha256": "620540fea892d1a4cdfece9f1ade873bce4c0f7e2164c5573cda34f7ceb79b71",
+        "text": "",
+        "insert_before": [
+          "** '''Captain Ariadna:''' Well, not a lot really. We'll increase the number of guards posted at the entrances into town, but without knowing what we're looking for, we can't do much else.",
+          "** {{tcond|If the player has already reinforced the wall:}}",
+          "*** '''Player:''' Right... Not quite the solution I was after, but it's a start. I guess I'd better go check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "*** {{tact|end}}",
+          "** {{tcond|If the player has yet to reinforce the wall:}}",
+          "*** '''Player:''' Right... Not quite the solution I was after, but it's a start. I have a wall I need to look at, but then I'll check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 366,
+        "sha256": "ed943a49eeb473df6e8196cb252be68b42f863ec799257963ac04307d65a7e4d",
+        "text": "",
+        "insert_before": [
+          "* {{tcond|If the player has already reinforced the wall:}}",
+          "** '''Player:''' Right... Not quite the solution I was after, but it's a start. I guess I'd better go check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "** {{tact|end}}",
+          "* {{tcond|If the player has yet to reinforce the wall:}}",
+          "** '''Player:''' Right... Not quite the solution I was after, but it's a start. I have a wall I need to look at, but then I'll check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "** {{tact|end}}"
+        ]
+      }
+    ]
   }
 }

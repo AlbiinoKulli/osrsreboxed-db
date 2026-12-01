@@ -1104335,7 +1104335,20 @@
                           ]
                         },
                         {
-                          "text": "No thanks."
+                          "text": "No thanks.",
+                          "steps": [
+                            {
+                              "player": "No thanks."
+                            },
+                            {
+                              "type": "line",
+                              "speaker": "Bartender",
+                              "text": "As you wish.",
+                              "speaker_ids": [
+                                14660
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -1104356,8 +1104369,13 @@
                     },
                     {
                       "type": "jump",
-                      "reference": "above",
-                      "id": "wqPx0h"
+                      "id": "wqPx0h",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "jump-80e057d45871e337"
+                        }
+                      ]
                     }
                   ],
                   "id": "dnZSt6"
@@ -1104415,7 +1104433,7 @@
           ]
         },
         {
-          "player": "Could that not just be a dog scratching at the post?"
+          "player": "Could that not just be a dog scratching at a post?"
         },
         {
           "type": "line",
@@ -1104431,7 +1104449,7 @@
         {
           "type": "line",
           "speaker": "Ictus",
-          "text": "An ent wouldn't go around scraping against things? They're far too careful for that!",
+          "text": "An ent wouldn't go around scraping against things! They're far too careful for that!",
           "speaker_ids": [
             14212
           ]
@@ -1104797,7 +1104815,7 @@
               "player": "Well, I know most of the town has given up on finding them. Most are just dismissing the disappearances, assuming them to have run away or had an accident."
             },
             {
-              "player": "However, there are some who think something more sinister is going on. If that's the case, I intend to find out. I'm [player name] and I promise I\"m here to help."
+              "player": "However, there are some who think something more sinister is going on. If that's the case, I intend to find out. I'm [player name] and I promise I'm here to help."
             },
             {
               "type": "line",
@@ -1104827,12 +1104845,12 @@
               ]
             },
             {
-              "player": "First up, what can you tell me about the disappearnce of your sons?"
+              "player": "First up, what can you tell me about the disappearance of your sons?"
             },
             {
               "type": "line",
               "speaker": "Aemilia",
-              "text": "That's the thing... They just seemed to vanish! One moment they were playing upstairs, but the next they'd gone.",
+              "text": "That's the thing... They just seemed to vanish! One moment they were playing upstairs, but the next, they'd gone.",
               "speaker_ids": [
                 14213
               ]
@@ -1104987,7 +1105005,7 @@
       ],
       "parents-anguish-finding-the-fabric-inspecting-the-wall": [
         {
-          "player": "That's odd... There are some scratches going up the wall, along with a strange stick red substance. It's not blood... What is it?"
+          "player": "That's odd... There are some scratches going up the wall, along with a strange sticky red substance. It's not blood... What is it?"
         }
       ],
       "parents-anguish-finding-the-fabric-inspecting-a-puddle": [
@@ -1105283,7 +1105301,7 @@
         {
           "type": "line",
           "speaker": "Francis",
-          "text": "In the meantime, you should go see Ariadna, the guard captain. People can't ignore this now. If something did take our boys, she needs to know about it. You'll find her by the main entrance into town.",
+          "text": "In the meantime, you should go and see Ariadna, the guard captain. People can't ignore this now. If something did take our boys, she needs to know about it. You'll find her by the main entrance into town.",
           "speaker_ids": [
             14214
           ]
@@ -1105294,7 +1105312,7 @@
         {
           "type": "line",
           "speaker": "Aemilia",
-          "text": "The boys were upstairs when they disappeared. What if whatever took them climbed our wall and came through the window? If that's the case, we need to stop it from happening again!",
+          "text": "The boys were upstairs when they disappeared. What if whatever took them climbed our wall and came through the window? If that's the case, we need to stop it happening again!",
           "speaker_ids": [
             14213
           ]
@@ -1105347,6 +1105365,27 @@
                 }
               ],
               "id": "nKSjoK"
+            },
+            {
+              "type": "condition",
+              "text": "If the player has agreed to get some longbows:",
+              "steps": [
+                {
+                  "player": "I've got your wall all sorted. Now I'm helping Captain Ariadna source some new bows to equip the guards a bit better."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Aemilia",
+                  "text": "Thank you so much for doing all this, iknami. It means everything to us.",
+                  "speaker_ids": [
+                    14213
+                  ]
+                },
+                {
+                  "type": "end"
+                }
+              ],
+              "id": "1588Np"
             }
           ],
           "id": "SVrFyl"
@@ -1105375,27 +1105414,6 @@
                 }
               ],
               "id": "Qf3QS8"
-            },
-            {
-              "type": "condition",
-              "text": "If the player has agreed to get some longbows:",
-              "steps": [
-                {
-                  "player": "I've got your wall all sorted. Now I'm helping Captain Ariadna source some new bows to equip the guards a bit better."
-                },
-                {
-                  "type": "line",
-                  "speaker": "Aemilia",
-                  "text": "Thank you so much for doing all this, iknami. It means everything to us.",
-                  "speaker_ids": [
-                    14213
-                  ]
-                },
-                {
-                  "type": "end"
-                }
-              ],
-              "id": "WTjypu"
             }
           ],
           "id": "YHJ4xt"
@@ -1105504,7 +1105522,7 @@
         {
           "type": "line",
           "speaker": "Captain Ariadna",
-          "text": "Yes, I saw you bringing those boys back to town. Where did you find them?",
+          "text": "Yes, I saw you bringing those boys back into town. Where did you find them?",
           "speaker_ids": [
             14218
           ]
@@ -1105514,8 +1105532,8 @@
         },
         {
           "type": "line",
-          "speaker": "Ariadna",
-          "text": "Did you see any sign of other missing people?",
+          "speaker": "Captain Ariadna",
+          "text": "Did you see any sign of the other missing people?",
           "speaker_ids": [
             14218
           ]
@@ -1105612,9 +1105630,33 @@
               "player": "So you've got the bows. What now?"
             },
             {
-              "type": "jump",
-              "reference": "below",
-              "id": "Jt4shr"
+              "type": "line",
+              "speaker": "Captain Ariadna",
+              "text": "Well, not a lot really. We'll increase the number of guards posted at the entrances into town, but without knowing what we're looking for, we can't do much else.",
+              "speaker_ids": [
+                14218
+              ]
+            },
+            {
+              "type": "condition",
+              "text": "If the player has already reinforced the wall:",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "Tp1L41"
+                }
+              ],
+              "id": "Y078tl"
+            },
+            {
+              "type": "condition",
+              "text": "If the player has yet to reinforce the wall:",
+              "steps": [
+                {
+                  "player": "Right... Not quite the solution I was after, but it's a start. I have a wall I need to look at, but then I'll check in with those boys and see if I can find out more about how they ended up in that cave."
+                }
+              ],
+              "id": "ERHFag"
             }
           ],
           "id": "RfYDW_"
@@ -1105649,7 +1105691,28 @@
           ]
         },
         {
-          "player": "Right... Not quite the solution I was after, but it's a start. I guess I'd better go check in with those boys and see if I can find out more about how they ended up in that cave."
+          "type": "condition",
+          "text": "If the player has already reinforced the wall:",
+          "steps": [
+            {
+              "type": "call",
+              "branch": "Tp1L41"
+            }
+          ],
+          "id": "SWQQtS"
+        },
+        {
+          "type": "condition",
+          "text": "If the player has yet to reinforce the wall:",
+          "steps": [
+            {
+              "player": "Right... Not quite the solution I was after, but it's a start. I have a wall I need to look at, but then I'll check in with those boys and see if I can find out more about how they ended up in that cave."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "9HAS8Q"
         }
       ],
       "helping-around-town-talking-to-captain-ariadna-without-all-four-longbows": [
@@ -1106146,6 +1106209,53 @@
       ]
     },
     "branches": {
+      "jump-80e057d45871e337": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "text": "Let's see what you have.",
+              "steps": [
+                {
+                  "type": "line",
+                  "speaker": "Bartender (Auburn Pub)",
+                  "text": "Welcome to the Auburn Pub. Are you here to buy a drink?",
+                  "speaker_ids": [
+                    14660
+                  ]
+                },
+                {
+                  "player": "Let's see what you have."
+                },
+                {
+                  "type": "action",
+                  "text": "Auburn Pub shop opens.",
+                  "action": "open_shop",
+                  "action_source": "text",
+                  "target": "Auburn Pub",
+                  "id": "HYLNzN"
+                }
+              ]
+            },
+            {
+              "text": "No thanks.",
+              "steps": [
+                {
+                  "player": "No thanks."
+                },
+                {
+                  "type": "line",
+                  "speaker": "Bartender",
+                  "text": "As you wish.",
+                  "speaker_ids": [
+                    14660
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "jump-23a96be8f77e1f43": [
         {
           "type": "condition",
@@ -1106176,7 +1106286,7 @@
               "player": "Well, I know most of the town has given up on finding them. Most are just dismissing the disappearances, assuming them to have run away or had an accident."
             },
             {
-              "player": "However, there are some who think something more sinister is going on. If that's the case, I intend to find out. I'm [player name] and I promise I\"m here to help."
+              "player": "However, there are some who think something more sinister is going on. If that's the case, I intend to find out. I'm [player name] and I promise I'm here to help."
             },
             {
               "type": "line",
@@ -1106206,12 +1106316,12 @@
               ]
             },
             {
-              "player": "First up, what can you tell me about the disappearnce of your sons?"
+              "player": "First up, what can you tell me about the disappearance of your sons?"
             },
             {
               "type": "line",
               "speaker": "Aemilia",
-              "text": "That's the thing... They just seemed to vanish! One moment they were playing upstairs, but the next they'd gone.",
+              "text": "That's the thing... They just seemed to vanish! One moment they were playing upstairs, but the next, they'd gone.",
               "speaker_ids": [
                 14213
               ]
@@ -1106310,6 +1106420,14 @@
           "speaker_ids": [
             14656
           ]
+        }
+      ],
+      "Tp1L41": [
+        {
+          "player": "Right... Not quite the solution I was after, but it's a start. I guess I'd better go check in with those boys and see if I can find out more about how they ended up in that cave."
+        },
+        {
+          "type": "end"
         }
       ]
     }

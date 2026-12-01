@@ -78,7 +78,7 @@
                     "npc": "Ah yes, the one to trace that amulet. Don't think I didn't notice that you modified the transmission spell I put on it. Next time you need help, we might not be so willing."
                   },
                   {
-                    "player": "Well maybe you should have asked first! Besides, you wouldn't have got anything useful out of it. In tracing that amulet, we accidently managed to open an uncontrollable rift to the Abyss."
+                    "player": "Well maybe you should have asked first! Besides, you wouldn't have got anything useful out of it. In tracing that amulet, we accidentally managed to open an uncontrollable rift to the Abyss."
                   },
                   {
                     "npc": "And does this 'we' include the Order of Wizards?"
@@ -183,7 +183,7 @@
                 "text": "After Temple of the Eye:",
                 "steps": [
                   {
-                    "npc": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!"
+                    "npc": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidentally opening abyssal rifts!"
                   }
                 ],
                 "id": "MVDEyi"

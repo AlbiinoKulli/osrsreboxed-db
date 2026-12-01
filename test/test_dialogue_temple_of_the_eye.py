@@ -2,7 +2,7 @@
 
 The Wiki writes each "{{tact|above}}" under the reminder's "Yes."/"No." at the options'
 own depth, which split the menu in two and left "Yes." empty. The closing report's
-"accidentally" is the wording revision 242 captures send.
+"accidentally" is the wording revision 242 captures send, there and in the post-quest talk.
 """
 
 import json
@@ -71,7 +71,12 @@ def test_a_jump_after_an_ordinary_menu_stays_after_it():
     assert jump["type"] == "jump"
 
 
-def test_the_closing_report_is_spelled_as_captured():
-    text = json.dumps(load("npc-dialogues.json")[PAGE])
-    assert "until Persten accidentally opened it again" in text
-    assert "until Persten accidently" not in text
+def test_accidentally_is_spelled_as_revision_242_sends_it():
+    records = load("npc-dialogues.json")
+    temple = json.dumps(records[PAGE])
+    assert "until Persten accidentally opened it again" in temple
+    mage = json.dumps(records["Mage of Zamorak"])
+    for text in (temple, mage):
+        assert "we accidentally managed to open" in text
+        assert "accidently" not in text
+    assert "Z.M.I. accidentally opening abyssal rifts" in mage

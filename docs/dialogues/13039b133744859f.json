@@ -1483,7 +1483,7 @@
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "PO1PUP"
+                            "branch": "vXYHhI"
                           }
                         ],
                         "id": "MVDEyi"
@@ -1657,7 +1657,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "PO1PUP"
+                    "branch": "vXYHhI"
                   }
                 ],
                 "id": "MVDEyi"
@@ -1886,7 +1886,7 @@
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "PO1PUP"
+                            "branch": "vXYHhI"
                           }
                         ],
                         "id": "MVDEyi"
@@ -2067,7 +2067,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "PO1PUP"
+                    "branch": "vXYHhI"
                   }
                 ],
                 "id": "MVDEyi"
@@ -2703,7 +2703,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "PO1PUP"
+                    "branch": "vXYHhI"
                   }
                 ],
                 "id": "MVDEyi"
@@ -3012,7 +3012,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "PO1PUP"
+                    "branch": "vXYHhI"
                   }
                 ],
                 "id": "MVDEyi"
@@ -3245,7 +3245,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "PO1PUP"
+                    "branch": "vXYHhI"
                   }
                 ],
                 "id": "MVDEyi"
@@ -4340,7 +4340,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "PO1PUP"
+                    "branch": "vXYHhI"
                   }
                 ],
                 "id": "MVDEyi"
@@ -5007,27 +5007,36 @@
             "prompt": "Teleport to the Wizards' Tower? You can only use this teleport once.",
             "options": [
               {
-                "text": "Yes."
-              }
-            ]
-          },
-          {
-            "type": "jump",
-            "reference": "above",
-            "id": "33IkEi"
-          },
-          {
-            "type": "choice",
-            "options": [
+                "text": "Yes.",
+                "steps": [
+                  {
+                    "type": "jump",
+                    "id": "AI23x3",
+                    "steps": [
+                      {
+                        "type": "call",
+                        "branch": "jump-e442a7435d75b65e"
+                      }
+                    ]
+                  }
+                ]
+              },
               {
-                "text": "No."
+                "text": "No.",
+                "steps": [
+                  {
+                    "type": "jump",
+                    "id": "lrRO-a",
+                    "steps": [
+                      {
+                        "type": "call",
+                        "branch": "jump-2285b295c466020d"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
-          },
-          {
-            "type": "jump",
-            "reference": "above",
-            "id": "Q35vw3"
           }
         ],
         "id": "d1t8nh"
@@ -11208,7 +11217,7 @@
         "player": "Kind of, but not really. The portal took us to the Temple of the Eye, an ancient Saradominist temple built to house a powerful artefact."
       },
       {
-        "player": "Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidently opened it again..."
+        "player": "Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidentally opened it again..."
       },
       {
         "player": "She was sucked into the Abyss, and all these abyssal creatures came out!"
@@ -11644,7 +11653,7 @@
                 ]
               },
               {
-                "player": "Well maybe you should have asked first! Besides, you wouldn't have got anything useful out of it. In tracing that amulet, we accidently managed to open an uncontrollable rift to the Abyss."
+                "player": "Well maybe you should have asked first! Besides, you wouldn't have got anything useful out of it. In tracing that amulet, we accidentally managed to open an uncontrollable rift to the Abyss."
               },
               {
                 "type": "line",
@@ -11855,7 +11864,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "PO1PUP"
+                    "branch": "vXYHhI"
                   }
                 ],
                 "id": "MVDEyi"
@@ -12900,7 +12909,7 @@
                   {
                     "type": "line",
                     "speaker": "Mage of Zamorak",
-                    "text": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!",
+                    "text": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidentally opening abyssal rifts!",
                     "speaker_ids": [
                       2580,
                       2581,
@@ -13090,6 +13099,35 @@
         ]
       }
     ],
+    "jump-e442a7435d75b65e": [
+      {
+        "type": "action",
+        "text": "The player is telported to the entrance of the Wizards' Tower.",
+        "id": "ZOWKkY"
+      }
+    ],
+    "jump-2285b295c466020d": [
+      {
+        "player": "I think I'll walk."
+      },
+      {
+        "type": "line",
+        "speaker": "Wizard Persten",
+        "text": "Well let me know if you change your mind.",
+        "speaker_ids": [
+          11436,
+          11437,
+          11438,
+          11439,
+          12380,
+          12381,
+          12382
+        ]
+      },
+      {
+        "type": "end"
+      }
+    ],
     "jump-4085a6935095beb2": [
       {
         "player": "Can you teleport me to the Rune Essence Mine?"
@@ -13262,11 +13300,11 @@
         ]
       }
     ],
-    "PO1PUP": [
+    "vXYHhI": [
       {
         "type": "line",
         "speaker": "Mage of Zamorak",
-        "text": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!",
+        "text": "Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidentally opening abyssal rifts!",
         "speaker_ids": [
           2580,
           2581,

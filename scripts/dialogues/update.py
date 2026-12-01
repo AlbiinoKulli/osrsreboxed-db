@@ -416,6 +416,7 @@ def group_options(nodes, random_options=False):
                         option_nodes[-1].setdefault("steps", []).append(child)
                 i += 1
             if not option_nodes or node["type"] == "option":
+                jumped = False
                 while i < len(nodes):
                     sibling = nodes[i]
                     if sibling["type"] == "option":
@@ -438,10 +439,25 @@ def group_options(nodes, random_options=False):
                         next_option < len(nodes)
                         and nodes[next_option]["type"] == "option"
                         and between
-                        and all(step["type"] in ("action", "end") for step in between)
+                        and all(
+                            step["type"] in ("action", "end", "jump")
+                            for step in between
+                        )
                     ):
-                        # Some source pages put an option's action/end body at
-                        # the same bullet depth, before the next alternative.
+                        # Some source pages put an option's action/end/"same as
+                        # above" body at the same bullet depth, before the next
+                        # alternative.
+                        jumped = jumped or between[-1]["type"] == "jump"
+                        option_nodes[-1].setdefault("steps", []).extend(between)
+                        i = next_option
+                        continue
+                    if (
+                        jumped
+                        and next_option == len(nodes)
+                        and all(step["type"] == "jump" for step in between)
+                    ):
+                        # A menu written that way ends the same way: the last
+                        # option's jump is its own body too.
                         option_nodes[-1].setdefault("steps", []).extend(between)
                         i = next_option
                         continue

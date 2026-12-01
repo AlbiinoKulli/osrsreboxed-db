@@ -933,5 +933,17 @@
         "variant": "standard-dialogue"
       }
     }
+  },
+  "Temple of the Eye": {
+    "navigation": {
+      "Transcript:Temple of the Eye#help-from-some-wizards-talking-to-wizard-persten-again-before-using-the-one-time-teleport/node:33c5e8dee8d5d4a2": {
+        "expected": "above",
+        "at": "Transcript:Temple of the Eye#help-from-some-wizards-talking-to-wizard-persten-again-before-using-the-one-time-teleport/node:806cf5a25b0568f9"
+      },
+      "Transcript:Temple of the Eye#help-from-some-wizards-talking-to-wizard-persten-again-before-using-the-one-time-teleport/node:c38e327870e779db": {
+        "expected": "above",
+        "at": "Transcript:Temple of the Eye#help-from-some-wizards-talking-to-wizard-persten-again-before-using-the-one-time-teleport/node:d6f6c8657ad5af72"
+      }
+    }
   }
 }

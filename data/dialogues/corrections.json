@@ -227,8 +227,8 @@
       "https://github.com/RSPSApp/tsps/commit/062768d56aac9c98e726f582bf8e90411644b1d3",
       "RSProx capture of live OSRS, revision 242.1, world 360, 2026-11-06 (20261106T225358-5ab63b4.bin, sha256 63491fb1fe6f160446a0e7a811c706cf3154f478ffbcb825177757f5023e08d1)"
     ],
-    "base_sha256": "33d60bf078c286369f74a15535378a2a69015708d7dfbe0846a0453273b3446d",
-    "audited_sha256": "930fe165b286341bbf0201c48ddba7c6f0b87e14a56a31b3560a7ef82f7fdd26",
+    "base_sha256": "b170766591e72fdafa71015b493780c6ca53331d72c7750c08dec4d7a56281f9",
+    "audited_sha256": "a7bb82dabf65d4adb2e1a49ae2f3b72a165874e2bce7e7a629a37cd4e26f30b3",
     "changes": [
       {
         "path": [

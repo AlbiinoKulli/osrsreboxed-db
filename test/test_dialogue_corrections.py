@@ -3070,7 +3070,7 @@ def test_mage_of_zamorak_abyss_answer_after_temple_of_the_eye():
     assert (condition["type"], condition["text"]) == ("condition", "After Temple of the Eye:")
     assert condition["steps"] == [{
         "npc": "Of course, once we realised what had happened, we knew exactly how to safely handle it. "
-        "We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidently opening abyssal rifts!"
+        "We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidentally opening abyssal rifts!"
     }]
     # Everyone gets the follow-up, outside the condition.
     assert follow_up == {"npc": "Now, did you want something else?"}

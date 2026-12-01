@@ -1364,6 +1364,327 @@
       }
     ]
   },
+  "Sleeping Giants": {
+    "reason": "Add the lines live plays that the Wiki transcript leaves out: the shorter talks to a player who walked off (\"Okay little one...\", \"What was I suppose to be doing again?\", \"What do I need to do again?\") and \"What did this thing do again?\" at each repaired tool.",
+    "sources": [
+      "RSProx capture 20261014 of live OSRS, revision 241 (local recording 105403): re-inspecting the repaired polishing wheel (tick 2878), grindstone (tick 2990) and trip hammer (tick 3064), \"Okay little one...\" (tick 3132), \"What was I suppose to be doing again?\" (tick 3378)",
+      "RSProx capture 20261015 of live OSRS, revision 241 (local recording 105410): \"What do I need to do again?\" (tick 4005)"
+    ],
+    "base_sha256": "8f63fade7202c6b19838a96d627b1ae82f6f46d36c574dedd005167cc8599bed",
+    "audited_sha256": "5515ad3b7a9cdd19568bd0534a8a81ad5102d67e13cc44f9e1cfa1d06b7d3fd9",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-talking-to-kovac-before-agreeing-to-start"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Okay little one..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "ready to make sword now?"
+          },
+          {
+            "player": "Yes! I'm itching to get started."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Kovac get few things ready first..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "then we can start."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-trip-hammer"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What did this thing do again?"
+          },
+          {
+            "type": "message",
+            "text": "Kovac takes a long look at the trip hammer..."
+          },
+          {
+            "type": "message",
+            "text": "..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Kovac think Kovac figure it out."
+          },
+          {
+            "player": "Go on."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Trip hammer power by water..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Water spin wheel and raise hammer."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Hammer fall and crump sword into shape."
+          },
+          {
+            "player": "That makes sense. Quite resourceful for giants to make something water powered."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Mhm..."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-grindstone"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What did this thing do again?"
+          },
+          {
+            "type": "message",
+            "text": "Kovac takes a long look at the grindstone..."
+          },
+          {
+            "type": "message",
+            "text": "..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Grindstone important..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "We grind sword against stone..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "make sword sharp."
+          },
+          {
+            "player": "So we use it when making swords?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Yes."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-polishing-wheel"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What did this thing do again?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Polishing sword impotan... important."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Create perfect killing edge..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "very good for sword."
+          },
+          {
+            "player": "That makes sense."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "make-a-sword-talking-to-kovac-before-searching-the-crate"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What was I suppose to be doing again?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Hmm..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "You need some metal to make a sword."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Look in that box-crate by the entry..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Take bars and weapons. Crucible can take both."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "make-a-sword-talking-to-kovac-before-pouring-the-metal"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What do I need to do again?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Pour the metal from the crucible into the mould..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "then take out the preform."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Once you have done that..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Kovac will tell how to work the preform."
+          }
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-talking-to-kovac-before-agreeing-to-start"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Talking to Kovac before agreeing to start"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-trip-hammer"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Inspecting the repaired trip hammer"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-grindstone"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Inspecting the repaired grindstone"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-polishing-wheel"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Inspecting the repaired polishing wheel"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "make-a-sword-talking-to-kovac-before-searching-the-crate"
+        ],
+        "expected": null,
+        "value": [
+          "Make a sword",
+          "Talking to Kovac before searching the crate"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "make-a-sword-talking-to-kovac-before-pouring-the-metal"
+        ],
+        "expected": null,
+        "value": [
+          "Make a sword",
+          "Talking to Kovac before pouring the metal"
+        ]
+      }
+    ]
+  },
   "The Corsair Curse": {
     "reason": "Retain the captured quest-start prompt and Yes/No choices. The menu is the variant's third step since the capture-backed greeting line (capture-sources.json) comes ahead of it.",
     "sources": [

@@ -3607,8 +3607,13 @@
       },
       {
         "type": "jump",
-        "reference": "above",
-        "id": "PDi7_i"
+        "id": "PDi7_i",
+        "steps": [
+          {
+            "type": "call",
+            "branch": "jump-f435b3329818d15b"
+          }
+        ]
       }
     ],
     "on-the-trail-talking-to-alomone-after-he-summons-khazard": [
@@ -8216,6 +8221,284 @@
           }
         ],
         "id": "55mz7l"
+      }
+    ],
+    "jump-f435b3329818d15b": [
+      {
+        "player": "I assure you, this is important."
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "Then speak.",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "A member of the Khazard Army called Evelot was hired to steal your restoration scroll from the Carnillean Mansion. She was meant to deliver it here, but of course, it had already been taken."
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "And?",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "During her escape, Ceril Carnillean was killed, but not by her. Someone else was there, but she doesn't know who."
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "Curious. Alomone, I trust this was not our work?",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Alomone",
+        "text": "Not to my knowledge, my lord. Your loyal servant, Jones, was still stationed at the mansion, but he would not have acted without instruction.",
+        "speaker_ids": [
+          11976,
+          12092,
+          12093,
+          12094
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "Where is Jones now?",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "He fled after the murder took place. The guards are still searching for him."
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "The actions of a coward. He will come to regret that.",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "There's something else as well. The evidence I've found so far suggests that the killer was trying to frame Evelot."
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "And you believe they were attempting to frame my followers and I as well?",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "That's what I'm wondering."
+      },
+      {
+        "type": "line",
+        "speaker": "Alomone",
+        "text": "Forgive me, my lord, but if they aimed to frame us, why would they also try to have your restoration scroll delivered here?",
+        "speaker_ids": [
+          11976,
+          12092,
+          12093,
+          12094
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "A question with many possible answers, my faithful servant.",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "Adventurer, you say this Evelot is part of the Khazard Army?",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "That's right."
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "Then let us see what my Mahjarrat kin has to say about this. Alomone, summon Khazard.",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "Er... is now a bad time to mention that Khazard and I have a... complicated history?"
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "Well then, I suggest you prepare yourself.",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "player": "Oh boy..."
+      },
+      {
+        "type": "line",
+        "speaker": "Clivet",
+        "text": "Vanar! Septinar! Filinar!",
+        "speaker_ids": [
+          1206,
+          12049,
+          12095
+        ]
+      },
+      {
+        "type": "action",
+        "text": "Khazard appears before Hazeel, Alomone, and the player.",
+        "id": "iUrSUc"
+      },
+      {
+        "type": "line",
+        "speaker": "General Khazard",
+        "text": "Hazeel? What is the meaning of this? And what is this human filth doing here?",
+        "speaker_ids": [
+          1213,
+          3510,
+          12025,
+          12026,
+          12027,
+          12054,
+          12055,
+          12056,
+          12057,
+          12058,
+          12059
+        ]
+      },
+      {
+        "player": "Filth? You're one to talk!"
+      },
+      {
+        "type": "line",
+        "speaker": "General Khazard",
+        "text": "It's clear that I've allowed you to endure for far too long! Allow me to correct that mistake.",
+        "speaker_ids": [
+          1213,
+          3510,
+          12025,
+          12026,
+          12027,
+          12054,
+          12055,
+          12056,
+          12057,
+          12058,
+          12059
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "Enough! I care not for your petty disagreements. This adventurer is under my protection. You are not to harm [him/her].",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "General Khazard",
+        "text": "Has the once great Hazeel gone soft? Never would I have expected you to work with scum like this. I trust you know that [he'll/she'll] betray you?",
+        "speaker_ids": [
+          1213,
+          3510,
+          12025,
+          12026,
+          12027,
+          12054,
+          12055,
+          12056,
+          12057,
+          12058,
+          12059
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Hazeel",
+        "text": "And if [he/she] does, I will gouge out [his/her] eyes and watch as [he/she] dines on them. Until then, cease this prattle.",
+        "speaker_ids": [
+          1205,
+          12050,
+          12051,
+          12052
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "General Khazard",
+        "text": "Fine, but I hope you have good reason for this.",
+        "speaker_ids": [
+          1213,
+          3510,
+          12025,
+          12026,
+          12027,
+          12054,
+          12055,
+          12056,
+          12057,
+          12058,
+          12059
+        ]
+      },
+      {
+        "type": "jump",
+        "reference": "continues",
+        "id": "K4zy-F"
       }
     ],
     "jump-5ce1338c3b2bb3e8": [

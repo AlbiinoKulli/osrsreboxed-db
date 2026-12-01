@@ -966,6 +966,12 @@
           "depth": 2
         }
       ]
+    },
+    "navigation": {
+      "Transcript:Secrets of the North#on-the-trail-talking-to-hazeel-after-he-is-summoned/node:ddc331e2775be408": {
+        "expected": "above",
+        "at": "Transcript:Secrets of the North#on-the-trail-talking-to-hazeel-alomone/node:7554b07d6ec25fce"
+      }
     }
   }
 }

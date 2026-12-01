@@ -125,3 +125,27 @@ def test_the_guard_asked_again_before_the_family_says_the_captured_line():
     ]
     assert steps[0]["text"].startswith("Hello there. If you wish to ask some questions")
     assert "Claus, who's down in the kitchen." in steps[0]["text"]
+
+
+SUMMONED = "on-the-trail-talking-to-hazeel-after-he-is-summoned"
+
+
+def test_hazeel_after_he_is_summoned_still_plays_the_helped_side_conversation():
+    data = record()
+    steps = data["variants"][SUMMONED]
+    jump = steps[-1]
+    assert jump["id"] == "PDi7_i"
+    # The navigation binding resolves it: no bare "above" reference is left.
+    assert "reference" not in jump
+    branch = data["branches"][jump["steps"][0]["branch"]]
+    spoken = [
+        node.get("player") or node.get("text")
+        for node in walk(branch)
+        if node.get("type") in (None, "line")
+    ]
+    assert "I assure you, this is important." in spoken
+    assert any(
+        node.get("type") == "action"
+        and node["text"] == "Khazard appears before Hazeel, Alomone, and the player."
+        for node in walk(branch)
+    )

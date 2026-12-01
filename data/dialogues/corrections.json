@@ -7625,5 +7625,367 @@
         "value": "A nearby jaguar doesn't take kindly to you trying to take one of the eggs."
       }
     ]
+  },
+  "The Ribbiting Tale of a Lily Pad Labour Dispute": {
+    "reason": "The Ribbiting Tale of a Lily Pad Labour Dispute: use the recorded wording where the Wiki transcript differs (commas after 'Well', 'a dark day') and the recorded split of the frogs' introduction.",
+    "sources": [
+      "RSProx database recordings 106075 (tick 373 on), 105696 (tick 6932 on) and 1102 (tick 5650 on), all rev 237 or later: the same lines carry a comma after 'Well' ('Well, provided that doesn't happen', 'Well, I had a chat with them', 'Well, do they have a leader?') and Marcellus says 'This is a dark day' (106075 tick 1301).",
+      "The same recordings (106075 tick 452-458) split the frogs' introduction into two chat lines: '... and good old Mr Lonesome over there is' and, after Continue, 'Cuthbert.'. Recording 1695, an older revision, words the opening lines without those commas; it is not used for them."
+    ],
+    "base_sha256": "d34e1126c16b582101b244b563eac178a801cd694f86a1733494854fe971eb39",
+    "audited_sha256": "4f4fb8e0af0e3eac48dca3fff9328208d96c5feafb1efada408076dcc3eee090",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus",
+          4,
+          "options",
+          0,
+          "steps",
+          1,
+          "text"
+        ],
+        "expected": "c25cdf175c188125a56a4630e188a1f5fbeda4392951735c55040295e05930ed",
+        "value": "Ah, I see. So you're going to play dumb are you? Well, I won't fall for your lies!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus",
+          4,
+          "options",
+          0,
+          "steps",
+          5,
+          "text"
+        ],
+        "expected": "1c71a1aff0480730e3edad81a1b7c3a6552d5f366f32c8045682e63945949774",
+        "value": "You want to go near them? Well, then you're a fool! I will watch from a safe distance as they dine on your corpse!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus",
+          4,
+          "options",
+          0,
+          "steps",
+          6,
+          "player"
+        ],
+        "expected": "5ff07b935f6858199dbbf8a73d727bfb475e9505487ee811918a4c7bd0eeccf7",
+        "value": "Okay then... Well, provided that doesn't happen, I'll be back shortly to let you know what I've found."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          2,
+          "text"
+        ],
+        "expected": "9475e42c6854d56a56c775467bf91ba77609a51336ea133bba84e06df9558229",
+        "value": "Well, of course we can talk, silly. Why wouldn't we be able to?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          3,
+          "player"
+        ],
+        "expected": "3664bb81ab2d066e153c8123bd7cdd07332302cf346ab0c669d2aa9bb335be2b",
+        "value": "Well, I guess I'd just never considered it before..."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          5,
+          "player"
+        ],
+        "expected": "93ceb76740dfc203116a3d492f36f7da87bbf018cbabd5a07e96d9a30963461a",
+        "value": "Well, when you put it like that..."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          9,
+          "player"
+        ],
+        "expected": "d8e2551aedc6e832eadcf92473f505d09ff1b7b9d662d290ff46ffb695adba18",
+        "value": "Well, there's a guy over there that thinks you're all evil."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          14,
+          "text"
+        ],
+        "expected": "57a3c8565504a44c0dd43be932d8bc051ed6207c02dca539ba59796100e27cb6",
+        "value": "Oh... Well, I can't really remember. It's been so long that I've gone and totally forgotten. Hey, Gary, why are we on strike?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          18,
+          "text"
+        ],
+        "expected": "2b39de292c565ee75a5ed7bfa899b04dbbbb693412c0527ab04f992b7a49b7b5",
+        "value": "Well, he's one of them capitalists, isn't he. They see a worker demanding fair rights and they go loopy. Can't have anything getting in the way of their profit margins!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          25,
+          "text"
+        ],
+        "expected": "67db288713f305fad2a320248577022153bac2815288de9bec581640456669ef",
+        "value": "He wants to kill us?! Well, now I think we should overthrow humanity!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          30,
+          "player"
+        ],
+        "expected": "ca574a8f9e5f3d69f1aec87aadae024d545a47846e7cc33027b5c75a7e9c6fa9",
+        "value": "Right... Well, how about I go and ask him what conditions he'd be willing to accept."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          31,
+          "text"
+        ],
+        "expected": "4526c986df3e945c97aa6c47dd719bd1959b3ba4692a2df166f911f8dbccb6c9",
+        "value": "Well, that just sounds swell!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus-after-talking-to-gary-and-sue",
+          1,
+          "player"
+        ],
+        "expected": "40bac4262bdf13e7201b21e92e869baff39a27233690d805a94aa0e12195148b",
+        "value": "Well, I had a chat with them, and they're open to engaging in some peace talks."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus-after-talking-to-gary-and-sue",
+          19,
+          "text"
+        ],
+        "expected": "44e8e6e4a6320802b1264a1d32d7129f4dabf49bfe4f9408e000bd3c6d83fcf8",
+        "value": "Well, do they have a leader?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus-after-talking-to-gary-and-sue",
+          21,
+          "text"
+        ],
+        "expected": "e0c79f014d8accb29c02dffb14579f2dfb96c58b10b45c1ef0d2a06d025d3576",
+        "value": "Well, you go tell them that I'll only negotiate with their leader."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "democracy-at-work-talking-to-gary-or-sue",
+          2,
+          "text"
+        ],
+        "expected": "f9f1349fd367edb51d333495bc5757758eedfb3f1f7ddc88ed762d4928021bb0",
+        "value": "Oh, well, not really."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "democracy-at-work-talking-to-gary-or-sue",
+          4,
+          "player"
+        ],
+        "expected": "e747848fbb21ac3e425d5ea374ff21e445eb803b952cb609e186b4f5130974fb",
+        "value": "Well, would you be interested in having a leader?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "democracy-at-work-talking-to-dave-or-jane",
+          4,
+          "text"
+        ],
+        "expected": "52d74d9a82f77b22fe71222719b9468a2261145f4c54d93d77506ec29a9451d4",
+        "value": "Well, I really could do with a bit of a rest, not to mention the fact that I'm starving. Still, the lily pads are our duty. It would be wrong of us to let someone else touch them."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          0,
+          "text"
+        ],
+        "expected": "52104c700a11e3f440dfa411dcfd40713d5ad0e6e52e067c33710770e0343025",
+        "value": "Well, now that's all sorted, we can get these peace talks underway!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          6,
+          "player"
+        ],
+        "expected": "36e497b996acb499a9e8be9951ba249664d770f1290f4d13fcdded005a533bcf",
+        "value": "Well, is there anything else you can offer him?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          10,
+          "player"
+        ],
+        "expected": "b6384c7052f9164c9a5b4914adb646f26d23eff8ff0b36dfaa22f5941fb2adbc",
+        "value": "Well, maybe we can still work with that. I'm sure our friend doesn't like flies. Maybe you could deal with the flies around here for him?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          15,
+          "text"
+        ],
+        "expected": "630a0d8eece4d716003a605df756ed10e0a58a96df8c0a0658294fb3d7578fd2",
+        "value": "Well, normally I'd say in flies, but it seems we've got that covered."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-marcellus-after-talking-to-gary-and-sue",
+          2,
+          "text"
+        ],
+        "expected": "de1ed5794d115dfe71ee68d1edcf50cb921b899d34cee5861c6cc0535444e05f",
+        "value": "Well, what are they?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-marcellus-after-talking-to-gary-and-sue",
+          5,
+          "player"
+        ],
+        "expected": "2509a85e9b7f417e5c15acf3059c12a1807b2171c6b6599f3bda27eb6f8d5860",
+        "value": "Well, don't they spread disease and eat your food?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue-2",
+          5,
+          "text"
+        ],
+        "expected": "9b280933737bd3266d82b49201c2f7a963862c1fdf5da5b34c1c0cc48f1d1192",
+        "value": "Well, it could be worse. It could be murder!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-telling-marcellus-of-the-evidence",
+          5,
+          "text"
+        ],
+        "expected": "83dac3e6b44aa755abd3a2753e628b85984ca526df714fce53937e09fc8879d9",
+        "value": "I see my worst fears have come to pass. This is a dark day not just for me, but for all of humanity."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          6,
+          "text"
+        ],
+        "expected": "678ce5228986ff7caa82b241a779206f0d9acb4be0f32883cd426795f3be10ef",
+        "value": "Well, now that we've established our remarkable linguistic capabilities, how about some introductions. I'm Sue and this is Gary. Over there you have Dave and Jane, and good old Mr Lonesome over there is"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          7
+        ],
+        "expected": "4c7e532c06e8213a087c50c87d51ed304710c3316e0fc78278dda7bf6634a125",
+        "insert": {
+          "type": "line",
+          "speaker": "Frog",
+          "text": "Cuthbert."
+        }
+      }
+    ]
   }
 }

@@ -13,7 +13,7 @@
         "crush"
     ],
     "attack_speed": 4,
-    "aggressive": false,
+    "aggressive": true,
     "poisonous": true,
     "venomous": false,
     "immune_poison": false,

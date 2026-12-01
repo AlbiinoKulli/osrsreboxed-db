@@ -1075157,10 +1075157,24 @@
       ],
       "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else": [
         {
+          "type": "line",
+          "speaker": "King",
+          "text": "Welcome, iknami. What can I get you?",
+          "speaker_ids": [
+            14496
+          ]
+        },
+        {
           "type": "choice",
           "options": [
             {
-              "text": "Let's see what you have."
+              "text": "Let's see what you have.",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "sch_s0"
+                }
+              ]
             },
             {
               "text": "Scrumpty Numpty fell off a wall!",
@@ -1075212,7 +1075226,7 @@
                 {
                   "type": "line",
                   "speaker": "King",
-                  "text": "Still putting  a broken egg back together again... That does sound like quite the challenge. Unfortunately, I'm afraid I need to stay here and man the bar. However...",
+                  "text": "Still, putting a broken egg back together again... That does sound like quite the challenge. Unfortunately, I also need to stay here and man the bar. However...",
                   "speaker_ids": [
                     14496
                   ]
@@ -1075263,6 +1075277,15 @@
                 },
                 {
                   "player": "Thanks! I'll have them gathered in no time."
+                }
+              ]
+            },
+            {
+              "text": "Nothing, thanks.",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "5sVo6r"
                 }
               ]
             }
@@ -1076953,7 +1076976,7 @@
           "steps": [
             {
               "type": "message",
-              "text": "A nearby jaguar doesn't take kindly to you trying to take one of its eggs.",
+              "text": "A nearby jaguar doesn't take kindly to you trying to take one of the eggs.",
               "id": "yHPzkv"
             },
             {

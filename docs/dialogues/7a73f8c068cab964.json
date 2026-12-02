@@ -234,6 +234,17 @@
                       },
                       {
                         "player": "Likewise."
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Father Aereck",
+                        "text": "Take care travelling through the swamps, I have heard they can be quite dangerous.",
+                        "speaker_ids": [
+                          2812
+                        ]
+                      },
+                      {
+                        "player": "I will, thanks."
                       }
                     ],
                     "hook": "quest:the-restless-ghost:start",
@@ -241,31 +252,6 @@
                   },
                   {
                     "text": "No.",
-                    "steps": []
-                  }
-                ]
-              },
-              {
-                "type": "line",
-                "speaker": "Father Aereck",
-                "text": "Take care travelling through the swamps, I have heard they can be quite dangerous.",
-                "steps": [
-                  {
-                    "player": "I will, thanks."
-                  },
-                  {
-                    "type": "end"
-                  }
-                ],
-                "speaker_ids": [
-                  2812
-                ]
-              },
-              {
-                "type": "choice",
-                "options": [
-                  {
-                    "text": "No",
                     "steps": [
                       {
                         "player": "Sorry, I don't have time right now."

@@ -7989,16 +7989,16 @@
     ]
   },
   "The Restless Ghost": {
-    "reason": "The Restless Ghost: one menu for Father Urhney's two replies (the Wiki source outdents the amulet box, which cuts the option list in two), the recorded start menu ('Yes.' and 'No.'; the Wiki transcript lists only 'Yes') and the recorded wording of two lines and two menu options where the transcript differs (Father Urhney's vow is one sentence; the ghost says 'and I will be free!').",
+    "reason": "The Restless Ghost: one menu for Father Urhney's two replies (the Wiki source outdents the amulet box, which cuts the option list in two), one start menu reading 'Yes.' and 'No.' as recorded (the Wiki source outdents Father Aereck's parting line the same way, which strands it and the 'No' option after the menu) and the recorded wording of two lines and two menu options where the transcript differs (Father Urhney's vow is one sentence; the ghost says 'and I will be free!').",
     "sources": [
-      "RSProx database recordings 105338 (rev 240, tick 607) and 105419 (rev 241, tick 2325): the menu 'Start The Restless Ghost quest?' offers 'Yes.' and 'No.'. Neither recording picks 'No.', so it has no reply here and ends the conversation.",
+      "RSProx database recordings 105338 (rev 240, tick 607) and 105419 (rev 241, tick 2325): the menu 'Start The Restless Ghost quest?' offers 'Yes.' and 'No.'. After 'Yes.' the conversation runs 'Likewise.', 'Take care travelling through the swamps, I have heard they can be quite dangerous.', 'I will, thanks.' and ends (105338). The transcript writes the parting line one level out, so it and the 'No' option parsed as steps after the menu; they are moved under 'Yes.' and 'No.'. Neither recording picks 'No.', so its reply is the transcript's.",
       "RSProx database recordings 105338 (rev 240, tick 784) and 105419 (rev 241, tick 2424): Father Urhney says 'Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation.'",
       "RSProx database recordings 105338 (tick 774) and 105419 (tick 2418): after 'What problems has he got himself into this time?' one menu offers 'He's got a ghost haunting his graveyard.' and 'You mean he gets himself into lots of problems?'. The transcript writes the amulet box one level out, inside the first option, so the second option parsed as a separate menu after the conversation's end.",
-      "RSProx database recording 105338 (ticks 923-925, quest stage 2, amulet not worn): the first conversation's option and the player's line read 'Ooh... THAT'S interesting.', as the later conversation's already do; tick 746: Father Urhney's menu reads 'I don't know, I just wanted this house.' (the option is not picked, so the player's line stays as the transcript has it).",
+      "RSProx database recording 105338 (ticks 923-925, quest stage 2, amulet not worn): the first conversation's option and the player's line read 'Ooh... THAT'S interesting.', as the later conversation's already do; tick 746: Father Urhney's menu reads 'I don't know, I just wanted this house.' (the player's line under it is recorded as the transcript has it, 'I don't know. I just wanted this house...', so it stays).",
       "RSProx database recording 105338 (tick 1562): the Restless ghost says 'Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, and I will be free!'"
     ],
     "base_sha256": "2b4539861f1a769b7750dd6fa8c53467a4cef88379c6e356b3c6c316b7295b3e",
-    "audited_sha256": "b695698c549d5b2adfe017a709756bdcf80005900fd048b0b41d02a9ce7d8127",
+    "audited_sha256": "adbdaff2325cb6c49cafdfce9991fb5c577db5999a2c33438da91621a7ccb284",
     "changes": [
       {
         "path": [
@@ -8030,13 +8030,94 @@
           "steps",
           2,
           "options",
+          0,
+          "steps",
+          7
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Father Aereck",
+          "text": "Take care travelling through the swamps, I have heard they can be quite dangerous."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          7
+        ],
+        "expected": null,
+        "insert": {
+          "player": "I will, thanks."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
           1
         ],
         "expected": null,
         "insert": {
           "text": "No.",
-          "steps": []
+          "steps": [
+            {
+              "player": "Sorry, I don't have time right now."
+            },
+            {
+              "type": "line",
+              "speaker": "Father Aereck",
+              "text": "Oh well. If you do have some spare time on your hands, come back and talk to me."
+            }
+          ]
         }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          3
+        ],
+        "expected": "4846a8714796cbb3e6ba608e1ca4ceb7179c0d0ced4425a705c1e046fcd8da19"
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          4
+        ],
+        "expected": "03c81dade0b7ddfdb18ce639582e4fffeb632d70fb74f5a4b19bd3e7d656fab2"
       },
       {
         "path": [

@@ -81,8 +81,28 @@ def test_start_menu_is_yes_and_no():
     assert start
     for menu in start:
         assert [option["text"] for option in menu["options"]] == ["Yes.", "No."]
-        assert menu["options"][0]["steps"][0] == {"player": "Okay, let me help then."}
-        assert menu["options"][1]["steps"] == []
+        yes, no = (option["steps"] for option in menu["options"])
+        assert yes[0] == {"player": "Okay, let me help then."}
+        # Father Aereck's parting line follows "Likewise." inside "Yes." (105338).
+        assert yes[-3] == {"player": "Likewise."}
+        assert yes[-2]["text"].startswith("Take care travelling through the swamps")
+        assert "steps" not in yes[-2]
+        assert yes[-1] == {"player": "I will, thanks."}
+        # No recording picks "No."; its reply is the transcript's.
+        assert no[0] == {"player": "Sorry, I don't have time right now."}
+        assert no[1]["text"].startswith("Oh well. If you do have some spare time")
+        assert len(no) == 2
+
+
+def test_nothing_follows_the_start_menu():
+    steps = page()["variants"]["starting-out"][1]["options"][2]["steps"]
+    assert [step.get("type", "player") for step in steps] == [
+        "player",
+        "line",
+        "choice",
+    ]
+    options = {option["text"] for menu in menus(page()) for option in menu["options"]}
+    assert "No" not in options
 
 
 def test_recorded_menu_wording():

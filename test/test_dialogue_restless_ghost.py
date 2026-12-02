@@ -1,0 +1,107 @@
+"""The Restless Ghost as live words two lines the Wiki transcript has differently
+(RSProx database 105338, revision 240, and 105419, revision 241).
+
+Father Urhney's vow is one sentence ("...not to leave this place until I had done..."), and the
+ghost ends its skull line with "and I will be free!".
+"""
+
+import json
+
+import config
+
+URHNEY_VOW = (
+    "Well, I can't go back and exorcise it. I vowed not to leave this place until I had "
+    "done a full two years of prayer and meditation."
+)
+GHOST_HURRAH = (
+    "Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, "
+    "and I will be free!"
+)
+
+
+def spoken():
+    data = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8")
+    )
+    texts = []
+
+    def walk(node):
+        if isinstance(node, dict):
+            for key in ("text", "player"):
+                if isinstance(node.get(key), str):
+                    texts.append(node[key])
+            for value in node.values():
+                walk(value)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item)
+
+    walk(data)
+    return texts
+
+
+def test_urhney_vow_is_one_sentence():
+    texts = spoken()
+    assert URHNEY_VOW in texts
+    assert not any("leave this place. Until I had done" in text for text in texts)
+
+
+def test_ghost_says_and_i_will_be_free():
+    texts = spoken()
+    assert GHOST_HURRAH in texts
+    assert not any("coffin there, then I'll be free!" in text for text in texts)
+
+
+def page():
+    data = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8")
+    )
+    return data["The Restless Ghost"]
+
+
+def menus(node, found=None):
+    found = [] if found is None else found
+    if isinstance(node, dict):
+        if isinstance(node.get("options"), list):
+            found.append(node)
+        for value in node.values():
+            menus(value, found)
+    elif isinstance(node, list):
+        for item in node:
+            menus(item, found)
+    return found
+
+
+def test_start_menu_is_yes_and_no():
+    start = [
+        menu
+        for menu in menus(page())
+        if menu.get("prompt") == "Start The Restless Ghost quest?"
+    ]
+    assert start
+    for menu in start:
+        assert [option["text"] for option in menu["options"]] == ["Yes.", "No."]
+        assert menu["options"][0]["steps"][0] == {"player": "Okay, let me help then."}
+        assert menu["options"][1]["steps"] == []
+
+
+def test_recorded_menu_wording():
+    options = {option["text"] for menu in menus(page()) for option in menu["options"]}
+    assert "Ooh... THAT'S interesting." in options
+    assert "Ooh, THAT'S interesting." not in options
+    assert "I don't know, I just wanted this house." in options
+    assert "I don't know. I just wanted this house." not in options
+    assert "Ooh, THAT'S interesting." not in spoken()
+
+
+def test_urhney_problem_menu_has_both_replies():
+    steps = page()["variants"]["talking-to-father-urhney"][1]["options"][1]["steps"]
+    kinds = [step.get("type", "player") for step in steps]
+    assert kinds == ["player", "line", "choice", "message"]
+    assert [option["text"] for option in steps[2]["options"]] == [
+        "He's got a ghost haunting his graveyard.",
+        "You mean he gets himself into lots of problems?",
+    ]
+    # Both replies run on into the amulet handover that follows the menu.
+    assert steps[3]["text"] == "Father Urhney hands you an amulet."
+    assert steps[2]["options"][1]["steps"][-1]["type"] == "jump"

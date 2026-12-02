@@ -1433921,7 +1433921,7 @@
                   "prompt": "Start The Restless Ghost quest?",
                   "options": [
                     {
-                      "text": "Yes",
+                      "text": "Yes.",
                       "steps": [
                         {
                           "player": "Okay, let me help then."
@@ -1433972,6 +1433972,10 @@
                       ],
                       "hook": "quest:the-restless-ghost:start",
                       "quest": "The Restless Ghost"
+                    },
+                    {
+                      "text": "No.",
+                      "steps": []
                     }
                   ]
                 },
@@ -1434127,7 +1434131,7 @@
                         {
                           "type": "line",
                           "speaker": "Father Urhney",
-                          "text": "Well, I can't go back and exorcise it. I vowed not to leave this place. Until I had done a full two years of prayer and meditation.",
+                          "text": "Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation.",
                           "speaker_ids": [
                             923
                           ]
@@ -1434138,6 +1434142,43 @@
                           "text": "Tell you what I can do though; take this amulet.",
                           "speaker_ids": [
                             923
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "text": "You mean he gets himself into lots of problems?",
+                      "steps": [
+                        {
+                          "player": "You mean he gets himself into lots of problems?"
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Father Urhney",
+                          "text": "Yeah. For example, when we were trainee priests he kept on getting stuck up bell ropes.",
+                          "speaker_ids": [
+                            923
+                          ]
+                        },
+                        {
+                          "type": "line",
+                          "speaker": "Father Urhney",
+                          "text": "Anyway. I don't have time for chitchat. What's his problem THIS time?",
+                          "speaker_ids": [
+                            923
+                          ]
+                        },
+                        {
+                          "player": "He's got a ghost haunting his graveyard."
+                        },
+                        {
+                          "type": "jump",
+                          "id": "hSn9eY",
+                          "steps": [
+                            {
+                              "type": "call",
+                              "branch": "jump-d68d752c416cf89a"
+                            }
                           ]
                         }
                       ]
@@ -1434180,48 +1434221,6 @@
                     }
                   ],
                   "id": "Nn953X"
-                },
-                {
-                  "type": "choice",
-                  "options": [
-                    {
-                      "text": "You mean he gets himself into lots of problems?",
-                      "steps": [
-                        {
-                          "player": "You mean he gets himself into lots of problems?"
-                        },
-                        {
-                          "type": "line",
-                          "speaker": "Father Urhney",
-                          "text": "Yeah. For example, when we were trainee priests he kept on getting stuck up bell ropes.",
-                          "speaker_ids": [
-                            923
-                          ]
-                        },
-                        {
-                          "type": "line",
-                          "speaker": "Father Urhney",
-                          "text": "Anyway. I don't have time for chitchat. What's his problem THIS time?",
-                          "speaker_ids": [
-                            923
-                          ]
-                        },
-                        {
-                          "player": "He's got a ghost haunting his graveyard."
-                        },
-                        {
-                          "type": "jump",
-                          "id": "hSn9eY",
-                          "steps": [
-                            {
-                              "type": "call",
-                              "branch": "jump-d68d752c416cf89a"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             },
@@ -1434281,7 +1434280,7 @@
                       ]
                     },
                     {
-                      "text": "I don't know. I just wanted this house.",
+                      "text": "I don't know, I just wanted this house.",
                       "steps": [
                         {
                           "player": "I don't know. I just wanted this house..."
@@ -1434527,10 +1434526,10 @@
               ]
             },
             {
-              "text": "Ooh, THAT'S interesting.",
+              "text": "Ooh... THAT'S interesting.",
               "steps": [
                 {
-                  "player": "Ooh, THAT'S interesting."
+                  "player": "Ooh... THAT'S interesting."
                 },
                 {
                   "type": "line",
@@ -1435281,7 +1435280,7 @@
         {
           "type": "line",
           "speaker": "Restless ghost",
-          "text": "Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, then I'll be free!",
+          "text": "Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, and I will be free!",
           "speaker_ids": [
             922
           ]
@@ -1435379,7 +1435378,7 @@
         {
           "type": "line",
           "speaker": "Father Urhney",
-          "text": "Well, I can't go back and exorcise it. I vowed not to leave this place. Until I had done a full two years of prayer and meditation.",
+          "text": "Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation.",
           "speaker_ids": [
             923
           ]
@@ -1435469,7 +1435468,7 @@
               ]
             },
             {
-              "text": "I don't know. I just wanted this house.",
+              "text": "I don't know, I just wanted this house.",
               "steps": [
                 {
                   "player": "I don't know. I just wanted this house..."

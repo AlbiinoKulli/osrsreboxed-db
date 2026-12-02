@@ -7987,5 +7987,224 @@
         }
       }
     ]
+  },
+  "The Restless Ghost": {
+    "reason": "The Restless Ghost: one menu for Father Urhney's two replies (the Wiki source outdents the amulet box, which cuts the option list in two), the recorded start menu ('Yes.' and 'No.'; the Wiki transcript lists only 'Yes') and the recorded wording of two lines and two menu options where the transcript differs (Father Urhney's vow is one sentence; the ghost says 'and I will be free!').",
+    "sources": [
+      "RSProx database recordings 105338 (rev 240, tick 607) and 105419 (rev 241, tick 2325): the menu 'Start The Restless Ghost quest?' offers 'Yes.' and 'No.'. Neither recording picks 'No.', so it has no reply here and ends the conversation.",
+      "RSProx database recordings 105338 (rev 240, tick 784) and 105419 (rev 241, tick 2424): Father Urhney says 'Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation.'",
+      "RSProx database recordings 105338 (tick 774) and 105419 (tick 2418): after 'What problems has he got himself into this time?' one menu offers 'He's got a ghost haunting his graveyard.' and 'You mean he gets himself into lots of problems?'. The transcript writes the amulet box one level out, inside the first option, so the second option parsed as a separate menu after the conversation's end.",
+      "RSProx database recording 105338 (ticks 923-925, quest stage 2, amulet not worn): the first conversation's option and the player's line read 'Ooh... THAT'S interesting.', as the later conversation's already do; tick 746: Father Urhney's menu reads 'I don't know, I just wanted this house.' (the option is not picked, so the player's line stays as the transcript has it).",
+      "RSProx database recording 105338 (tick 1562): the Restless ghost says 'Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, and I will be free!'"
+    ],
+    "base_sha256": "2b4539861f1a769b7750dd6fa8c53467a4cef88379c6e356b3c6c316b7295b3e",
+    "audited_sha256": "b695698c549d5b2adfe017a709756bdcf80005900fd048b0b41d02a9ce7d8127",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          0,
+          "text"
+        ],
+        "expected": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+        "value": "Yes."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          1
+        ],
+        "expected": null,
+        "insert": {
+          "text": "No.",
+          "steps": []
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          4,
+          "text"
+        ],
+        "expected": "8a79a06ba00d51a0005b775f1fb1bc49fdb3fc6abe32987704173a4c93cb611b",
+        "value": "Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "after-retrieving-the-skull-talking-to-the-restless-ghost",
+          3,
+          "text"
+        ],
+        "expected": "83217371125fcea4e2511f770471a73a664da79b6132eb42cb2b401d81306896",
+        "value": "Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, and I will be free!"
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "branches",
+          "jump-d68d752c416cf89a",
+          3,
+          "text"
+        ],
+        "expected": "8a79a06ba00d51a0005b775f1fb1bc49fdb3fc6abe32987704173a4c93cb611b",
+        "value": "Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-the-restless-ghost-without-wearing-the-amulet-of-ghostspeak",
+          2,
+          "options",
+          1,
+          "text"
+        ],
+        "expected": "6d40d41b04abf321655007cae5c11a8de720ae31abaeb74460810fbbf3bcb518",
+        "value": "Ooh... THAT'S interesting."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-the-restless-ghost-without-wearing-the-amulet-of-ghostspeak",
+          2,
+          "options",
+          1,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "6d40d41b04abf321655007cae5c11a8de720ae31abaeb74460810fbbf3bcb518",
+        "value": "Ooh... THAT'S interesting."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          1,
+          "text"
+        ],
+        "expected": "0ad94437919ace47a44fb712f6f14cfb63983684ff7770e272abb46ec7afe53a",
+        "value": "I don't know, I just wanted this house."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "branches",
+          "jump-25e27eb9dd381b94",
+          2,
+          "options",
+          1,
+          "text"
+        ],
+        "expected": "0ad94437919ace47a44fb712f6f14cfb63983684ff7770e272abb46ec7afe53a",
+        "value": "I don't know, I just wanted this house."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1
+        ],
+        "expected": null,
+        "insert": {
+          "text": "You mean he gets himself into lots of problems?",
+          "steps": [
+            {
+              "player": "You mean he gets himself into lots of problems?"
+            },
+            {
+              "type": "line",
+              "speaker": "Father Urhney",
+              "text": "Yeah. For example, when we were trainee priests he kept on getting stuck up bell ropes."
+            },
+            {
+              "type": "line",
+              "speaker": "Father Urhney",
+              "text": "Anyway. I don't have time for chitchat. What's his problem THIS time?"
+            },
+            {
+              "player": "He's got a ghost haunting his graveyard."
+            },
+            {
+              "type": "jump",
+              "id": "hSn9eY",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-d68d752c416cf89a"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          1,
+          "steps",
+          4
+        ],
+        "expected": "3d029e1c721623ff1e663c89d56f6c6c454a475830bd03908c70ea1104814082"
+      }
+    ]
   }
 }

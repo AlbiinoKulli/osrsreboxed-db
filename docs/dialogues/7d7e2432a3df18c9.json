@@ -1,5 +1,5 @@
 {
-  "default": "starting-out-talking-to-ava",
+  "default": "starting-out-talking-to-ava-without-meeting-the-requirements",
   "variants": {
     "starting-out-trying-to-trade-ava": [
       {
@@ -11,20 +11,47 @@
         ]
       }
     ],
+    "starting-out-talking-to-ava-without-meeting-the-requirements": [
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "Hello and welcome to my humble abode. It's sadly rather more humble than I'd like, to be honest.",
+        "speaker_ids": [
+          4407
+        ]
+      },
+      {
+        "player": "Well maybe I could help with that?"
+      },
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "Tempting, but I don't think you're skilled enough unfortunately.",
+        "speaker_ids": [
+          4407
+        ]
+      },
+      {
+        "type": "message",
+        "text": "You do not meet all of the requirements to start the Animal Magnetism quest.",
+        "id": "iqQcyz"
+      }
+    ],
     "starting-out-talking-to-ava": [
       {
         "type": "line",
         "speaker": "Ava",
-        "text": "Hello there and welcome to my humble abode. It's sadly rather more humble than I'd like, to be honest, although perhaps you can help with that?",
+        "text": "Hello and welcome to my humble abode. It's sadly rather more humble than I'd like, to be honest. Perhaps you can help with that?",
         "speaker_ids": [
           4407
         ]
       },
       {
         "type": "choice",
+        "prompt": "Start the Animal Magnetism quest?",
         "options": [
           {
-            "text": "I would be happy to make your home a better place.",
+            "text": "Yes.",
             "steps": [
               {
                 "player": "I would be happy to make your home a better place."
@@ -62,18 +89,37 @@
               {
                 "type": "line",
                 "speaker": "Ava",
-                "text": "What I need is simple: a couple of undead chickens. You should be able to pick some up at the farm near Port Phasmatys. I'll use one for my bed, then see what I can make from the other in the way of a reward. I have some ideas involving infinite feathers.",
+                "text": "What I need is simple: a couple of undead chickens. You should be able to pick some up at the farm near Port Phasmatys.",
                 "speaker_ids": [
                   4407
                 ]
               },
               {
+                "type": "line",
+                "speaker": "Ava",
+                "text": "I'll use one for my bed, then see what I can make from the other in the way of a reward. I have some ideas involving infinite feathers.",
+                "speaker_ids": [
+                  4407
+                ]
+              },
+              {
+                "type": "action",
+                "text": "Animal Magnetism is started.",
+                "id": "y_s-Dp",
+                "action": "quest_start",
+                "quest": "Animal Magnetism",
+                "hook": "quest:animal-magnetism:start",
+                "action_source": "text"
+              },
+              {
                 "player": "Very well then, I shall await my mystery prize with bated breath."
               }
-            ]
+            ],
+            "hook": "quest:animal-magnetism:start",
+            "quest": "Animal Magnetism"
           },
           {
-            "text": "I'm not much into interior design, to tell the truth.",
+            "text": "No.",
             "steps": [
               {
                 "player": "I'm not much into interior design, to tell the truth."
@@ -85,44 +131,6 @@
                 "speaker_ids": [
                   4407
                 ]
-              }
-            ]
-          },
-          {
-            "text": "What's a nice girl like you doing in a place like this?",
-            "steps": [
-              {
-                "player": "What's a nice girl like you doing in a place like this?"
-              },
-              {
-                "type": "line",
-                "speaker": "Ava",
-                "text": "I'm not a nice girl. I'm a respectable scientist researching the interactions between ghosts and the force of pure science.",
-                "speaker_ids": [
-                  4407
-                ]
-              },
-              {
-                "type": "line",
-                "speaker": "Ava",
-                "text": "I took over the position of assistant to the Professor upstairs, although, to be honest, his methods are somewhat eccentric. Did you head about the Ernest scandal?",
-                "speaker_ids": [
-                  4407
-                ]
-              },
-              {
-                "player": "Ah, yes. I helped sort that out; he did seem a bit odd."
-              },
-              {
-                "type": "line",
-                "speaker": "Ava",
-                "text": "You don't know the half of it - can you believe that he thinks he has proven Goldbach's First Conjecture using an optimised segmented sieve?",
-                "speaker_ids": [
-                  4407
-                ]
-              },
-              {
-                "player": "Er, quite, Yes."
               }
             ]
           }
@@ -243,11 +251,61 @@
         ]
       }
     ],
+    "starting-out-using-items-on-ava-undead-chicken-after-handing-over-both": [
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "What would I want these for now; I already have two?",
+        "speaker_ids": [
+          4407
+        ]
+      }
+    ],
+    "starting-out-using-items-on-ava-selected-iron": [
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "What is this? Whatever it is, I have no use for it.",
+        "speaker_ids": [
+          4407
+        ]
+      }
+    ],
+    "starting-out-using-items-on-ava-undead-twigs-after-handing-them-over": [
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "What makes you think I want more twigs?",
+        "speaker_ids": [
+          4407
+        ]
+      }
+    ],
+    "starting-out-using-items-on-ava-research-notes": [
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "I gave you those and have plenty of copies; I need them to be translated.",
+        "speaker_ids": [
+          4407
+        ]
+      }
+    ],
+    "starting-out-using-items-on-ava-polished-buttons-or-hard-leather": [
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "Why do you think I want these?",
+        "speaker_ids": [
+          4407
+        ]
+      }
+    ],
     "starting-out-using-items-on-ava-other-items": [
       {
         "type": "line",
         "speaker": "Ava",
-        "text": "I'm not sure what you are trying to do, are you sure you aren't slightly deranged?",
+        "text": "I'm not sure what you are trying to do; are you sure you aren't slightly deranged?",
         "speaker_ids": [
           4407
         ]
@@ -313,7 +371,7 @@
               {
                 "type": "line",
                 "speaker": "Alice",
-                "text": "You need to talk to my husband, though - not that I can these days.",
+                "text": "You need to talk to my husband Malcolm, though - not that I can these days.",
                 "speaker_ids": [
                   504,
                   4422
@@ -491,12 +549,21 @@
                 "player": "I'm here about a quest."
               },
               {
-                "player": "I have a message from your husband. He wants you to know that he still loves you, despite his ghostly state."
+                "player": "I have a message from Malcolm. He wants you to know that he still loves you, despite his ghostly state."
               },
               {
                 "type": "line",
                 "speaker": "Alice",
                 "text": "The curse of undeath was so cruel; all the men out here succumbed, but Lyra and I were left alive.",
+                "speaker_ids": [
+                  504,
+                  4422
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Alice",
+                "text": "Ever since that day, I've not been able to speak to him.",
                 "speaker_ids": [
                   504,
                   4422
@@ -579,7 +646,7 @@
       {
         "type": "line",
         "speaker": "Malcolm",
-        "text": "A warning to ya, too: annoy her and I'll haunt ya till yer hair turns white.",
+        "text": "A warning to ya, too: annoy her and I'll haunt ya til yer hair turns white.",
         "speaker_ids": [
           4411,
           4412,
@@ -650,7 +717,7 @@
                 "player": "I'm here about that quest."
               },
               {
-                "player": "Your husband says he put the cash in the bank."
+                "player": "Malcolm says he put the cash in the bank."
               },
               {
                 "type": "line",
@@ -781,7 +848,7 @@
                 "player": "I'm here about that quest."
               },
               {
-                "player": "He says he won't trust me with the bank pass."
+                "player": "Malcolm says he won't trust me with the bank pass."
               },
               {
                 "player": "What if I gave some sort of altered ghostspeak amulet to him - surely that would work?"
@@ -835,12 +902,31 @@
         "player": "I've not progressed at all, I'm afraid."
       }
     ],
+    "the-alive-undead-chickens-the-problem-a-matter-of-bank-accounts-talking-to-malcolm-before-obtaining-the-amulet": [
+      {
+        "player": "I talked to your wife and thought that if you had a special amulet, you could speak to her and sort out the bank situation without me being involved."
+      },
+      {
+        "type": "line",
+        "speaker": "Malcolm",
+        "text": "Arr, that makes far more sense than I was expecting from a muscle-head like you. My wife's a clever one.",
+        "speaker_ids": [
+          4411,
+          4412,
+          4413,
+          4414
+        ]
+      },
+      {
+        "player": "Well...oh, never mind. I'm working on getting the amulet anyway."
+      }
+    ],
     "the-alive-undead-chickens-obtaining-the-amulet-speaking-to-the-old-crone": [
       {
         "player": "I'm here about the farmers east of here."
       },
       {
-        "player": "Alice and her husband are having trouble talking to one another and said you might be able to help."
+        "player": "Alice and her husband Malcolm are having trouble talking to one another and said you might be able to help."
       },
       {
         "type": "line",
@@ -903,9 +989,45 @@
       {
         "type": "line",
         "speaker": "Old crone",
-        "text": "The second amulet will be useful for the purpose you desire, though it won't work for any other ghost or human other than the farmer and his wife.",
+        "text": "The second amulet will be useful for the purpose you desire, though it won't work for any other ghost or human other than Malcolm and his wife.",
         "speaker_ids": [
           2996
+        ]
+      }
+    ],
+    "the-alive-undead-chickens-obtaining-the-amulet-speaking-to-the-old-crone-after-completing-ghosts-ahoy": [
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "I'm here about Necrovarus.",
+            "steps": [
+              {
+                "player": "I'm here about Necrovarus."
+              },
+              {
+                "player": "Good news - the enchantment worked!"
+              },
+              {
+                "type": "line",
+                "speaker": "Old crone",
+                "text": "So Necrovarus has let the ghosts go free.... You have achieved many wonderful things, my young friend.",
+                "speaker_ids": [
+                  2996
+                ]
+              }
+            ]
+          },
+          {
+            "text": "I'm here about the farmers east of here.",
+            "steps": [
+              {
+                "type": "action",
+                "text": "Continues as in the other old crone sections.",
+                "id": "qZmsB6"
+              }
+            ]
+          }
         ]
       }
     ],
@@ -978,7 +1100,7 @@
       {
         "type": "line",
         "speaker": "Old crone",
-        "text": "Here you are; lucklily, I saved some of Alice's hair in case you were careless. Which you were.",
+        "text": "Here you are; luckily, I saved some of Alice's hair in case you were careless. Which you were.",
         "speaker_ids": [
           2996
         ]
@@ -1073,18 +1195,46 @@
                 "player": "Okay, you need it more than I do, I suppose."
               },
               {
-                "type": "line",
-                "speaker": "Malcolm",
-                "text": "Ta, mate.",
-                "speaker_ids": [
-                  4411,
-                  4412,
-                  4413,
-                  4414
-                ]
+                "type": "condition",
+                "text": "If the player has the crone-made amulet:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Malcolm",
+                    "text": "Ta, mate.",
+                    "speaker_ids": [
+                      4411,
+                      4412,
+                      4413,
+                      4414
+                    ]
+                  },
+                  {
+                    "player": "Lucky we had such a brilliant idea."
+                  },
+                  {
+                    "type": "end"
+                  }
+                ],
+                "id": "tvwx4i"
               },
               {
-                "player": "Lucky we had such a brilliant idea."
+                "type": "condition",
+                "text": "If the player does not have the crone-made amulet:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Malcolm",
+                    "text": "Ya din't seem to 'ave it.",
+                    "speaker_ids": [
+                      4411,
+                      4412,
+                      4413,
+                      4414
+                    ]
+                  }
+                ],
+                "id": "56otm0"
               }
             ]
           },
@@ -1270,6 +1420,9 @@
                     "text": "Could I buy 1 chicken now?",
                     "steps": [
                       {
+                        "player": "Could I buy 1 chicken now?"
+                      },
+                      {
                         "type": "action",
                         "action": "receive",
                         "text": "one Undead chicken",
@@ -1392,6 +1545,9 @@
             "text": "Where can I get these ecto-tokens?",
             "steps": [
               {
+                "player": "Where can I get ecto-tokens?"
+              },
+              {
                 "type": "line",
                 "speaker": "Malcolm",
                 "text": "The ghosts I talk to say that the tokens have something to do with the tower just east of here. If you need to collect some I'd try there.",
@@ -1446,6 +1602,33 @@
               }
             ]
           }
+        ]
+      }
+    ],
+    "the-alive-undead-chickens-returning-to-alice-speaking-to-the-old-crone-after-delivering-the-amulet": [
+      {
+        "player": "I'm here about the farmers east of here."
+      },
+      {
+        "player": "Hello there, just dropping in to thank you again. It all went perfectly. Alice and Malcolm can communicate again."
+      },
+      {
+        "type": "line",
+        "speaker": "Old crone",
+        "text": "I can't help but shed a tear about my own family. My sisters are so vile, I refuse to talk to them these days.",
+        "speaker_ids": [
+          2996
+        ]
+      },
+      {
+        "player": "Sorry to hear that."
+      },
+      {
+        "type": "line",
+        "speaker": "Old crone",
+        "text": "Never mind; we've reunited a happy family of farmers; that's enough for me.",
+        "speaker_ids": [
+          2996
         ]
       }
     ],
@@ -1789,7 +1972,7 @@
       {
         "type": "line",
         "speaker": "Witch",
-        "text": "I can't say that I didn't expect this; you'd lose your head if it weren't glued on. Lucky I made some replacements. Take this one and leave me in peace.",
+        "text": "I can't say I didn't expect this; you'd lose your head if it weren't glued on. Lucky I made some replacements. Take this one and leave me in peace.",
         "speaker_ids": [
           4409
         ]
@@ -1832,8 +2015,8 @@
     "magnetism-helpful-witch-using-hammer-on-selected-iron-without-being-in-rimmington-mine": [
       {
         "type": "message",
-        "text": "You aren't in the the right area for this to work.",
-        "id": "chd1_d"
+        "text": "You aren't in the right area for this to work.",
+        "id": "y4d9-9"
       }
     ],
     "magnetism-helpful-witch-using-hammer-on-selected-iron-without-facing-north": [
@@ -1975,6 +2158,27 @@
         "id": "rAO2hg"
       }
     ],
+    "the-bark-has-bite-handing-the-magnet-to-ava-talking-to-the-witch-after-handing-over-the-magnet": [
+      {
+        "type": "line",
+        "speaker": "Witch",
+        "text": "Hello my ickle...oh, it's you. What do you want?",
+        "speaker_ids": [
+          4409
+        ]
+      },
+      {
+        "player": "I wondered whether you had anything interesting to say."
+      },
+      {
+        "type": "line",
+        "speaker": "Witch",
+        "text": "Clearly not.",
+        "speaker_ids": [
+          4409
+        ]
+      }
+    ],
     "the-bark-has-bite-returning-to-ava": [
       {
         "type": "action",
@@ -2006,7 +2210,7 @@
       {
         "type": "line",
         "speaker": "Ava",
-        "text": "Of course, you won't be able to pick your nose anymore, so I suppose you'll want to try the second option.",
+        "text": "Of course, you won't be able to pick your nose any more, so I suppose you'll want to try the second option.",
         "speaker_ids": [
           4407
         ]
@@ -2565,7 +2769,33 @@
               },
               {
                 "type": "condition",
-                "text": "If the player already has an assignment:",
+                "text": "If the player already has an assignment that is from Mortimer:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Aya",
+                    "text": "You're still hunting [task monster] for Mortimer, with [amount] to go.",
+                    "speaker_ids": [
+                      13619
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Aya",
+                    "text": "I'm afraid I cannot offer you a replacement assignment for his tasks. You'll have to find some way of completing it on your own.",
+                    "speaker_ids": [
+                      13619
+                    ]
+                  },
+                  {
+                    "type": "end"
+                  }
+                ],
+                "id": "HSCf00"
+              },
+              {
+                "type": "condition",
+                "text": "If the player already has an assignment that is not from Mortimer:",
                 "steps": [
                   {
                     "type": "line",
@@ -2603,7 +2833,7 @@
                             "steps": [
                               {
                                 "type": "missing",
-                                "id": "DERQEZ"
+                                "id": "7QEwPC"
                               }
                             ]
                           },
@@ -2621,10 +2851,10 @@
                         ]
                       }
                     ],
-                    "id": "jmh5Ze"
+                    "id": "2Lh9xY"
                   }
                 ],
-                "id": "qN9PlA"
+                "id": "jDliL2"
               },
               {
                 "type": "condition",
@@ -3070,7 +3300,7 @@
                           {
                             "type": "line",
                             "speaker": "Turael/Aya",
-                            "text": "You'll need to hand over both a mithril axe and holy symbol of Saradomin. You don't have an axe in your pack, so I'm not able to help."
+                            "text": "You'll need to hand over both a mithril axe and a holy symbol of Saradomin. You don't have an axe in your pack, so I'm not able to help."
                           },
                           {
                             "type": "end"
@@ -3083,9 +3313,8 @@
                         "text": "If the player has neither axe nor holy symbol:",
                         "steps": [
                           {
-                            "type": "line",
-                            "speaker": "Turael/Aya",
-                            "text": "You'll need to hand over both a mithril axe and holy symbol of Saradomin. You don't have an axe in your pack, so I'm not able to help."
+                            "type": "call",
+                            "branch": "kRzDEQ"
                           }
                         ],
                         "id": "xPbdc5"
@@ -3096,12 +3325,112 @@
                     "text": "Not right now.",
                     "steps": [
                       {
-                        "player": "Not right now."
+                        "type": "call",
+                        "branch": "gzs-eI"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Er... Nothing..."
+          }
+        ]
+      }
+    ],
+    "the-bark-has-bite-a-slayer-s-perspective-asking-for-a-replacement-blessed-axe": [
+      {
+        "type": "line",
+        "speaker": "Turael/Aya",
+        "text": "'Ello, and what are you after then?"
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "I need another assignment."
+          },
+          {
+            "text": "Have you any rewards for me, or anything to trade?"
+          },
+          {
+            "text": "Let's talk about the difficulty of my assignments."
+          },
+          {
+            "text": "I'm here about blessed axes again.",
+            "steps": [
+              {
+                "player": "Hello, I'm here about the blessed axe again."
+              },
+              {
+                "type": "condition",
+                "text": "If the player has a blessed axe in their inventory:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Turael/Aya",
+                    "text": "You already have an axe in your bag but you want another?"
+                  }
+                ],
+                "id": "eGOTGY"
+              },
+              {
+                "type": "condition",
+                "text": "Otherwise:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Turael/Aya",
+                    "text": "I suppose you want a new axe?"
+                  }
+                ],
+                "id": "KjwiEL"
+              },
+              {
+                "type": "choice",
+                "options": [
+                  {
+                    "text": "Actually, yes.",
+                    "steps": [
+                      {
+                        "player": "Actually, yes."
                       },
                       {
-                        "type": "line",
-                        "speaker": "Turael/Aya",
-                        "text": "Goodbye then. You may, of course, return if you decide you want a new axe."
+                        "type": "condition",
+                        "text": "If the player has both holy symbol and mithril axe:",
+                        "steps": [
+                          {
+                            "type": "line",
+                            "speaker": "Turael/Aya",
+                            "text": "Here's the replacement; be more careful with this one, eh?"
+                          },
+                          {
+                            "type": "end"
+                          }
+                        ],
+                        "id": "c2Px-A"
+                      },
+                      {
+                        "type": "condition",
+                        "text": "If the player does not have a mithril axe:",
+                        "steps": [
+                          {
+                            "type": "call",
+                            "branch": "kRzDEQ"
+                          }
+                        ],
+                        "id": "DW9ste"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "I can do without for now, thanks.",
+                    "steps": [
+                      {
+                        "type": "call",
+                        "branch": "gzs-eI"
                       }
                     ]
                   }
@@ -3147,8 +3476,8 @@
     "the-bark-has-bite-a-slayer-s-perspective-failing-to-chop-an-undead-tree": [
       {
         "type": "message",
-        "text": "You almoust remove a suitable twig, but you don't quite manage it.",
-        "id": "xhpyWG"
+        "text": "You almost remove a suitable twig, but you don't quite manage it.",
+        "id": "bpSID6"
       }
     ],
     "the-bark-has-bite-a-slayer-s-perspective-successfully-chopping-an-undead-tree": [
@@ -3237,7 +3566,7 @@
       {
         "type": "line",
         "speaker": "Ava",
-        "text": "I know you have the notes; I gave them to you, in case you forgot. Furthermore, if I had hints, I'd have translated those notes myself.",
+        "text": "I know you have the notes; I gave them to you, in case you forgot! Furthermore, if I had hints, I'd have translated those notes myself.",
         "speaker_ids": [
           4407
         ]
@@ -3251,11 +3580,39 @@
         ]
       }
     ],
+    "research-and-development-talking-to-ava-again-reading-the-research-notes": [
+      {
+        "type": "message",
+        "text": "You fiddle with the notes.",
+        "id": "J6dzCq"
+      }
+    ],
     "research-and-development-talking-to-ava-again-successfully-translating-the-notes": [
       {
         "type": "message",
         "text": "It suddenly all makes sense.",
         "id": "Bi6_MY"
+      }
+    ],
+    "research-and-development-talking-to-ava-again-talking-to-ava-after-losing-the-translated-notes": [
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "Let me guess, you've managed to mislay the notes after you translated them?",
+        "speaker_ids": [
+          4407
+        ]
+      },
+      {
+        "player": "I can't say I'm proud of it, but you aren't wrong."
+      },
+      {
+        "type": "line",
+        "speaker": "Ava",
+        "text": "Luckily, I assumed you were terminally careless, so I can supply these copies.",
+        "speaker_ids": [
+          4407
+        ]
       }
     ],
     "the-final-component-handing-in-the-notes": [
@@ -3316,7 +3673,7 @@
       {
         "type": "line",
         "speaker": "Ava",
-        "text": "Your short-term memory loss worries me.  Combine the pattern with hard leather and some polished buttons, then hand the resulting container to me.",
+        "text": "Your short-term memory loss worries me. Combine the pattern with hard leather and some polished buttons, then hand the resulting container to me.",
         "speaker_ids": [
           4407
         ]
@@ -3324,12 +3681,12 @@
     ],
     "the-final-component-handing-in-the-notes-talking-to-ava-after-losing-the-pattern": [
       {
-        "player": "The pattern seems to have vanished from my pack... not my fault, of course."
+        "player": "The pattern seems to have vanished from my pack...not my fault, of course."
       },
       {
         "type": "line",
         "speaker": "Ava",
-        "text": "You're pretty careless, aren't you? I assume you're the type who leaves a trail of arrows and knives behind them when they train?",
+        "text": "You're pretty careless, aren't you. I assume you're the type who leaves a trail of arrows and knives behind them when they train?",
         "speaker_ids": [
           4407
         ]
@@ -3445,6 +3802,23 @@
           504,
           4422
         ]
+      }
+    ],
+    "kRzDEQ": [
+      {
+        "type": "line",
+        "speaker": "Turael/Aya",
+        "text": "You'll need to hand over both a mithril axe and holy symbol of Saradomin. You don't have an axe in your pack, so I'm not able to help."
+      }
+    ],
+    "gzs-eI": [
+      {
+        "player": "Not right now."
+      },
+      {
+        "type": "line",
+        "speaker": "Turael/Aya",
+        "text": "Goodbye, then. You may, of course, return if you decide you want a new axe."
       }
     ]
   }

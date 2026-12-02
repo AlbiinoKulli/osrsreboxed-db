@@ -210,7 +210,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -265,7 +271,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -346,7 +358,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -657,7 +675,7 @@
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "jump-4c4f33465d8c5b21"
+                                            "branch": "jump-ba17ce389e8ca588"
                                           }
                                         ]
                                       }
@@ -688,7 +706,7 @@
                                       {
                                         "type": "line",
                                         "speaker": "Katrine",
-                                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+                                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
                                         "speaker_ids": [
                                           5210
                                         ]
@@ -1593,7 +1611,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -2491,7 +2515,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -2737,7 +2767,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -2763,7 +2794,8 @@
                       5215,
                       8042,
                       11019,
-                      12621
+                      12621,
+                      16902
                     ]
                   },
                   {
@@ -2779,7 +2811,8 @@
                       5215,
                       8042,
                       11019,
-                      12621
+                      12621,
+                      16902
                     ]
                   },
                   {
@@ -2810,7 +2843,8 @@
                       5215,
                       8042,
                       11019,
-                      12621
+                      12621,
+                      16902
                     ]
                   }
                 ],
@@ -2838,7 +2872,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -2865,7 +2900,8 @@
                   5215,
                   8042,
                   11019,
-                  12621
+                  12621,
+                  16902
                 ]
               },
               {
@@ -2881,7 +2917,8 @@
                   5215,
                   8042,
                   11019,
-                  12621
+                  12621,
+                  16902
                 ]
               },
               {
@@ -3063,6 +3100,31 @@
           }
         ]
       }
+    ],
+    "post-quest-claiming-the-antique-lamp-from-king-roald": [
+      {
+        "type": "line",
+        "speaker": "King Roald",
+        "text": "Here, citizen. I have this lamp for you.",
+        "speaker_ids": [
+          1399,
+          4163,
+          5215,
+          8042,
+          11019,
+          12621,
+          16902
+        ]
+      },
+      {
+        "type": "action",
+        "action": "receive",
+        "text": "Antique lamp (Shield of Arrav)",
+        "id": "DZr0RW"
+      },
+      {
+        "player": "Thanks!"
+      }
     ]
   },
   "branches": {
@@ -3109,7 +3171,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-4c4f33465d8c5b21"
+                    "branch": "jump-ba17ce389e8ca588"
                   }
                 ]
               }
@@ -3140,7 +3202,7 @@
               {
                 "type": "line",
                 "speaker": "Katrine",
-                "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+                "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
                 "speaker_ids": [
                   5210
                 ]
@@ -3271,7 +3333,7 @@
         ]
       }
     ],
-    "jump-4c4f33465d8c5b21": [
+    "jump-ba17ce389e8ca588": [
       {
         "type": "line",
         "speaker": "Katrine",
@@ -3283,7 +3345,7 @@
       {
         "type": "line",
         "speaker": "Katrine",
-        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
         "speaker_ids": [
           5210
         ]
@@ -3491,7 +3553,7 @@
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-4c4f33465d8c5b21"
+                            "branch": "jump-ba17ce389e8ca588"
                           }
                         ]
                       }
@@ -3522,7 +3584,7 @@
                       {
                         "type": "line",
                         "speaker": "Katrine",
-                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
                         "speaker_ids": [
                           5210
                         ]
@@ -3772,6 +3834,20 @@
       },
       {
         "player": "Ah well."
+      }
+    ],
+    "JpsEac": [
+      {
+        "player": "I'd better get going."
+      },
+      {
+        "type": "line",
+        "speaker": "Reldo",
+        "text": "Until next time.",
+        "speaker_ids": [
+          4242,
+          4243
+        ]
       }
     ],
     "BjBECD": [

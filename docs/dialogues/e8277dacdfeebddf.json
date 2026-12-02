@@ -2841,37 +2841,11 @@
         ]
       }
     ],
-    "an-old-crandorian-ship-finding-a-willing-captain-trader-stan": [
+    "an-old-crandorian-ship-finding-a-willing-captain-trader-stan-trader-crewmember": [
       {
         "type": "line",
-        "speaker": "Trader Stan",
-        "text": "Can I help you?",
-        "speaker_ids": [
-          9299,
-          9300,
-          9301,
-          9302,
-          9303,
-          9304,
-          9305,
-          9307,
-          9308,
-          9309,
-          9310,
-          9311,
-          12630,
-          12631,
-          12779,
-          12780,
-          12781,
-          12782,
-          15505,
-          15512,
-          15519,
-          15526,
-          15533,
-          15540
-        ]
+        "speaker": "Trader Stan/Trader Crewmember",
+        "text": "Can I help you?"
       },
       {
         "type": "choice",
@@ -2887,78 +2861,116 @@
               },
               {
                 "type": "line",
-                "speaker": "Trader Stan",
-                "text": "[Certainly sir/Certainly madam/Certainly]. Where would you like to go?",
-                "speaker_ids": [
-                  9299,
-                  9300,
-                  9301,
-                  9302,
-                  9303,
-                  9304,
-                  9305,
-                  9307,
-                  9308,
-                  9309,
-                  9310,
-                  9311,
-                  12630,
-                  12631,
-                  12779,
-                  12780,
-                  12781,
-                  12782,
-                  15505,
-                  15512,
-                  15519,
-                  15526,
-                  15533,
-                  15540
-                ]
+                "speaker": "Trader Stan/Trader Crewmember",
+                "text": "[Certainly sir/Certainly madam/Certainly]. Where would you like to go?"
               },
               {
                 "type": "action",
                 "text": "The player chooses from the map interface.",
-                "id": "NAxaHN"
+                "id": "FtFr35"
               },
               {
                 "type": "line",
-                "speaker": "Trader Stan",
-                "text": "Crandor? Are you crazy? No charter ship would take you to that island. You'd need to use your own ship, but even then, you'd need a miracle to find a safe route there!",
+                "speaker": "Trader Stan/Trader Crewmember",
+                "text": "Crandor? Are you crazy? No charter ship would take you to that island. You'd need to use your own ship, but even then, you'd need a miracle to find a safe route there!"
+              }
+            ]
+          },
+          {
+            "text": "No thanks."
+          }
+        ]
+      }
+    ],
+    "an-old-crandorian-ship-finding-a-willing-captain-captain-barnaby": [
+      {
+        "type": "line",
+        "speaker": "Captain Barnaby",
+        "text": "Hello there. Would you like to travel somewhere? I can take you to Rimmington or Ardougne for 30 coins.",
+        "speaker_ids": [
+          754,
+          3650,
+          8763,
+          8764,
+          9250
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "I'd like to go to Crandor.",
+            "steps": [
+              {
+                "player": "I'd like to go to Crandor."
+              },
+              {
+                "type": "line",
+                "speaker": "Captain Barnaby",
+                "text": "No! I need to stay alive, I have a wife and family to support.",
                 "speaker_ids": [
-                  9299,
-                  9300,
-                  9301,
-                  9302,
-                  9303,
-                  9304,
-                  9305,
-                  9307,
-                  9308,
-                  9309,
-                  9310,
-                  9311,
-                  12630,
-                  12631,
-                  12779,
-                  12780,
-                  12781,
-                  12782,
-                  15505,
-                  15512,
-                  15519,
-                  15526,
-                  15533,
-                  15540
+                  754,
+                  3650,
+                  8763,
+                  8764,
+                  9250
                 ]
               }
             ]
           },
           {
-            "text": "No thanks.",
+            "text": "I'd like to go to Rimmington.",
             "steps": [
               {
-                "player": "No thanks."
+                "player": "I'd like to go to Rimmington."
+              },
+              {
+                "type": "condition",
+                "text": "If the player does not have 30 coins:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "DQAdF2"
+                  }
+                ],
+                "id": "YAFFK-"
+              },
+              {
+                "type": "message",
+                "text": "You board the ship and sail to Rimmington.",
+                "id": "pMlwta"
+              }
+            ]
+          },
+          {
+            "text": "I'd like to go to Ardougne.",
+            "steps": [
+              {
+                "player": "I'd like to go to Ardougne."
+              },
+              {
+                "type": "condition",
+                "text": "If the player does not have 30 coins:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "DQAdF2"
+                  }
+                ],
+                "id": "SRsnG6"
+              },
+              {
+                "type": "message",
+                "text": "You board the ship and sail to Ardougne.",
+                "id": "7KFrc7"
+              }
+            ]
+          },
+          {
+            "text": "I'm good thanks.",
+            "steps": [
+              {
+                "player": "I'm good thanks."
               }
             ]
           }
@@ -4948,6 +4960,20 @@
         "speaker_ids": [
           825,
           826
+        ]
+      }
+    ],
+    "DQAdF2": [
+      {
+        "type": "line",
+        "speaker": "Captain Barnaby",
+        "text": "Come back when you've got 30 coins for me.",
+        "speaker_ids": [
+          754,
+          3650,
+          8763,
+          8764,
+          9250
         ]
       }
     ],

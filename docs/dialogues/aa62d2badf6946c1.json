@@ -62,8 +62,8 @@
                       },
                       {
                         "type": "action",
-                        "text": "1 GP is deducted from inventory and and a cabbage gets placed.",
-                        "id": "a5ku52"
+                        "text": "1 GP is deducted from inventory and a cabbage gets placed.",
+                        "id": "G5XspI"
                       },
                       {
                         "npc": "It's a deal. Now, make sure you eat it all up. Cabbage is good for you."

@@ -7,7 +7,12 @@
         "speaker": "Odd Old Man",
         "text": "Oh, hello again.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -24,7 +29,12 @@
                 "speaker": "Odd Old Man",
                 "text": "Displays? Well... Er...",
                 "speaker_ids": [
-                  1259
+                  1259,
+                  16894,
+                  16895,
+                  16896,
+                  16915,
+                  16916
                 ]
               },
               {
@@ -37,7 +47,12 @@
                 "speaker": "Odd Old Man",
                 "text": "Yes, they're pretty much ready! However...",
                 "speaker_ids": [
-                  1259
+                  1259,
+                  16894,
+                  16895,
+                  16896,
+                  16915,
+                  16916
                 ]
               },
               {
@@ -54,7 +69,12 @@
                 "speaker": "Odd Old Man",
                 "text": "Well, I just wonder... what if we had even more bones!",
                 "speaker_ids": [
-                  1259
+                  1259,
+                  16894,
+                  16895,
+                  16896,
+                  16915,
+                  16916
                 ]
               },
               {
@@ -74,7 +94,12 @@
                     "speaker": "Odd Old Man",
                     "text": "Oh, now that I think about it some more, I think I do have enough actually. Forget I said anything.",
                     "speaker_ids": [
-                      1259
+                      1259,
+                      16894,
+                      16895,
+                      16896,
+                      16915,
+                      16916
                     ]
                   },
                   {
@@ -95,7 +120,12 @@
                     "speaker": "Odd Old Man",
                     "text": "Well, you can say no of course, but I really do think just a few more bones would take these displays from being good, to being fantastic!",
                     "speaker_ids": [
-                      1259
+                      1259,
+                      16894,
+                      16895,
+                      16896,
+                      16915,
+                      16916
                     ]
                   },
                   {
@@ -121,7 +151,12 @@
                             "speaker": "Odd Old Man",
                             "text": "Absolutely! It should take you no time at all. As always, the list is just on the wall there. Oh, and don't forget to get them nicely polished first.",
                             "speaker_ids": [
-                              1259
+                              1259,
+                              16894,
+                              16895,
+                              16896,
+                              16915,
+                              16916
                             ]
                           },
                           {
@@ -143,7 +178,12 @@
                                     "speaker": "Odd Old Man",
                                     "text": "Of course. Just grab a pot, add some vinegar, stick the bones in, then boil them on a fire or range. I get my vinegar from a Wine Merchant in Draynor called Fortunato.",
                                     "speaker_ids": [
-                                      1259
+                                      1259,
+                                      16894,
+                                      16895,
+                                      16896,
+                                      16915,
+                                      16916
                                     ]
                                   },
                                   {
@@ -176,7 +216,12 @@
                             "speaker": "Odd Old Man",
                             "text": "Okay... I understand... It's just... I think of the children... and their happy faces. I just really want these displays to be the best. I thought you did as well...",
                             "speaker_ids": [
-                              1259
+                              1259,
+                              16894,
+                              16895,
+                              16896,
+                              16915,
+                              16916
                             ]
                           },
                           {
@@ -192,13 +237,30 @@
             ]
           },
           {
-            "text": "I think I lost that helmet you gave me."
+            "text": "I think I lost that helmet you gave me.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "9AEMLT"
+              }
+            ]
           },
           {
-            "text": "I think I lost that sack you gave me."
+            "text": "I think I lost that sack you gave me.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "x6B1WN"
+              }
+            ]
           },
           {
-            "text": "I'd best be off."
+            "text": "I'd best be off.",
+            "steps": [
+              {
+                "player": "I'd best be off."
+              }
+            ]
           }
         ]
       }
@@ -209,7 +271,12 @@
         "speaker": "Odd Old Man",
         "text": "Oh, hello again.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -226,7 +293,12 @@
                 "speaker": "Odd Old Man",
                 "text": "Ah, yes! Have you got any for me?",
                 "speaker_ids": [
-                  1259
+                  1259,
+                  16894,
+                  16895,
+                  16896,
+                  16915,
+                  16916
                 ]
               },
               {
@@ -241,7 +313,12 @@
                     "speaker": "Odd Old Man",
                     "text": "Well, just grab a pot, add some vinegar, stick the bones in, then boil them on a fire or range. I get my vinegar from a Wine Merchant in Draynor called Fortunato.",
                     "speaker_ids": [
-                      1259
+                      1259,
+                      16894,
+                      16895,
+                      16896,
+                      16915,
+                      16916
                     ]
                   },
                   {
@@ -265,7 +342,12 @@
                     "speaker": "Odd Old Man",
                     "text": "Great! Let me take a look at them.",
                     "speaker_ids": [
-                      1259
+                      1259,
+                      16894,
+                      16895,
+                      16896,
+                      16915,
+                      16916
                     ]
                   },
                   {
@@ -278,7 +360,12 @@
                     "speaker": "Odd Old Man",
                     "text": "Many thanks! Come see me again once you have some more.",
                     "speaker_ids": [
-                      1259
+                      1259,
+                      16894,
+                      16895,
+                      16896,
+                      16915,
+                      16916
                     ]
                   },
                   {
@@ -307,7 +394,12 @@
                     "speaker": "Odd Old Man",
                     "text": "Well, I've left a list of all the ones I need just on the wall there. Do check it if you need a reminder of which ones you still need to fetch.",
                     "speaker_ids": [
-                      1259
+                      1259,
+                      16894,
+                      16895,
+                      16896,
+                      16915,
+                      16916
                     ]
                   },
                   {
@@ -315,7 +407,12 @@
                     "speaker": "Odd Old Man",
                     "text": "Oh, and remember to clean them first. Just grab a pot, add some vinegar, stick the bones in, then boil them on a fire or range. I get my vinegar from a Wine Merchant in Draynor called Fortunato.",
                     "speaker_ids": [
-                      1259
+                      1259,
+                      16894,
+                      16895,
+                      16896,
+                      16915,
+                      16916
                     ]
                   },
                   {
@@ -327,13 +424,30 @@
             ]
           },
           {
-            "text": "I think I lost that helmet you gave me."
+            "text": "I think I lost that helmet you gave me.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "9AEMLT"
+              }
+            ]
           },
           {
-            "text": "I think I lost that sack you gave me."
+            "text": "I think I lost that sack you gave me.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "x6B1WN"
+              }
+            ]
           },
           {
-            "text": "I'd best be off."
+            "text": "I'd best be off.",
+            "steps": [
+              {
+                "player": "I'd best be off."
+              }
+            ]
           }
         ]
       }
@@ -347,7 +461,12 @@
         "speaker": "Odd Old Man",
         "text": "Well, just grab a pot, add some vinegar, stick the bones in, then boil them on a fire or range. I get my vinegar from a Wine Merchant in Draynor called Fortunato.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       }
     ],
@@ -375,7 +494,12 @@
         "speaker": "Odd Old Man",
         "text": "Many thanks! You've once again managed to collect all of the bones I need! Now, while you were gone, I was thinking... Perhaps you could-",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -386,7 +510,12 @@
         "speaker": "Odd Old Man",
         "text": "What?",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -411,7 +540,12 @@
         "speaker": "Odd Old Man",
         "text": "Many thanks! Come see me again once you have some more.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -422,7 +556,12 @@
         "speaker": "Odd Old Man",
         "text": "What?",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -447,7 +586,12 @@
         "speaker": "Odd Old Man",
         "text": "...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -463,7 +607,12 @@
         "speaker": "Odd Old Man",
         "text": "You know what... I agree! Let's kill [her/him/them]!",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -486,7 +635,12 @@
         "speaker": "Odd Old Man",
         "text": "Oh, hello again.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -503,7 +657,12 @@
                 "speaker": "Odd Old Man",
                 "text": "What?",
                 "speaker_ids": [
-                  1259
+                  1259,
+                  16894,
+                  16895,
+                  16896,
+                  16915,
+                  16916
                 ]
               },
               {
@@ -528,7 +687,12 @@
                 "speaker": "Odd Old Man",
                 "text": "...",
                 "speaker_ids": [
-                  1259
+                  1259,
+                  16894,
+                  16895,
+                  16896,
+                  16915,
+                  16916
                 ]
               },
               {
@@ -544,7 +708,12 @@
                 "speaker": "Odd Old Man",
                 "text": "You know what... I agree! Let's kill [her/him/them]!",
                 "speaker_ids": [
-                  1259
+                  1259,
+                  16894,
+                  16895,
+                  16896,
+                  16915,
+                  16916
                 ]
               },
               {
@@ -563,13 +732,30 @@
             ]
           },
           {
-            "text": "I think I lost that helmet you gave me."
+            "text": "I think I lost that helmet you gave me.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "9AEMLT"
+              }
+            ]
           },
           {
-            "text": "I think I lost that sack you gave me."
+            "text": "I think I lost that sack you gave me.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "x6B1WN"
+              }
+            ]
           },
           {
-            "text": "I'd best be off."
+            "text": "I'd best be off.",
+            "steps": [
+              {
+                "player": "I'd best be off."
+              }
+            ]
           }
         ]
       }
@@ -580,7 +766,12 @@
         "speaker": "Odd Old Man",
         "text": "Hang on... You're meant to be dead!",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -603,7 +794,8 @@
         "speaker": "Death",
         "text": "So, mortal... you have died, as all mortals do.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -614,7 +806,8 @@
         "speaker": "Death",
         "text": "I'm afraid not, mortal. You are dead... for real this time. There are no more second chances for you. Your life is over.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -625,7 +818,8 @@
         "speaker": "Death",
         "text": "Indeed. By my calculations, your life lasted [time] in total. I hope it was worth it, for all of that is now gone.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -636,7 +830,8 @@
         "speaker": "Death",
         "text": "An afterlife? No, of course not. It's just oblivion for you.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -648,7 +843,8 @@
             "speaker": "Death",
             "text": "First, pick up your follower. They will not be joining you.",
             "speaker_ids": [
-              9855
+              9855,
+              16897
             ]
           },
           {
@@ -664,7 +860,8 @@
         "speaker": "Death",
         "text": "There is no point in delaying mortal. It's oblivion for you.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       }
     ],
@@ -674,7 +871,8 @@
         "speaker": "Death",
         "text": "First, pick up your follower. They will not be joining you.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -694,7 +892,8 @@
         "speaker": "Death",
         "text": "So, mortal... you have died, as all mortals do.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -705,7 +904,8 @@
         "speaker": "Death",
         "text": "Now, time for your oblivion...",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -723,7 +923,8 @@
         "text": "Oh... Hello there!",
         "presentation": "overhead",
         "speaker_ids": [
-          5037
+          5037,
+          16898
         ]
       },
       {
@@ -731,7 +932,8 @@
         "speaker": "Romeo",
         "text": "What do you reckon? Fancy another go?",
         "speaker_ids": [
-          5037
+          5037,
+          16898
         ]
       },
       {
@@ -742,7 +944,8 @@
         "speaker": "Romeo",
         "text": "Yes! After all, it's rather boring here, isn't it? Come on, let's get you sorted out...",
         "speaker_ids": [
-          5037
+          5037,
+          16898
         ]
       },
       {
@@ -760,7 +963,8 @@
         "text": "Greetings! I see you are a new arrival here! My job is to welcome all new visitors, so welcome!",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       },
       {
@@ -772,7 +976,8 @@
         "text": "Oh dear... Didn't go as well as you'd hoped out there? Not to worry! Sometimes we do get people who decide to come back and give it another go!",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       },
       {
@@ -784,7 +989,8 @@
         "text": "Ah, don't be so down! There's no shame in a situation like this. Now, why don't you head on through that door over there and speak to your first instructor?",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       }
     ],
@@ -795,7 +1001,8 @@
         "text": "I think it's time for you to get started! Why don't you head on through that door over there and speak to your first instructor?",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       }
     ],
@@ -813,7 +1020,8 @@
         "text": "Greetings! I see you are a new arrival here! My job is to welcome all new visitors, so welcome!",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       },
       {
@@ -825,7 +1033,8 @@
         "text": "Ah, don't be so down! There's no shame in a situation like this. Now, why don't you head on through that door over there and speak to your first instructor?",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       }
     ],
@@ -836,7 +1045,8 @@
         "text": "Ah, there you are. I heard you were coming back. I want to make it very clear that I don't appreciate it when people don't listen the first time around!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -848,7 +1058,8 @@
         "text": "Did I say you could speak, maggot?! Maybe you don't understand what's happening here! If you're a mess up, that makes me look like a mess up, and I won't allow that!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -857,7 +1068,8 @@
         "text": "Now, if it's not too much trouble, maybe you'd like to go and catch me some shrimp!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -869,7 +1081,8 @@
         "text": "...",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -878,7 +1091,8 @@
         "text": "A net?! You want a net?! Are you serious?! Is this what I've been reduced to? Teaching people like you? I've had more intellectual conversations with that wall over there than this!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -887,7 +1101,8 @@
         "text": "Use! Your! Hands!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -899,7 +1114,8 @@
         "text": "...",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -913,7 +1129,8 @@
         "text": "What are you doing?! Go catch me some shrimp!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       }
     ],
@@ -924,7 +1141,8 @@
         "text": "Ah, there you are. I heard you were coming back. I want to make it very clear that I don't appreciate it when people don't listen the first time around!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -936,7 +1154,8 @@
         "text": "So you think you're smart, do you?",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -948,7 +1167,8 @@
         "text": "Of course I want you to use your hands! You can hardly catch them with your feet, can you?!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -998,7 +1218,8 @@
         "text": "Okay, that's enough!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1010,7 +1231,8 @@
         "text": "No, and you never will like that! You're not even using a net!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1022,7 +1244,8 @@
         "text": "Now, if I had it my way, you'd never leave this island, but it seems you're one of those privileged little snobs. The King himself has requested your presence.",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1034,7 +1257,8 @@
         "text": "Yes! Now, get going!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1093,7 +1317,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1109,7 +1334,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1125,7 +1351,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1149,7 +1376,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1162,7 +1391,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1175,7 +1406,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       }
     ],
@@ -1187,7 +1420,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       }
     ],
@@ -1209,7 +1444,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1219,7 +1456,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1232,7 +1471,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1245,7 +1486,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1258,7 +1501,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1281,7 +1526,11 @@
           1059,
           1075,
           1076,
-          1077
+          1077,
+          16908,
+          16909,
+          16910,
+          16911
         ]
       }
     ],
@@ -1298,7 +1547,8 @@
         "speaker": "Death",
         "text": "So, mortal... you have died, as all mortals do.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1309,7 +1559,8 @@
         "speaker": "Death",
         "text": "Very well.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1327,7 +1578,8 @@
         "text": "Greetings! I see you are a new arrival here! My job is to welcome all new visitors, so welcome!",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       },
       {
@@ -1339,7 +1591,8 @@
         "text": "That's right! I can see you're familiar with this. Just head on through and speak to your first instructor!",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       }
     ],
@@ -1350,7 +1603,8 @@
         "text": "Ah, there you are. I heard you were coming back. I want to make it very clear that I don't appreciate it when people don't listen the first time around!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1362,7 +1616,8 @@
         "text": "So you think you're smart, do you?",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1381,7 +1636,8 @@
         "text": "Okay, that's enough!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1393,7 +1649,8 @@
         "text": "Oh, so you already knew, did you? Well, in that case, get going!",
         "speaker_ids": [
           8503,
-          9477
+          9477,
+          16900
         ]
       },
       {
@@ -1413,7 +1670,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1429,7 +1687,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1446,7 +1705,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1464,7 +1725,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1477,7 +1740,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1490,7 +1755,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1541,7 +1808,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Ever feel like you're going around in circles?",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1552,7 +1820,8 @@
         "speaker": "Wizard Traiborn",
         "text": "That's me, young thingummywut. What brings you here?",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1563,7 +1832,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Ah, that's never fun. I remember when I was dead once! Got proper good by a thingummywut. I decided it wasn't for me though. Very boring.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1574,7 +1844,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Ah, well that's simple...",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1588,7 +1859,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Yes! Good to see you as well, young thingummywut! Now, I have a lot to be doing, but I'm sure we'll be able to catch up properly on your next go around. Maybe somewhere a bit more... grandiose?",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1601,7 +1873,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Sorry, young thingummywut, but I have work to do. I'm sure we'll be able to catch up properly on your next go around. Maybe somewhere a bit more... grandiose?",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1615,7 +1888,8 @@
         "text": "Greetings! I see you are a new arrival here! My job is to welcome all new visitors, so welcome!",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       },
       {
@@ -1627,7 +1901,8 @@
         "text": "Ah, best you get going then.",
         "speaker_ids": [
           3308,
-          9476
+          9476,
+          16899
         ]
       },
       {
@@ -1644,7 +1919,8 @@
         "speaker": "Wizard Traiborn",
         "text": "There you are!",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1655,7 +1931,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Oh... Well, I walked.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1666,7 +1943,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Did you try killing the three-headed thingummywut?",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1677,7 +1955,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Ah, take Sedridor's when you next see him. I gave him that staff for his fifth birthday. It's great for dealing with pesky thingummywuts.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1688,7 +1967,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Oh...",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1696,7 +1976,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Kill him then.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1707,7 +1988,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Yes, then take his staff!",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1718,7 +2000,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Nothing ever is. Now, run along.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       }
     ],
@@ -1728,7 +2011,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Did you kill Sedridor?",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1739,7 +2023,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Well, run along then. Don't forget to take his staff so you can kill that thingummywut!",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       }
     ],
@@ -1749,7 +2034,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Sorry, young thingummywut, but I have work to do. Good luck with that thingummywut problem of yours.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       }
     ],
@@ -1764,7 +2050,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1777,7 +2065,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1799,7 +2089,8 @@
         "speaker": "Wizard Traiborn",
         "text": "I see you have a nice staff there. I bet it will be good for killing thingummywuts.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1810,7 +2101,8 @@
         "speaker": "Wizard Traiborn",
         "text": "Anyway, off you pop.",
         "speaker_ids": [
-          5081
+          5081,
+          16906
         ]
       },
       {
@@ -1829,7 +2121,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1842,7 +2136,9 @@
         "speaker_ids": [
           11432,
           11433,
-          11450
+          11450,
+          16904,
+          16905
         ]
       },
       {
@@ -1867,7 +2163,11 @@
           1059,
           1075,
           1076,
-          1077
+          1077,
+          16908,
+          16909,
+          16910,
+          16911
         ]
       },
       {
@@ -1883,7 +2183,11 @@
           1059,
           1075,
           1076,
-          1077
+          1077,
+          16908,
+          16909,
+          16910,
+          16911
         ]
       }
     ],
@@ -2521,7 +2825,12 @@
         "speaker": "Odd Old Man",
         "text": "Ah! Have you come to finish our work?",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2532,7 +2841,12 @@
         "speaker": "Odd Old Man",
         "text": "Yes, and it's so beautiful, isn't it? Just a few bones left now, and it will be fully done! And then... salvation!",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2543,7 +2857,12 @@
         "speaker": "Odd Old Man",
         "text": "Our friend right here... It's a herald of what is to come.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2554,7 +2873,12 @@
         "speaker": "Odd Old Man",
         "text": "Silence.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2565,7 +2889,12 @@
         "speaker": "Odd Old Man",
         "text": "Ends? Look at you... You fight against that which you don't even understand. It doesn't matter though. You can't stop what is to come. A thousand lifetimes have been spent building to this! It is... inevitable!",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2573,7 +2902,12 @@
         "speaker": "Odd Old Man",
         "text": "Here... Why don't you see for yourself...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2588,7 +2922,12 @@
         "speaker": "Odd Old Man",
         "text": "Ah, sorry, but I think I got distracted there. What were you saying?",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2599,7 +2938,12 @@
         "speaker": "Odd Old Man",
         "text": "What do you mean?",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2610,7 +2954,12 @@
         "speaker": "Odd Old Man",
         "text": "Asylum? Creature? What are you on about?",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2621,7 +2970,12 @@
         "speaker": "Odd Old Man",
         "text": "I don't really know what 'it' is. Perhaps you should go and have a lie down.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2632,7 +2986,12 @@
         "speaker": "Odd Old Man",
         "text": "Bones? Hmm... Yes there does appear to be a lot of bones around here, doesn't there? What's all that about?",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2643,7 +3002,12 @@
         "speaker": "Odd Old Man",
         "text": "Oh, well I was working away over at the digsite with a few of my students, when one of them found this big rift that had opened nearby. It was all very exciting, so we went in to have a look.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2654,7 +3018,12 @@
         "speaker": "Odd Old Man",
         "text": "Well... we didn't find anything interesting, so I came back out again.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2662,7 +3031,12 @@
         "speaker": "Odd Old Man",
         "text": "I went for a little walk, then came back to my little hut here and found you... along with all these bones that definitely weren't here before.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2673,7 +3047,12 @@
         "speaker": "Odd Old Man",
         "text": "Oh, no, I'd definitely remember that sort of thing. No, there wasn't really much of anything down there, just this odd skull... It smelt awful, so I threw it in a sack!",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2684,7 +3063,12 @@
         "speaker": "Odd Old Man",
         "text": "You know, now that I think about it... that skull was a bit odd. When I first saw it, I'm sure I heard a voice...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2695,7 +3079,12 @@
         "speaker": "Odd Old Man",
         "text": "Hmm... Let's see...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2703,7 +3092,12 @@
         "speaker": "Odd Old Man",
         "text": "Ah, I remember! It said...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2711,7 +3105,12 @@
         "speaker": "Odd Old Man",
         "text": "In an ocean of echoes, the city of shadows lies. Neither you nor I will ever go there, but we will be its herald all the same.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2719,7 +3118,12 @@
         "speaker": "Odd Old Man",
         "text": "Rebuild me... Make me whole once more... The silence approaches... and we both have a part to play.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2727,7 +3131,12 @@
         "speaker": "Odd Old Man",
         "text": "You see, there is an empire of darkness where eternity dies...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2735,7 +3144,12 @@
         "speaker": "Odd Old Man",
         "text": "A stranger in shadow with a black mask under their skin....",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2743,7 +3157,12 @@
         "speaker": "Odd Old Man",
         "text": "A song so loud that you only hear silence....",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2751,7 +3170,12 @@
         "speaker": "Odd Old Man",
         "text": "This... is... inevitable... And this... is...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2759,7 +3183,12 @@
         "speaker": "Odd Old Man",
         "text": "Hmm... I don't really remember what came after that... It was probably nothing anyway. Just one of my students playing around.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2767,7 +3196,12 @@
         "speaker": "Odd Old Man",
         "text": "Anyway, I'm sure you've got better things to be doing than chatting away to an old man like me. I do love visitors though, so please do take these as a thank you for the company.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2775,7 +3209,12 @@
         "speaker": "Odd Old Man",
         "text": "Also, do let me know if you find yourself in need of any help when it comes to bones, given I now seem to have them in plentiful supply... But anyway, all the best, friend.",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2812,7 +3251,12 @@
         "speaker": "Odd Old Man",
         "text": "...",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2828,7 +3272,12 @@
         "speaker": "Odd Old Man",
         "text": "You know what... I agree! Let's kill [her/him/them]!",
         "speaker_ids": [
-          1259
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
         ]
       },
       {
@@ -2959,6 +3408,68 @@
         "text": "We... will watch...",
         "styled": "<col=000080>We... will watch...</col>",
         "id": "4jDZ61"
+      }
+    ],
+    "9AEMLT": [
+      {
+        "player": "I think I lost that helmet you gave me."
+      },
+      {
+        "type": "line",
+        "speaker": "Odd Old Man",
+        "text": "Hmm... I don't remember giving you a helmet... but it does seem like I have quite a few around here. I don't see why you can't have one.",
+        "speaker_ids": [
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
+        ]
+      },
+      {
+        "type": "message",
+        "text": "The Odd Old Man gives you another ram skull helm.",
+        "id": "vPp1zr"
+      },
+      {
+        "player": "Thanks!"
+      },
+      {
+        "type": "jump",
+        "reference": "other",
+        "id": "3ew2N0"
+      }
+    ],
+    "x6B1WN": [
+      {
+        "player": "I think I lost that sack you gave me."
+      },
+      {
+        "type": "line",
+        "speaker": "Odd Old Man",
+        "text": "Hmm... I don't remember giving you a sack... but it does seem like I have quite a few around here. I don't see why you can't have one.",
+        "speaker_ids": [
+          1259,
+          16894,
+          16895,
+          16896,
+          16915,
+          16916
+        ]
+      },
+      {
+        "type": "message",
+        "text": "The Odd Old Man gives you another bonesack.",
+        "id": "_9JGe-"
+      },
+      {
+        "player": "Thanks!"
+      },
+      {
+        "type": "jump",
+        "reference": "other",
+        "id": "_R1cJD"
       }
     ]
   }

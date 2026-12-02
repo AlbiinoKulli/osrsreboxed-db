@@ -1237,6 +1237,9 @@
             "type": "message",
             "text": "The blacksmith tries to give you a damaged axe, but you don't have enough room to take it.",
             "id": "Jw_B83"
+          },
+          {
+            "type": "end"
           }
         ],
         "id": "wJL8nr"
@@ -1419,22 +1422,20 @@
               {
                 "type": "message",
                 "text": "Nezketi hands you an empty cup - presumably his vessel of choice.",
+                "id": "MKmsN9"
+              },
+              {
+                "type": "condition",
+                "text": "If the player doesn't have enough inventory space",
                 "steps": [
                   {
-                    "type": "condition",
-                    "text": "If the player doesn't have enough inventory space",
-                    "steps": [
-                      {
-                        "player": "You'll have to just give me a moment to make some space for it."
-                      },
-                      {
-                        "type": "end"
-                      }
-                    ],
-                    "id": "m0_j_t"
+                    "player": "You'll have to just give me a moment to make some space for it."
+                  },
+                  {
+                    "type": "end"
                   }
                 ],
-                "id": "MKmsN9"
+                "id": "fzA2yb"
               },
               {
                 "type": "line",
@@ -1555,7 +1556,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-05023b547b5de8eb"
+                    "branch": "jump-48c80c8f0cd8a5fb"
                   }
                 ]
               }
@@ -1570,7 +1571,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-700d6130974797b1"
+                    "branch": "jump-163deb36e016055c"
                   }
                 ]
               }
@@ -3105,7 +3106,7 @@
         "type": "end"
       }
     ],
-    "jump-05023b547b5de8eb": [
+    "jump-48c80c8f0cd8a5fb": [
       {
         "player": "I can get you some tea."
       },
@@ -3121,22 +3122,20 @@
       {
         "type": "message",
         "text": "Nezketi hands you an empty cup - presumably his vessel of choice.",
+        "id": "MKmsN9"
+      },
+      {
+        "type": "condition",
+        "text": "If the player doesn't have enough inventory space",
         "steps": [
           {
-            "type": "condition",
-            "text": "If the player doesn't have enough inventory space",
-            "steps": [
-              {
-                "player": "You'll have to just give me a moment to make some space for it."
-              },
-              {
-                "type": "end"
-              }
-            ],
-            "id": "m0_j_t"
+            "player": "You'll have to just give me a moment to make some space for it."
+          },
+          {
+            "type": "end"
           }
         ],
-        "id": "MKmsN9"
+        "id": "fzA2yb"
       },
       {
         "type": "line",
@@ -3205,7 +3204,7 @@
         ]
       }
     ],
-    "jump-700d6130974797b1": [
+    "jump-163deb36e016055c": [
       {
         "player": "Now's not the time for tea!"
       },
@@ -3217,6 +3216,9 @@
           14503,
           14506
         ]
+      },
+      {
+        "type": "end"
       }
     ],
     "jump-ed15c3a988366339": [

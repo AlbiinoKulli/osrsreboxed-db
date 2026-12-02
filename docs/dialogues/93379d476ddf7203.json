@@ -1,7 +1,107 @@
 {
   "default": "starting-out-talking-to-the-wanderer-or-using-a-full-waterskin-or-tinderbox-on-her",
   "variants": {
-    "starting-out-meeting-the-wanderer": [
+    "starting-out-meeting-the-wanderer-without-having-a-cat-with-you": [
+      {
+        "player": "Good day, wanderer."
+      },
+      {
+        "type": "line",
+        "speaker": "Wanderer",
+        "text": "Hello to you too, adventurer.",
+        "speaker_ids": [
+          4193,
+          4194,
+          11590
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Wanderer",
+        "text": "Hmm... You have the smell of cats about you. Do you have one?",
+        "speaker_ids": [
+          4193,
+          4194,
+          11590
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "Yes, but I've not brought it with me. Cats are no adventurers.",
+            "steps": [
+              {
+                "player": "Yes, but I've not brought it with me. Cats are no adventurers."
+              },
+              {
+                "type": "line",
+                "speaker": "Wanderer",
+                "text": "Filthy nasty creatures! Don't ever bring one near me!",
+                "speaker_ids": [
+                  4193,
+                  4194,
+                  11590
+                ]
+              },
+              {
+                "player": "Um okay..."
+              }
+            ]
+          },
+          {
+            "text": "No, I don't like cats. They're nasty cruel creatures.",
+            "steps": [
+              {
+                "type": "missing",
+                "id": "4GHuz9"
+              }
+            ]
+          },
+          {
+            "text": "Why do you ask?",
+            "steps": [
+              {
+                "player": "Why do you ask?"
+              },
+              {
+                "type": "line",
+                "speaker": "Wanderer",
+                "text": "Oh no reason whatsoever...",
+                "speaker_ids": [
+                  4193,
+                  4194,
+                  11590
+                ]
+              },
+              {
+                "type": "line",
+                "speaker": "Wanderer",
+                "text": "Except that I hate cats! Don't ever bring one near me!",
+                "speaker_ids": [
+                  4193,
+                  4194,
+                  11590
+                ]
+              },
+              {
+                "player": "Um okay..."
+              }
+            ]
+          },
+          {
+            "text": "I have no time for idle chit chat. I've got to go.",
+            "steps": [
+              {
+                "type": "missing",
+                "id": "_xrP-I"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "starting-out-meeting-the-wanderer-while-having-a-cat-with-you": [
       {
         "player": "Good day, wanderer."
       },
@@ -19,6 +119,26 @@
         "type": "line",
         "speaker": "Cat",
         "text": "Hiss!",
+        "speaker_ids": [
+          1619,
+          1620,
+          1621,
+          1622,
+          1623,
+          1624,
+          6662,
+          6663,
+          6664,
+          6665,
+          6666,
+          6667
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Cat",
+        "text": "Hiss!",
+        "presentation": "overhead",
         "speaker_ids": [
           1619,
           1620,
@@ -73,7 +193,7 @@
       {
         "type": "message",
         "text": "You pick up your cat.",
-        "id": "Pu6Za8"
+        "id": "h5livf"
       },
       {
         "player": "Okay, now where is this passage?"
@@ -183,10 +303,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "2Kj9yw"
+                    "id": "J5r1Om"
                   }
                 ],
-                "id": "pnKe_x"
+                "id": "hytWZF"
               },
               {
                 "type": "condition",
@@ -196,7 +316,7 @@
                     "player": "Okay, I'll get you your supplies."
                   }
                 ],
-                "id": "aP6wOy"
+                "id": "uMMLqe"
               }
             ],
             "hook": "quest:icthlarin-s-little-helper:start",
@@ -620,14 +740,24 @@
       {
         "type": "line",
         "speaker": "Jex",
-        "text": "I will not speak with a defiler of the dead. Be gone!"
+        "text": "I will not speak with a defiler of the dead. Be gone!",
+        "speaker_ids": [
+          3875,
+          11562,
+          11563
+        ]
       }
     ],
     "city-of-the-dead-talking-to-jex-attempting-to-climb-down-the-nearby-ladder": [
       {
         "type": "line",
         "speaker": "Jex",
-        "text": "Hey! You don't have permission to go down there."
+        "text": "Hey! You don't have permission to go down there.",
+        "speaker_ids": [
+          3875,
+          11562,
+          11563
+        ]
       }
     ],
     "city-of-the-dead-talking-to-a-worker": [
@@ -1009,7 +1139,7 @@
     ],
     "figuring-out-what-on-gielinor-is-going-on-flashback-1-touching-the-door-of-klenter-s-pyramid-attempting-to-climb-up-the-ladder-during-the-flashback": [
       {
-        "player": "I must get to the heard of the pyramid..."
+        "player": "I must get to the heart of the pyramid..."
       },
       {
         "type": "choice",
@@ -1030,6 +1160,11 @@
             "steps": []
           }
         ]
+      }
+    ],
+    "figuring-out-what-on-gielinor-is-going-on-flashback-1-touching-the-door-of-klenter-s-pyramid-trying-to-jump-the-gap-without-enough-run-energy": [
+      {
+        "player": "I need to rest a little before I make the jump."
       }
     ],
     "figuring-out-what-on-gielinor-is-going-on-flashback-1-touching-the-door-of-klenter-s-pyramid-solving-the-puzzle": [
@@ -2908,43 +3043,6 @@
         ]
       }
     ],
-    "putting-things-right-talking-to-jex-after-being-told-to-return-the-jar": [
-      {
-        "player": "Hello."
-      },
-      {
-        "type": "line",
-        "speaker": "Jex",
-        "text": "Hello there. Welcome to the Temple of the Lesser Gods."
-      },
-      {
-        "type": "choice",
-        "options": [
-          {
-            "text": "Could you tell me more about the lesser gods?",
-            "steps": [
-              {
-                "type": "reference",
-                "target": "Transcript:Jex",
-                "section": "",
-                "text": "(Continues in Transcript:Jex)",
-                "id": "81LRvY",
-                "resolved": false,
-                "page_available": true
-              }
-            ]
-          },
-          {
-            "text": "I'd better get going.",
-            "steps": [
-              {
-                "player": "I'd better get going."
-              }
-            ]
-          }
-        ]
-      }
-    ],
     "putting-things-right-talking-to-the-sphinx-after-being-told-to-return-the-jar": [
       {
         "type": "condition",
@@ -3244,6 +3342,11 @@
     "putting-things-right-attempting-to-take-a-jar-again": [
       {
         "player": "I've already caused enough trouble over these jars. I'll just leave them alone."
+      }
+    ],
+    "putting-things-right-attempting-to-loot-the-sarcophagus": [
+      {
+        "player": "I think I've done enough grave robbing."
       }
     ],
     "putting-things-right-talking-to-a-priest-after-returning-the-jar": [
@@ -4252,6 +4355,9 @@
               4203,
               5289
             ]
+          },
+          {
+            "type": "end"
           }
         ],
         "id": "Tl8pfv"

@@ -686,6 +686,17 @@
                               },
                               {
                                 "type": "condition",
+                                "text": "If the player doesn't have climbing boots in their inventory:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "TtOamw"
+                                  }
+                                ],
+                                "id": "0LAcgY"
+                              },
+                              {
+                                "type": "condition",
                                 "text": "If the player doesn't have an iron bar in their inventory:",
                                 "steps": [
                                   {
@@ -694,6 +705,17 @@
                                   }
                                 ],
                                 "id": "BRhCHm"
+                              },
+                              {
+                                "type": "condition",
+                                "text": "If the player has climbing boots and an iron bar in their inventory:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "9Sryl9"
+                                  }
+                                ],
+                                "id": "wED-TN"
                               }
                             ]
                           },
@@ -929,6 +951,17 @@
                               },
                               {
                                 "type": "condition",
+                                "text": "If the player doesn't have climbing boots in their inventory:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "TtOamw"
+                                  }
+                                ],
+                                "id": "0LAcgY"
+                              },
+                              {
+                                "type": "condition",
                                 "text": "If the player doesn't have an iron bar in their inventory:",
                                 "steps": [
                                   {
@@ -937,6 +970,17 @@
                                   }
                                 ],
                                 "id": "BRhCHm"
+                              },
+                              {
+                                "type": "condition",
+                                "text": "If the player has climbing boots and an iron bar in their inventory:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "9Sryl9"
+                                  }
+                                ],
+                                "id": "wED-TN"
                               }
                             ]
                           },
@@ -1705,6 +1749,24 @@
         "id": "y6p26p"
       }
     ],
+    "TtOamw": [
+      {
+        "player": "I don't have them on me."
+      },
+      {
+        "type": "line",
+        "speaker": "Dunstan",
+        "text": "Anything else before I get on with my work?",
+        "speaker_ids": [
+          4105
+        ]
+      },
+      {
+        "type": "jump",
+        "reference": "previous2",
+        "id": "HNNubm"
+      }
+    ],
     "KNCrM9": [
       {
         "type": "line",
@@ -1726,6 +1788,41 @@
         "type": "jump",
         "reference": "previous2",
         "id": "QQ7GCB"
+      }
+    ],
+    "9Sryl9": [
+      {
+        "type": "message",
+        "text": "You give Dunstan an Iron bar and the climbing boots.",
+        "id": "MIrhyS"
+      },
+      {
+        "type": "message",
+        "text": "You give Dunstan an Iron bar and the climbing boots.",
+        "id": "eRbaN5"
+      },
+      {
+        "type": "message",
+        "text": "Dunstan has given you the Spiked boots.",
+        "id": "zOtCaZ"
+      },
+      {
+        "type": "message",
+        "text": "Dunstan has given you the Spiked boots.",
+        "id": "5o0njP"
+      },
+      {
+        "type": "line",
+        "speaker": "Dunstan",
+        "text": "Anything else before I get on with my work?",
+        "speaker_ids": [
+          4105
+        ]
+      },
+      {
+        "type": "jump",
+        "reference": "previous2",
+        "id": "8MiG2z"
       }
     ],
     "P5tfAL": [

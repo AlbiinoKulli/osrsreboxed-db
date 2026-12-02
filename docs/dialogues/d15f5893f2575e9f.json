@@ -3529,7 +3529,7 @@
                                           },
                                           {
                                             "type": "condition",
-                                            "text": "(If the player with the Guardians of Armadyl:)",
+                                            "text": "(If the player sided with the Guardians of Armadyl:)",
                                             "action_source": "text",
                                             "steps": [
                                               {
@@ -3537,7 +3537,7 @@
                                                 "branch": "8-MPbm"
                                               }
                                             ],
-                                            "id": "rH46G-"
+                                            "id": "TXXQoY"
                                           },
                                           {
                                             "type": "condition",
@@ -8015,7 +8015,7 @@
                                           },
                                           {
                                             "type": "condition",
-                                            "text": "(If the player with the Guardians of Armadyl:)",
+                                            "text": "(If the player sided with the Guardians of Armadyl:)",
                                             "action_source": "text",
                                             "steps": [
                                               {
@@ -8023,7 +8023,7 @@
                                                 "branch": "8-MPbm"
                                               }
                                             ],
-                                            "id": "rH46G-"
+                                            "id": "TXXQoY"
                                           },
                                           {
                                             "type": "condition",
@@ -13315,6 +13315,16 @@
         ]
       }
     ],
+    "finishing-up-using-an-item-on-arnold": [
+      {
+        "type": "line",
+        "speaker": "Arnold Lydspor",
+        "text": "Thanking you kindly, but no. I not have need for that now.",
+        "speaker_ids": [
+          4293
+        ]
+      }
+    ],
     "finishing-up-talking-to-franklin": [
       {
         "type": "line",
@@ -15364,7 +15374,7 @@
                   },
                   {
                     "type": "condition",
-                    "text": "(If the player with the Guardians of Armadyl:)",
+                    "text": "(If the player sided with the Guardians of Armadyl:)",
                     "action_source": "text",
                     "steps": [
                       {
@@ -15392,7 +15402,7 @@
                         ]
                       }
                     ],
-                    "id": "rH46G-"
+                    "id": "TXXQoY"
                   },
                   {
                     "type": "condition",

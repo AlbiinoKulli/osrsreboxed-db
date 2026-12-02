@@ -544,7 +544,7 @@
         "id": "DwCo3n"
       }
     ],
-    "ancient-wyvern-shield": [
+    "reclaiming-equipped-dragonfire-shields": [
       {
         "npc": "This shield turned up, recently... I believe it belongs to you."
       },
@@ -555,18 +555,18 @@
           {
             "type": "message",
             "text": "Oziach hands you your Members object.",
-            "id": "kTtCK-"
+            "id": "Pzu-Xd"
           },
           {
             "type": "end"
           }
         ],
-        "id": "0q2b1n"
+        "id": "4mkhNG"
       },
       {
         "type": "message",
         "text": "Oziach hands you your Ancient wyvern shield.",
-        "id": "L1gkhS"
+        "id": "jKsNOM"
       }
     ]
   },

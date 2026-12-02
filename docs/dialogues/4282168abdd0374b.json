@@ -1857,7 +1857,8 @@
                 "speaker": "Smithing apprentice",
                 "text": "Well, as it happens I've been practicing making rings recently! Why?",
                 "speaker_ids": [
-                  3224
+                  3224,
+                  16806
                 ]
               },
               {
@@ -1868,7 +1869,8 @@
                 "speaker": "Smithing apprentice",
                 "text": "You know... They were just going to be smelted back down and reforged. I guess I can spare a few.",
                 "speaker_ids": [
-                  3224
+                  3224,
+                  16806
                 ]
               },
               {
@@ -1893,7 +1895,8 @@
         "speaker": "Smithing apprentice",
         "text": "You know, I just finished making another lot! Practice makes perfect.",
         "speaker_ids": [
-          3224
+          3224,
+          16806
         ]
       },
       {
@@ -1904,7 +1907,8 @@
         "speaker": "Smithing apprentice",
         "text": "I think I could do that... It is Christmas, after all!",
         "speaker_ids": [
-          3224
+          3224,
+          16806
         ]
       },
       {

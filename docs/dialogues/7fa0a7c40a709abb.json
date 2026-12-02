@@ -20,7 +20,8 @@
         "speaker": "Grim Reaper",
         "text": "You may be able to wander around other people's houses, but I shall not allow it.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -38,7 +39,8 @@
         "speaker": "Grim Reaper",
         "text": "Speak, mortal.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -49,7 +51,8 @@
         "speaker": "Grim Reaper",
         "text": "I need no title.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -60,7 +63,8 @@
         "speaker": "Grim Reaper",
         "text": "My house. You have found yourself here because I deem it necessary.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -71,7 +75,8 @@
         "speaker": "Grim Reaper",
         "text": "Long have I had a servant performing tasks as instructed. He left my service to pass on in death. Such a role is to be replaced.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -82,7 +87,8 @@
         "speaker": "Grim Reaper",
         "text": "Eager assumptions shall bring you regret, human. A worthy soul has already been picked for the position. My house is open now as various things need attending to before the transition can take place.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -93,7 +99,8 @@
         "speaker": "Grim Reaper",
         "text": "Interpret as you will, mortal.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -110,7 +117,8 @@
                 "speaker": "Grim Reaper",
                 "text": "Proceeding as instructed is the best way to survive here, human. I can always see you, and I can speak with you whenever I wish as this is my domain. Go to the garden for further instructions.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -129,7 +137,8 @@
                 "speaker": "Grim Reaper",
                 "text": "So be it. Let me hasten your exit.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               }
             ]
@@ -146,7 +155,8 @@
         "speaker": "Grim Reaper",
         "text": "Evidently.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -157,7 +167,8 @@
         "speaker": "Grim Reaper",
         "text": "Repetition should not be necessary here. Go to the garden for further instructions.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -243,7 +254,8 @@
         "speaker": "Grim Reaper",
         "text": "You have found my garden I see.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -254,7 +266,8 @@
         "speaker": "Grim Reaper",
         "text": "It is not your concern. Whilst in my domain you shall never be far from my gaze.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -265,7 +278,8 @@
         "speaker": "Grim Reaper",
         "text": "My last servant died in here. His skull still remains and you must bring it out to prevent my next servant getting the wrong impression.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -276,7 +290,8 @@
         "speaker": "Grim Reaper",
         "text": "That's not your business, mortal.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -304,7 +319,8 @@
         "speaker": "Grim Reaper",
         "text": "Don't concern yourself. I had instructed the gargoyles to take it from you.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -315,7 +331,8 @@
         "speaker": "Grim Reaper",
         "text": "Please proceed to the western-most room for your next task.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -331,7 +348,8 @@
         "speaker": "Grim Reaper",
         "text": "You may.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -342,7 +360,8 @@
         "speaker": "Grim Reaper",
         "text": "To the room to the west. Instructions await you there.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -355,7 +374,8 @@
         "speaker": "Grim Reaper",
         "text": "You need to listen more. Head to the western-most room, mortal.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       }
     ],
@@ -365,7 +385,8 @@
         "speaker": "Grim Reaper",
         "text": "You made it.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -376,7 +397,8 @@
         "speaker": "Grim Reaper",
         "text": "You definitely wouldn't be the first or last to die in this house.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -387,7 +409,8 @@
         "speaker": "Grim Reaper",
         "text": "If you search around the room you'll find various items. Could you kindly put them back where they belong? My diary is on the table, read this for some clues. If you tell anyone what you read, you shall die.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -607,7 +630,8 @@
         "speaker": "Grim Reaper",
         "text": "Looks like you've returned everything to their proper locations.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -618,7 +642,8 @@
         "speaker": "Grim Reaper",
         "text": "You're not finished yet, mortal. Please proceed upstairs and enter the room you find there.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -634,7 +659,8 @@
         "speaker": "Grim Reaper",
         "text": "Upstairs for your last task.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -647,7 +673,8 @@
         "speaker": "Grim Reaper",
         "text": "The last room.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -658,7 +685,8 @@
         "speaker": "Grim Reaper",
         "text": "As you can see, ahead of you is a course of a rather vicious design. I use it to keep my servants on their toes. Test it please.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -669,7 +697,8 @@
         "speaker": "Grim Reaper",
         "text": "The course hasn't been used for some time. Just want to make sure it still all works.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -687,7 +716,8 @@
         "speaker": "Grim Reaper",
         "text": "That, you will see, was a pitfall trap. You need to walk around them.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -698,7 +728,8 @@
         "speaker": "Grim Reaper",
         "text": "Look closely and you should see the joins of the doors on the ground.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -719,7 +750,8 @@
         "speaker": "Grim Reaper",
         "text": "Again.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -730,7 +762,8 @@
         "speaker": "Grim Reaper",
         "text": "One more time around, just to be sure all is in order.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       }
     ],
@@ -745,7 +778,8 @@
         "speaker": "Grim Reaper",
         "text": "That is sufficient.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -756,7 +790,8 @@
         "speaker": "Grim Reaper",
         "text": "Come and speak with me downstairs.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -772,7 +807,8 @@
         "speaker": "Grim Reaper",
         "text": "Correct. You have completed my tasks as ordered, hence your time here is done.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -786,7 +822,8 @@
         "speaker": "Grim Reaper",
         "text": "Hmmm. Mortals and their goal-driven attitude. One thing that shall forever elude my understanding. As you wish, but trouble me no more.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -797,7 +834,8 @@
         "speaker": "Grim Reaper",
         "text": "Death will find you one day.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {

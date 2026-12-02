@@ -414,6 +414,41 @@
         ]
       }
     ],
+    "finding-filliman-talking-to-ulizius": [
+      {
+        "player": "Hello there."
+      },
+      {
+        "type": "line",
+        "speaker": "Ulizius",
+        "text": "What... Oh, don't creep up on me like that... I thought you were a Ghast!",
+        "speaker_ids": [
+          947
+        ]
+      },
+      {
+        "player": "Can I go through the gate please?"
+      },
+      {
+        "type": "line",
+        "speaker": "Ulizius",
+        "text": "Absolutely not! I've been given strict instructions not to let anyone through. It's just too dangerous. No one gets in without Drezels say so!",
+        "speaker_ids": [
+          947
+        ]
+      },
+      {
+        "player": "But I'm doing a quest for Drezel!"
+      },
+      {
+        "type": "line",
+        "speaker": "Ulizius",
+        "text": "Ok, on your way then!",
+        "speaker_ids": [
+          947
+        ]
+      }
+    ],
     "finding-filliman-entering-the-gate-to-mort-myre-swamp": [
       {
         "type": "action",
@@ -1700,6 +1735,19 @@
         "id": "L_2i2x"
       }
     ],
+    "talking-to-filliman-talking-to-drezel-after-showing-filliman-the-fungus": [
+      {
+        "player": "I've shown Filliman the fungus, but I'm not sure what to do now?"
+      },
+      {
+        "type": "line",
+        "speaker": "Drezel",
+        "text": "Well, what does he need now? Has he asked for any other things? What does it take to become a Nature Spirit?",
+        "speaker_ids": [
+          9636
+        ]
+      }
+    ],
     "talking-to-filliman-brown-stone": [
       {
         "type": "condition",
@@ -1768,6 +1816,25 @@
           }
         ],
         "id": "mdfjrS"
+      },
+      {
+        "type": "condition",
+        "text": "If the player uses the mirror on the grey stone:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Filliman Tarlock",
+            "text": "Hmm, that doesn't seem quite right.",
+            "speaker_ids": [
+              943,
+              944
+            ]
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "iKzaOL"
       },
       {
         "type": "condition",
@@ -2055,6 +2122,11 @@
                   },
                   {
                     "npc": "Why, I will give it my blessings so that the very swamp in which you stand will blossom and bloom!"
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "initial",
+                    "id": "IEGMeC"
                   }
                 ]
               },
@@ -2086,6 +2158,19 @@
           }
         ],
         "id": "2oikWY"
+      }
+    ],
+    "entering-filliman-s-grove-talking-to-drezel": [
+      {
+        "player": "Hi again. Filliman has turned into the Nature Spirit. I've just gotten the Silver sickle that he asked me to get. He says he's going to bless it!"
+      },
+      {
+        "type": "line",
+        "speaker": "Drezel",
+        "text": "Well, that's great! You'd best take it to him then with all haste!",
+        "speaker_ids": [
+          9636
+        ]
       }
     ],
     "entering-filliman-s-grove-talking-to-filliman-inside-his-grotto-again": [
@@ -2268,7 +2353,7 @@
         ]
       }
     ],
-    "entering-filliman-s-grove-talking-to-drezel": [
+    "entering-filliman-s-grove-talking-to-drezel-2": [
       {
         "player": "Hiya, I'm a mighty Ghast killer! I've killed [X] so far!"
       },
@@ -2299,7 +2384,7 @@
             "type": "end"
           }
         ],
-        "id": "K2IGzA"
+        "id": "0jNdJZ"
       },
       {
         "type": "condition",
@@ -2317,11 +2402,11 @@
             "type": "end"
           }
         ],
-        "id": "GsoRjC"
+        "id": "RoTPhE"
       },
       {
         "type": "condition",
-        "text": "If the player has killed 3 ghass:",
+        "text": "If the player has killed 3 ghasts:",
         "steps": [
           {
             "type": "line",
@@ -2332,7 +2417,7 @@
             ]
           }
         ],
-        "id": "NKEtbc"
+        "id": "wj-m1_"
       }
     ],
     "fighting-the-ghasts": [

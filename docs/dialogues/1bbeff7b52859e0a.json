@@ -1,30 +1,39 @@
 {
   "branches": {
-    "jump-7bee9def6a46d52d": [
+    "jump-bf9e7322f4a6f2dd": [
       {
         "player": "Do you know how many lizardmen I've killed?"
       },
       {
-        "npc": "The Shayzien records say you've killed [number] lizardmen since they began tracking your kills. [number] were lizardman shamans."
+        "type": "condition",
+        "text": "If the player hasn't killed any lizardmen",
+        "steps": [
+          {
+            "npc": "We haven't seen you kill any lizardmen yet."
+          }
+        ],
+        "id": "6qm7TL"
+      },
+      {
+        "type": "condition",
+        "text": "If the player has killed lizardmen",
+        "steps": [
+          {
+            "npc": "The Shayzien records say you've killed [number] lizardmen since they began tracking your kills. [number] were lizardman shamans."
+          }
+        ],
+        "id": "gj4Iai"
       },
       {
         "type": "end"
+      }
+    ],
+    "jump-e9d6f5a1b5af45db": [
+      {
+        "player": "I'll leave you to it."
       },
       {
-        "type": "choice",
-        "options": [
-          {
-            "text": "I'll leave you to it.",
-            "steps": [
-              {
-                "player": "I'll leave you to it."
-              },
-              {
-                "type": "end"
-              }
-            ]
-          }
-        ]
+        "type": "end"
       }
     ]
   },
@@ -37,6 +46,11 @@
           "steps": [
             {
               "npc": "I don't understand why the Captain is always happy."
+            },
+            {
+              "type": "jump",
+              "reference": "continue",
+              "id": "wWVDHC"
             }
           ]
         },
@@ -45,6 +59,11 @@
           "steps": [
             {
               "npc": "I hope we get to leave this place soon."
+            },
+            {
+              "type": "jump",
+              "reference": "continue",
+              "id": "KXMXOR"
             }
           ]
         },
@@ -53,15 +72,15 @@
           "steps": [
             {
               "npc": "I'm hungry..."
+            },
+            {
+              "type": "jump",
+              "reference": "continue",
+              "id": "W80Phv"
             }
           ]
         }
       ]
-    },
-    {
-      "type": "jump",
-      "reference": "continue",
-      "id": "5OrGJ0"
     },
     {
       "type": "choice",
@@ -82,24 +101,27 @@
                   "text": "Do you know how many lizardmen I've killed?",
                   "steps": [
                     {
-                      "player": "Do you know how many lizardmen I've killed?"
-                    },
-                    {
-                      "npc": "The Shayzien records say you've killed [number] lizardmen since they began tracking your kills. [number] were lizardman shamans."
-                    },
-                    {
-                      "type": "end"
-                    },
-                    {
-                      "type": "choice",
-                      "options": [
+                      "type": "jump",
+                      "id": "a7m4Ud",
+                      "steps": [
                         {
-                          "text": "I'll leave you to it.",
-                          "steps": [
-                            {
-                              "player": "I'll leave you to it."
-                            }
-                          ]
+                          "type": "call",
+                          "branch": "jump-bf9e7322f4a6f2dd"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "text": "I'll leave you to it.",
+                  "steps": [
+                    {
+                      "type": "jump",
+                      "id": "V_-L71",
+                      "steps": [
+                        {
+                          "type": "call",
+                          "branch": "jump-e9d6f5a1b5af45db"
                         }
                       ]
                     }
@@ -113,14 +135,27 @@
           "text": "Do you know how many lizardmen I've killed?",
           "steps": [
             {
-              "type": "jump",
-              "id": "p9oD-x",
+              "player": "Do you know how many lizardmen I've killed?"
+            },
+            {
+              "type": "condition",
+              "text": "If the player hasn't killed any lizardmen",
               "steps": [
                 {
-                  "type": "call",
-                  "branch": "jump-7bee9def6a46d52d"
+                  "npc": "We haven't seen you kill any lizardmen yet."
                 }
-              ]
+              ],
+              "id": "6qm7TL"
+            },
+            {
+              "type": "condition",
+              "text": "If the player has killed lizardmen",
+              "steps": [
+                {
+                  "npc": "The Shayzien records say you've killed [number] lizardmen since they began tracking your kills. [number] were lizardman shamans."
+                }
+              ],
+              "id": "gj4Iai"
             }
           ]
         },

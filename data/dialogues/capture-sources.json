@@ -20,11 +20,11 @@
     ]
   },
   "Crab Quest": {
-    "revision": 15340855,
+    "revision": 15391565,
     "reason": "Wording as the revision 241 capture sends it: the crab's line after the last correct shell, 'practice' in the six-leader prompt and 'anyway' in the demonstration's close.",
     "sources": [
       "RSProx capture 20261103T014803-ee79c12 (revision 241, SHA-256 f6a1ff253c796975ea47099405aeb5b063a42191bc8b4961b79220cb584ce7f2)",
-      "Transcript:Crab Quest revision 15340855 as cached; all other lines are parsed unchanged"
+      "Transcript:Crab Quest revision 15391565 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -47,11 +47,11 @@
     ]
   },
   "Twilight's Promise": {
-    "revision": 15319500,
+    "revision": 15403483,
     "reason": "Wording as the revision 242 capture sends it: the comma after 'Well' and 'Hey' the Wiki drops, 'Colosseum' and 'the Fortis Spark', and the ending a player who can't yet start The Heart of Darkness gets (Itzla's 'I'm not sure... yet' and 'Timoiva for now', the quest completing after it). The Wiki's ending becomes the branch for a player who meets the requirements.",
     "sources": [
       "RSProx capture 20261109T221430-5ab63b4 (revision 242, SHA-256 ed6af935977bd7d51c1f3333db8a099f892e46113f3943a7f62d4a16ae88d313, ticks 1103-2794; the account is below The Heart of Darkness's Slayer requirement)",
-      "Transcript:Twilight's Promise revision 15319500 as cached; all other lines are parsed unchanged. Lines 281, 344 and 617 share the Wiki's missing comma but the capture doesn't play them, so they stay as cached"
+      "Transcript:Twilight's Promise revision 15403483 as cached; all other lines are parsed unchanged. Lines 281, 344 and 617 share the Wiki's missing comma but the capture doesn't play them, so they stay as cached"
     ],
     "lines": [
       {
@@ -246,11 +246,11 @@
     ]
   },
   "Sea Slug": {
-    "revision": 15329039,
+    "revision": 15395161,
     "reason": "Sea Slug as the revision 242 capture plays it: Bailey's torch comes with the 'Bailey gives you a torch.' item box on the free-space branch too (tick 248), Kennith's after-the-wall lines play once, not twice (ticks 348-353), and the crane refuses with 'I need to get closer to use that.' (tick 365).",
     "sources": [
       "RSProx capture 20261110T112750-5ab63b4 (revision 242, SHA-256 696da40a03458213624bd29a54501b5791b0a7a4d06dea3aea1c28315509deeb, the whole quest, ticks 12-450)",
-      "Transcript:Sea Slug revision 15329039 as cached; all other lines are parsed unchanged"
+      "Transcript:Sea Slug revision 15395161 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -261,22 +261,22 @@
         ]
       },
       {
-        "line": 315,
+        "line": 318,
         "sha256": "d83dbb9a0f7e958fa03033e4a1547160ed3e39f8e2136aa1f3c841226f4ff22a",
         "text": ""
       },
       {
-        "line": 316,
+        "line": 319,
         "sha256": "ba14a3552bd94aaab37c5d5e861c4f17a9c2f9ce8a5fb818f096a9d6564e2cf3",
         "text": ""
       },
       {
-        "line": 317,
+        "line": 320,
         "sha256": "ed0686e765a44917c0465a9fa2730bd5e7997ba18a8e4deff5e6e5a7b981948b",
         "text": ""
       },
       {
-        "line": 329,
+        "line": 332,
         "sha256": "45a65e8e433a44cfeba3daf7f4e2dddf4d1c3af1c3afdd5529c47960db0a1720",
         "text": "** {{mes|I need to get closer to use that.}}"
       }
@@ -356,11 +356,11 @@
     ]
   },
   "Plague City": {
-    "revision": 15321974,
+    "revision": 15387308,
     "reason": "Jethick and the clerk as the revision 242 capture plays them: Jethick's first talk with the picture opens with the king conversation of his no-picture talk (ticks 372-380); talking to him again before the book is delivered, he still offers the book (ticks 397-405); the clerk's menu after 'Rather you than me!' also offers 'This is urgent though! Someone's been kidnapped!' (ticks 597-602).",
     "sources": [
       "RSProx capture 20261110T113734-5ab63b4 (revision 242, ca4560efdf95fffaa803b8a37a98b5cecd1ea6bad8b4dc9c7d5c2d2951f99587-256 ca4560efdf95fffaa803b8a37a98b5cecd1ea6bad8b4dc9c7d5c2d2951f99587)",
-      "Transcript:Plague City revision 15321974 as cached; the inserted lines are the Wiki's own lines from its other sections, all other lines are parsed unchanged"
+      "Transcript:Plague City revision 15387308 as cached; the inserted lines are the Wiki's own lines from its other sections, all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -733,11 +733,11 @@
     ]
   },
   "Wanted!": {
-    "revision": 15330436,
+    "revision": 15369370,
     "reason": "As the revision 242 capture plays the quest: Sir Amik's squire offer is one menu, 'What does being a Squire entail?', 'Yes please!' and 'No, not right now...', and the entail talk returns to the other two (the Wiki writes the entail lines at the menu's level, tick 608-631); and the captured wording of Sir Amik's 'Boss' line, 'deputised', Tiffy's 'old boy', Savant's 'was in the vicinity' and 'all-clear' lines and the Dorgeshuun reply.",
     "sources": [
       "RSProx capture 'Wanted!' (revision 242.1, recorded 2026-11-12) ticks 608-631, 658, 836, 977, 2550, 2827 and 3815",
-      "Transcript:Wanted! revision 15330436 as cached; all other lines are parsed unchanged"
+      "Transcript:Wanted! revision 15369370 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -1331,11 +1331,11 @@
     ]
   },
   "Nature Spirit": {
-    "revision": 15328806,
+    "revision": 15410883,
     "reason": "Nature Spirit as the revision 242 capture plays it: 'Start the Nature Spirit quest?', 'rude or anything', 'nature spirit', the player's fungus line and Filliman's later 'Hello again!' greeting before the same menu, 'What are the things that are needed again?', the puzzle's success answer in that menu, Filliman's 'Aha, yes' after the fungus and for an unused bloom spell scroll on the grey stone, the spaced '~' in the druid's spell and sickle boxes, and 'Ghast' in the pouch message.",
     "sources": [
       "RSProx capture NatureSpirit (revision 242.1, SHA-256 4af3abdc91ff8cd2d63ad9de20f875455a9260c08f4b8ffb77a16db1b259eb33, ticks 56, 553, 558, 933-979, 1005-1042, 1120, 1257)",
-      "Transcript:Nature Spirit revision 15328806 as cached; all other lines are parsed unchanged"
+      "Transcript:Nature Spirit revision 15410883 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -1344,17 +1344,17 @@
         "text": "*** {{tselect|Start the Nature Spirit quest?}}"
       },
       {
-        "line": 214,
+        "line": 223,
         "sha256": "9c52741fd948243dd2af4acc7264f286c2b096ede6896293fbc8f68873802951",
         "text": "*** '''Player:''' Being dead, what options do you think you have? I'm not trying to be rude or anything, but it's not like you have many options is it? I mean, it's either up or down for you isn't it?"
       },
       {
-        "line": 219,
+        "line": 228,
         "sha256": "2c4e69dd2c753c3195e9059f5b632314fe281e1cc5c3ef4130b531fd5914936b",
         "text": "*** '''Filliman Tarlock:''' In my former incarnation I was Filliman Tarlock, a great druid of some power. I spent many years in this place, which was once a forest and I would wish to protect it as a nature spirit."
       },
       {
-        "line": 303,
+        "line": 312,
         "sha256": "2f5ee8d06f2437e15a92ae811d0458d5bffea18c15c7287a2a6764b0697014e3",
         "text": "*** '''Filliman Tarlock:''' Did you manage to get something from nature?",
         "insert_before": [
@@ -1364,12 +1364,12 @@
         ]
       },
       {
-        "line": 304,
+        "line": 313,
         "sha256": "69be3e2bc98332448750b76046bff126056a6f3286bf3127590ed6b39052bbf0",
         "text": "*** {{tbox|pic=Mort myre fungus detail.png|You show the fungus to Filliman.}}"
       },
       {
-        "line": 305,
+        "line": 314,
         "sha256": "b611d2b73b57860f177726d74d59b1166a79d29e8010bcf91ca6242aa0caac73",
         "text": "*** '''Filliman Tarlock:''' Wonderful, the mushroom represents 'something from nature'. Now we need to work out what the other components of the spell are!",
         "insert_before": [
@@ -1377,7 +1377,7 @@
         ]
       },
       {
-        "line": 308,
+        "line": 317,
         "sha256": "132a24de218505679830280d99b28cb92409cc2f66c84c1da064dd2603fbb3ec",
         "text": "*** '''Filliman Tarlock:''' The three things are: 'Something with faith', 'something from nature' and 'something of the spirit-to-become freely given'.",
         "insert_before": [
@@ -1385,12 +1385,12 @@
         ]
       },
       {
-        "line": 322,
+        "line": 331,
         "sha256": "a288500c0ee59d848ad5af7b9176af72636af4d2f6ccaf78ff1cd401cb0da010",
         "text": "*** '''Filliman Tarlock:''' Oh really.. Have you placed all the items on the stones? Ok, well, lets try! {{colour|#0000ff|~ The druid attempts to cast a spell. ~}}"
       },
       {
-        "line": 326,
+        "line": 335,
         "sha256": "5cc3bba9b44f2e7d9d2259f05e703a246d285dcdf9eb8ab9e3a72ff93236f1b6",
         "text": "** {{topt|Could I have another bloom scroll please?}}",
         "insert_before": [
@@ -1400,7 +1400,7 @@
         ]
       },
       {
-        "line": 348,
+        "line": 361,
         "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
         "text": "** {{tact|end}}",
         "insert_before": [
@@ -1408,7 +1408,7 @@
         ]
       },
       {
-        "line": 357,
+        "line": 373,
         "sha256": "ac98db507182e1e02d2a18d3110af03e0113dc07bf281a32eafb982246641371",
         "text": "* {{tcond|If the player uses the used spell scroll on the grey stone:}}",
         "insert_before": [
@@ -1419,35 +1419,35 @@
         ]
       },
       {
-        "line": 373,
+        "line": 389,
         "sha256": "bac8e96898540075a2ccd729c5132192dd882df2b225e9f35c6fed9a6b9e44ac",
         "text": "** '''Filliman Tarlock:''' Oh really.. Have you placed all the items on the stones? Ok, well, lets try! {{colour|#0000ff|~ The druid attempts to cast a spell. ~}}"
       },
       {
-        "line": 378,
+        "line": 394,
         "sha256": "a62ec0f826c4e92d20f19b91b2cbc3b0f440295cef0f10a4f5b1518a0c1fdefc",
         "text": "** '''Filliman Tarlock:''' Oh really.. Have you placed all the items on the stones? Ok, well, lets try! {{colour|#0000ff|~ The druid attempts to cast a spell. ~}}"
       },
       {
-        "line": 439,
+        "line": 461,
         "sha256": "536a091e77dbdbbad00b63d3c90f908e2ad6b6e5379950d59866cd26b7bfa0fd",
         "text": "** {{tbox|pic=Silver sickle (b) detail.png|Your sickle has been blessed!  {{colour|#0000ff|~ If you lose the blessed sickle, you can bless ~ ~ a new sickle by dipping it in the grotto waters. ~}}}}"
       },
       {
-        "line": 494,
+        "line": 516,
         "sha256": "acba55e89a6bff997a85f2597f43a69a7f5e649825b065ea4a496d53a0fb59a9",
         "text": "** {{mes|The druid pouch makes the Ghast visible.}}"
       }
     ]
   },
   "The Fremennik Trials": {
-    "revision": 15263294,
+    "revision": 15417726,
     "reason": "The Fremennik Trials as the captures play it: Brundt's opening greeting, and his seven-vote acceptance before the reminder lines with its own end (the Wiki puts it after their end, so it could never play); Manni's 'Ah, I see', 'As you wish outerlander;' and 'I alsho' lines and the longhall's 'What was THAT?'; the tuning's 'Doh Ray Me So.' and 'Your lyre is perfectly tuned.'; the Champions' Guild ballad as sung; the performance's messages and Olaf's two separate lines in live's order; Koschei's overheads ('you made a mistake', 'What kind of person', the missing 'Hey outerlander! Let's see what you have!'); Thorvald's two missing lines after the fight; and the unicorn head's 'It's unusual because you removed it already!'.",
     "sources": [
       "RSProx capture local 1002236 (revision 242, SHA-256 3d50bf4cf26f6ae2187a4d18ca421271dc16c8685a056470735ca6fbca9a0bee, ticks 3093, 3266-3300, 5726-5752, 5812, 8412, 10284-10305)",
       "RSProx capture local 1001646 (revision 241, SHA-256 2084c0ff0cc3b29b49d9536592340a3acca38d8cf2a296037f65c5dc283e7409, ticks 2331, 2440, 2703-2709, 3145, 3163)",
       "RSProx capture local 1001364 (revision 241, SHA-256 b11b798e5c81ba86cffc56d6017262f21bde524e7fa44ef68e5f22fda5fed7e2, ticks 2714-2728)",
-      "Transcript:The Fremennik Trials revision 15263294 as cached; all other lines are parsed unchanged"
+      "Transcript:The Fremennik Trials revision 15417726 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -1786,43 +1786,16 @@
     ]
   },
   "Fairytale I - Growing Pains": {
-    "revision": 15315322,
-    "reason": "Fairytale I - Growing Pains as the revision 242 captures play it: Martin's 'have you noticed' menu before his offer, Dreven's two extra lines for the fifth gardener, a gardener asked again keeping the menu and the question before 'I've already told you everything I suspect.', the Godfather's Fairy Nuff line, 'in Zanaris', 'iz-a not', 'Right. Thanks again.' and Slim Louie as the busy-boss speaker, Fairy Nuff's 'What can I help you with then?', 'what can I help you with?', the symptoms-list and tempus fugit lines and 'Dark Wizards' tower', Zandar's thanks to Nuff, his details question, 'hmmm', 'ethereal' and his shorter Malignus answer, Malignius's 'What would you like to say?' menu, the skull answered from the 'asked again' menu, his split 'forgot to take notes' answer and the comma'd reminder, the Nature Spirit's menu after the blessing, and Nuff's and the Godfather's post-fight wording.",
+    "revision": 15411050,
+    "reason": "Fairytale I - Growing Pains as the revision 242 captures play it, where the Wiki still differs: a gardener asked again keeping the menu and the question before 'I've already told you everything I suspect.', 'Right. Thanks again.' and Slim Louie as the busy-boss speaker, Malignius's 'What would you like to say?' menu, the rest of his skull answer where the Wiki writes 'The rest is as above.', the Nature Spirit's menu after the blessing, and Nuff's post-fight wording. Revision 15411050 took up the other captured lines (Martin's menu, Dreven's lines, the Godfather's and Fairy Nuff's lines, Zandar's lines and shorter Malignus answer, Malignius's split answers), so they are no longer layered.",
     "sources": [
       "RSProx capture FairyTale1 (revision 242.1, SHA-256 a9d52c2ca369a298f03d241d649dfa57f3e375235ee80a7d91a3479db26b1735, ticks 126-171, 262-281, 376-393, 778-805, 1312-1393, 1450-1534, 1714-1751, 1939-2099, 2395-2466, 3241-3275, 4102-4181)",
       "RSProx capture 1001455 (revision 241.1, the user's own run, ticks 1919-1940, 2474-2525)",
-      "Transcript:Fairytale I - Growing Pains revision 15315322 as cached; all other lines are parsed unchanged"
+      "Transcript:Fairytale I - Growing Pains revision 15411050 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
-        "line": 36,
-        "sha256": "d1266e795679de02477eb5b1c7e453b0385a0695c6a9508ad0912be8e5f6d397",
-        "insert_before": [
-          "**** {{tselect|Select an Option}}",
-          "**** {{topt|Now that I think about it, you're right!}}",
-          "***** '''Player:''' Now that I think about it, you're right!",
-          "***** '''Martin the Master Gardener:''' I know I am. Depressing isn't it?",
-          "**** {{topt|No, can't say that I have.}}",
-          "***** '''Player:''' No, can't say that I have.",
-          "***** '''Martin the Master Gardener:''' That's not very observant of you."
-        ]
-      },
-      {
-        "line": 194,
-        "sha256": "3be287b8245f2ad4afb49ff1648e12b58e7bd24b2f0730bede1d2d0a3f944966",
-        "insert_before": [
-          "** '''Player:''' I have no idea what to do about any of it. I'm an adventurer, not a weather controller!"
-        ]
-      },
-      {
-        "line": 200,
-        "sha256": "e6cdfd32a51d8640a814150eec9c4ae867e84cf8b1a7ca39d56321243b1f8756",
-        "insert_before": [
-          "** '''[Gardener #5]:''' Surely if all of those things have been mentioned as catalysts to our problems it stands to reason that the fairies are actually the cause?"
-        ]
-      },
-      {
-        "line": 208,
+        "line": 217,
         "sha256": "ceed8461fec9f4b758bf2a0056f4c0bde72c5301a44a730c7f37410a27b8c2f9",
         "text": "** '''[Gardener]:''' I've already told you everything I suspect.",
         "insert_before": [
@@ -1834,12 +1807,12 @@
         ]
       },
       {
-        "line": 209,
+        "line": 218,
         "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
         "text": "** {{tact|end}}"
       },
       {
-        "line": 210,
+        "line": 219,
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "insert_before": [
           "* {{topt|quest=No|Would you look after my crops for me?}}",
@@ -1849,173 +1822,48 @@
         ]
       },
       {
-        "line": 268,
-        "sha256": "28376a259f2cd2b1e99a4cb0a4d18da3d750bd0ede8cc5ff03f5d8f00ff802cf",
-        "insert_before": [
-          "** '''Fairy Godfather:''' She is-a being cared for by-a Fairy Nuff, who lives-a just north of-a da bank."
-        ]
-      },
-      {
-        "line": 271,
-        "sha256": "80a82eb70694ef31bd7de479186507052438eea7bda3c641878e7aaec9fd316a",
-        "text": "** '''Fairy Godfather:''' A word-a of advice. You be-a careful not to cause da trouble for da folk while you are in Zanaris. Ciao."
-      },
-      {
-        "line": 282,
-        "sha256": "7f2c9f41d9731fea901135517bd3cdfb26e7e312f588feea4380381384b3b9df",
-        "text": "** '''Fairy Godfather:''' An eenteresting place to start... I am-a here, ze Queen Bee iz not. So my chair - eet iz-a here, her throne - eet iz-a not. Eez there anytheeng else? I ama a bizy fairy."
-      },
-      {
-        "line": 287,
+        "line": 299,
         "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
         "insert_before": [
           "** '''Player:''' Right. Thanks again."
         ]
       },
       {
-        "line": 290,
+        "line": 302,
         "sha256": "0f9ca3a86b79f5463fa90b01b00b42f9157069bc8004f650c9d95c8a5fa3aa1f",
         "text": "* '''Slim Louie:''' Da Boss is a busy fairy! He don' have time to talk to yous humans. Vamoose!"
       },
       {
-        "line": 298,
-        "sha256": "2ca91dec2538e294871ef99fb749ac0d3df7d94d43984b19a910845e4c0648e3",
-        "text": "* '''Player:''' Actually it's more a case of what can I help you with? I told the Fairy Godfather that I would help you find a cure for the Queen.",
-        "insert_before": [
-          "* '''Fairy Nuff:''' What can I help you with then?"
-        ]
-      },
-      {
-        "line": 320,
-        "sha256": "cd0d32da0a4f4ffdf589fab4a39155c1b2c11d3f5d37138d15a2c5cf4ae6245c",
-        "insert_before": [
-          "* '''Fairy Nuff:''' Here, I've written down a list of her symptoms."
-        ]
-      },
-      {
-        "line": 321,
-        "sha256": "21b5f579812e4c2b8f7122b5338c4fb467d106c94ff37549217103c2c03f3fd3",
-        "insert_before": [
-          "* '''Fairy Nuff:''' I have put her in a state of tempus fugit, that will slow time down for her, and thus prolong the amount of time that she remains alive."
-        ]
-      },
-      {
-        "line": 323,
-        "sha256": "bbf321abcd025b865963dba27a918e0fe24a0da2bce5d2627a564ec3247ba3b2",
-        "text": "* '''Fairy Nuff:''' I believe he now resides in the Dark Wizards' tower near Falador, and [player name], please hurry. I fear the Queen doesn't have much time left!"
-      },
-      {
-        "line": 338,
-        "sha256": "ca2a357955b800e54ecaef528f078470603897bc4a374e58f0eed027d47b9e1b",
-        "insert_before": [
-          "* '''Zandar Horfyre:''' How is she? I owe her a great deal, she saved me from a mortal injury I sustained when I was investigating the nature of Otherworldly beings. So, how can I help?"
-        ]
-      },
-      {
-        "line": 340,
-        "sha256": "995008ae66cc2f46ec031facd17a3e22f095d4f0cd13c972661c317634eb7aa4",
-        "text": "* '''Zandar Horfyre:''' You think the Tanglefoot is responsible? I don't see how that could be. A Tanglefoot will normally kill its victim outright...unless...hmmm...I wonder..."
-      },
-      {
-        "line": 341,
-        "sha256": "98cde1550229483b5ea722dd179f93532c41fe9100dcf0c11b576bb0afdacd0c",
-        "insert_before": [
-          "* '''Zandar Horfyre:''' I don't suppose you could give me more details about the Fairy Queen's condition, could you?"
-        ]
-      },
-      {
-        "line": 343,
-        "sha256": "61276a74a52b7ab6860c919c4bb103ed6c38b099f8ed45725af7fe0a690d61db",
-        "text": "** '''Zandar Horfyre:''' Hmm...yes...slow discorporation of ethereal body, eh? Hmm...I think I know what the problem might be."
-      },
-      {
-        "line": 351,
-        "sha256": "49f612b4ce1a8b019b32bcbfd3e6234b81ba2352280524ddb1e9469c5407b531",
-        "text": "** '''Zandar Horfyre:''' Yes, but if I were you I would seek Malignus{{sic}} Mortifer, the necromancer. He's been seen near Port Sarim with his followers recently. I believe he once fought a Tanglefoot."
-      },
-      {
-        "line": 352,
-        "sha256": "b74f0a287da86fb94dc866320c592671634d0c59dcb70c229bee80eae12749be",
-        "text": "** '''Player:''' Malignus{{sic}} Mortifer. Okay, thanks very much."
-      },
-      {
-        "line": 353,
-        "sha256": "15ac8b554581b2221b2a9d9061fb08a50fe2481b26ca25a7471f857c03e22394",
-        "text": ""
-      },
-      {
-        "line": 354,
-        "sha256": "16c1893207fc175b1013c8a48cf29bf625689dc1bcf061a9531d34d39e063f1a",
-        "text": ""
-      },
-      {
-        "line": 355,
-        "sha256": "abf8c5b598f007a7eb445bb97d2b213f28fe6753982cf7afa0487ed5a8bb8eda",
-        "text": ""
-      },
-      {
-        "line": 364,
+        "line": 380,
         "sha256": "51e25262af7bb5fbeeb9764abcba9fd654cd25d5c459621e29c6680452f28105",
         "text": "* {{tselect|What would you like to say?}}"
       },
       {
-        "line": 397,
+        "line": 413,
         "sha256": "51e25262af7bb5fbeeb9764abcba9fd654cd25d5c459621e29c6680452f28105",
         "text": "* {{tselect|What would you like to say?}}"
       },
       {
-        "line": 408,
-        "sha256": "51e25262af7bb5fbeeb9764abcba9fd654cd25d5c459621e29c6680452f28105",
-        "text": "* {{tselect|What would you like to say?}}"
-      },
-      {
-        "line": 402,
-        "sha256": "57d782e62d64b4a4d6c7dcd52a4f697c4aa2115e49673edbf2b849a7aa785f44",
-        "text": "*** '''Player:''' No, not yet.",
+        "line": 421,
+        "sha256": "72b3b625d13180fc038c4d4898b187bbdb7bfbee777b49a90a769a9e66d701d5",
+        "text": "*** {{tact|end}}",
         "insert_before": [
-          "** {{tcond|If the player has brought the skull:}}",
-          "*** '''Player:''' Yes, I have it right here.",
-          "*** '''Malignius Mortifer:''' Right then, to business. A Tanglefoot can not be harmed by might nor magic. The only weapon that can damage them are a pair of enchanted secateurs!",
           "*** '''Player:''' Where can I get a pair of these enchanted secateurs?",
           "*** '''Malignius Mortifer:''' You will have to make them... listen carefully and I'll tell you how.",
           "*** '''Malignius Mortifer:''' Obviously you will need a pair of secateurs, you will also need to gather [item 1], [item 2] and [item 3].",
           "*** '''Malignius Mortifer:''' Take them to the Nature Spirit and ask him to perform the ceremony of Phasma Phasmatis Natura.",
           "*** '''Player:''' Phasma Phasmatis Natura. Got it! Is that all?",
           "*** '''Malignius Mortifer:''' Yes, that's all. You'll be able to use those secateurs to kill the monster.",
-          "*** '''Player:''' Great, thanks very much.",
-          "*** {{tact|end}}",
-          "** {{tcond|If the player has not brought the skull:}}"
+          "*** '''Player:''' Great, thanks very much."
         ]
       },
       {
-        "line": 403,
-        "sha256": "a554bdf05487c241dbcc503b0392ccf2b247acbd65d2182a86e8ad36593cfb08",
-        "text": "*** '''Malignius Mortifer:''' Well come and talk to me once you have it."
+        "line": 429,
+        "sha256": "51e25262af7bb5fbeeb9764abcba9fd654cd25d5c459621e29c6680452f28105",
+        "text": "* {{tselect|What would you like to say?}}"
       },
       {
-        "line": 404,
-        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
-        "text": "*** {{tact|end}}"
-      },
-      {
-        "line": 416,
-        "sha256": "920b33707020042972e4850a66d42a9efae36c6d64c76bab03da7d72b300fc6a",
-        "text": "*** '''Malignius Mortifer:''' I guess so, forgot to take notes did you? Well, listen carefully this time."
-      },
-      {
-        "line": 417,
-        "sha256": "872beecfa64b0cd758e78d53394020b4212e6dbf438681949060a846d5432f9d",
-        "insert_before": [
-          "*** '''Malignius Mortifer:''' You will need to enchant a pair of secateurs. Only these can harm a Tanglefoot."
-        ]
-      },
-      {
-        "line": 420,
-        "sha256": "4745643ea82a70f4f820e518a57f8fb12f8dfda6b59ba96118dff424ed4811a7",
-        "text": "*** '''Malignius Mortifer:''' You will need a pair of secateurs, you will also need to gather [item 1], [item 2] and [item 3]."
-      },
-      {
-        "line": 452,
+        "line": 474,
         "sha256": "e8e55659e35bab9cfd8b63d0a8f72340aa173d8c48fa291e5cf672f2f0d2e359",
         "text": "** '''Player:''' I'm afraid I've lost the secateurs you enchanted.",
         "insert_before": [
@@ -2024,7 +1872,7 @@
         ]
       },
       {
-        "line": 453,
+        "line": 475,
         "sha256": "5f3d7b304e01f45d64a3fbbb9208dfc0eacf01b0e6265069270e43c0b5aa37cf",
         "text": "*** '''Nature Spirit:''' That's alright; if you bring me the components for the spell, I'll enchant another pair for you. Would you happen to have all of the required items for the ceremony with you now?",
         "insert_before": [
@@ -2035,26 +1883,21 @@
         ]
       },
       {
-        "line": 454,
+        "line": 476,
         "sha256": "9661a515adbf8b78cb0f1facbd7c101c70be9bd9e426d0cb99e9b13b8cf0f767",
         "text": "*** {{tact|above}}"
       },
       {
-        "line": 455,
+        "line": 477,
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "insert_before": [
           "* {{topt|No reason, really.}}"
         ]
       },
       {
-        "line": 476,
+        "line": 500,
         "sha256": "2d71582802968f0c81881120ec45ae310611132d1c46a22c1685bdf6ca350083",
         "text": "* '''Fairy Nuff:''' That's fantastic! You'd better take them to the Fairy Godfather though, he'd be cross if he knew you brought them to me first, but come back to me once the queen has had a chance to recover. I'm sure she'll want to thank you personally."
-      },
-      {
-        "line": 482,
-        "sha256": "4270475501b4bd02e5d29ed026f637aed0d20d7096802396d0c3e616367fa75f",
-        "text": "* '''Fairy Godfather:''' Ben fatto, my friend! Da folk-a dey owe yous a great-a deal! So did-a yous getta back da Queen Bee's magic power?"
       }
     ]
   },
@@ -2362,11 +2205,11 @@
     ]
   },
   "Shilo Village": {
-    "revision": 15314818,
+    "revision": 15396507,
     "reason": "Shilo Village as the revision 242 capture plays it: the broken cart's Search and the village gate before the quest, Mosol Rei asking after the Wampum belt, Trufitus's Talk-to greeting with the belt and without it, the extra minions line, 'Trufitus goes back to his studies.', the fissure's 'Climb into the fissure?', the lit torch on the fissure, the loose rocks and gallows searched again, 'Leave no stone unturned', the keys-and-kin answer, 'Congratulations Bwana. Show me' and its two-option menu, the palm trees searched again, the rocks back up, the third bone's order, Nazastarool's first words, the curse's chat lines before its boxes, the dolmen after the remains, the tomb exit without the beads line, 'Rashiliyia's remains' and her disappearance.",
     "sources": [
       "RSProx capture ShiloVillage (revision 242.1, SHA-256 9e84bd713f2105e1b48fd59e8041b45a6969d1c620856c9311a48ac263c46c44, ticks 671-773, 1460-1498, 1643-1930, 2107-2118, 2480-2513, 2648, 2755-2758, 3034-3099, 3268-3272, 3803-3839, 3984, 4037-4054, 4591-4594, 4612-4614, 4837-4854, 4891-4911, 5245-5257)",
-      "Transcript:Shilo Village revision 15314818 as cached; all other lines are parsed unchanged"
+      "Transcript:Shilo Village revision 15396507 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -2587,7 +2430,7 @@
         ]
       },
       {
-        "line": 986,
+        "line": 996,
         "sha256": "dd0096902382f1fd57c0c5f80285f0c7f4a6b2fc7d640d58fa099f5642853507",
         "insert_before": [
           "===Climb Rocks back up===",
@@ -2597,51 +2440,51 @@
         ]
       },
       {
-        "line": 1014,
+        "line": 1024,
         "sha256": "8c0593ece8871762a2833ae1422636b579090399b0d5d6a31fb585da2f7fa118",
         "text": "** {{tbox|pic=Bones detail.png|You place the bone into the last recess on the skeletal door and it fits. All the recesses are filled...}}"
       },
       {
-        "line": 1015,
+        "line": 1025,
         "sha256": "6553ca9c32e9e8fb11327046e849ac628905a8ed923d0638bdfe7f3710e2ef44",
         "text": "** {{mes|You fit the last bone into the recess.}}"
       },
       {
-        "line": 1022,
+        "line": 1032,
         "sha256": "b66903401d3d4414dd77410cccfa829c3f3cac63922db03aea9ff65886d01fee",
         "insert_before": [
           "* '''Nazastarool:''' {{overhead|Who dares disturb Rashiliyia's rest?}}"
         ]
       },
       {
-        "line": 1034,
+        "line": 1044,
         "sha256": "08c3226c5abc705bf2e615ef8dcb57ad8708790b79fe111cfcf986ced95f80e8",
         "text": "* {{mes|You see something appear on the dolmen.}}"
       },
       {
-        "line": 1035,
+        "line": 1045,
         "sha256": "04d730101b872d3d51107252ed5aa206d98e703790ffc912a9bf6ad4bd5ec524",
         "text": "* {{mes|Nazastarool: May you perish in the fires of Zamorak's furnace! Rashiliyia's}}"
       },
       {
-        "line": 1036,
+        "line": 1046,
         "sha256": "b00838aecce144650281d003e03f3ce6669cd3529b09f39239538e5c5deb4882",
         "text": "* {{mes|Nazastarool: curse is upon you!}}"
       },
       {
-        "line": 1037,
+        "line": 1047,
         "sha256": "2521c73477b70268589b929268be10584b99ed2c73e306ff405178787546f818",
         "text": "* {{tbox|You hear a disembodied voice fading away into the distance, 'May you perish in the fires of Zamorak's furnace! Rashiliyia's curse is upon you!'}}"
       },
       {
-        "line": 1038,
+        "line": 1048,
         "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
         "insert_before": [
           "* {{tbox|You see something appear on the dolmen.}}"
         ]
       },
       {
-        "line": 1040,
+        "line": 1050,
         "sha256": "4784dc5d7f9f7da1d2632227b44435e06c3144dce01bbfed1fa1eea4a445b5b0",
         "insert_before": [
           "===Look-at or Search Tomb dolmen after taking Rashiliyia's remains===",
@@ -2651,22 +2494,22 @@
         ]
       },
       {
-        "line": 1047,
+        "line": 1057,
         "sha256": "185f1b2df317261830748011a4aed062e61f7cca43122fdb95319d8b913b4c8f",
         "text": ""
       },
       {
-        "line": 1048,
+        "line": 1058,
         "sha256": "8dd5719a0fe2527b01e803e07e59f9c60cbff37f06db48f487923f01c34265e7",
         "text": ""
       },
       {
-        "line": 1139,
+        "line": 1150,
         "sha256": "3af956f31435d136a607501f3c828b5e58df873291b3bfb247e4a8464836953b",
         "text": "* {{tbox|You carefully place Rashiliyia's remains on the dolmen. You feel a strange vibration in the air.}}"
       },
       {
-        "line": 1142,
+        "line": 1153,
         "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
         "insert_before": [
           "* {{mes|Without warning the spirit of Rashiliyia disappears.}}"
@@ -2823,11 +2666,11 @@
     ]
   },
   "Client of Kourend": {
-    "revision": 15320564,
+    "revision": 15358844,
     "reason": "Client of Kourend's five general store owners as the revision 242 captures play them: after the answer to the city's first question (what it provides for Great Kourend) the city's two-question menu shows again, as {{tact|other}} replays it, not the store's opening menu that {{tact|previous}} returns to. When the player finishes up, live repeats the chosen \"Let's talk about your client...\" as the player's line before \"Veos, enough is enough!\", as every other Veos section of the page writes it.",
     "sources": [
       "RSProx captures local 1001998 (revision 242.1; Leenz ticks 451-468, Horace 632-646, Jennifer 850-865, Munty 1058-1071, Regath 1259-1289; the finishing-up line tick 2079), local 1002104 (revision 242.1) and local 1001445 (revision 241; the same menus and line)",
-      "Transcript:Client of Kourend revision 15320564 as cached; all other lines are parsed unchanged"
+      "Transcript:Client of Kourend revision 15358844 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -2904,13 +2747,13 @@
     ]
   },
   "Tai Bwo Wannai Trio": {
-    "revision": 15302415,
+    "revision": 15404225,
     "reason": "Tai Bwo Wannai Trio as whole runs of the quest on live play it: Timfraku's 'Trufitus sent me.' and 'Ask about Village.' options only once Jungle Potion is done, his 'You again!' talk before then, his 'concentrate' message after 'Then it must be true.' and the village menu after the reward; Lubufu's player 'Who are you?', the menu after 'What do you do?' (whose bait offer shows once he has said what he does with his Karambwan), the third 'What do you use to catch Karambwan?' before his apprentice offer and his 'think' message; Tiadeche's 'attempts to use the Karambwan vessel' message and his talk once he has trapped one. The Wiki's own wording is kept everywhere else, including where the captures word a line differently, and the copied menus are the Wiki's own.",
     "sources": [
       "RSProx capture local 1001562 (revision 241, a whole run of the quest: ticks 5471-5561, 5616-5946, 6182-6257, 6699-6730, 8073-8105)",
       "RSProx capture 75 (revision 227, a whole run of the quest: ticks 3068-3106, 3251-3369, 3660-3769, 5043-5066)",
       "RSProx capture JunglePotion (revision 242.1, Timfraku before and after Jungle Potion: ticks 534-575, 1429-1469)",
-      "Transcript:Tai Bwo Wannai Trio revision 15302415 as cached; all other lines are parsed unchanged"
+      "Transcript:Tai Bwo Wannai Trio revision 15404225 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -3002,14 +2845,14 @@
         ]
       },
       {
-        "line": 418,
+        "line": 445,
         "sha256": "f66ab968f3ee88fdb9c9314917fb55afbe61579fdf7ce0dde44c2fe36961982f",
         "insert_before": [
           "** '''Player:''' Who are you?"
         ]
       },
       {
-        "line": 465,
+        "line": 492,
         "sha256": "a224c33405da12f1d5e7187b1f359e5c8504c4fbe73b5c27e66de1c9cf5d981d",
         "insert_before": [
           "*** {{tselect|Select an option}}",
@@ -3059,7 +2902,7 @@
         "text": "***** {{tact|initial}}"
       },
       {
-        "line": 592,
+        "line": 623,
         "sha256": "bbe84b6131e6c146e820b1f5b90f38ddd3bf7844194b1ed36eb94f18a451b8d0",
         "insert_before": [
           "** {{tcond|If the player has asked Lubufu what he uses to catch Karambwan fewer than three times:}}",
@@ -3067,14 +2910,14 @@
         ]
       },
       {
-        "line": 593,
+        "line": 624,
         "sha256": "59b0ea5da1a705e04bc2d80fda2b764d3a9cab10615fd8a09e06d0a4a1222e17",
         "insert_before": [
           "** {{mes|Lubufu appears to think for a moment.}}"
         ]
       },
       {
-        "line": 1072,
+        "line": 1192,
         "sha256": "bd1834889e432e6cfd3a10fe9b4fd4f9e7fa8e8c45ac08aa641c0cd4eeb5777f",
         "insert_before": [
           "* {{tselect|Select an option}}",
@@ -3407,12 +3250,12 @@
     ]
   },
   "Rum Deal": {
-    "revision": 15263329,
+    "revision": 15359833,
     "reason": "Rum Deal lines the Wiki lacks, as the revision 242 capture plays them: the quest's start prompt and Pirate Pete's two lines before the demon menu (the Wiki's own Pirate Pete page has all three), Captain Braindeath's three lines in the first meeting, the sluglings line the Wiki joins into one box shown as two, and Braindeath's answer when the stagnant water is used on him. The Wiki's own wording is kept everywhere else, including where the capture words a line differently.",
     "sources": [
       "RSProx capture RumDeal (revision 242.1, SHA-256 2877f6a271caaecaaf69eb4c9ef9893f16445cdc47b28a41763c04309d1c2c69, a whole run of the quest: the start prompt at ticks 153 and 173, Pete's lines at 181 and 187, the meeting at 388, 396 and 447, the stagnant water on Braindeath at 1629-1632, the sluglings lines at 1709-1710)",
       "Transcript:Pirate Pete revision 15079272 (the start prompt 'Start the Rum Deal quest?' with 'Yes.', 'Yes, the mighty, fearsome...' and 'Wanna give it a shot?')",
-      "Transcript:Rum Deal revision 15263329 as cached; all other lines are parsed unchanged"
+      "Transcript:Rum Deal revision 15359833 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -3487,12 +3330,12 @@
     ]
   },
   "Murder Mystery": {
-    "revision": 15263270,
+    "revision": 15416414,
     "reason": "Murder Mystery lines the Wiki lacks, as four whole runs of the quest play them (the murderer Frank, David twice and Carol): the guard asking 'Oh really? Which one?' again after 'one of the women/men' and the box 'You tell the guard who you suspect of the crime.' before 'Great work.'; the thread question offered only while the player holds the thread (the Wiki notes Frank asks it regardless); Elizabeth's and Frank's answers when the thread is blue; Gossip's three hints as one random pick; 'You leave the paper in the sack.' on declining the flypaper; the poison salesman going straight to his menu once he has named the buyers; the thread box before the guard hears the servants' clothes; and the courtyard guard's own reply after the quest. The Wiki's wording is kept everywhere else, including the Hobbes accusation, which the capture plays as 'The butler did it!', and the house arrest line's 'her', which the captures play as 'him' for a son.",
     "sources": [
       "RSProx capture MurderMystery (revision 242, SHA-256 ac4e418a67f5dbe8619c43b756dfb2227472d13ee7a910e7ca374db0b53bff81, a whole run with Frank the murderer: the accusation menus at ticks 233-560, Bob's menu without the thread at 575, Gossip's hints at 819 and 826, the sacks at 1415-1436, Frank's and Elizabeth's thread answers at 1036 and 1331-1333, the guard's thread box at 1076 and 1369, the salesman at 1883-1906, the hand-in at 2232-2248, the courtyard guard at 2383-2385)",
       "Local RSProx recordings 1001551 (revision 241) and 1001958 (revision 242), David the murderer, and 1001930 (revision 242), Carol the murderer: the same lines in other murderers' runs",
-      "Transcript:Murder Mystery revision 15263270 as cached; all other lines are parsed unchanged"
+      "Transcript:Murder Mystery revision 15416414 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
@@ -3613,27 +3456,27 @@
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 245,
+        "line": 248,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 266,
+        "line": 269,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 288,
+        "line": 291,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 307,
+        "line": 313,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 310,
+        "line": 316,
         "sha256": "51e254b3513536226000f59e587e475a3ee31d6ccc7507fb58277eaa612b8317",
         "insert_before": [
           "** {{tcond|If the criminal's thread is blue:}}",
@@ -3645,7 +3488,7 @@
         "text": "*** '''Elizabeth:''' It's some thread. You're not very good at this whole investigation thing are you?"
       },
       {
-        "line": 331,
+        "line": 337,
         "sha256": "d2a04d1029d5c9483d579197a5a2d7c1ba93ddeec630412f75df399320cfad6a",
         "insert_before": [
           "** {{tcond|If the criminal's thread is blue:}}",
@@ -3655,7 +3498,7 @@
         "text": "*** '''Frank:''' It looks like thread to me, but I'm not exactly an expert. Is it worth something? Can I have it? Actually, can you spare me a few gold?"
       },
       {
-        "line": 433,
+        "line": 439,
         "sha256": "da25011acd5a3cca299fbf066ac3d3dc5cf847ffb48e1c9a5af9e49b54675e61",
         "insert_before": [
           "** {{trandom}}",
@@ -3664,12 +3507,12 @@
         "text": "*** '''Gossip:''' Well, I don't know if it's related, but I heard from that Poison Salesman in town that he sold some poison to one of the Sinclair family"
       },
       {
-        "line": 434,
+        "line": 440,
         "sha256": "b9abead25ce9d91cde2f2a302cb47c164ed0b8500d658f029e07fb8ea20ac646",
         "text": "*** '''Gossip:''' the other day. I don't think he has any stock left now though..."
       },
       {
-        "line": 435,
+        "line": 441,
         "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
         "insert_before": [
           "*** {{tact|end}}",
@@ -3684,14 +3527,14 @@
         "text": "*** {{tact|end}}"
       },
       {
-        "line": 558,
+        "line": 564,
         "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
         "insert_before": [
           "** {{mes|You leave the paper in the sack.}}"
         ]
       },
       {
-        "line": 781,
+        "line": 787,
         "sha256": "d883b3eb7ea1b79f1bb892c93dc4689ec2a9e1a22a9e628839ab6d87c1b04e20",
         "insert_before": [
           "===Talking to the Poison Salesman after learning who bought the poison===",
@@ -3722,39 +3565,39 @@
         ]
       },
       {
-        "line": 789,
+        "line": 795,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 804,
+        "line": 810,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 820,
+        "line": 826,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 836,
+        "line": 842,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 852,
+        "line": 858,
         "sha256": "83db9f342d6c856cce3e466ecca0691f1f0e325b5bd5c1e2d9e8d4bb30d8da62",
         "text": "* {{topt|cond=If the player has the criminal's thread:|Do you recognise this thread?}}"
       },
       {
-        "line": 1038,
+        "line": 1044,
         "sha256": "7bc2f4c90d0edac7e8edaef870b12d9931fcba4d89c67c9b56ec6bf873884c3c",
         "insert_before": [
           "*** {{tbox|You show the guard the thread you found on the window.}}"
         ]
       },
       {
-        "line": 1157,
+        "line": 1163,
         "sha256": "7674632e3c0ca2868b707302936ab96d6750c7a16245b6bd1f8bc03883501abd",
         "insert_before": [
           "===Talking to the Guard outside the mansion after the quest===",
@@ -4172,44 +4015,13 @@
       }
     ]
   },
-  "Auguste": {
-    "revision": 15284313,
-    "reason": "Auguste's post-quest balloon menu has a fourth option the Wiki lacks, as the revision 242 capture plays it: 'What motivates you?' right after the origami balloon option, with its five lines, after which the conversation ends. The capture hid the two conditional options (replacing the bomber items, combining cap and goggles), so where the new option sits relative to them can't be seen; it is placed straight after the origami option, ahead of them, in both the initial and the subsequent menu (the latter as {{tact|above}} like its siblings).",
-    "sources": [
-      "RSProx capture, user's local recording 'Enlightened Journey & all paths' (revision 242, SHA-256 e425e9e3843b0a25fc116bc0d3b97978756bc93ed7cf06d9bf66ecae047fcd2c): the menu at ticks 2146-2174 in Taverley (option picked at tick 2170) and again at tick 2984 in his first post-quest talk on Entrana",
-      "Transcript:Auguste revision 15284313 as cached; all other lines are parsed unchanged"
-    ],
-    "lines": [
-      {
-        "line": 57,
-        "sha256": "287716585a953f3dabb15d64964cbdf91a3fbe1d5e9b52c34ce0a0906fb4c28a",
-        "insert_before": [
-          "* {{topt|What motivates you?}}",
-          "** '''Player:''' What motivates you to do all of this?",
-          "** '''Auguste:''' Well...",
-          "** '''Auguste:''' What we leave behind is not as important as how we've lived.",
-          "** '''Player:''' Wise words.",
-          "** '''Auguste:''' That's what I think, anyway.",
-          "** {{tact|end}}"
-        ]
-      },
-      {
-        "line": 95,
-        "sha256": "287716585a953f3dabb15d64964cbdf91a3fbe1d5e9b52c34ce0a0906fb4c28a",
-        "insert_before": [
-          "* {{topt|What motivates you?}}",
-          "** {{tact|above}}"
-        ]
-      }
-    ]
-  },
   "The Golem": {
-    "revision": 15263312,
+    "revision": 15350187,
     "reason": "The Golem as the revision 242 capture plays it: the start prompt's 'Yes.' and 'No.', 'Sorry, I need to go.' closing Elissa's first two menus (the Wiki lacks it), the curator's 'Talk about Fossil Island.' as his own page and the capture label it, under his page's 'After Bone Voyage:' (the Wiki's short 'Fossil Island' matched nothing on that page, so the option had no body), and two transcription slips in Elissa's letter answer ('AI wrote', a lower-case 'that'). The Wiki's own wording is kept everywhere else, including where the capture words a line differently.",
     "sources": [
       "RSProx capture TheGolem (revision 242, SHA-256 027e191476ea3a56d1a63b723bca5c2b68cad163200d7da6115657230d2fd858, a whole run of the quest: the start prompt at tick 26, Elissa's menus at ticks 340, 369, 380 and 382 and her letter answer at 375-376, the curator's menu at 558)",
       "Transcript:Curator Haig Halen (the option 'Talk about Fossil Island.')",
-      "Transcript:The Golem revision 15263312 as cached; all other lines are parsed unchanged"
+      "Transcript:The Golem revision 15350187 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {

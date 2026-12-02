@@ -12,7 +12,8 @@
         "speaker": "Grim Reaper",
         "text": "[player name], I require your presence. Step into the darkness, and come to me.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -27,7 +28,8 @@
         "speaker": "Grim Reaper",
         "text": "Welcome to my domain.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       }
     ],
@@ -37,7 +39,8 @@
         "speaker": "Grim Reaper",
         "text": "Welcome back to my domain.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       }
     ],
@@ -54,7 +57,8 @@
         "speaker": "Grim Reaper",
         "text": "Ah, [player name]. Thank you for coming. I require your assistance.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -71,7 +75,8 @@
                 "speaker": "Grim Reaper",
                 "text": "There is a malignant presence in my house.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -88,7 +93,8 @@
                         "speaker": "Grim Reaper",
                         "text": "I speak of Anti-Santa. I let him come in for a chat, but that was months ago, and he's still here.",
                         "speaker_ids": [
-                          9855
+                          9855,
+                          16897
                         ]
                       },
                       {
@@ -128,7 +134,8 @@
                             "speaker": "Grim Reaper",
                             "text": "We go back a few centuries, so I was tolerant, but the situation is now unacceptable. He smells like a corpse, forever rambles on about his conspiracy theories, and now he's eaten all the trapped souls in my refrigerator.",
                             "speaker_ids": [
-                              9855
+                              9855,
+                              16897
                             ]
                           },
                           {
@@ -151,7 +158,8 @@
                             "speaker": "Grim Reaper",
                             "text": "An undead lord of the Claws clan, who seeks to undermine the Christmas season. He has little to do in the rest of the year, so he tries to ruin other holidays too.",
                             "speaker_ids": [
-                              9855
+                              9855,
+                              16897
                             ]
                           },
                           {
@@ -167,7 +175,8 @@
                         "speaker": "Grim Reaper",
                         "text": "If that weren't enough, he is sitting on my sofa in his underpants, with his dirty laundry on the floor. He must be stopped!",
                         "speaker_ids": [
-                          9855
+                          9855,
+                          16897
                         ]
                       },
                       {
@@ -178,7 +187,8 @@
                         "speaker": "Grim Reaper",
                         "text": "I have guests coming for my Halloween party, and I will be humiliated if they see the house in this state. I cannot evict him alone; there are influential figures who might see it as... obstreperous.",
                         "speaker_ids": [
-                          9855
+                          9855,
+                          16897
                         ]
                       },
                       {
@@ -186,7 +196,8 @@
                         "speaker": "Grim Reaper",
                         "text": "Specifically, I need you to lure Anti-Santa out to the garden, board up the windows to keep him out, re-light the boiler to warm up the house, and tidy the mess he's made. Will you help me?",
                         "speaker_ids": [
-                          9855
+                          9855,
+                          16897
                         ]
                       },
                       {
@@ -203,7 +214,8 @@
                                 "speaker": "Grim Reaper",
                                 "text": "Your kindness will be rewarded.",
                                 "speaker_ids": [
-                                  9855
+                                  9855,
+                                  16897
                                 ]
                               },
                               {
@@ -220,7 +232,8 @@
                                         "speaker": "Grim Reaper",
                                         "text": "Anti-Santa is very perceptive. If he becomes suspicious about your presence, he may realize I am trying to evict him and take offence, then there's no getting rid of him.",
                                         "speaker_ids": [
-                                          9855
+                                          9855,
+                                          16897
                                         ]
                                       },
                                       {
@@ -228,7 +241,8 @@
                                         "speaker": "Grim Reaper",
                                         "text": "Take this sophisticated disguise. It will conceal your mortal body and make you appear as an undead gravedigger.",
                                         "speaker_ids": [
-                                          9855
+                                          9855,
+                                          16897
                                         ]
                                       },
                                       {
@@ -236,7 +250,8 @@
                                         "speaker": "Grim Reaper",
                                         "text": "Anti-Santa wanted my house to be colder, so he extinguished the boiler. Now there are icicles on the ceiling! Go to the basement and re-light the boiler, so that my guests will be comfortable.",
                                         "speaker_ids": [
-                                          9855
+                                          9855,
+                                          16897
                                         ]
                                       }
                                     ]
@@ -252,7 +267,8 @@
                                         "speaker": "Grim Reaper",
                                         "text": "We go back a few centuries, after all, he and I are both skeletal figures in black, and our work leaves us with relatively small social circles.",
                                         "speaker_ids": [
-                                          9855
+                                          9855,
+                                          16897
                                         ]
                                       },
                                       {
@@ -260,7 +276,8 @@
                                         "speaker": "Grim Reaper",
                                         "text": "He turned up in the summer, raving about chocolate demons and interfering adventurers, and in a moment of pity I let him into my house.",
                                         "speaker_ids": [
-                                          9855
+                                          9855,
+                                          16897
                                         ]
                                       },
                                       {
@@ -307,7 +324,8 @@
                         "speaker": "Grim Reaper",
                         "text": "I mean there is ANOTHER malignant presence in my house.",
                         "speaker_ids": [
-                          9855
+                          9855,
+                          16897
                         ]
                       },
                       {
@@ -335,7 +353,8 @@
                 "speaker": "Grim Reaper",
                 "text": "Please do not speak to me like that.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -357,7 +376,8 @@
         "speaker": "Grim Reaper",
         "text": "Thank you for offering to evict Anti-Santa from my house.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -392,7 +412,8 @@
                     "speaker": "Grim Reaper",
                     "text": "Now that the boiler is alive, the fire in the main room has automatically started burning. Anti-Santa will not like the heat, but it is insufficient to drive him out.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -400,7 +421,8 @@
                     "speaker": "Grim Reaper",
                     "text": "When he arrived, he brought a lot of damp coal dust. He intends to give the dust as spiteful Christmas presents, since it burns very badly, and it would cause much disappointment to the recipients.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -423,7 +445,8 @@
                     "speaker": "Grim Reaper",
                     "text": "The damp coal dust is stored in my shed. If you pour some onto the fire in the main room, it will make the area smokey and humid. Anti-Santa will not like that.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -441,7 +464,8 @@
                     "speaker": "Grim Reaper",
                     "text": "Anti-Santa will be keen to escape the humid atmosphere you have created, but the lazy slob needs an incentive to go outside.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -449,7 +473,8 @@
                     "speaker": "Grim Reaper",
                     "text": "He ate all the trapped souls from my refrigerator. If you collect the empty jars from the refrigerator, and go outside to the graveyard...",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -457,7 +482,8 @@
                     "speaker": "Grim Reaper",
                     "text": "... you can collect some more souls there. Five should suffice. Pour them into the cauldron to stew. The delicious fragrance should be enough to tempt Anti-Santa out to the garden.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -475,7 +501,8 @@
                     "speaker": "Grim Reaper",
                     "text": "The delicious fragrance of those trapped souls stewing in the cauldron should tempt Anti-Santa to go outside. Go and invite him to take a walk in the garden.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -493,7 +520,8 @@
                     "speaker": "Grim Reaper",
                     "text": "Now Anti-Santa is out of the house, you must board up the windows to keep him out. My gargoyles can stop him re-entering through the door.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -501,7 +529,8 @@
                     "speaker": "Grim Reaper",
                     "text": "The best material for boarding up the windows is deadwood - the sinister glow should discourage him fro interfering with it.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -509,7 +538,8 @@
                     "speaker": "Grim Reaper",
                     "text": "You can use my coffin-making workshop to make planks from the deadwood trees, and I have some coffin nails somewhere.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   },
                   {
@@ -527,7 +557,8 @@
                     "speaker": "Grim Reaper",
                     "text": "When Anti-Santa extinguished my boiler earlier, some icicles formed on the ceiling, and they have now melted. Use the mop from my shed to clean the floor.",
                     "speaker_ids": [
-                      9855
+                      9855,
+                      16897
                     ]
                   }
                 ],
@@ -802,7 +833,8 @@
         "speaker": "Grim Reaper",
         "text": "If Anti-Santa realises that you are helping me evict him, he will think I am rude. Try to be more subtle next time!",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       }
     ],
@@ -1250,7 +1282,8 @@
         "speaker": "Grim Reaper",
         "text": "Thank you for offering to evict Anti-Santa from my house.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1264,7 +1297,8 @@
                 "speaker": "Grim Reaper",
                 "text": "I do believe you have done everything I require. Thank you very much indeed, [player name].",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1272,7 +1306,8 @@
                 "speaker": "Grim Reaper",
                 "text": "Until the day you die, I shall be your friend. I should clarify that most people meet me ON the day they die, so my offer of friendship should not be seen as unduly generous.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1280,7 +1315,8 @@
                 "speaker": "Grim Reaper",
                 "text": "I will express my gratitude in the usual way, with two sets of masks and two pumpkins. You may also have Anti-Santa's spare underpants; this pair appears to have shrunk, and may fit you.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1288,7 +1324,8 @@
                 "speaker": "Grim Reaper",
                 "text": "You may also appreciate your own copy of my undead gravedigger disguise. I think it improves your appearance.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1296,7 +1333,8 @@
                 "speaker": "Grim Reaper",
                 "text": "I will also grant you the right to have your own house decorated like mine, and the makeover mage will henceforth offer some more... spooky options.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1304,7 +1342,8 @@
                 "speaker": "Grim Reaper",
                 "text": "Once you have your rewards, please come upstairs to join my party.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1353,7 +1392,8 @@
         "speaker": "Grim Reaper",
         "text": "Thank you once again for all your help.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1379,7 +1419,8 @@
                 "speaker": "Grim Reaper",
                 "text": "I gave you two pumpkins and two mask sets containing the red, green and blue Halloween masks.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1387,7 +1428,8 @@
                 "speaker": "Grim Reaper",
                 "text": "I also awarded you Anti-Santa's spare underpants, a copy of my undead gravedigger costume, and all the unlockable items from previous Halloween festivities.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1395,7 +1437,8 @@
                 "speaker": "Grim Reaper",
                 "text": "If you need to retrieve an unlockable item of this nature, I suggest you visit Diango in Draynor Village. He looks after such things.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1403,7 +1446,8 @@
                 "speaker": "Grim Reaper",
                 "text": "You can perform the 'Scared' and 'Zombie Hand' emotes, as well as the new 'Hypermobile Drinker' emote.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1411,7 +1455,8 @@
                 "speaker": "Grim Reaper",
                 "text": "If you have a house of your own, you may now pay the Estate Agents to redecorate it in the style of my own mansion. Finally, you can access additional skin tones at the Makeover Mage.",
                 "speaker_ids": [
-                  9855
+                  9855,
+                  16897
                 ]
               },
               {
@@ -1840,7 +1885,8 @@
         "speaker": "Grim Reaper",
         "text": "Anti-Santa is very perceptive. If he becomes suspicious about your presence, he may realize I am trying to evict him and take offence, then there's no getting rid of him.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1848,7 +1894,8 @@
         "speaker": "Grim Reaper",
         "text": "Take this sophisticated disguise. It will conceal your mortal body and make you appear as an undead gravedigger.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1856,7 +1903,8 @@
         "speaker": "Grim Reaper",
         "text": "Anti-Santa wanted my house to be colder, so he extinguished the boiler. Now there are icicles on the ceiling! Go to the basement and re-light the boiler, so that my guests will be comfortable.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1872,7 +1920,8 @@
         "speaker": "Grim Reaper",
         "text": "We go back a few centuries, after all, he and I are both skeletal figures in black, and our work leaves us with relatively small social circles.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {
@@ -1880,7 +1929,8 @@
         "speaker": "Grim Reaper",
         "text": "He turned up in the summer, raving about chocolate demons and interfering adventurers, and in a moment of pity I let him into my house.",
         "speaker_ids": [
-          9855
+          9855,
+          16897
         ]
       },
       {

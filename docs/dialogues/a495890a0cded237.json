@@ -1768,7 +1768,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1781,7 +1782,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1797,7 +1799,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1813,7 +1816,8 @@
           5215,
           8042,
           11019,
-          12621
+          12621,
+          16902
         ]
       },
       {
@@ -1862,7 +1866,8 @@
                     "speaker": "Romeo",
                     "text": "Alas friend, another day of hopelessness for me.",
                     "speaker_ids": [
-                      5037
+                      5037,
+                      16898
                     ]
                   },
                   {
@@ -1873,7 +1878,8 @@
                     "speaker": "Romeo",
                     "text": "My love has thrown a birthday party this year, but I cannot go, for her father keeps us apart.",
                     "speaker_ids": [
-                      5037
+                      5037,
+                      16898
                     ]
                   },
                   {
@@ -1897,7 +1903,8 @@
                     "speaker": "Romeo",
                     "text": "Woe is me, Draul won't let me in...not after everything that happened with Juliet.",
                     "speaker_ids": [
-                      5037
+                      5037,
+                      16898
                     ]
                   },
                   {
@@ -1908,7 +1915,8 @@
                     "speaker": "Romeo",
                     "text": "Love took over, the minute I saw Phillipa, I knew she was the one for me.",
                     "speaker_ids": [
-                      5037
+                      5037,
+                      16898
                     ]
                   },
                   {

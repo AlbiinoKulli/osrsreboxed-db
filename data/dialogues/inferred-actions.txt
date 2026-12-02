@@ -13,7 +13,7 @@ a pattern is too tight.
 Template-derived slugs (opens/opens2/receives/gives) are exact and are not
 listed here.
 
-1238 inferred steps, 4589 left as prose.
+1256 inferred steps, 4637 left as prose.
 
 
 INFERRED condition  (233 steps, 95 distinct)
@@ -22,7 +22,7 @@ INFERRED condition  (233 steps, 95 distinct)
         npcs:   Kragen, Marisi, Observatory Quest, +2 more
   [ 15] If the player does not have enough coins:
         npcs:   Kragen, Marisi, Taria
-  [ 13] (If the player with the Guardians of Armadyl:)
+  [ 13] (If the player sided with the Guardians of Armadyl:)
         npcs:   Garden of Tranquillity, Recipe for Disaster/Freeing Sir Amik Varze, Swan Song, +1 more
   [ 13] (If the player sided with Lucien:)
         npcs:   Garden of Tranquillity, Recipe for Disaster/Freeing Sir Amik Varze, Swan Song, +1 more
@@ -333,7 +333,7 @@ INFERRED heal  (7 steps, 4 distinct)
   [  1] Sabreen heals you for 21 Hitpoints.
         npcs:   Sabreen
 
-INFERRED open_interface  (342 steps, 137 distinct)
+INFERRED open_interface  (348 steps, 138 distinct)
 ------------------------------------------------------------------------
   [ 38] (Bank space purchase interface opens.)
         target: Bank space purchase
@@ -382,6 +382,9 @@ INFERRED open_interface  (342 steps, 137 distinct)
   [  4] Refund menu opens.
         target: Refund
         npcs:   Hagus
+  [  4] The world map opens and pans to the location of Lowe's Archery Emporium.
+        target: The world map
+        npcs:   Death to the Dorgeshuun, Ranged combat tutor
   [  3] Bank interface opens.
         target: Bank
         npcs:   'Birds-Eye' Jack, Banker (Al Kharid), Nardah Banker
@@ -391,6 +394,9 @@ INFERRED open_interface  (342 steps, 137 distinct)
   [  3] Bank space purchase interface opens.
         target: Bank space purchase
         npcs:   Banker (Varrock), Banker tutor, Death to the Dorgeshuun
+  [  3] (Capt' Arnav's treasure chest interface opens.)
+        target: Capt' Arnav's treasure chest
+        npcs:   Capt' Arnav
   [  3] Opens "The Fruits of Your Butler's Labour" interface
         target: The Fruits of Your Butler's Labour
         npcs:   Demon butler (Butler's Bell)
@@ -445,6 +451,9 @@ INFERRED open_interface  (342 steps, 137 distinct)
   [  2] The worn equipment tab opens.
         target: The worn equipment tab
         npcs:   Death (NPC)
+  [  2] Reset Warning Messages interface opens
+        target: Reset Warning Messages
+        npcs:   Doomsayer
   [  2] Opens quantity selection screen.
         target: quantity selection
         npcs:   Elite Void Knight, High Priest (Entrana)
@@ -489,9 +498,6 @@ INFERRED open_interface  (342 steps, 137 distinct)
         npcs:   Death to the Dorgeshuun, Prayer tutor
   [  2] Opens shop interface
         npcs:   Quartermaster (The Fractured Archive)
-  [  2] The world map opens and pans to the location of Lowe's Archery Emporium.
-        target: The world map
-        npcs:   Death to the Dorgeshuun, Ranged combat tutor
   [  2] Grand Exchange: Logs opens
         target: Grand Exchange: Logs
         npcs:   Relobo Blinyo (logs)
@@ -558,9 +564,6 @@ INFERRED open_interface  (342 steps, 137 distinct)
   [  1] (Brugsen's price checker interface opens.)
         target: Brugsen's price checker
         npcs:   Brugsen Bursen
-  [  1] (Capt' Arnav's treasure chest interface opens.)
-        target: Capt' Arnav's treasure chest
-        npcs:   Capt' Arnav
   [  1] (Capt' Arnav treasure chest interface opens.)
         target: Capt' Arnav treasure chest
         npcs:   Capt' Arnav
@@ -837,27 +840,29 @@ INFERRED open_shop  (57 steps, 30 distinct)
         target: Useful Supplies
         npcs:   The Blood Moon Rises
 
-INFERRED quest_start  (6 steps, 4 distinct)
+INFERRED quest_start  (7 steps, 5 distinct)
 ------------------------------------------------------------------------
   [  2] Rag and Bone Man I is started.
         npcs:   Odd Old Man, Rag and Bone Man I
   [  2] Ernest the Chicken is started.
         npcs:   Ernest the Chicken, Veronica
+  [  1] Animal Magnetism is started.
+        npcs:   Animal Magnetism
   [  1] Demon Slayer is started.
         npcs:   Demon Slayer
   [  1] Gertrude's Cat is started.
         npcs:   Gertrude's Cat
 
-INFERRED receive  (124 steps, 48 distinct)
+INFERRED receive  (122 steps, 52 distinct)
 ------------------------------------------------------------------------
   [ 16] You are given [a/some] [reward item(s)] as a tip.
         npcs:   Ambassador Ferrnook, Ambassador Gimblewap, Ambassador Spanfipple, +13 more
-  [ 10] The player receives red dye.
-        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue, +1 more
-  [ 10] The player receives yellow dye.
-        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue, +1 more
-  [ 10] The player receives blue dye.
-        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue, +1 more
+  [  8] The player receives red dye.
+        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue
+  [  8] The player receives yellow dye.
+        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue
+  [  8] The player receives blue dye.
+        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue
   [  5] Player receives the Wampum belt, or it drops to the floor if the player has no inventory space.
         npcs:   Shilo Village
   [  3] Player receives an easy clue scroll.
@@ -874,14 +879,14 @@ INFERRED receive  (124 steps, 48 distinct)
         npcs:   Big Mo
   [  3] Player receives a hard clue scroll.
         npcs:   Big Mo
-  [  3] Player receives a lamp.
-        npcs:   Freaky Forester, Genie
   [  2] The player receives available rewards
         npcs:   Adventurer Jon
   [  2] Player receives [amount] Warrior guild tokens.
         npcs:   Ajjat
   [  2] Player receives the Gadderhammer
         npcs:   Aurel
+  [  2] Player receives a lamp.
+        npcs:   Freaky Forester, Genie
   [  2] Player receives a jug of wine for 1 coin.
         npcs:   Kaleb Paramaya
   [  2] Player receives 2 glasses of beer for 2 coins.
@@ -892,6 +897,8 @@ INFERRED receive  (124 steps, 48 distinct)
         npcs:   Kaleb Paramaya
   [  2] Player receives a Music cape and Music hood in exchange for 99,000 coins.
         npcs:   Olaf the Bard
+  [  2] Player receives a crystal acorn.
+        npcs:   Pennant
   [  2] The player receives a reward.
         npcs:   Prison Pete, Security Guard (random event)
   [  2] Player receives an enchanted quill.
@@ -906,10 +913,14 @@ INFERRED receive  (124 steps, 48 distinct)
         npcs:   Recipe for Disaster/Freeing the Lumbridge Guide
   [  1] The player receives available free-to-play rewards
         npcs:   Adventurer Jon
+  [  1] (The player receives a reward.)
+        npcs:   Capt' Arnav
   [  1] Player receives a Defence cape and hood.
         npcs:   Captain Harlan
   [  1] Player receives a lederhosen [hat/top/shorts].
         npcs:   Freaky Forester
+  [  1] The player receives a lamp.
+        npcs:   Genie
   [  1] (Player receives Corrupted platebody.)
         npcs:   Horvik
   [  1] Player receives missing items
@@ -920,6 +931,8 @@ INFERRED receive  (124 steps, 48 distinct)
         npcs:   Martin the Master Gardener
   [  1] Player receives a Fishing cape and Fishing hood and pays 99,000 coins.
         npcs:   Master fisher
+  [  1] The player receives a strange box.
+        npcs:   Mysterious Old Man
   [  1] The player receives a reward and a security book.
         npcs:   Security Guard (random event)
   [  1] The player receives a security book.
@@ -947,7 +960,7 @@ INFERRED receive  (124 steps, 48 distinct)
   [  1] Koschei disappears into a mist and the player receives the Fremennik blade.
         npcs:   The Fremennik Trials
 
-INFERRED slayer_assignment  (22 steps, 12 distinct)
+INFERRED slayer_assignment  (24 steps, 13 distinct)
 ------------------------------------------------------------------------
   [  2] Excellent, you're doing great. Your new task is to kill [amount] [task monster].
         target: Chaeldar
@@ -971,6 +984,9 @@ INFERRED slayer_assignment  (22 steps, 12 distinct)
         target: Mortimer
         npcs:   Mortimer
   [  2] Your new task is to kill [amount] [task monster]. Superior creatures on this task will have a higher chance of awarding their unique loot.
+        target: Mortimer
+        npcs:   Mortimer
+  [  2] Your new task is to kill [amount] [task monster]. Creatures on this task will award bonus Slayer XP.
         target: Mortimer
         npcs:   Mortimer
   [  2] Excellent, you're doing great. Your new task is to kill [amount] [task monster].
@@ -1016,7 +1032,7 @@ INFERRED slayer_task_tip  (16 steps, 9 distinct)
         target: Nieve
         npcs:   Nieve
 
-INFERRED teleport  (353 steps, 192 distinct)
+INFERRED teleport  (364 steps, 197 distinct)
 ------------------------------------------------------------------------
   [ 16] Brimstail teleports the player to the rune essence mine.
         npcs:   Brimstail, The Eyes of Glouphrie
@@ -1024,10 +1040,10 @@ INFERRED teleport  (353 steps, 192 distinct)
         npcs:   Archmage Sedridor, Desert Treasure II - The Fallen Empire, Rune Mysteries, +1 more
   [ 15] The player is teleported to the central chamber.
         npcs:   Song of the Elves
+  [ 11] The player is teleported.
+        npcs:   2016 Midsummer event, 2017 Midsummer event, Count Check, +1 more
   [ 10] The player is transported to the destination
         npcs:   Ethically Acquired Antiquities, Trader Crewmember
-  [  9] The player is teleported.
-        npcs:   2016 Midsummer event, 2017 Midsummer event, While Guthix Sleeps
   [  8] The Vyrewatch teleports the player to the Meiyerditch mine
         npcs:   Vyrewatch
   [  6] Player is transported across the river
@@ -1038,6 +1054,8 @@ INFERRED teleport  (353 steps, 192 distinct)
         npcs:   Sandicrahb
   [  5] Andras transports the player to Slepe.
         npcs:   Andras
+  [  5] The player is teleported to one of the failure locations.
+        npcs:   Capt' Arnav, Genie, Mysterious Old Man
   [  5] Screen fades and the player is transported to the iceberg
         npcs:   Cold War
   [  4] The player is teleported somewhere north-west of the mining camp
@@ -1184,8 +1202,6 @@ INFERRED teleport  (353 steps, 192 distinct)
         npcs:   Flippa
   [  1] Player is teleported to the Freaky Forester random event area.
         npcs:   Freaky Forester
-  [  1] The Genie teleports the player.
-        npcs:   Genie
   [  1] Player is transported to the Island of Stone
         npcs:   Haskell
   [  1] The player is teleported into one of the Trouble Brewing waiting rooms.
@@ -1229,6 +1245,16 @@ INFERRED teleport  (353 steps, 192 distinct)
   [  1] Player is teleported to the maze.
         npcs:   Mysterious Old Man
   [  1] The player is teleported into the vault as the old man teleports away.
+        npcs:   Mysterious Old Man
+  [  1] The player is teleported to the Maze random event.
+        npcs:   Mysterious Old Man
+  [  1] The player is teleported to the Mime random event.
+        npcs:   Mysterious Old Man
+  [  1] The player is teleported to the Quiz Master random event.
+        npcs:   Mysterious Old Man
+  [  1] The player is teleported to the Pinball random event.
+        npcs:   Mysterious Old Man
+  [  1] The player is teleported to the Surprise Exam random event.
         npcs:   Mysterious Old Man
   [  1] Player is teleported to the selected location.
         npcs:   Nigel
@@ -1404,7 +1430,7 @@ INFERRED teleport  (353 steps, 192 distinct)
         npcs:   Witch's House
 
 
-UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
+UNMATCHED  (4637 steps, 2634 distinct) -- still prose, no action key
 ------------------------------------------------------------------------
   [244] Continues to another one of the random dialogue choices
         npcs:   Gate of War, Oozing barrier, Portal of Death, +1 more
@@ -1428,6 +1454,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Amy, Angelo, Ellie, +1 more
   [ 21] A cutscene begins.
         npcs:   2021 Birthday event, 2021 Halloween event, Crab Quest, +8 more
+  [ 19] Continues with standard dialogue
+        npcs:   2013 Rare Drops, Brother Aimeri, Lumbridge Guide, +1 more
   [ 19] (Grimgnash attacks the player, and does a large amount of damage.)
         npcs:   Grim Tales, Grimgnash
   [ 19] A random incorrect dialogue from below is shown.
@@ -1454,8 +1482,6 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Dragon Slayer I, Duke Horacio, The Lost Tribe
   [ 14] End cutscene
         npcs:   Natural historian
-  [ 14] Continues with standard dialogue
-        npcs:   2013 Rare Drops
   [ 14] Follow-up options
         npcs:   The Feud
   [ 12] Player completes the bridge event
@@ -1574,11 +1600,9 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Bartender (Flying Horse Inn), Heroes' Quest, Legends' Quest
   [  4] The item is repaired.
         npcs:   Blacksmith, Bob, Dunstan, +1 more
-  [  4] (Player gives Charlie 1 coin.)
-        npcs:   Below Ice Mountain, Charlie the Tramp, Shield of Arrav/Historical
   [  4] Player selects skin colour and/or gender
         npcs:   Chris, Land of the Goblins, Makeover Mage
-  [  4] 1 GP is deducted from inventory and and a cabbage gets placed.
+  [  4] 1 GP is deducted from inventory and a cabbage gets placed.
         npcs:   Below Ice Mountain, Cook (Blue Moon Inn)
   [  4] Several hours later...
         npcs:   Daero, Monkey Madness I
@@ -1594,6 +1618,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Konar quo Maten
   [  4] Player is placed in the lobby or game.
         npcs:   Lisa
+  [  4] The skills panel is opened.
+        npcs:   Death to the Dorgeshuun, Mikasi
   [  4] Nomad casts a tele-other spell on the player to the demonstration area.
         npcs:   Nomad
   [  4] (The ogre guard pushes you back down the hill, stunning you and dealing 3 damage)
@@ -1660,6 +1686,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Askeladden
   [  3] Lightning strikes the Count's square.
         npcs:   Count Check
+  [  3] Dark Mage performs a spell (emote).
+        npcs:   Dark Mage
   [  3] You have been given a book.
         npcs:   Dark Mage (Abyss), Temple of the Eye
   [  3] You have been given a pouch.
@@ -1696,6 +1724,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Juna
   [  3] Kuradal provides the corresponding Slayer task tip.
         npcs:   Kuradal, While Guthix Sleeps
+  [  3] The Mysterious Old Man performs a wave emote and disappears.
+        npcs:   Mysterious Old Man
   [  3] The screen fades to black and Nomad teleports eastwards.
         npcs:   Nomad
   [  3] Solztun imbues any Skull sceptres the player has.
@@ -1730,6 +1760,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   2022 Easter event
   [  3] Kit and the player leave for Sir Amik.
         npcs:   2024 Pride event
+  [  3] An assassin appears.
+        npcs:   A Kingdom Divided
   [  3] Ranis' third memory is viewed. Ranis, alongside Verzik, meet in the nylocas chamber.
         npcs:   A Night at the Theatre
   [  3] The player picks up the stray puppy.
@@ -1878,8 +1910,10 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Captain Tobias
   [  2] Stuns the player, dealing 1 damage.
         npcs:   Cave goblin (Dorgesh-Kaan)
-  [  2] Player runs away from Cecilia
+  [  2] The player runs away from Cecilia.
         npcs:   Cecilia
+  [  2] (Player gives Charlie 1 coin.)
+        npcs:   Below Ice Mountain, Charlie the Tramp
   [  2] Continues below with success dialogue
         npcs:   Child (2005 Halloween event)
   [  2] Continues below with failure dialogue
@@ -1888,8 +1922,6 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Conwenna
   [  2] One of the following will be said while hitting him:
         npcs:   Corsair Traitor, The Corsair Curse
-  [  2] Dark Mage performs a spell (emote).
-        npcs:   Dark Mage
   [  2] Player loses 200,000 coins.
         npcs:   Dark Mage
   [  2] The player is then given a choice between the basic or angel gravestone, which are free and 200k coins respectively.
@@ -1898,6 +1930,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Dominic Onion
   [  2] (The player's hellcat turns into the colour it had as a normal cat.)
         npcs:   Doris, Recipe for Disaster/Freeing Evil Dave
+  [  2] The Drunken Dwarf performs a wave emote.
+        npcs:   Drunken Dwarf
   [  2] Dusuri gains a 'Trade' right-click option
         npcs:   Dusuri
   [  2] Small cutscene ensues...
@@ -1912,6 +1946,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   2025 Easter event, Easter Bunny
   [  2] (Continues with Fry dialogue.)
         npcs:   2025 Easter event, Easter Bunny
+  [  2] (Continues from input prompt above.)
+        npcs:   Elnock Inquisitor
   [  2] Oziach is scared (emote)
         npcs:   2021 Halloween event, Estate agent (2021 Halloween event)
   [  2] A cutscene starts. The estate agent arrives, and approaches Oziach.
@@ -1928,6 +1964,16 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Gardener Gunnhild
   [  2] Player pays 15 GP and receives an Iron Sickle
         npcs:   Gardener Gunnhild
+  [  2] The Genie performs a wave emote.
+        npcs:   Genie
+  [  2] The Genie performs a think emote.
+        npcs:   Genie
+  [  2] The Genie performs an angry emote.
+        npcs:   Genie
+  [  2] The Genie casts a teleporting animation.
+        npcs:   Genie
+  [  2] The Genie performs a wave emote and disappears.
+        npcs:   Genie
   [  2] Player is rowed to Port Phasmatys
         npcs:   Ghost captain
   [  2] Continues below at Watching the shouting
@@ -1958,8 +2004,6 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Maggot King
   [  2] The player is transformed into a mushroom.
         npcs:   Malignius Mortifer, Swan Song
-  [  2] The skills panel is opened.
-        npcs:   Mikasi
   [  2] A cutscene of a poor Wise Old Man is shown
         npcs:   Miss Schism
   [  2] A cutscene of a rich Wise Old Man is shown
@@ -1976,6 +2020,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Murky Matt (runes)
   [  2] All jewellery in the inventory is decanted.
         npcs:   Murky Matt (runes)
+  [  2] The Mysterious Old Man performs a bow emote.
+        npcs:   Mysterious Old Man
   [  2] The player returns to life.
         npcs:   Nomad
   [  2] When you die in Soul Wars, you become a ghost.
@@ -1986,6 +2032,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Nomad
   [  2] Dialogue box disappears for a few seconds
         npcs:   Peer the Seer
+  [  2] Standard dialogue continues...
+        npcs:   Perdu
   [  2] Pete kills Bowman67, a player spoof, with an Armadyl godsword auto-attack into a double granite maul special attack.
         npcs:   Pete Kayer
   [  2] Pirate Pete hits the player on the head.
@@ -2270,8 +2318,6 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Children of the Sun
   [  2] The guard walks past Alina, Noah, and the player.
         npcs:   Children of the Sun
-  [  2] (Continued below.)
-        npcs:   Client of Kourend/Historical
   [  2] Larry and the player go into the hideout and a small cutscene begins observing two penguins.
         npcs:   Cold War
   [  2] The two penguins greet each other.
@@ -2425,6 +2471,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
   [  2] Safalaan is attacked by a mutated bloodveld. His icyene powers kill it, but a second mutated bloodveld appears and attacks the player.
         npcs:   Sins of the Father
   [  2] Continues below
+        npcs:   Tai Bwo Wannai Trio
+  [  2] Tamayu skins the monkey.
         npcs:   Tai Bwo Wannai Trio
   [  2] The player is telported to the entrance of the Wizards' Tower.
         npcs:   Temple of the Eye
@@ -2602,6 +2650,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Cap'n Hand (random event)
   [  1] Cap'n Hand begins attacking the player.
         npcs:   Cap'n Hand (random event)
+  [  1] (The standard dialogue reopens if it has been closed.)
+        npcs:   Capt' Arnav
   [  1] Captain Clieve teaches you the secret technique. Any slayer helm will now offer the same protection against lizardman as a shayzien helm (5).
         npcs:   Captain Cleive
   [  1] You do not have enough Shayzien favour. Current favour: [current favour in %] - Required: 40.0%
@@ -2620,20 +2670,14 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Cart conductor (Dwarven Mine)
   [  1] (Same as Keldagrim (100 coins).)
         npcs:   Cart conductor (White Wolf Mountain)
-  [  1] You give some tuna to the cat. It devours it and purrs loudly.
-        npcs:   Cat (Wintertodt Camp)
   [  1] Any nearby cave goblins will run away and say one of the following phrases:
         npcs:   Cave goblin (monster)
   [  1] The goblin retreats away from the player
         npcs:   Cave goblin (monster)
   [  1] The player goes down the ladder.
         npcs:   Cave monk
-  [  1] Player runs towards Cecilia
-        npcs:   Cecilia
   [  1] Show standard dialogue
         npcs:   Chase
-  [  1] The child flees, dropping sweets.
-        npcs:   Child (2005 Halloween event)
   [  1] Player selects hairstyle
         npcs:   Chris
   [  1] Player selects clothing
@@ -2662,6 +2706,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Dalcian Fang (easy)
   [  1] The player pays 100,000 coins. The Dark Mage casts a spell (emote).
         npcs:   Dark Mage
+  [  1] Player loses 400,000 coins.
+        npcs:   Dark Mage
   [  1] The player jumps for joy.
         npcs:   Dark Mage
   [  1] (The Dark mage repairs your essence pouches.)
@@ -2680,19 +2726,17 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Don't Know What
   [  1] Player exits Weiss
         npcs:   Don't Know What
+  [  1] The Drunken Dwarf performs an angry emote.
+        npcs:   Drunken Dwarf
+  [  1] The Drunken Dwarf begins attacking the player.
+        npcs:   Drunken Dwarf
   [  1] The player is let into Awowogei's throne room.
         npcs:   Elder Guard
   [  1] The player is let out of Awowogei's throne room.
         npcs:   Elder Guard
   [  1] Elise gives you another Rada's blessing.
         npcs:   Elise
-  [  1] (Elnock gives the player one Butterfly net and seven Impling jars.)
-        npcs:   Elnock Inquisitor
-  [  1] You will no longer get Strength XP pushing through the wheat.
-        npcs:   Elnock Inquisitor
-  [  1] You will once again get Strength XP pushing through the wheat.
-        npcs:   Elnock Inquisitor
-  [  1] (Continues from input prompt above.)
+  [  1] (Elnock gives the player one Insect net and seven Impling jars.)
         npcs:   Elnock Inquisitor
   [  1] Player selects chosen rune type.
         npcs:   Eniola
@@ -2740,6 +2784,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Gatekeeper
   [  1] An animation plays when the player and Gauss clink glasses together, and the beer/stout is replaced with an empty beer glass.
         npcs:   Gauss
+  [  1] The Genie performs a cry emote.
+        npcs:   Genie
   [  1] You trade the sole for the statuette.
         npcs:   Genie (Spirits of the Elid)
   [  1] You've been given a new clue!
@@ -2912,6 +2958,16 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Murphy
   [  1] The player is let into the cleaning finds area.
         npcs:   Museum guard
+  [  1] The Mysterious Old Man performs a wave emote.
+        npcs:   Mysterious Old Man
+  [  1] The Mysterious Old Man performs a think emote.
+        npcs:   Mysterious Old Man
+  [  1] The Mysterious Old Man performs an angry emote.
+        npcs:   Mysterious Old Man
+  [  1] The Mysterious Old Man casts a teleporting animation.
+        npcs:   Mysterious Old Man
+  [  1] The Mysterious Old Man performs a cry emote.
+        npcs:   Mysterious Old Man
   [  1] Player walks over to the Mysterious Stranger and begins the next dialogue
         npcs:   Mysterious Stranger (Hallowed Sepulchre)
   [  1] The player enters the Hallowed Sepulchre.
@@ -3032,8 +3088,6 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Osmumten
   [  1] (Repeats from second line.)
         npcs:   Passionate Supporter
-  [  1] Standard dialogue continues...
-        npcs:   Perdu
   [  1] The player pays the entry fee and enters the Volcanic Mine.
         npcs:   Petrified Pete
   [  1] Grip walks into the room
@@ -3052,6 +3106,10 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Recruiter (Wilderness Wars)
   [  1] Player chooses an item to exchange
         npcs:   Retired sailor
+  [  1] Rick Turpentine performs a bow emote.
+        npcs:   Rick Turpentine
+  [  1] Rick Turpentine begins attacking the player.
+        npcs:   Rick Turpentine
   [  1] (Roavar takes 5 coins)
         npcs:   Roavar
   [  1] (Rohak cooks the cake then places it on the table)
@@ -3166,6 +3224,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   TzHaar-Ket-Keh
   [  1] ~ Uglug's stuffsies ~ opens.
         npcs:   Uglug Nar
+  [  1] These were formerly part of Uri's random phrases but have been removed.
+        npcs:   Uri
   [  1] The vampyre attacks the player.
         npcs:   Vampyre Juvenile
   [  1] The Vampyre Juvenile dies and leaves Vampyre dust behind.
@@ -4186,6 +4246,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   A Taste of Hope
   [  1] The player's game screen swings slightly left and right.
         npcs:   Alfred Grimhand's Barcrawl
+  [  1] Continues as in the other old crone sections.
+        npcs:   Animal Magnetism
   [  1] Continues with Ava's Amazing! Success! dialogue
         npcs:   Animal Magnetism
   [  1] If While Guthix Sleeps has been completed, then Aya replaces Turael, with the same dialogue as Turael.
@@ -4292,6 +4354,10 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Beneath Cursed Sands
   [  1] (Shows normal smelting interface.)
         npcs:   Beneath Cursed Sands
+  [  1] Note: the item or items shown match the respective emblems, picking at most 2 in the order baboon, human, crocodile, scarab.
+        npcs:   Beneath Cursed Sands
+  [  1] Note: the locations match the respective urn, showing one of northernmost, centre-north, centre-south, or southernmost. Additionally, the item or items shown match the respective emblems.
+        npcs:   Beneath Cursed Sands
   [  1] (Continues with meat dialogue.)
         npcs:   Beneath Cursed Sands
   [  1] A cutscene starts. The player and Maisa walk towards the citizens and Menaphite Guards.
@@ -4372,6 +4438,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Client of Kourend
   [  1] Player using the "Activate" option on the mysterious orb by the Dark Altar
         npcs:   Client of Kourend/Historical
+  [  1] (Continued below.)
+        npcs:   Client of Kourend/Historical
   [  1] If the client's identity is revealed, all dialogue with him here on out will be as Xeric.
         npcs:   Client of Kourend/Historical
   [  1] A cutscene shows Ping and Pong performing a song
@@ -4432,6 +4500,10 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Crab Quest
   [  1] The player starts clapping.
         npcs:   Crab Quest
+  [  1] The player reads the book. Page 26: "...that sometimes a sweep may find themselves brushless and without the funds to purchase the one tool that is most essential to their trade. What is a chimney sweep without his or her brush? In this kind of situation any normal long-handled brush might be a suitable replacement, although when attaching extensions to the handle make sure to use something sturdy like wire, otherwise a sweep may find themselves losing their brush and livelyhood to the forces of gravity"
+        npcs:   Creature of Fenkenstrain
+  [  1] He takes that part with the same line as above (and, if it is the last one, the lines that follow).
+        npcs:   Creature of Fenkenstrain
   [  1] The player loses the conductor in the process.
         npcs:   Creature of Fenkenstrain
   [  1] Councillor Catherine asks the questions the player missed.
@@ -4506,7 +4578,11 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Death on the Isle
   [  1] Zanik takes a set of H.A.M. robes from you.
         npcs:   Death to the Dorgeshuun
+  [  1] seebelow
+        npcs:   Death to the Dorgeshuun
   [  1] A cutscene begins, and the camera zooms up and out into the sky.
+        npcs:   Death to the Dorgeshuun
+  [  1] The cutscene and dialogue under Yes please! above play.
         npcs:   Death to the Dorgeshuun
   [  1] The player is caught by the guards and sent back to the jail.
         npcs:   Death to the Dorgeshuun
@@ -4603,6 +4679,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
   [  1] A small explosion occurs, knocking the player out.
         npcs:   Desert Treasure II - The Fallen Empire
   [  1] The player comes to in a prison cell within a temple.
+        npcs:   Desert Treasure II - The Fallen Empire
+  [  1] Throughout this fight, the dialogue follows a set of phrases in the order shown below.
         npcs:   Desert Treasure II - The Fallen Empire
   [  1] Asgarnia Smith throws a smoke bomb toward the player, dazing them. As you come to, you see that he had placed the medallion and opened the way down. Upon climbing down the stairs, the player will walk towards Asgarnia Smith.
         npcs:   Desert Treasure II - The Fallen Empire
@@ -4840,6 +4918,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Ethically Acquired Antiquities
   [  1] Haig Halen defeats the thief, with the thief falling on the floor.
         npcs:   Ethically Acquired Antiquities
+  [  1] The symptoms list is taken.
+        npcs:   Fairytale I - Growing Pains
   [  1] The Nature Spirit enchants the secateurs.
         npcs:   Fairytale I - Growing Pains
   [  1] (Contract scroll interface pops up.)
@@ -5140,13 +5220,15 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Legends' Quest
   [  1] The player is knocked outside the fire wall and dealt a small amount of damage.
         npcs:   Legends' Quest
+  [  1] The rune is dropped onto the ground.
+        npcs:   Legends' Quest
   [  1] A Soul Rune is removed from the player's inventory.
         npcs:   Legends' Quest
   [  1] A Mind Rune is removed from the player's inventory.
         npcs:   Legends' Quest
   [  1] An Earth Rune is removed from the player's inventory.
         npcs:   Legends' Quest
-  [  1] Same as above starting from "You place the last rune and the illusory wall fades away, revealing a door."
+  [  1] (Same as above starting from "You place the last rune and the illusory wall fades away, revealing a door.")
         npcs:   Legends' Quest
   [  1] The player is dragged to the middle of the room.
         npcs:   Legends' Quest
@@ -5224,17 +5306,17 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Misthalin Mystery
   [  1] Dancing cutscene begins
         npcs:   Monk's Friend
-  [  1] Monkey Madness: Chapter 1 In which our hero finds themselves drawn back into Glough's web of deception and deceit.
+  [  1] Monkey Madness: Chapter 1 In which our hero finds [himself/herself] drawn back into Glough's web of deception and deceit.
         npcs:   Monkey Madness I
   [  1] A cutscene plays as the screen shakes, showing the military gliders unfolding.
         npcs:   Monkey Madness I
   [  1] Meanwhile, far away in Karamja...
         npcs:   Monkey Madness I
-  [  1] Monkey Madness: Chapter 2 In which our hero finds themselves engaging in severe quantities of monkey business.
+  [  1] Monkey Madness: Chapter 2 In which our hero finds [himself/herself] engaging in severe quantities of monkey business.
         npcs:   Monkey Madness I
   [  1] Meanwhile, somewhere far below the Ape Atoll...
         npcs:   Monkey Madness I
-  [  1] Monkey Madness: Chapter 3 In which our hero finds themselves contending with life as a monkey.
+  [  1] Monkey Madness: Chapter 3 In which our hero finds [himself/herself] contending with life as a monkey.
         npcs:   Monkey Madness I
   [  1] Screen fades in and out. The player is now in Awowogei's throne room.
         npcs:   Monkey Madness I
@@ -5244,6 +5326,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Monkey Madness I
   [  1] A cutscene begins as the screen starts to shake. The camera slowly zooms out from the giant monkey statue in the underground banana plantation.
         npcs:   Monkey Madness I
+  [  1] Note: All dialogue with monkeys are spoken with the m'speak amulet worn.
+        npcs:   Monkey Madness II
   [  1] Glough pulls a nearby lever.
         npcs:   Monkey Madness II
   [  1] The player's screen rumbles...
@@ -5401,8 +5485,6 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
   [  1] The camera turns to reveal the Skeletal Horror
         npcs:   Rag and Bone Man III
   [  1] Continues below at "Is there anything else?"
-        npcs:   Ratcatchers
-  [  1] Note: Due to a bug, it is currently impossible to get this message through normal gameplay.
         npcs:   Ratcatchers
   [  1] First three holes
         npcs:   Ratcatchers
@@ -5630,6 +5712,8 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Shilo Village
   [  1] Rahiliyia spawns 1-3 undead ones
         npcs:   Shilo Village
+  [  1] Undead ones spawn and attack the player.
+        npcs:   Shilo Village
   [  1] Nazastarool spawns.
         npcs:   Shilo Village
   [  1] Same as above from "Rashiliyia appears!" but also continues below
@@ -5726,6 +5810,10 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Sleeping Giants
   [  1] The player begins to fix the grindstone.
         npcs:   Sleeping Giants
+  [  1] Lathas stands before the citizens of Ardougne in the Ardougne Market, as they call for his death and throw rotten tomatoes at him throughout the ordeal.
+        npcs:   Song of the Elves
+  [  1] The executioner approaches Lathas, preparing to kill him.
+        npcs:   Song of the Elves
   [  1] Lathas is killed by the executioner, and two Hooded Figures knock the player and Elena out.
         npcs:   Song of the Elves
   [  1] Arianwyn and several Rebel Archers appear, killing some of the Iorwerth soldiers.
@@ -5740,11 +5828,11 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   Song of the Elves
   [  1] Baxtorian gives Lord Iorwerth the orb.
         npcs:   Song of the Elves
-  [  1] Ysgawyn attempts to stop them, but Essylt kills him in one hit.
+  [  1] Ysgawyn attempts to stop them, but Essyllt kills him in one hit.
         npcs:   Song of the Elves
   [  1] Islwyn leaves, and the funeral ends.
         npcs:   Song of the Elves
-  [  1] The blockage is blown up, and Essylt arrives with two Iorwerth Warriors. Essylt immediately attacks Elena.
+  [  1] The blockage is blown up, and Essyllt arrives with two Iorwerth Warriors. Essyllt immediately attacks Elena.
         npcs:   Song of the Elves
   [  1] Lord Iorwerth and Arianwyn arrive, with two Iorwerth Warriors and Archers behind them.
         npcs:   Song of the Elves
@@ -5910,7 +5998,7 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   The Blood Moon Rises
   [  1] Back outside, all of the aranei draw their weapons, preparing themselves for Lowerniel.
         npcs:   The Blood Moon Rises
-  [  1] Lowerniel emerges from the woods and draws the Sunspear. He brtually massacres the aranei as they charge at him, but two aranei sacrifice themselves to summon a magical barrier on the bridge. Lowerniel attempts to cut through the barrier with the Sunspear, but it gets stuck. He summons portals to launch blood magic at the aranei, killing many of them. An aranei with a silvthrill ballista shoots a portal, disabling it, but they are hit by another portal and killed. The player runs over to pick up the ballista.
+  [  1] Lowerniel emerges from the woods and draws the Sunspear. He brutally massacres the aranei as they charge at him, but two aranei sacrifice themselves to summon a magical barrier on the bridge. Lowerniel attempts to cut through the barrier with the Sunspear, but it gets stuck. He summons portals to launch blood magic at the aranei, killing many of them. An aranei with a silvthrill ballista shoots a portal, disabling it, but they are hit by another portal and killed. The player runs over to pick up the ballista.
         npcs:   The Blood Moon Rises
   [  1] Lowerniel destroys the magical barrier.
         npcs:   The Blood Moon Rises
@@ -6392,10 +6480,6 @@ UNMATCHED  (4589 steps, 2605 distinct) -- still prose, no action key
         npcs:   The Ribbiting Tale of a Lily Pad Labour Dispute
   [  1] Continues with standard dialogue.
         npcs:   The Slug Menace
-  [  1] (A guard attacks you 4 times before you're transported into the desert.)
-        npcs:   The Tourist Trap
-  [  1] If this is the second time being evicted by the guards:
-        npcs:   The Tourist Trap
   [  1] (The escaping slave turns into the male slave and continues as above.)
         npcs:   The Tourist Trap
   [  1] The rowdy slave attacks the player.

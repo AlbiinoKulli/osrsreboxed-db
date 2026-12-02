@@ -3,8 +3,9 @@
   "variants": {
     "unsectioned": [
       {
-        "type": "unavailable",
-        "id": "KiVr6_"
+        "type": "action",
+        "text": "Note: All dialogue with monkeys are spoken with the m'speak amulet worn.",
+        "id": "Xg4Jh-"
       }
     ],
     "chapter-i-talking-to-king-narnode": [
@@ -2833,6 +2834,47 @@
         "player": "That should be enough, now I just have to get back to the boat..."
       }
     ],
+    "chapter-iii-talking-to-the-monkey-guard-after-the-sabotage": [
+      {
+        "type": "line",
+        "speaker": "Monkey guard",
+        "text": "Yes?",
+        "speaker_ids": [
+          5275,
+          5276
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "I would like to go back to the construction platform.",
+            "steps": [
+              {
+                "player": "I would like to go back to the construction platform."
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey guard",
+                "text": "I'm afraid there has been an incident at the platform, it is off limits until further notice.",
+                "speaker_ids": [
+                  5275,
+                  5276
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Nevermind.",
+            "steps": [
+              {
+                "player": "Nevermind."
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "chapter-iii-talking-to-garkor-3": [
       {
         "player": "I've destroyed the airships!"
@@ -3119,6 +3161,16 @@
         ]
       }
     ],
+    "chapter-iii-at-glough-s-secret-lab-inspecting-the-incubators": [
+      {
+        "type": "message",
+        "text": "The incubator is processing Glough's perfected mutagen formula.",
+        "id": "slzv4C"
+      },
+      {
+        "player": "I have to find a way to destroy that mutagen..."
+      }
+    ],
     "chapter-iii-at-glough-s-secret-lab-tampering-the-device": [
       {
         "type": "message",
@@ -3139,11 +3191,11 @@
         "player": "I should check what effect this has had on the mutagen."
       }
     ],
-    "chapter-iii-at-glough-s-secret-lab-inspecting-the-incubators": [
+    "chapter-iii-at-glough-s-secret-lab-inspecting-the-incubators-again": [
       {
         "type": "message",
         "text": "Energy appears to have drained from the incubator. The mutagen has been successfully corrupted.",
-        "id": "3ua0rB"
+        "id": "YJdeBa"
       }
     ],
     "chapter-iii-talking-to-garkor-4": [

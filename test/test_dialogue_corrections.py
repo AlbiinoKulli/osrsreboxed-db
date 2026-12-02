@@ -1161,7 +1161,9 @@ def test_nature_spirit_follows_the_revision_242_capture():
     # Filliman approves each offering (1008, 1021); an unused bloom spell is the "spell scroll".
     brown = next(step for step in variants["talking-to-filliman-brown-stone"] if step.get("id") == "rjopYY")
     assert brown["steps"][1]["text"] == "Aha, yes, that seems right well done!"
-    grey = variants["talking-to-filliman-grey-stone"][1]
+    # Revision 15410883 adds Filliman's line for the mirror ahead of it.
+    grey = variants["talking-to-filliman-grey-stone"][2]
+    assert variants["talking-to-filliman-grey-stone"][1]["text"] == "If the player uses the mirror on the grey stone:"
     assert grey["text"] == "If the player uses the bloom spell scroll on the grey stone:"
     assert grey["steps"][0]["text"] == "The stone seems to absorb the spell scroll."
 
@@ -1277,7 +1279,7 @@ def test_fairytale_i_follows_the_revision_242_capture():
     assert again["prompt"] == "What would you like to say?"
     skull = again["options"][1]["steps"]
     assert [step.get("text") for step in skull if step.get("type") == "condition"] == [
-        "If the player has brought the skull:", "If the player has not brought the skull:",
+        "If the player has the skull:", "If the player does not have the skull:",
     ]
     assert skull[2]["steps"][0] == {"player": "Yes, I have it right here."}
     assert "I guess so, forgot to take notes did you? Well, listen carefully this time." in text
@@ -1939,7 +1941,10 @@ def test_auguste_capture_lines_add_the_what_motivates_you_option():
         {"npc": "That's what I think, anyway."},
         {"type": "end"},
     ]
-    for name, cache in (("Enlightened Journey", "quest-pages"), ("Auguste", "wiki-pages")):
+    # Transcript:Auguste revision 15390885 has the option itself, after the two conditional
+    # options the capture hid; only the quest page still needs the captured lines.
+    assert "Auguste" not in sources
+    for name, cache in (("Enlightened Journey", "quest-pages"),):
         page = json.loads((config.DATA_PATH / f"dialogues/{cache}.json").read_text())[f"Transcript:{name}"]
         source = sources[name]
         assert source["revision"] == page["revision"]
@@ -1965,15 +1970,22 @@ def test_auguste_capture_lines_add_the_what_motivates_you_option():
     # The quest export drops the closing end, as it does for the sibling "No." option.
     assert flat(options["What motivates you?"]["steps"]) == lines[:-1]
     assert flat(options["No."]["steps"]) == [{"player": "No."}]
-    # Auguste's own menus on Entrana (tick 2984): straight after the origami option in both.
+    # Auguste's own menus on Entrana (tick 2984): after the origami option in both, with only the
+    # conditional options (hidden in the capture) between them.
     variants = exported["Auguste"]["variants"]
     initial = menu(variants["initial-dialogue-after-enlightened-journey"])
-    assert list(initial)[2:4] == ["Could you tell me how to make an origami balloon?", "What motivates you?"]
+    assert list(initial)[2:] == [
+        "Could you tell me how to make an origami balloon?",
+        "Could you replace some items for me?",
+        "Could you combine my cap and goggles?",
+        "What motivates you?",
+    ]
+    assert all("condition" in initial[text] for text in list(initial)[3:5])
     # The menu closes the variant, so its options drop the closing end (as "No." does).
     assert initial["What motivates you?"]["steps"] == lines[:-1]
     assert initial["No."]["steps"] == [{"player": "No."}]
     subsequent = menu(variants["subsequent-dialogues-after-enlightened-journey"])
-    assert list(subsequent)[2:4] == list(initial)[2:4]
+    assert list(subsequent)[2:] == list(initial)[2:]
     (jump,) = subsequent["What motivates you?"]["steps"]
     (call,) = jump["steps"]
     assert exported["Auguste"]["branches"][call["branch"]] == lines
@@ -2080,7 +2092,10 @@ def test_auguste_replace_items_option_holds_every_reclaim_condition():
     # One menu, nothing left hanging after it.
     assert initial[-1]["type"] == "choice" and [step.get("type") for step in initial].count("choice") == 1
     options = {option["text"]: option for option in initial[-1]["options"]}
-    assert list(options)[-2:] == ["Could you replace some items for me?", "Could you combine my cap and goggles?"]
+    # Revision 15390885 ends the menu with "What motivates you?".
+    assert list(options)[-3:] == [
+        "Could you replace some items for me?", "Could you combine my cap and goggles?", "What motivates you?",
+    ]
     replace = options["Could you replace some items for me?"]["steps"]
     assert [(step["type"], step["text"], step["steps"][0]["npc"]) for step in replace] == [
         ("condition", "If the bomber cap has not been lost:", "You still seem to have your cap."),
@@ -2200,12 +2215,12 @@ def test_the_golem_capture_lines_and_the_curators_fossil_island_menu():
     assert [option["text"] for option in menu["options"]] == ["Yes.", "No."]
     # Elissa's first two menus end with "Sorry, I need to go." (ticks 340, 369, 380, 382).
     for name in (
-        "talking-to-elissa-in-the-digsite",
-        "talking-to-elissa-in-the-digsite-talking-to-elissa-again-after-learning-where-the-notes-are",
+        "visiting-the-digsite-talking-to-elissa-in-the-digsite",
+        "visiting-the-digsite-talking-to-elissa-again-after-learning-where-the-notes-are",
     ):
         options = next(step for step in variants[name] if step.get("type") == "choice")["options"]
         assert options[-1] == {"text": "Sorry, I need to go.", "steps": [{"player": "Sorry, I need to go."}]}
-    letter = json.dumps(variants["talking-to-elissa-in-the-digsite"])
+    letter = json.dumps(variants["visiting-the-digsite-talking-to-elissa-in-the-digsite"])
     assert "I wrote that letter to my late husband" in letter and "AI wrote" not in letter
     assert "That was a great city as well" in letter
     # The curator's Fossil Island option borrows his page's body and condition (tick 558-568).

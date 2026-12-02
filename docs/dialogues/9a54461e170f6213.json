@@ -68,7 +68,23 @@
               },
               {
                 "type": "condition",
-                "text": "If the player already has an assignment:",
+                "text": "If the player already has an assignment that is from Mortimer:",
+                "steps": [
+                  {
+                    "npc": "You're still hunting [task monster] for Mortimer, with [amount] to go."
+                  },
+                  {
+                    "npc": "I'm afraid I cannot offer you a replacement assignment for his tasks. You'll have to find some way of completing it on your own."
+                  },
+                  {
+                    "type": "end"
+                  }
+                ],
+                "id": "HSCf00"
+              },
+              {
+                "type": "condition",
+                "text": "If the player already has an assignment that is not from Mortimer:",
                 "steps": [
                   {
                     "npc": "You're still hunting [task monster], you have [amount] to go."
@@ -91,7 +107,7 @@
                             "steps": [
                               {
                                 "type": "missing",
-                                "id": "DERQEZ"
+                                "id": "7QEwPC"
                               }
                             ]
                           },
@@ -109,10 +125,10 @@
                         ]
                       }
                     ],
-                    "id": "jmh5Ze"
+                    "id": "2Lh9xY"
                   }
                 ],
-                "id": "qN9PlA"
+                "id": "jDliL2"
               },
               {
                 "type": "condition",

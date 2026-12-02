@@ -2,7 +2,7 @@
   "Transcript:'Beedy-eye' Jones": {
     "source": {
       "page": "Transcript:'Beedy-eye' Jones",
-      "revision": 14353389
+      "revision": 15389951
     },
     "participants": [],
     "npc_ids": [
@@ -839,7 +839,7 @@
   "Transcript:Aeonisig Raispher": {
     "source": {
       "page": "Transcript:Aeonisig Raispher",
-      "revision": 15310357
+      "revision": 15419155
     },
     "participants": [],
     "npc_ids": [
@@ -1419,7 +1419,7 @@
   "Transcript:Alchemy Guardian": {
     "source": {
       "page": "Transcript:Alchemy Guardian",
-      "revision": 14328970
+      "revision": 15353379
     },
     "participants": [],
     "npc_ids": [
@@ -1437,7 +1437,7 @@
   "Transcript:Alec Kincade": {
     "source": {
       "page": "Transcript:Alec Kincade",
-      "revision": 15023521
+      "revision": 15369857
     },
     "participants": [],
     "npc_ids": [
@@ -2435,7 +2435,7 @@
   "Transcript:Amrod": {
     "source": {
       "page": "Transcript:Amrod",
-      "revision": 14288822
+      "revision": 15397768
     },
     "participants": [],
     "npc_ids": [
@@ -2444,6 +2444,10 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "standard-dialogue-trading-in-enhanced-weapon-seed": [
+        "Standard dialogue",
+        "Trading in enhanced weapon seed"
       ]
     }
   },
@@ -2561,7 +2565,7 @@
   "Transcript:Ancient Zygomite": {
     "source": {
       "page": "Transcript:Ancient Zygomite",
-      "revision": 14899787
+      "revision": 15367817
     },
     "participants": [],
     "npc_ids": [
@@ -2570,8 +2574,9 @@
       8691
     ],
     "sections": {
-      "overhead-dialogue": [
-        "Overhead dialogue"
+      "overhead-dialogue-when-re-targeting-a-player-after-having-lost-aggression": [
+        "Overhead dialogue",
+        "When re-targeting a player after having lost aggression"
       ]
     }
   },
@@ -3531,13 +3536,15 @@
   "Transcript:Archmage Sedridor": {
     "source": {
       "page": "Transcript:Archmage Sedridor",
-      "revision": 15234419
+      "revision": 15396838
     },
     "participants": [],
     "npc_ids": [
       11432,
       11433,
-      11450
+      11450,
+      16904,
+      16905
     ],
     "sections": {
       "standard-dialogue-before-rune-mysteries": [
@@ -3549,6 +3556,9 @@
       "treasure-trails-beginner": [
         "Treasure Trails",
         "Beginner"
+      ],
+      "references": [
+        "References"
       ]
     }
   },
@@ -3866,7 +3876,7 @@
   "Transcript:Aris": {
     "source": {
       "page": "Transcript:Aris",
-      "revision": 15279936
+      "revision": 15414699
     },
     "participants": [],
     "npc_ids": [
@@ -3887,6 +3897,9 @@
       "treasure-trails-elite": [
         "Treasure Trails",
         "Elite"
+      ],
+      "claiming-the-lamps-after-completion-of-demon-slayer": [
+        "Claiming the lamps after completion of Demon Slayer"
       ]
     }
   },
@@ -4237,7 +4250,7 @@
   "Transcript:Ash": {
     "source": {
       "page": "Transcript:Ash",
-      "revision": 14336968
+      "revision": 15392096
     },
     "participants": [
       "Ash",
@@ -4276,7 +4289,7 @@
   "Transcript:Ashuelot Reis": {
     "source": {
       "page": "Transcript:Ashuelot Reis",
-      "revision": 15095984
+      "revision": 15355402
     },
     "participants": [],
     "npc_ids": [
@@ -4631,7 +4644,7 @@
   "Transcript:Auguste": {
     "source": {
       "page": "Transcript:Auguste",
-      "revision": 15284313
+      "revision": 15390885
     },
     "participants": [],
     "npc_ids": [
@@ -4655,7 +4668,7 @@
   "Transcript:Aurel": {
     "source": {
       "page": "Transcript:Aurel",
-      "revision": 15266002
+      "revision": 15352128
     },
     "participants": [],
     "npc_ids": [
@@ -4712,7 +4725,7 @@
   "Transcript:Ava": {
     "source": {
       "page": "Transcript:Ava",
-      "revision": 15242069
+      "revision": 15394254
     },
     "participants": [],
     "npc_ids": [
@@ -4734,8 +4747,18 @@
         "Using Dizana's quiver or blessed Dizana's quiver on Ava",
         "If the quiver has already been upgraded with Ava's assembler"
       ],
+      "using-a-raw-chicken-on-ava": [
+        "Using a raw chicken on Ava"
+      ],
       "using-any-other-item-on-ava": [
         "Using any other item on Ava"
+      ],
+      "if-the-player-is-in-a-free-to-play-world": [
+        "If the player is in a free-to-play world"
+      ],
+      "if-the-player-is-in-a-free-to-play-world-using-an-item-on-ava": [
+        "If the player is in a free-to-play world",
+        "Using an item on Ava"
       ]
     }
   },
@@ -4852,7 +4875,7 @@
   "Transcript:Aya": {
     "source": {
       "page": "Transcript:Aya",
-      "revision": 15279948
+      "revision": 15411237
     },
     "participants": [],
     "npc_ids": [
@@ -4968,7 +4991,7 @@
   "Transcript:Baker": {
     "source": {
       "page": "Transcript:Baker",
-      "revision": 15255727
+      "revision": 15410931
     },
     "participants": [],
     "npc_ids": [
@@ -5371,7 +5394,7 @@
   "Transcript:Banker (Civitas illa Fortis)": {
     "source": {
       "page": "Transcript:Banker (Civitas illa Fortis)",
-      "revision": 14958828
+      "revision": 15344389
     },
     "participants": [],
     "npc_ids": [
@@ -5474,7 +5497,7 @@
   "Transcript:Banker (Ferox Enclave)": {
     "source": {
       "page": "Transcript:Banker (Ferox Enclave)",
-      "revision": 14348592
+      "revision": 15415381
     },
     "participants": [],
     "npc_ids": [
@@ -5492,6 +5515,9 @@
       ],
       "using-platinum-tokens-on-the-banker": [
         "Using platinum tokens on the Banker"
+      ],
+      "overhead-dialogue-7-october-2026-25-november-2026": [
+        "Overhead dialogue (7 October 2026 - 25 November 2026)"
       ]
     }
   },
@@ -5634,7 +5660,7 @@
   "Transcript:Banker (Prifddinas)": {
     "source": {
       "page": "Transcript:Banker (Prifddinas)",
-      "revision": 14958827
+      "revision": 15344390
     },
     "participants": [],
     "npc_ids": [
@@ -5654,7 +5680,7 @@
   "Transcript:Banker (Quetzacalli Gorge)": {
     "source": {
       "page": "Transcript:Banker (Quetzacalli Gorge)",
-      "revision": 14762950
+      "revision": 15344380
     },
     "participants": [],
     "npc_ids": [
@@ -5721,7 +5747,7 @@
   "Transcript:Banker (Tal Teklan)": {
     "source": {
       "page": "Transcript:Banker (Tal Teklan)",
-      "revision": 14958671
+      "revision": 15344388
     },
     "participants": [],
     "npc_ids": [
@@ -5825,9 +5851,7 @@
       "revision": 14385691
     },
     "participants": [],
-    "npc_ids": [
-      3227
-    ],
+    "npc_ids": [],
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
@@ -6385,7 +6409,7 @@
   "Transcript:Bartender (Blue Moon Inn)": {
     "source": {
       "page": "Transcript:Bartender (Blue Moon Inn)",
-      "revision": 14825148
+      "revision": 15386423
     },
     "participants": [],
     "npc_ids": [
@@ -6397,6 +6421,9 @@
       ],
       "treasure-trails": [
         "Treasure Trails"
+      ],
+      "historical": [
+        "Historical"
       ]
     }
   },
@@ -7118,7 +7145,7 @@
   "Transcript:Bellemorde": {
     "source": {
       "page": "Transcript:Bellemorde",
-      "revision": 15262200
+      "revision": 15397505
     },
     "participants": [],
     "npc_ids": [
@@ -7679,7 +7706,7 @@
   "Transcript:Bloated toad": {
     "source": {
       "page": "Transcript:Bloated toad",
-      "revision": 14329332
+      "revision": 15350017
     },
     "participants": [],
     "npc_ids": [],
@@ -7689,6 +7716,26 @@
       ],
       "when-filling-a-bloated-toad-with-ogre-bellows-while-carrying-both": [
         "When filling a bloated toad with ogre bellows while carrying both"
+      ],
+      "when-filling-a-bloated-toad-with-ogre-bellows-while-carrying-both-releasing-a-toad": [
+        "When filling a bloated toad with ogre bellows while carrying both",
+        "Releasing a toad"
+      ],
+      "when-filling-a-bloated-toad-with-ogre-bellows-while-carrying-both-attempting-to-bank-the-toad": [
+        "When filling a bloated toad with ogre bellows while carrying both",
+        "Attempting to bank the toad"
+      ],
+      "when-filling-a-bloated-toad-with-ogre-bellows-while-carrying-both-trying-to-inflate-a-fourth-toad": [
+        "When filling a bloated toad with ogre bellows while carrying both",
+        "Trying to inflate a fourth toad"
+      ],
+      "when-filling-a-bloated-toad-with-ogre-bellows-while-carrying-both-trying-to-place-multiple-toads-on-the-same-tile": [
+        "When filling a bloated toad with ogre bellows while carrying both",
+        "Trying to place multiple toads on the same tile"
+      ],
+      "when-filling-a-bloated-toad-with-ogre-bellows-while-carrying-both-attempting-to-drop-a-toad-outside-the-feldip-hills": [
+        "When filling a bloated toad with ogre bellows while carrying both",
+        "Attempting to drop a toad outside the Feldip Hills"
       ],
       "overhead-dialogue-when-eaten-by-a-chompy-bird": [
         "Overhead dialogue",
@@ -8221,7 +8268,7 @@
   "Transcript:Border Guard": {
     "source": {
       "page": "Transcript:Border Guard",
-      "revision": 15079050
+      "revision": 15397141
     },
     "participants": [],
     "npc_ids": [
@@ -8234,9 +8281,6 @@
       ],
       "after-completing-prince-ali-rescue-quest": [
         "After completing Prince Ali Rescue quest"
-      ],
-      "during-death-to-the-dorgeshuun-with-prince-ali-rescue-completed": [
-        "During Death to the Dorgeshuun with Prince Ali Rescue completed"
       ],
       "during-leagues-without-having-the-required-areas-unlocked": [
         "During Leagues without having the required areas unlocked"
@@ -8360,7 +8404,7 @@
   "Transcript:Bosun Zarah": {
     "source": {
       "page": "Transcript:Bosun Zarah",
-      "revision": 15284237
+      "revision": 15378904
     },
     "participants": [],
     "npc_ids": [
@@ -8385,6 +8429,14 @@
       "while-at-sea-while-idle": [
         "While at sea",
         "While idle"
+      ],
+      "while-at-sea-randomly-while-at-the-helm": [
+        "While at sea",
+        "Randomly, while at the helm"
+      ],
+      "while-at-sea-trimming-the-sails": [
+        "While at sea",
+        "Trimming the sails"
       ]
     }
   },
@@ -8810,7 +8862,7 @@
   "Transcript:Brian O'Richard": {
     "source": {
       "page": "Transcript:Brian O'Richard",
-      "revision": 15255820
+      "revision": 15368831
     },
     "participants": [],
     "npc_ids": [
@@ -8840,9 +8892,15 @@
         "While inside the maze",
         "Interacting with the wall safes"
       ],
-      "while-inside-the-maze-activating-the-mystic-jewel": [
+      "while-inside-the-maze-activating-the-mystic-jewel-inside-the-maze": [
         "While inside the maze",
-        "Activating the Mystic jewel"
+        "Activating the Mystic jewel",
+        "Inside the maze"
+      ],
+      "while-inside-the-maze-activating-the-mystic-jewel-outside-the-maze": [
+        "While inside the maze",
+        "Activating the Mystic jewel",
+        "Outside the maze"
       ]
     }
   },
@@ -8879,7 +8937,7 @@
   "Transcript:Brimstail": {
     "source": {
       "page": "Transcript:Brimstail",
-      "revision": 15119974
+      "revision": 15376462
     },
     "participants": [],
     "npc_ids": [
@@ -8890,6 +8948,10 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "standard-dialogue-attempting-to-take-the-bowl-from-the-table": [
+        "Standard dialogue",
+        "Attempting to take the bowl from the table"
       ],
       "gnome-restaurant-dialogue": [
         "Gnome Restaurant dialogue"
@@ -8976,7 +9038,7 @@
   "Transcript:Brother Aimeri": {
     "source": {
       "page": "Transcript:Brother Aimeri",
-      "revision": 15318183
+      "revision": 15410924
     },
     "participants": [],
     "npc_ids": [
@@ -8993,6 +9055,10 @@
       "showing-temple-artifacts-giant-egg-sac": [
         "Showing temple artifacts",
         "Giant egg sac"
+      ],
+      "showing-temple-artifacts-pristine-spider-silk": [
+        "Showing temple artifacts",
+        "Pristine spider silk"
       ],
       "showing-temple-artifacts-grubby-key": [
         "Showing temple artifacts",
@@ -9254,7 +9320,7 @@
   "Transcript:Brundt the Chieftain": {
     "source": {
       "page": "Transcript:Brundt the Chieftain",
-      "revision": 15275527
+      "revision": 15415680
     },
     "participants": [],
     "npc_ids": [
@@ -9284,6 +9350,10 @@
         "Standard dialogue",
         "After The Fremennik Exiles"
       ],
+      "standard-dialogue-after-the-graveyard": [
+        "Standard dialogue",
+        "After The Graveyard"
+      ],
       "treasure-trails-medium-receiving-a-challenge-scroll": [
         "Treasure Trails",
         "Medium",
@@ -9303,6 +9373,7 @@
     },
     "participants": [],
     "npc_ids": [
+      15625,
       15626,
       15627
     ],
@@ -9404,7 +9475,7 @@
   "Transcript:Builder (Perilous Moons)": {
     "source": {
       "page": "Transcript:Builder (Perilous Moons)",
-      "revision": 15237572
+      "revision": 15385153
     },
     "participants": [],
     "npc_ids": [
@@ -9417,6 +9488,9 @@
       ],
       "after-perilous-moons": [
         "After Perilous Moons"
+      ],
+      "one-time-after-the-final-dawn": [
+        "One time after The Final Dawn"
       ]
     }
   },
@@ -10383,7 +10457,7 @@
   "Transcript:Capt' Arnav": {
     "source": {
       "page": "Transcript:Capt' Arnav",
-      "revision": 14797434
+      "revision": 15374808
     },
     "participants": [],
     "npc_ids": [
@@ -10410,6 +10484,34 @@
       ],
       "overhead-dialogue": [
         "Overhead dialogue"
+      ],
+      "historical-initial-dialogue": [
+        "Historical",
+        "Initial dialogue"
+      ],
+      "historical-standard-dialogue": [
+        "Historical",
+        "Standard dialogue"
+      ],
+      "historical-after-first-talking-to-him": [
+        "Historical",
+        "After first talking to him"
+      ],
+      "historical-solving-the-puzzle": [
+        "Historical",
+        "Solving the puzzle"
+      ],
+      "historical-failing-the-puzzle-once": [
+        "Historical",
+        "Failing the puzzle once"
+      ],
+      "historical-failing-the-puzzle-twice": [
+        "Historical",
+        "Failing the puzzle twice"
+      ],
+      "historical-talking-to-another-player-s-capt-arnav": [
+        "Historical",
+        "Talking to another player's Capt' Arnav"
       ]
     }
   },
@@ -10449,7 +10551,7 @@
   "Transcript:Captain Barnaby": {
     "source": {
       "page": "Transcript:Captain Barnaby",
-      "revision": 15315418
+      "revision": 15369862
     },
     "participants": [],
     "npc_ids": [
@@ -10471,6 +10573,10 @@
       "standard-dialogue-if-the-player-is-on-the-dock-in-brimhaven": [
         "Standard dialogue",
         "If the player is on the dock in Brimhaven"
+      ],
+      "standard-dialogue-if-the-player-is-in-a-free-to-play-world-and-on-the-dock-in-rimmington": [
+        "Standard dialogue",
+        "If the player is in a free-to-play world and on the dock in Rimmington"
       ]
     }
   },
@@ -10608,7 +10714,7 @@
   "Transcript:Captain Cleive": {
     "source": {
       "page": "Transcript:Captain Cleive",
-      "revision": 14328815
+      "revision": 15347407
     },
     "participants": [],
     "npc_ids": [
@@ -10739,7 +10845,7 @@
   "Transcript:Captain Errdo": {
     "source": {
       "page": "Transcript:Captain Errdo",
-      "revision": 15096142
+      "revision": 15395484
     },
     "participants": [],
     "npc_ids": [
@@ -10764,6 +10870,11 @@
       "standard-dialogue-karamja": [
         "Standard dialogue",
         "Karamja"
+      ],
+      "standard-dialogue-karamja-right-click-glider-options": [
+        "Standard dialogue",
+        "Karamja",
+        "Right-click glider options"
       ],
       "standard-dialogue-east-of-varrock": [
         "Standard dialogue",
@@ -10894,7 +11005,7 @@
   "Transcript:Captain Khaled": {
     "source": {
       "page": "Transcript:Captain Khaled",
-      "revision": 15284163
+      "revision": 15401722
     },
     "participants": [],
     "npc_ids": [
@@ -11074,7 +11185,7 @@
   "Transcript:Captain Ninto": {
     "source": {
       "page": "Transcript:Captain Ninto",
-      "revision": 14516947
+      "revision": 15421214
     },
     "participants": [],
     "npc_ids": [
@@ -11739,7 +11850,7 @@
   "Transcript:Cassim": {
     "source": {
       "page": "Transcript:Cassim",
-      "revision": 14361072
+      "revision": 15398634
     },
     "participants": [],
     "npc_ids": [
@@ -11970,7 +12081,7 @@
   "Transcript:Cat (Wintertodt Camp)": {
     "source": {
       "page": "Transcript:Cat (Wintertodt Camp)",
-      "revision": 14289538
+      "revision": 15353235
     },
     "participants": [],
     "npc_ids": [
@@ -12249,26 +12360,25 @@
   "Transcript:Cecilia": {
     "source": {
       "page": "Transcript:Cecilia",
-      "revision": 15133177
+      "revision": 15396046
     },
     "participants": [],
     "npc_ids": [
       3267
     ],
     "sections": {
-      "standard-dialogue": [
-        "Standard dialogue"
+      "standard-dialogue-free-to-play": [
+        "Standard dialogue (free-to-play)"
       ],
-      "using-items-on-cecilia-any-item": [
-        "Using items on Cecilia",
-        "Any item"
+      "standard-dialogue-members-treasure-trails": [
+        "Standard dialogue (members) / Treasure Trails"
       ],
-      "treasure-trails": [
-        "Treasure Trails"
-      ],
-      "treasure-trails-when-playing-her-requested-song": [
-        "Treasure Trails",
+      "standard-dialogue-members-treasure-trails-when-playing-her-requested-song": [
+        "Standard dialogue (members) / Treasure Trails",
         "When playing her requested song"
+      ],
+      "using-any-item-on-cecilia": [
+        "Using any item on Cecilia"
       ]
     }
   },
@@ -12713,7 +12823,7 @@
   "Transcript:Charmed Warrior": {
     "source": {
       "page": "Transcript:Charmed Warrior",
-      "revision": 14357142
+      "revision": 15395491
     },
     "participants": [],
     "npc_ids": [
@@ -12723,28 +12833,28 @@
       5988
     ],
     "sections": {
-      "standard-dialogue-dialogue-1": [
+      "standard-dialogue-blue-with-shield": [
         "Standard dialogue",
-        "Dialogue 1"
+        "Blue (with shield)"
       ],
-      "standard-dialogue-dialogue-2": [
+      "standard-dialogue-blue-no-shield": [
         "Standard dialogue",
-        "Dialogue 2"
+        "Blue (no shield)"
       ],
-      "standard-dialogue-dialogue-3": [
+      "standard-dialogue-brown-with-shield": [
         "Standard dialogue",
-        "Dialogue 3"
+        "Brown (with shield)"
       ],
-      "standard-dialogue-dialogue-4": [
+      "standard-dialogue-brown-no-shield": [
         "Standard dialogue",
-        "Dialogue 4"
+        "Brown (no shield)"
       ]
     }
   },
   "Transcript:Chartin' Charles McAtless": {
     "source": {
       "page": "Transcript:Chartin' Charles McAtless",
-      "revision": 15296225
+      "revision": 15360066
     },
     "participants": [],
     "npc_ids": [
@@ -12765,15 +12875,20 @@
   "Transcript:Chase": {
     "source": {
       "page": "Transcript:Chase",
-      "revision": 15335840
+      "revision": 15419435
     },
     "participants": [],
     "npc_ids": [
-      16487
+      16487,
+      16488,
+      16489
     ],
     "sections": {
       "standard-dialogue-after-completing-a-ruff-situation": [
         "Standard dialogue after completing A Ruff Situation"
+      ],
+      "using-a-puppy-or-dog-on-chase": [
+        "Using a puppy or dog on Chase"
       ],
       "dialogue-if-the-player-is-wearing-cat-ears": [
         "Dialogue if the player is wearing cat ears"
@@ -12864,7 +12979,7 @@
   "Transcript:Cheryl": {
     "source": {
       "page": "Transcript:Cheryl",
-      "revision": 14456882
+      "revision": 15344377
     },
     "participants": [],
     "npc_ids": [
@@ -12988,7 +13103,7 @@
   "Transcript:Child (2005 Halloween event)": {
     "source": {
       "page": "Transcript:Child (2005 Halloween event)",
-      "revision": 15344047
+      "revision": 15350758
     },
     "participants": [],
     "npc_ids": [
@@ -14172,7 +14287,7 @@
   "Transcript:Cook (Blue Moon Inn)": {
     "source": {
       "page": "Transcript:Cook (Blue Moon Inn)",
-      "revision": 15127842
+      "revision": 15372463
     },
     "participants": [],
     "npc_ids": [
@@ -14206,7 +14321,7 @@
   "Transcript:Cook (Lumbridge)": {
     "source": {
       "page": "Transcript:Cook (Lumbridge)",
-      "revision": 15315641
+      "revision": 15396510
     },
     "participants": [],
     "npc_ids": [
@@ -14259,21 +14374,21 @@
   "Transcript:Cooking tutor": {
     "source": {
       "page": "Transcript:Cooking tutor",
-      "revision": 15292266
+      "revision": 15372827
     },
     "participants": [],
     "npc_ids": [
       3219
     ],
     "sections": {
-      "dialogue-in-free-to-play-before-ever-being-member-or-without-an-active-membership": [
-        "Dialogue in free-to-play before ever being member OR without an active membership?"
-      ],
       "dialogue-on-free-to-play-worlds": [
         "Dialogue on free-to-play worlds"
       ],
       "dialogue-on-members-worlds": [
         "Dialogue on members worlds"
+      ],
+      "historical": [
+        "Historical"
       ]
     }
   },
@@ -14345,7 +14460,7 @@
   "Transcript:Corrupted Warrior (Bounty Hunter)": {
     "source": {
       "page": "Transcript:Corrupted Warrior (Bounty Hunter)",
-      "revision": 14932461
+      "revision": 15352448
     },
     "participants": [],
     "npc_ids": [
@@ -14568,7 +14683,7 @@
   "Transcript:Count Check": {
     "source": {
       "page": "Transcript:Count Check",
-      "revision": 15255724
+      "revision": 15403013
     },
     "participants": [],
     "npc_ids": [
@@ -14592,15 +14707,18 @@
       "overhead-dialogue": [
         "Overhead dialogue"
       ],
-      "historical-dialogue": [
-        "Historical dialogue"
+      "historical-post-jagex-account-dialogue": [
+        "Historical (post-Jagex account) dialogue"
+      ],
+      "original-historical-dialogue": [
+        "Original historical dialogue"
       ]
     }
   },
   "Transcript:Count Check (random event)": {
     "source": {
       "page": "Transcript:Count Check (random event)",
-      "revision": 15321654
+      "revision": 15399957
     },
     "participants": [],
     "npc_ids": [
@@ -15744,7 +15862,7 @@
   "Transcript:Dark Mage": {
     "source": {
       "page": "Transcript:Dark Mage",
-      "revision": 15215998
+      "revision": 15341774
     },
     "participants": [],
     "npc_ids": [
@@ -16034,11 +16152,12 @@
   "Transcript:Death (NPC)": {
     "source": {
       "page": "Transcript:Death (NPC)",
-      "revision": 15255834
+      "revision": 15404092
     },
     "participants": [],
     "npc_ids": [
-      9855
+      9855,
+      16897
     ],
     "sections": {
       "standard-dialogue": [
@@ -16061,6 +16180,22 @@
       "upon-losing-any-items-while-dying-for-the-first-time-talking-to-death-after-completing-the-tutorial-but-before-leaving-death-s-office": [
         "Upon losing any items while dying for the first time",
         "Talking to Death after completing the tutorial, but before leaving Death's Office"
+      ],
+      "hardcore-world-dialogue-starting-off": [
+        "Hardcore World dialogue",
+        "Starting off"
+      ],
+      "hardcore-world-dialogue-standard-dialogue": [
+        "Hardcore World dialogue",
+        "Standard dialogue"
+      ],
+      "hardcore-world-dialogue-right-click-claim": [
+        "Hardcore World dialogue",
+        "Right click claim"
+      ],
+      "hardcore-world-dialogue-attempting-to-leave-death-s-office": [
+        "Hardcore World dialogue",
+        "Attempting to leave Death's Office"
       ],
       "historical-dialogue-choosing-how-you-would-like-to-die": [
         "Historical dialogue",
@@ -16304,7 +16439,7 @@
   "Transcript:Demonic Brutus": {
     "source": {
       "page": "Transcript:Demonic Brutus",
-      "revision": 15136243
+      "revision": 15370423
     },
     "participants": [],
     "npc_ids": [
@@ -16315,6 +16450,10 @@
       "overhead-dialogue-on-start": [
         "Overhead dialogue",
         "On start"
+      ],
+      "overhead-dialogue-upon-killing-the-player": [
+        "Overhead dialogue",
+        "Upon killing the player"
       ],
       "overhead-dialogue-phase-2": [
         "Overhead dialogue",
@@ -17187,7 +17326,7 @@
   "Transcript:Donie": {
     "source": {
       "page": "Transcript:Donie",
-      "revision": 14359128
+      "revision": 15398478
     },
     "participants": [],
     "npc_ids": [
@@ -17196,9 +17335,6 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
-      ],
-      "during-the-lost-tribe": [
-        "During The Lost Tribe"
       ]
     }
   },
@@ -17243,7 +17379,7 @@
   "Transcript:Doomsayer": {
     "source": {
       "page": "Transcript:Doomsayer",
-      "revision": 15127811
+      "revision": 15392128
     },
     "participants": [],
     "npc_ids": [
@@ -17253,6 +17389,10 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "standard-dialogue-subsequent-times": [
+        "Standard dialogue",
+        "Subsequent times"
       ],
       "treasure-trails-easy": [
         "Treasure Trails",
@@ -17272,6 +17412,9 @@
       ],
       "deadman-mode-worlds": [
         "Deadman Mode worlds"
+      ],
+      "historical-dialogue": [
+        "Historical dialogue"
       ]
     }
   },
@@ -17870,7 +18013,7 @@
   "Transcript:Drunken Dwarf": {
     "source": {
       "page": "Transcript:Drunken Dwarf",
-      "revision": 15279934
+      "revision": 15367690
     },
     "participants": [],
     "npc_ids": [
@@ -17893,6 +18036,26 @@
       ],
       "overhead-dialogue": [
         "Overhead dialogue"
+      ],
+      "historical-initial-dialogue": [
+        "Historical",
+        "Initial dialogue"
+      ],
+      "historical-standard-dialogue": [
+        "Historical",
+        "Standard dialogue"
+      ],
+      "historical-talking-to-him-after-receiving-a-gift": [
+        "Historical",
+        "Talking to him after receiving a gift"
+      ],
+      "historical-talking-to-another-player-s-drunken-dwarf": [
+        "Historical",
+        "Talking to another player's Drunken Dwarf"
+      ],
+      "historical-player-has-disappeared": [
+        "Historical",
+        "Player has disappeared"
       ]
     }
   },
@@ -18245,7 +18408,7 @@
   "Transcript:Dunstan": {
     "source": {
       "page": "Transcript:Dunstan",
-      "revision": 15326887
+      "revision": 15359848
     },
     "participants": [],
     "npc_ids": [
@@ -19090,7 +19253,7 @@
   "Transcript:Efaritay Hallow": {
     "source": {
       "page": "Transcript:Efaritay Hallow",
-      "revision": 15257709
+      "revision": 15355665
     },
     "participants": [],
     "npc_ids": [
@@ -19950,7 +20113,7 @@
   "Transcript:Eliza": {
     "source": {
       "page": "Transcript:Eliza",
-      "revision": 14899241
+      "revision": 15394031
     },
     "participants": [],
     "npc_ids": [
@@ -20206,7 +20369,7 @@
   "Transcript:Elnock Inquisitor": {
     "source": {
       "page": "Transcript:Elnock Inquisitor",
-      "revision": 14385708
+      "revision": 15420201
     },
     "participants": [],
     "npc_ids": [
@@ -20260,7 +20423,7 @@
   "Transcript:Eluned": {
     "source": {
       "page": "Transcript:Eluned",
-      "revision": 15272296
+      "revision": 15371607
     },
     "participants": [],
     "npc_ids": [
@@ -20272,6 +20435,9 @@
       9145
     ],
     "sections": {
+      "during-regicide": [
+        "During Regicide"
+      ],
       "standard-dialogue-after-song-of-the-elves": [
         "Standard dialogue after Song of the Elves"
       ],
@@ -20592,7 +20758,7 @@
   "Transcript:Enchantment Guardian": {
     "source": {
       "page": "Transcript:Enchantment Guardian",
-      "revision": 14932045
+      "revision": 15353377
     },
     "participants": [],
     "npc_ids": [
@@ -21353,7 +21519,7 @@
   "Transcript:Ex-Captain Siad": {
     "source": {
       "page": "Transcript:Ex-Captain Siad",
-      "revision": 15231553
+      "revision": 15378897
     },
     "participants": [],
     "npc_ids": [
@@ -21400,9 +21566,9 @@
         "At sea",
         "Randomly, while at the salvaging hook"
       ],
-      "at-sea-recovering-salvaging": [
+      "at-sea-recovering-salvage": [
         "At sea",
-        "Recovering salvaging"
+        "Recovering salvage"
       ],
       "at-sea-catching-a-wind-mote": [
         "At sea",
@@ -21451,7 +21617,7 @@
   "Transcript:Eyatlalli": {
     "source": {
       "page": "Transcript:Eyatlalli",
-      "revision": 15227399
+      "revision": 15348753
     },
     "participants": [],
     "npc_ids": [
@@ -21690,7 +21856,7 @@
   "Transcript:Fairy (Zanaris market)": {
     "source": {
       "page": "Transcript:Fairy (Zanaris market)",
-      "revision": 14385666
+      "revision": 15345126
     },
     "participants": [],
     "npc_ids": [
@@ -22195,7 +22361,7 @@
   "Transcript:Farmer Gricoller": {
     "source": {
       "page": "Transcript:Farmer Gricoller",
-      "revision": 15326611
+      "revision": 15347417
     },
     "participants": [],
     "npc_ids": [
@@ -22216,10 +22382,6 @@
         "Using items on him",
         "Kharedst's memoirs (with Lunch by the Lancalliums included)"
       ],
-      "using-items-on-him-sulphurous-fertiliser": [
-        "Using items on him",
-        "Sulphurous fertiliser"
-      ],
       "using-items-on-him-farmer-s-strawhat": [
         "Using items on him",
         "Farmer's strawhat"
@@ -22239,6 +22401,10 @@
       "using-items-on-him-farmer-s-boots": [
         "Using items on him",
         "Farmer's boots"
+      ],
+      "using-items-on-him-sulphurous-fertiliser-prior-to-10-january-2024": [
+        "Using items on him",
+        "Sulphurous fertiliser (prior to 10 January 2024)"
       ],
       "using-items-on-him-anything-other-than-the-above": [
         "Using items on him",
@@ -22312,7 +22478,7 @@
   "Transcript:Father Aereck": {
     "source": {
       "page": "Transcript:Father Aereck",
-      "revision": 15107416
+      "revision": 15396508
     },
     "participants": [],
     "npc_ids": [
@@ -22340,6 +22506,9 @@
       "treasure-trails-elite": [
         "Treasure Trails",
         "Elite"
+      ],
+      "historical-after-completion-of-the-restless-ghost": [
+        "Historical, after completion of The Restless Ghost"
       ]
     }
   },
@@ -23760,7 +23929,7 @@
   "Transcript:Fortunato": {
     "source": {
       "page": "Transcript:Fortunato",
-      "revision": 15091230
+      "revision": 15347422
     },
     "participants": [],
     "npc_ids": [
@@ -23774,6 +23943,9 @@
       "standard-dialogue-after-rag-and-bone-man-i": [
         "Standard dialogue",
         "After Rag and Bone Man I"
+      ],
+      "using-an-empty-wine-bottle-on-fortunato": [
+        "Using an empty wine bottle on Fortunato"
       ],
       "treasure-trails-beginner": [
         "Treasure Trails",
@@ -23792,7 +23964,7 @@
   "Transcript:Fossegrimen": {
     "source": {
       "page": "Transcript:Fossegrimen",
-      "revision": 15315415
+      "revision": 15422407
     },
     "participants": [],
     "npc_ids": [
@@ -23804,6 +23976,9 @@
       ],
       "obtaining-an-imbued-lyre": [
         "Obtaining an imbued lyre"
+      ],
+      "after-the-graveyard": [
+        "After The Graveyard"
       ]
     }
   },
@@ -25102,7 +25277,7 @@
   "Transcript:Gatekeeper": {
     "source": {
       "page": "Transcript:Gatekeeper",
-      "revision": 15198165
+      "revision": 15344994
     },
     "participants": [],
     "npc_ids": [
@@ -25118,10 +25293,6 @@
       ],
       "using-nuff-s-certificate-on-a-gatekeeper-next-to-zanaris-market": [
         "Using Nuff's certificate on a gatekeeper next to Zanaris market"
-      ],
-      "gatekeeper-near-the-entrance-to-the-tanglefoot-s-lair-during-fairytale-i": [
-        "Gatekeeper near the entrance to the Tanglefoot's lair",
-        "During Fairytale I"
       ],
       "gatekeeper-near-the-entrance-to-the-tanglefoot-s-lair-after-fairytale-i": [
         "Gatekeeper near the entrance to the Tanglefoot's lair",
@@ -25160,7 +25331,7 @@
   "Transcript:Gee": {
     "source": {
       "page": "Transcript:Gee",
-      "revision": 14359129
+      "revision": 15398479
     },
     "participants": [],
     "npc_ids": [
@@ -25169,9 +25340,6 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
-      ],
-      "during-the-lost-tribe": [
-        "During The Lost Tribe"
       ]
     }
   },
@@ -25574,7 +25742,7 @@
   "Transcript:Genie": {
     "source": {
       "page": "Transcript:Genie",
-      "revision": 14887838
+      "revision": 15366992
     },
     "participants": [],
     "npc_ids": [
@@ -25594,17 +25762,35 @@
       "overhead-dialogue": [
         "Overhead dialogue"
       ],
+      "historical-initial-dialogue-standard": [
+        "Historical",
+        "Initial dialogue",
+        "Standard"
+      ],
+      "historical-initial-dialogue-underwater-and-standard-before-2006": [
+        "Historical",
+        "Initial dialogue",
+        "Underwater and standard before 2006"
+      ],
       "historical-standard-dialogue": [
         "Historical",
         "Standard dialogue"
       ],
-      "historical-if-the-genie-is-summoned-by-another-player": [
+      "historical-talking-to-him-again-after-receiving-a-gift": [
         "Historical",
-        "If the Genie is summoned by another player"
+        "Talking to him again after receiving a gift"
       ],
-      "historical-overhead-dialogue": [
+      "historical-talking-to-another-player-s-genie": [
         "Historical",
-        "Overhead dialogue"
+        "Talking to another player's Genie"
+      ],
+      "historical-talking-to-another-player-s-genie-player-has-logged-out": [
+        "Historical",
+        "Talking to another player's Genie (player has logged out)"
+      ],
+      "historical-player-has-disappeared": [
+        "Historical",
+        "Player has disappeared"
       ]
     }
   },
@@ -25864,7 +26050,7 @@
   "Transcript:Ghommal": {
     "source": {
       "page": "Transcript:Ghommal",
-      "revision": 15328729
+      "revision": 15409738
     },
     "participants": [],
     "npc_ids": [
@@ -25880,6 +26066,9 @@
       ],
       "combat-achievement-rewards": [
         "Combat Achievement Rewards"
+      ],
+      "using-an-item-other-than-a-slayer-helm-on-ghommal": [
+        "Using an item other than a slayer helm on Ghommal"
       ],
       "historical-dialogue-with-requirements-to-enter-warrior-s-guild": [
         "Historical dialogue",
@@ -26072,7 +26261,7 @@
   "Transcript:Ghost (Ruins of Camdozaal)": {
     "source": {
       "page": "Transcript:Ghost (Ruins of Camdozaal)",
-      "revision": 14328972
+      "revision": 15400843
     },
     "participants": [],
     "npc_ids": [
@@ -26102,7 +26291,7 @@
   "Transcript:Ghost (The General's Shadow)": {
     "source": {
       "page": "Transcript:Ghost (The General's Shadow)",
-      "revision": 15112444
+      "revision": 15378262
     },
     "participants": [],
     "npc_ids": [
@@ -26114,6 +26303,9 @@
       ],
       "dialogue-with-a-ghostspeak-amulet-equipped": [
         "Dialogue with a Ghostspeak amulet equipped"
+      ],
+      "dialogue-before-completing-the-general-s-shadow": [
+        "Dialogue before completing The General's Shadow"
       ]
     }
   },
@@ -27195,7 +27387,7 @@
   "Transcript:Goblin": {
     "source": {
       "page": "Transcript:Goblin",
-      "revision": 15318087
+      "revision": 15396937
     },
     "participants": [],
     "npc_ids": [
@@ -27244,8 +27436,8 @@
       5208
     ],
     "sections": {
-      "aggressive-goblin-cave-goblin": [
-        "Aggressive Goblin Cave goblin"
+      "while-attacking-the-player-aggressive-goblin-cave-goblin": [
+        "While attacking the player (aggressive Goblin Cave goblin)"
       ]
     }
   },
@@ -27655,7 +27847,7 @@
   "Transcript:Graveyard Guardian": {
     "source": {
       "page": "Transcript:Graveyard Guardian",
-      "revision": 14292273
+      "revision": 15353375
     },
     "participants": [],
     "npc_ids": [
@@ -27859,7 +28051,7 @@
   "Transcript:Grimesquit": {
     "source": {
       "page": "Transcript:Grimesquit",
-      "revision": 15102064
+      "revision": 15366434
     },
     "participants": [
       "Grimesquit",
@@ -28267,7 +28459,7 @@
   "Transcript:Guard (Combat Training Camp)": {
     "source": {
       "page": "Transcript:Guard (Combat Training Camp)",
-      "revision": 15126969
+      "revision": 15367207
     },
     "participants": [],
     "npc_ids": [
@@ -28293,6 +28485,10 @@
       "standard-dialogue-mace-guard": [
         "Standard dialogue",
         "Mace guard"
+      ],
+      "historical-entering-the-camp-after-biohazard": [
+        "Historical",
+        "Entering the camp after Biohazard"
       ]
     }
   },
@@ -28700,7 +28896,7 @@
   "Transcript:Guard (Shayzien)": {
     "source": {
       "page": "Transcript:Guard (Shayzien)",
-      "revision": 14796323
+      "revision": 15393065
     },
     "participants": [],
     "npc_ids": [
@@ -28714,6 +28910,9 @@
       11106
     ],
     "sections": {
+      "attempting-to-climb-the-ladder-in-the-port-piscarilius-guardhouse": [
+        "Attempting to climb the ladder in the Port Piscarilius guardhouse"
+      ],
       "overhead-dialogue-failed-pickpocket-attempt": [
         "Overhead dialogue",
         "Failed pickpocket attempt"
@@ -28889,7 +29088,7 @@
   "Transcript:Guardian mummy": {
     "source": {
       "page": "Transcript:Guardian mummy",
-      "revision": 15257733
+      "revision": 15370443
     },
     "participants": [],
     "npc_ids": [
@@ -28963,15 +29162,21 @@
   "Transcript:Guardian of Armadyl (messenger)": {
     "source": {
       "page": "Transcript:Guardian of Armadyl (messenger)",
-      "revision": 15150533
+      "revision": 15377789
     },
     "participants": [],
     "npc_ids": [
-      13509
+      13509,
+      16699
     ],
     "sections": {
-      "standard-dialogue": [
-        "Standard dialogue"
+      "standard-dialogue-before-while-guthix-sleeps": [
+        "Standard dialogue",
+        "Before While Guthix Sleeps"
+      ],
+      "standard-dialogue-after-while-guthix-sleeps": [
+        "Standard dialogue",
+        "After While Guthix Sleeps"
       ],
       "standard-dialogue-if-he-is-following-someone-else": [
         "Standard dialogue",
@@ -29138,7 +29343,7 @@
   "Transcript:Guild Hunter Teco (Expert)": {
     "source": {
       "page": "Transcript:Guild Hunter Teco (Expert)",
-      "revision": 15255758
+      "revision": 15377824
     },
     "participants": [],
     "npc_ids": [
@@ -29644,7 +29849,7 @@
   "Transcript:Gus": {
     "source": {
       "page": "Transcript:Gus",
-      "revision": 15128107
+      "revision": 15385150
     },
     "participants": [],
     "npc_ids": [
@@ -29653,9 +29858,9 @@
       14240
     ],
     "sections": {
-      "standard-dialogue-first-time": [
+      "standard-dialogue-first-time-after-the-final-dawn": [
         "Standard dialogue",
-        "First time"
+        "First time after The Final Dawn"
       ],
       "standard-dialogue-subsequent-times": [
         "Standard dialogue",
@@ -30199,7 +30404,7 @@
   "Transcript:Hameln the Jester": {
     "source": {
       "page": "Transcript:Hameln the Jester",
-      "revision": 15314039
+      "revision": 15368580
     },
     "participants": [],
     "npc_ids": [
@@ -30207,9 +30412,13 @@
       9505
     ],
     "sections": {
-      "standard-dialogue-before-completing-sins-of-the-father": [
+      "standard-dialogue-before-starting-sins-of-the-father": [
         "Standard dialogue",
-        "Before completing Sins of the Father"
+        "Before starting Sins of the Father"
+      ],
+      "standard-dialogue-after-starting-sins-of-the-father": [
+        "Standard dialogue",
+        "After starting Sins of the Father"
       ],
       "standard-dialogue-after-completing-sins-of-the-father": [
         "Standard dialogue",
@@ -30291,7 +30500,7 @@
   "Transcript:Hanchen the Hound": {
     "source": {
       "page": "Transcript:Hanchen the Hound",
-      "revision": 14385712
+      "revision": 15368585
     },
     "participants": [],
     "npc_ids": [
@@ -30452,7 +30661,7 @@
   "Transcript:Harminia": {
     "source": {
       "page": "Transcript:Harminia",
-      "revision": 14888423
+      "revision": 15385155
     },
     "participants": [],
     "npc_ids": [
@@ -30567,26 +30776,33 @@
   "Transcript:Hatius Cosaintus": {
     "source": {
       "page": "Transcript:Hatius Cosaintus",
-      "revision": 15255924
+      "revision": 15390859
     },
     "participants": [],
     "npc_ids": [
-      5523
+      16815
     ],
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
       ],
-      "easy-tasks-completed": [
+      "historical-dialogue": [
+        "Historical dialogue"
+      ],
+      "historical-dialogue-easy-tasks-completed": [
+        "Historical dialogue",
         "Easy tasks completed"
       ],
-      "medium-tasks-completed": [
+      "historical-dialogue-medium-tasks-completed": [
+        "Historical dialogue",
         "Medium tasks completed"
       ],
-      "hard-tasks-completed": [
+      "historical-dialogue-hard-tasks-completed": [
+        "Historical dialogue",
         "Hard tasks completed"
       ],
-      "elite-tasks-completed": [
+      "historical-dialogue-elite-tasks-completed": [
+        "Historical dialogue",
         "Elite tasks completed"
       ]
     }
@@ -31823,7 +32039,7 @@
   "Transcript:Hofuthand (weapons and armour)": {
     "source": {
       "page": "Transcript:Hofuthand (weapons and armour)",
-      "revision": 14859807
+      "revision": 15344370
     },
     "participants": [],
     "npc_ids": [
@@ -32120,7 +32336,7 @@
   "Transcript:Horphis": {
     "source": {
       "page": "Transcript:Horphis",
-      "revision": 15255882
+      "revision": 15346979
     },
     "participants": [],
     "npc_ids": [
@@ -32737,7 +32953,7 @@
   "Transcript:Ilfeen": {
     "source": {
       "page": "Transcript:Ilfeen",
-      "revision": 15272055
+      "revision": 15371606
     },
     "participants": [],
     "npc_ids": [
@@ -33015,7 +33231,7 @@
   "Transcript:Imp-in-a-box": {
     "source": {
       "page": "Transcript:Imp-in-a-box",
-      "revision": 15015702
+      "revision": 15350114
     },
     "participants": [],
     "npc_ids": [],
@@ -33030,6 +33246,9 @@
       ],
       "attempting-to-bank-unbankable-items": [
         "Attempting to bank unbankable items"
+      ],
+      "attempting-to-enter-puro-puro": [
+        "Attempting to enter Puro-Puro"
       ]
     }
   },
@@ -33073,7 +33292,7 @@
   "Transcript:Information clerk": {
     "source": {
       "page": "Transcript:Information clerk",
-      "revision": 15278781
+      "revision": 15389947
     },
     "participants": [],
     "npc_ids": [
@@ -33147,7 +33366,7 @@
   "Transcript:Ingrid Hradson": {
     "source": {
       "page": "Transcript:Ingrid Hradson",
-      "revision": 15095364
+      "revision": 15415690
     },
     "participants": [],
     "npc_ids": [
@@ -33162,6 +33381,9 @@
       ],
       "after-olaf-s-quest": [
         "After Olaf's Quest"
+      ],
+      "after-the-graveyard": [
+        "After The Graveyard"
       ]
     }
   },
@@ -33320,23 +33542,28 @@
   "Transcript:Ironman tutor": {
     "source": {
       "page": "Transcript:Ironman tutor",
-      "revision": 15309351
+      "revision": 15391147
     },
     "participants": [],
     "npc_ids": [
-      311
+      311,
+      16814
     ],
     "sections": {
       "standard-dialogue-dialogue-with-iron-man-woman-status": [
         "Standard dialogue",
         "Dialogue with Iron[man/woman] status"
       ],
-      "standard-dialogue-dialogue-without-iron-man-woman-status": [
+      "standard-dialogue-dialogue-without-iron-man-woman-status-historical": [
         "Standard dialogue",
-        "Dialogue without Iron[man/woman] status"
+        "Dialogue without Iron[man/woman] status (historical)"
       ],
       "treasure-trails": [
         "Treasure Trails"
+      ],
+      "jar-of-souls-when-using-a-jar-of-souls-on-him": [
+        "Jar of Souls",
+        "When using a Jar of Souls on him"
       ]
     }
   },
@@ -33410,7 +33637,7 @@
   "Transcript:Isles": {
     "source": {
       "page": "Transcript:Isles",
-      "revision": 15207343
+      "revision": 15366427
     },
     "participants": [],
     "npc_ids": [
@@ -33433,9 +33660,9 @@
         "Standard dialogue",
         "Talking to him upon disembarking at Grimstone"
       ],
-      "standard-dialogue-talking-to-him-upon-entering-the-grimstone-dungeon": [
+      "standard-dialogue-upon-entering-the-grimstone-dungeon-for-the-first-time": [
         "Standard dialogue",
-        "Talking to him upon entering the Grimstone Dungeon"
+        "Upon entering the Grimstone Dungeon for the first time"
       ],
       "standard-dialogue-talking-to-him-by-the-ancient-furnace": [
         "Standard dialogue",
@@ -33472,7 +33699,7 @@
   "Transcript:Islwyn": {
     "source": {
       "page": "Transcript:Islwyn",
-      "revision": 15284283
+      "revision": 15371608
     },
     "participants": [],
     "npc_ids": [
@@ -33486,6 +33713,9 @@
       9146
     ],
     "sections": {
+      "during-regicide": [
+        "During Regicide"
+      ],
       "after-starting-mourning-s-end-part-i": [
         "After starting Mourning's End Part I"
       ],
@@ -33918,7 +34148,7 @@
   "Transcript:Jardric": {
     "source": {
       "page": "Transcript:Jardric",
-      "revision": 14817854
+      "revision": 15413235
     },
     "participants": [],
     "npc_ids": [
@@ -34397,7 +34627,7 @@
   "Transcript:Jessamine": {
     "source": {
       "page": "Transcript:Jessamine",
-      "revision": 15204553
+      "revision": 15385154
     },
     "participants": [],
     "npc_ids": [
@@ -34407,6 +34637,9 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "one-time-after-the-final-dawn": [
+        "One time after The Final Dawn"
       ]
     }
   },
@@ -34502,7 +34735,7 @@
   "Transcript:Jim": {
     "source": {
       "page": "Transcript:Jim",
-      "revision": 14942279
+      "revision": 15373320
     },
     "participants": [],
     "npc_ids": [
@@ -34567,7 +34800,7 @@
   "Transcript:Jimmy Dazzler": {
     "source": {
       "page": "Transcript:Jimmy Dazzler",
-      "revision": 15030268
+      "revision": 15385459
     },
     "participants": [
       "Bones (kitten)",
@@ -34647,7 +34880,7 @@
   "Transcript:Jobless Jim": {
     "source": {
       "page": "Transcript:Jobless Jim",
-      "revision": 15267156
+      "revision": 15378876
     },
     "participants": [],
     "npc_ids": [
@@ -34697,9 +34930,9 @@
         "At sea",
         "While at the salvaging hook"
       ],
-      "at-sea-recovering-salvaging": [
+      "at-sea-recovering-salvage": [
         "At sea",
-        "Recovering salvaging"
+        "Recovering salvage"
       ],
       "at-sea-trawling": [
         "At sea",
@@ -34841,7 +35074,7 @@
   "Transcript:John (Fossil Island)": {
     "source": {
       "page": "Transcript:John (Fossil Island)",
-      "revision": 15136741
+      "revision": 15387888
     },
     "participants": [],
     "npc_ids": [
@@ -34881,7 +35114,7 @@
   "Transcript:Joint-Chief Mouser to the Shipyard Office": {
     "source": {
       "page": "Transcript:Joint-Chief Mouser to the Shipyard Office",
-      "revision": 15089041
+      "revision": 15353233
     },
     "participants": [],
     "npc_ids": [
@@ -34913,7 +35146,7 @@
   "Transcript:Jolly Jim": {
     "source": {
       "page": "Transcript:Jolly Jim",
-      "revision": 15231559
+      "revision": 15389217
     },
     "participants": [],
     "npc_ids": [
@@ -34941,15 +35174,48 @@
       "when-at-the-pandemonium": [
         "When at the Pandemonium"
       ],
-      "while-at-sea": [
-        "While at sea"
+      "while-at-sea-while-idle": [
+        "While at sea",
+        "While idle"
+      ],
+      "while-at-sea-spotting-an-ocean-encounter": [
+        "While at sea",
+        "Spotting an ocean encounter"
+      ],
+      "while-at-sea-trimming-the-sails": [
+        "While at sea",
+        "Trimming the sails"
+      ],
+      "while-at-sea-trawling": [
+        "While at sea",
+        "Trawling"
+      ],
+      "while-at-sea-randomly-while-at-the-salvaging-hook": [
+        "While at sea",
+        "Randomly, while at the salvaging hook"
+      ],
+      "while-at-sea-recovering-salvage": [
+        "While at sea",
+        "Recovering salvage"
+      ],
+      "while-at-sea-catching-a-wind-mote": [
+        "While at sea",
+        "Catching a wind mote"
+      ],
+      "while-at-sea-operating-the-wind-catcher": [
+        "While at sea",
+        "Operating the wind catcher"
+      ],
+      "while-at-sea-making-repairs": [
+        "While at sea",
+        "Making repairs"
       ]
     }
   },
   "Transcript:Jon": {
     "source": {
       "page": "Transcript:Jon",
-      "revision": 14328503
+      "revision": 15344372
     },
     "participants": [],
     "npc_ids": [
@@ -35291,7 +35557,7 @@
   "Transcript:Juna": {
     "source": {
       "page": "Transcript:Juna",
-      "revision": 15303401
+      "revision": 15378267
     },
     "participants": [],
     "npc_ids": [
@@ -35308,6 +35574,10 @@
       "standard-dialogue-talking-to-juna-while-collecting-tears": [
         "Standard dialogue",
         "Talking to Juna while collecting tears"
+      ],
+      "standard-dialogue-talking-to-juna-for-the-first-time-after-completing-the-fractured-archive-miniquest": [
+        "Standard dialogue",
+        "Talking to Juna for the first time after completing The Fractured Archive miniquest"
       ],
       "right-click-story-option-story-option-while-collecting-tears": [
         "Right-click Story option",
@@ -35339,11 +35609,11 @@
       ],
       "using-items-on-juna-staff-of-light-toxic-staff-uncharged-or-toxic-staff-of-the-dead-with-a-guthixian-icon-in-the-inventory": [
         "Using items on Juna",
-        "Staff of Light, Toxic staff (uncharged) or Toxic staff of the dead with a Guthixian icon in the inventory"
+        "Staff of Light, Toxic staff (uncharged) or Toxic Staff of the Dead with a Guthixian icon in the inventory"
       ],
       "using-items-on-juna-using-a-staff-of-light-toxic-staff-uncharged-or-toxic-staff-of-the-dead-without-guthixian-icon-or-using-any-other-item-on-juna": [
         "Using items on Juna",
-        "Using a Staff of Light, Toxic staff (uncharged) or Toxic staff of the dead without Guthixian icon, or using any other item on Juna"
+        "Using a Staff of Light, Toxic staff (uncharged) or Toxic Staff of the Dead without Guthixian icon, or using any other item on Juna"
       ],
       "treasure-trails-master": [
         "Treasure Trails",
@@ -35439,7 +35709,7 @@
   "Transcript:Justine": {
     "source": {
       "page": "Transcript:Justine",
-      "revision": 15217984
+      "revision": 15367934
     },
     "participants": [],
     "npc_ids": [
@@ -35456,6 +35726,9 @@
       "standard-dialogue-when-attempting-to-sell-tradeable-rewards-back-as-an-ironman": [
         "Standard dialogue",
         "When attempting to sell tradeable rewards back as an Ironman"
+      ],
+      "using-pete-s-vouchers-on-justine": [
+        "Using Pete's vouchers on Justine"
       ],
       "selling-back-untradeable-rewards": [
         "Selling back untradeable rewards"
@@ -36293,9 +36566,11 @@
   "Transcript:Kendall": {
     "source": {
       "page": "Transcript:Kendall",
-      "revision": 14295749
+      "revision": 15344385
     },
-    "participants": [],
+    "participants": [
+      "Thomdril"
+    ],
     "npc_ids": [
       5456
     ],
@@ -36634,7 +36909,7 @@
   "Transcript:King (Tal Teklan)": {
     "source": {
       "page": "Transcript:King (Tal Teklan)",
-      "revision": 14945035
+      "revision": 15385156
     },
     "participants": [],
     "npc_ids": [
@@ -36643,6 +36918,9 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "one-time-after-scrambled": [
+        "One time after Scrambled!"
       ]
     }
   },
@@ -36780,7 +37058,7 @@
   "Transcript:King Roald": {
     "source": {
       "page": "Transcript:King Roald",
-      "revision": 15320461
+      "revision": 15393169
     },
     "participants": [
       "Aeonisig Raispher",
@@ -36792,7 +37070,8 @@
       5215,
       8042,
       11019,
-      12621
+      12621,
+      16902
     ],
     "sections": {
       "standard-dialogue-initial-dialogue": [
@@ -36810,6 +37089,10 @@
       "standard-dialogue-after-the-blood-moon-rises": [
         "Standard dialogue",
         "After The Blood Moon Rises"
+      ],
+      "standard-dialogue-claiming-the-lamp-after-completion-of-shield-of-arrav": [
+        "Standard dialogue",
+        "Claiming the lamp after completion of Shield of Arrav"
       ],
       "treasure-trails-medium": [
         "Treasure Trails",
@@ -37190,7 +37473,7 @@
   "Transcript:Knight (Sir Gerry)": {
     "source": {
       "page": "Transcript:Knight (Sir Gerry)",
-      "revision": 14428530
+      "revision": 15343448
     },
     "participants": [],
     "npc_ids": [
@@ -37751,7 +38034,7 @@
   "Transcript:Kroy": {
     "source": {
       "page": "Transcript:Kroy",
-      "revision": 14298958
+      "revision": 15344382
     },
     "participants": [],
     "npc_ids": [
@@ -37808,7 +38091,7 @@
   "Transcript:Kuradal": {
     "source": {
       "page": "Transcript:Kuradal",
-      "revision": 15284912
+      "revision": 15390063
     },
     "participants": [],
     "npc_ids": [
@@ -38712,7 +38995,7 @@
   "Transcript:Le-sabrè": {
     "source": {
       "page": "Transcript:Le-sabrè",
-      "revision": 15013692
+      "revision": 15344185
     },
     "participants": [],
     "npc_ids": [
@@ -39905,7 +40188,7 @@
   "Transcript:Lleidr Golau": {
     "source": {
       "page": "Transcript:Lleidr Golau",
-      "revision": 14299729
+      "revision": 15344381
     },
     "participants": [],
     "npc_ids": [
@@ -40480,7 +40763,7 @@
   "Transcript:Lorelai": {
     "source": {
       "page": "Transcript:Lorelai",
-      "revision": 14977502
+      "revision": 15382517
     },
     "participants": [],
     "npc_ids": [
@@ -40513,8 +40796,8 @@
         "After running out of tokens in the room",
         "If the player does not leave the room after 100 ticks"
       ],
-      "attempting-to-take-off-the-attack-cape-or-max-cape-while-in-the-room": [
-        "Attempting to take off the Attack cape or max cape while in the room"
+      "getting-kicked-out-after-unequipping-attack-cape-or-max-cape-while-in-the-room": [
+        "Getting kicked out after unequipping Attack cape or max cape while in the room"
       ],
       "claim-tokens-dialogue": [
         "Claim-tokens dialogue"
@@ -40779,7 +41062,7 @@
   "Transcript:Lumberjack Leif": {
     "source": {
       "page": "Transcript:Lumberjack Leif",
-      "revision": 15284315
+      "revision": 15365980
     },
     "participants": [],
     "npc_ids": [
@@ -40792,8 +41075,13 @@
       "standard-dialogue-after-throne-of-miscellania": [
         "Standard dialogue after Throne of Miscellania"
       ],
-      "right-click-check-approval": [
-        "Right-click Check-Approval"
+      "right-click-check-approval-before-throne-of-miscellania": [
+        "Right-click Check-Approval",
+        "Before Throne of Miscellania"
+      ],
+      "right-click-check-approval-after-throne-of-miscellania": [
+        "Right-click Check-Approval",
+        "After Throne of Miscellania"
       ],
       "if-the-storerooms-are-full": [
         "If the storerooms are full"
@@ -40820,7 +41108,7 @@
   "Transcript:Lumbridge Guide": {
     "source": {
       "page": "Transcript:Lumbridge Guide",
-      "revision": 15309319
+      "revision": 15396094
     },
     "participants": [],
     "npc_ids": [
@@ -40830,13 +41118,8 @@
       3393
     ],
     "sections": {
-      "standard-dialogue-if-the-player-lost-the-amulet-of-the-eye": [
-        "Standard dialogue",
-        "If the player lost the Amulet of the Eye"
-      ],
-      "standard-dialogue-if-the-player-still-has-the-amulet-of-the-eye-or-has-not-unlocked-it": [
-        "Standard dialogue",
-        "If the player still has the Amulet of the Eye or has not unlocked it"
+      "standard-dialogue": [
+        "Standard dialogue"
       ],
       "contacting-through-astral-contacts-random-option": [
         "Contacting through Astral Contacts Random option"
@@ -40857,6 +41140,12 @@
       "giving-him-the-tarnished-locket-after-not-giving-him-the-amulet": [
         "Giving him the tarnished locket",
         "After not giving him the amulet"
+      ],
+      "claiming-owed-experience": [
+        "Claiming owed experience"
+      ],
+      "historical": [
+        "Historical"
       ]
     }
   },
@@ -41291,7 +41580,7 @@
   "Transcript:Mage (easy)": {
     "source": {
       "page": "Transcript:Mage (easy)",
-      "revision": 15246060
+      "revision": 15344391
     },
     "participants": [],
     "npc_ids": [
@@ -41493,7 +41782,7 @@
   "Transcript:Mairin": {
     "source": {
       "page": "Transcript:Mairin",
-      "revision": 15079063
+      "revision": 15358520
     },
     "participants": [],
     "npc_ids": [
@@ -41530,7 +41819,7 @@
   "Transcript:Makeover Mage": {
     "source": {
       "page": "Transcript:Makeover Mage",
-      "revision": 15231829
+      "revision": 15347433
     },
     "participants": [],
     "npc_ids": [
@@ -41814,7 +42103,7 @@
   "Transcript:Man (Hallowed Sepulchre, non-interactive)": {
     "source": {
       "page": "Transcript:Man (Hallowed Sepulchre, non-interactive)",
-      "revision": 15289998
+      "revision": 15378107
     },
     "participants": [],
     "npc_ids": [
@@ -42233,7 +42522,7 @@
   "Transcript:Mark": {
     "source": {
       "page": "Transcript:Mark",
-      "revision": 15073111
+      "revision": 15344378
     },
     "participants": [],
     "npc_ids": [
@@ -42640,7 +42929,7 @@
   "Transcript:Master Crafter": {
     "source": {
       "page": "Transcript:Master Crafter",
-      "revision": 14434053
+      "revision": 15341869
     },
     "participants": [],
     "npc_ids": [
@@ -42808,7 +43097,7 @@
   "Transcript:Mattimeo": {
     "source": {
       "page": "Transcript:Mattimeo",
-      "revision": 14301488
+      "revision": 15387889
     },
     "participants": [],
     "npc_ids": [
@@ -42919,7 +43208,7 @@
   "Transcript:Maze Guardian": {
     "source": {
       "page": "Transcript:Maze Guardian",
-      "revision": 14301491
+      "revision": 15395483
     },
     "participants": [],
     "npc_ids": [
@@ -42927,8 +43216,8 @@
       6779
     ],
     "sections": {
-      "standard-dialogue": [
-        "Standard dialogue"
+      "historical-dialogue": [
+        "Historical dialogue"
       ]
     }
   },
@@ -43203,7 +43492,7 @@
   "Transcript:Melana Moonlander": {
     "source": {
       "page": "Transcript:Melana Moonlander",
-      "revision": 14301500
+      "revision": 15344371
     },
     "participants": [],
     "npc_ids": [
@@ -43436,7 +43725,7 @@
   "Transcript:Mercenary (Ferox Enclave)": {
     "source": {
       "page": "Transcript:Mercenary (Ferox Enclave)",
-      "revision": 14328874
+      "revision": 15421607
     },
     "participants": [],
     "npc_ids": [
@@ -43448,6 +43737,10 @@
       ],
       "using-coins-on-the-mercenary": [
         "Using coins on the Mercenary"
+      ],
+      "using-coins-on-the-mercenary-if-the-player-uses-less-than-1000-coins-on-the-mercenary": [
+        "Using coins on the Mercenary",
+        "If the player uses less than 1000 coins on the mercenary"
       ],
       "using-platinum-tokens-on-the-mercenary": [
         "Using platinum tokens on the Mercenary"
@@ -44072,7 +44365,7 @@
   "Transcript:Miner Magnus": {
     "source": {
       "page": "Transcript:Miner Magnus",
-      "revision": 15284280
+      "revision": 15371730
     },
     "participants": [],
     "npc_ids": [
@@ -44781,7 +45074,7 @@
   "Transcript:Monk of Zamorak": {
     "source": {
       "page": "Transcript:Monk of Zamorak",
-      "revision": 15091263
+      "revision": 15409882
     },
     "participants": [],
     "npc_ids": [
@@ -44793,8 +45086,8 @@
       8698
     ],
     "sections": {
-      "telegrabbing-wine-of-zamorak-in-front-of-them": [
-        "Telegrabbing wine of Zamorak in front of them"
+      "attempting-to-grab-a-wine-of-zamorak-in-front-of-them": [
+        "Attempting to grab a wine of Zamorak in front of them"
       ],
       "attempting-to-go-to-climb-the-ladder-in-the-asgarnia-chaos-temple": [
         "Attempting to go to climb the ladder in the Asgarnia Chaos Temple"
@@ -44846,7 +45139,7 @@
   "Transcript:Monkey (monster)": {
     "source": {
       "page": "Transcript:Monkey (monster)",
-      "revision": 14336863
+      "revision": 15397656
     },
     "participants": [],
     "npc_ids": [
@@ -44863,10 +45156,6 @@
         "Standard dialogue",
         "Mos Le'Harmless",
         "With an M'speak amulet or after completion of Monkey Madness II"
-      ],
-      "overhead-dialogue-when-attacked-with-the-melee-style-during-tai-bwo-wannai-trio": [
-        "Overhead dialogue",
-        "When attacked with the melee style during Tai Bwo Wannai Trio"
       ]
     }
   },
@@ -44959,16 +45248,13 @@
   "Transcript:Monkey minder": {
     "source": {
       "page": "Transcript:Monkey minder",
-      "revision": 15255713
+      "revision": 15382624
     },
     "participants": [],
     "npc_ids": [
       5235
     ],
     "sections": {
-      "during-monkey-madness-i": [
-        "During Monkey Madness I"
-      ],
       "standard-dialogue-if-the-player-has-not-talked-to-a-monkey-minder-before": [
         "Standard dialogue",
         "If the player has not talked to a monkey minder before"
@@ -45088,7 +45374,7 @@
   "Transcript:Morgiana": {
     "source": {
       "page": "Transcript:Morgiana",
-      "revision": 14361070
+      "revision": 15398633
     },
     "participants": [],
     "npc_ids": [
@@ -45186,7 +45472,7 @@
   "Transcript:Mortimer": {
     "source": {
       "page": "Transcript:Mortimer",
-      "revision": 15332659
+      "revision": 15352844
     },
     "participants": [],
     "npc_ids": [
@@ -45203,6 +45489,9 @@
       "via-the-astral-contact-spell-if-the-player-is-near-mortimer": [
         "Via the Astral Contact spell",
         "If the player is near Mortimer"
+      ],
+      "getting-a-task-bypassing-the-combat-level-requirement-with-a-slayer-cape": [
+        "Getting a task bypassing the combat level requirement with a slayer cape"
       ]
     }
   },
@@ -45556,7 +45845,7 @@
   "Transcript:Murfet": {
     "source": {
       "page": "Transcript:Murfet",
-      "revision": 14303277
+      "revision": 15388986
     },
     "participants": [],
     "npc_ids": [
@@ -45565,6 +45854,9 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "attempting-to-enter-the-cavern-without-60-woodcutting": [
+        "Attempting to enter the cavern without 60 Woodcutting"
       ]
     }
   },
@@ -45761,7 +46053,7 @@
   "Transcript:Myndill": {
     "source": {
       "page": "Transcript:Myndill",
-      "revision": 15323351
+      "revision": 15397113
     },
     "participants": [],
     "npc_ids": [
@@ -45812,7 +46104,7 @@
   "Transcript:Mysterious Old Man": {
     "source": {
       "page": "Transcript:Mysterious Old Man",
-      "revision": 15095836
+      "revision": 15366978
     },
     "participants": [],
     "npc_ids": [
@@ -45851,6 +46143,61 @@
       "crack-the-clue-iii-entering-the-bank-vault": [
         "Crack the Clue III",
         "Entering the bank vault"
+      ],
+      "historical-initial-dialogue-gift": [
+        "Historical",
+        "Initial dialogue",
+        "Gift"
+      ],
+      "historical-initial-dialogue-strange-box": [
+        "Historical",
+        "Initial dialogue",
+        "Strange Box"
+      ],
+      "historical-initial-dialogue-maze": [
+        "Historical",
+        "Initial dialogue",
+        "Maze"
+      ],
+      "historical-initial-dialogue-mime": [
+        "Historical",
+        "Initial dialogue",
+        "Mime"
+      ],
+      "historical-initial-dialogue-quizmaster": [
+        "Historical",
+        "Initial dialogue",
+        "Quizmaster"
+      ],
+      "historical-initial-dialogue-pinball": [
+        "Historical",
+        "Initial dialogue",
+        "Pinball"
+      ],
+      "historical-initial-dialogue-surprise-exam": [
+        "Historical",
+        "Initial dialogue",
+        "Surprise Exam"
+      ],
+      "historical-standard-dialogue-gift": [
+        "Historical",
+        "Standard dialogue (gift)"
+      ],
+      "historical-talking-to-him-again-after-receiving-a-gift": [
+        "Historical",
+        "Talking to him again after receiving a gift"
+      ],
+      "historical-talking-to-another-player-s-mysterious-old-man-gift": [
+        "Historical",
+        "Talking to another player's Mysterious Old Man (gift)"
+      ],
+      "historical-talking-to-another-player-s-mysterious-old-man-other-random-events-or-player-has-logged-out": [
+        "Historical",
+        "Talking to another player's Mysterious Old Man (other random events, or player has logged out)"
+      ],
+      "historical-player-has-disappeared-gift": [
+        "Historical",
+        "Player has disappeared (gift)"
       ]
     }
   },
@@ -46134,7 +46481,7 @@
   "Transcript:Natural historian": {
     "source": {
       "page": "Transcript:Natural historian",
-      "revision": 15319642
+      "revision": 15401487
     },
     "participants": [],
     "npc_ids": [
@@ -46758,7 +47105,7 @@
   "Transcript:Nigel": {
     "source": {
       "page": "Transcript:Nigel",
-      "revision": 15299354
+      "revision": 15394041
     },
     "participants": [],
     "npc_ids": [
@@ -46820,6 +47167,14 @@
       "using-imbued-godcapes-on-nigel-after-having-unlocked-deadman-armageddon-cape-ornaments-using-imbued-guthix-cape-deadman": [
         "Using Imbued godcapes on Nigel after having unlocked Deadman: Armageddon cape ornaments",
         "Using Imbued Guthix cape (Deadman)"
+      ],
+      "using-imbued-godcapes-on-nigel-after-having-unlocked-deadman-armageddon-cape-ornaments-using-imbued-ancient-cape": [
+        "Using Imbued godcapes on Nigel after having unlocked Deadman: Armageddon cape ornaments",
+        "Using Imbued ancient cape"
+      ],
+      "using-imbued-godcapes-on-nigel-after-having-unlocked-deadman-armageddon-cape-ornaments-using-imbued-ancient-cape-deadman": [
+        "Using Imbued godcapes on Nigel after having unlocked Deadman: Armageddon cape ornaments",
+        "Using Imbued ancient cape (Deadman)"
       ],
       "using-weapons-on-nigel-after-having-unlocked-deadman-armageddon-weapon-ornaments-using-armadyl-godsword": [
         "Using weapons on Nigel after having unlocked Deadman: Armageddon weapon ornaments",
@@ -47319,7 +47674,7 @@
   "Transcript:Noranna Tytanin": {
     "source": {
       "page": "Transcript:Noranna Tytanin",
-      "revision": 15262677
+      "revision": 15355555
     },
     "participants": [],
     "npc_ids": [
@@ -47337,6 +47692,10 @@
       "standard-dialogue-subsequent-dialogue": [
         "Standard dialogue",
         "Subsequent dialogue"
+      ],
+      "standard-dialogue-right-click-convert-shards-option": [
+        "Standard dialogue",
+        "Right-click 'Convert-shards' option"
       ],
       "standard-dialogue-if-the-player-is-not-disguised": [
         "Standard dialogue",
@@ -47849,14 +48208,19 @@
   "Transcript:Odd Old Man": {
     "source": {
       "page": "Transcript:Odd Old Man",
-      "revision": 15083726
+      "revision": 15409936
     },
     "participants": [
       "Bones (NPC)",
       "Odd Old Man"
     ],
     "npc_ids": [
-      1259
+      1259,
+      16894,
+      16895,
+      16896,
+      16915,
+      16916
     ],
     "sections": {
       "starting-rag-and-bone-man-i": [
@@ -47875,9 +48239,16 @@
       "after-rag-and-bone-man-ii": [
         "After Rag and Bone Man II"
       ],
-      "trading-in-giantsoul-amulet-first-time": [
+      "after-rag-and-bone-man-iii": [
+        "After Rag and Bone Man III"
+      ],
+      "trading-in-giantsoul-amulet-first-time-before-completing-rag-and-bone-man-iii": [
         "Trading in giantsoul amulet",
-        "First time"
+        "First time, before completing Rag and Bone Man III"
+      ],
+      "trading-in-giantsoul-amulet-first-time-after-completing-rag-and-bone-man-iii": [
+        "Trading in giantsoul amulet",
+        "First time, after completing Rag and Bone Man III"
       ],
       "trading-in-giantsoul-amulet-subsequent-dialogue": [
         "Trading in giantsoul amulet",
@@ -48362,7 +48733,7 @@
   "Transcript:Oldak": {
     "source": {
       "page": "Transcript:Oldak",
-      "revision": 15307582
+      "revision": 15374928
     },
     "participants": [],
     "npc_ids": [
@@ -48747,9 +49118,7 @@
     "participants": [],
     "npc_ids": [
       16631,
-      16632,
-      16763,
-      16764
+      16763
     ],
     "sections": {
       "standard-dialogue": [
@@ -49336,7 +49705,7 @@
   "Transcript:Oziach": {
     "source": {
       "page": "Transcript:Oziach",
-      "revision": 15148400
+      "revision": 15397122
     },
     "participants": [],
     "npc_ids": [
@@ -49371,8 +49740,8 @@
         "Hard",
         "While holding the puzzle box"
       ],
-      "ancient-wyvern-shield": [
-        "Ancient wyvern shield"
+      "reclaiming-equipped-dragonfire-shields": [
+        "Reclaiming equipped dragonfire shields"
       ]
     }
   },
@@ -49575,7 +49944,7 @@
   "Transcript:Pauline Polaris": {
     "source": {
       "page": "Transcript:Pauline Polaris",
-      "revision": 14304580
+      "revision": 15344386
     },
     "participants": [],
     "npc_ids": [
@@ -49584,9 +49953,6 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
-      ],
-      "during-lunar-diplomacy": [
-        "During Lunar Diplomacy"
       ]
     }
   },
@@ -49798,7 +50164,7 @@
   "Transcript:Pennant": {
     "source": {
       "page": "Transcript:Pennant",
-      "revision": 15099256
+      "revision": 15366968
     },
     "participants": [],
     "npc_ids": [
@@ -49863,7 +50229,7 @@
   "Transcript:Perdu": {
     "source": {
       "page": "Transcript:Perdu",
-      "revision": 15240333
+      "revision": 15381760
     },
     "participants": [],
     "npc_ids": [
@@ -49916,6 +50282,9 @@
       ],
       "deadman-mode-with-an-active-breach": [
         "Deadman Mode with an active breach"
+      ],
+      "deadman-mode-without-an-active-breach": [
+        "Deadman Mode without an active breach"
       ]
     }
   },
@@ -50218,7 +50587,7 @@
   "Transcript:Phials": {
     "source": {
       "page": "Transcript:Phials",
-      "revision": 15070286
+      "revision": 15421611
     },
     "participants": [],
     "npc_ids": [
@@ -50227,6 +50596,13 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "standard-dialogue-if-the-player-has-a-banknote-but-is-carrying-less-than-5-coins": [
+        "Standard dialogue",
+        "If the player has a banknote but is carrying less than 5 coins"
+      ],
+      "using-an-item-that-is-not-a-banknote-on-phials": [
+        "Using an item that is not a banknote on Phials"
       ]
     }
   },
@@ -50300,7 +50676,7 @@
   "Transcript:Phingspet": {
     "source": {
       "page": "Transcript:Phingspet",
-      "revision": 15102063
+      "revision": 15366433
     },
     "participants": [
       "Grimesquit",
@@ -51105,7 +51481,7 @@
   "Transcript:Port master": {
     "source": {
       "page": "Transcript:Port master",
-      "revision": 15131521
+      "revision": 15369867
     },
     "participants": [],
     "npc_ids": [
@@ -51157,6 +51533,9 @@
       ],
       "claim-rewards-or-cancel-task-before-sailing-release": [
         "Claim-rewards or Cancel-task before Sailing release"
+      ],
+      "if-the-player-is-in-a-free-to-play-world": [
+        "If the player is in a free-to-play world"
       ]
     }
   },
@@ -51352,15 +51731,15 @@
   "Transcript:Prayer tutor": {
     "source": {
       "page": "Transcript:Prayer tutor",
-      "revision": 14304865
+      "revision": 15372262
     },
     "participants": [],
     "npc_ids": [
       3223
     ],
     "sections": {
-      "high-prayer-level": [
-        "High Prayer Level"
+      "standard-dialogue": [
+        "Standard dialogue"
       ]
     }
   },
@@ -51887,7 +52266,7 @@
   "Transcript:Professor Gracklebone": {
     "source": {
       "page": "Transcript:Professor Gracklebone",
-      "revision": 15033712
+      "revision": 15347424
     },
     "participants": [],
     "npc_ids": [
@@ -51904,6 +52283,10 @@
       "standard-dialogue-while-finding-a-book-for-someone-else": [
         "Standard dialogue",
         "While finding a book for someone else"
+      ],
+      "standard-dialogue-using-the-wrong-book-on-them": [
+        "Standard dialogue",
+        "Using the wrong book on them"
       ],
       "standard-dialogue-turning-in-the-book": [
         "Standard dialogue",
@@ -51997,7 +52380,7 @@
   "Transcript:Prospector Percy": {
     "source": {
       "page": "Transcript:Prospector Percy",
-      "revision": 15338583
+      "revision": 15353311
     },
     "participants": [],
     "npc_ids": [
@@ -52649,7 +53032,7 @@
   "Transcript:Ramarno": {
     "source": {
       "page": "Transcript:Ramarno",
-      "revision": 15081276
+      "revision": 15374856
     },
     "participants": [],
     "npc_ids": [
@@ -52775,12 +53158,10 @@
   "Transcript:Ranged combat tutor": {
     "source": {
       "page": "Transcript:Ranged combat tutor",
-      "revision": 15255743
+      "revision": 15392784
     },
     "participants": [],
-    "npc_ids": [
-      3217
-    ],
+    "npc_ids": [],
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
@@ -53611,7 +53992,7 @@
   "Transcript:Reldo": {
     "source": {
       "page": "Transcript:Reldo",
-      "revision": 15012327
+      "revision": 15347446
     },
     "participants": [],
     "npc_ids": [
@@ -53997,7 +54378,7 @@
   "Transcript:Rick (Wizards' Tower)": {
     "source": {
       "page": "Transcript:Rick (Wizards' Tower)",
-      "revision": 14736720
+      "revision": 15392353
     },
     "participants": [],
     "npc_ids": [
@@ -54018,7 +54399,7 @@
   "Transcript:Rick Turpentine": {
     "source": {
       "page": "Transcript:Rick Turpentine",
-      "revision": 15257729
+      "revision": 15375007
     },
     "participants": [],
     "npc_ids": [
@@ -54037,6 +54418,30 @@
       ],
       "overhead-dialogue": [
         "Overhead dialogue"
+      ],
+      "historical-initial-dialogue": [
+        "Historical",
+        "Initial dialogue"
+      ],
+      "historical-standard-dialogue": [
+        "Historical",
+        "Standard dialogue"
+      ],
+      "historical-talking-to-him-again-after-receiving-a-gift": [
+        "Historical",
+        "Talking to him again after receiving a gift"
+      ],
+      "historical-talking-to-another-player-s-rick-turpentine": [
+        "Historical",
+        "Talking to another player's Rick Turpentine"
+      ],
+      "historical-player-has-left-the-area": [
+        "Historical",
+        "Player has left the area"
+      ],
+      "historical-player-has-logged-out": [
+        "Historical",
+        "Player has logged out"
       ]
     }
   },
@@ -54603,11 +55008,12 @@
   "Transcript:Romeo": {
     "source": {
       "page": "Transcript:Romeo",
-      "revision": 15028963
+      "revision": 15392381
     },
     "participants": [],
     "npc_ids": [
-      5037
+      5037,
+      16898
     ],
     "sections": {
       "standard-dialogue": [
@@ -55493,7 +55899,7 @@
   "Transcript:Sam": {
     "source": {
       "page": "Transcript:Sam",
-      "revision": 15033709
+      "revision": 15347432
     },
     "participants": [],
     "npc_ids": [
@@ -55510,6 +55916,10 @@
       "standard-dialogue-while-finding-a-book-for-someone-else": [
         "Standard dialogue",
         "While finding a book for someone else"
+      ],
+      "standard-dialogue-using-the-wrong-book-on-them": [
+        "Standard dialogue",
+        "Using the wrong book on them"
       ],
       "standard-dialogue-turning-in-the-book": [
         "Standard dialogue",
@@ -55932,7 +56342,7 @@
   "Transcript:Sarah (Piscarilius)": {
     "source": {
       "page": "Transcript:Sarah (Piscarilius)",
-      "revision": 14305893
+      "revision": 15344274
     },
     "participants": [],
     "npc_ids": [
@@ -56163,7 +56573,7 @@
   "Transcript:Schoolboy": {
     "source": {
       "page": "Transcript:Schoolboy",
-      "revision": 14305899
+      "revision": 15401485
     },
     "participants": [],
     "npc_ids": [
@@ -56173,6 +56583,9 @@
     "sections": {
       "standard-dialogue": [
         "Standard dialogue"
+      ],
+      "in-the-basement-natural-history-exhibit": [
+        "In the basement (Natural History exhibit)"
       ]
     }
   },
@@ -57599,7 +58012,7 @@
   "Transcript:Shipwright Soraya": {
     "source": {
       "page": "Transcript:Shipwright Soraya",
-      "revision": 15150231
+      "revision": 15369863
     },
     "participants": [],
     "npc_ids": [
@@ -57615,6 +58028,9 @@
       "before-completing-pandemonium-buy-boat-customise-boat-or-recover-boat": [
         "Before completing Pandemonium",
         "Buy-boat, customise-boat, or recover-boat"
+      ],
+      "if-the-player-is-in-a-free-to-play-world": [
+        "If the player is in a free-to-play world"
       ],
       "standard-dialogue-pre-sailing-release": [
         "Standard dialogue pre-Sailing release"
@@ -58852,7 +59268,7 @@
   "Transcript:Sir Amik Varze": {
     "source": {
       "page": "Transcript:Sir Amik Varze",
-      "revision": 15094797
+      "revision": 15392397
     },
     "participants": [],
     "npc_ids": [
@@ -58866,6 +59282,9 @@
     "sections": {
       "after-completing-wanted": [
         "After completing Wanted!"
+      ],
+      "when-claiming-the-antique-lamps-from-black-knights-fortress": [
+        "When claiming the antique lamps from Black Knights' Fortress"
       ]
     }
   },
@@ -59163,7 +59582,7 @@
   "Transcript:Sir Renitee": {
     "source": {
       "page": "Transcript:Sir Renitee",
-      "revision": 15213778
+      "revision": 15400614
     },
     "participants": [],
     "npc_ids": [
@@ -59275,7 +59694,7 @@
   "Transcript:Sirsal Banker": {
     "source": {
       "page": "Transcript:Sirsal Banker",
-      "revision": 14306454
+      "revision": 15345869
     },
     "participants": [],
     "npc_ids": [
@@ -59286,7 +59705,7 @@
         "Standard dialogue"
       ],
       "without-a-seal-of-passage": [
-        "Without a Seal of passage"
+        "Without a Seal of Passage"
       ]
     }
   },
@@ -59665,7 +60084,7 @@
   "Transcript:Skulgrimen": {
     "source": {
       "page": "Transcript:Skulgrimen",
-      "revision": 15324248
+      "revision": 15387347
     },
     "participants": [],
     "npc_ids": [
@@ -59755,7 +60174,7 @@
   "Transcript:Skully": {
     "source": {
       "page": "Transcript:Skully",
-      "revision": 14741036
+      "revision": 15415383
     },
     "participants": [],
     "npc_ids": [
@@ -59780,6 +60199,9 @@
       ],
       "interacting-with-skully-in-deadman-mode": [
         "Interacting with Skully in Deadman Mode"
+      ],
+      "overhead-dialogue-7-october-2026-25-november-2026": [
+        "Overhead dialogue (7 October 2026 - 25 November 2026)"
       ]
     }
   },
@@ -60431,7 +60853,7 @@
   "Transcript:Soldier (Lizardman Caves)": {
     "source": {
       "page": "Transcript:Soldier (Lizardman Caves)",
-      "revision": 15422457
+      "revision": 15422495
     },
     "participants": [],
     "npc_ids": [
@@ -60709,7 +61131,7 @@
   "Transcript:Solztun": {
     "source": {
       "page": "Transcript:Solztun",
-      "revision": 15246147
+      "revision": 15401574
     },
     "participants": [],
     "npc_ids": [
@@ -61084,7 +61506,7 @@
   "Transcript:Spirit tree": {
     "source": {
       "page": "Transcript:Spirit tree",
-      "revision": 15163392
+      "revision": 15356745
     },
     "participants": [],
     "npc_ids": [],
@@ -61249,7 +61671,7 @@
   "Transcript:Spria": {
     "source": {
       "page": "Transcript:Spria",
-      "revision": 15284265
+      "revision": 15368732
     },
     "participants": [],
     "npc_ids": [
@@ -61265,6 +61687,10 @@
       "standard-dialogue-after-a-porcine-of-interest": [
         "Standard dialogue",
         "After A Porcine of Interest"
+      ],
+      "standard-dialogue-with-an-active-slayer-task-that-requires-morytania-access-but-without-priest-in-peril-completed": [
+        "Standard dialogue",
+        "With an active slayer task that requires Morytania access but without Priest in Peril completed"
       ]
     }
   },
@@ -62455,7 +62881,7 @@
   "Transcript:Sylas": {
     "source": {
       "page": "Transcript:Sylas",
-      "revision": 15095372
+      "revision": 15359804
     },
     "participants": [],
     "npc_ids": [
@@ -62464,6 +62890,9 @@
     "sections": {
       "after-grim-tales": [
         "After Grim Tales"
+      ],
+      "using-any-item-on-sylas": [
+        "Using any item on Sylas"
       ],
       "overhead-dialogue": [
         "Overhead dialogue"
@@ -62497,7 +62926,7 @@
   "Transcript:Taiman": {
     "source": {
       "page": "Transcript:Taiman",
-      "revision": 14398973
+      "revision": 15355573
     },
     "participants": [],
     "npc_ids": [
@@ -63001,7 +63430,7 @@
   "Transcript:Teacher and pupil": {
     "source": {
       "page": "Transcript:Teacher and pupil",
-      "revision": 14308025
+      "revision": 15401486
     },
     "participants": [],
     "npc_ids": [
@@ -63014,6 +63443,12 @@
       ],
       "the-teacher-and-pupil-on-the-2nd-floor": [
         "The Teacher and pupil on the 2nd Floor"
+      ],
+      "the-teacher-and-pupil-in-the-basement": [
+        "The Teacher and pupil in the basement"
+      ],
+      "the-male-teacher-and-pupil-in-the-basement": [
+        "The male Teacher and pupil in the basement"
       ]
     }
   },
@@ -63119,7 +63554,7 @@
   "Transcript:Tenzing": {
     "source": {
       "page": "Transcript:Tenzing",
-      "revision": 15095213
+      "revision": 15359849
     },
     "participants": [],
     "npc_ids": [
@@ -63300,7 +63735,7 @@
   "Transcript:Thaerisk": {
     "source": {
       "page": "Transcript:Thaerisk",
-      "revision": 15023517
+      "revision": 15382198
     },
     "participants": [],
     "npc_ids": [
@@ -63316,6 +63751,10 @@
       "standard-dialogue-after-completion-of-while-guthix-sleeps": [
         "Standard dialogue",
         "After completion of While Guthix Sleeps"
+      ],
+      "standard-dialogue-after-completion-of-the-fractured-archive": [
+        "Standard dialogue",
+        "After completion of The Fractured Archive"
       ]
     }
   },
@@ -63514,7 +63953,7 @@
   "Transcript:The Lady of the Lake": {
     "source": {
       "page": "Transcript:The Lady of the Lake",
-      "revision": 15127953
+      "revision": 15356081
     },
     "participants": [],
     "npc_ids": [
@@ -64241,7 +64680,7 @@
   "Transcript:Thurgo": {
     "source": {
       "page": "Transcript:Thurgo",
-      "revision": 15331059
+      "revision": 15394156
     },
     "participants": [],
     "npc_ids": [
@@ -64526,7 +64965,7 @@
   "Transcript:Tindel Marchant": {
     "source": {
       "page": "Transcript:Tindel Marchant",
-      "revision": 15313750
+      "revision": 15403491
     },
     "participants": [],
     "npc_ids": [
@@ -64741,7 +65180,11 @@
       1059,
       1075,
       1076,
-      1077
+      1077,
+      16908,
+      16909,
+      16910,
+      16911
     ],
     "sections": {
       "after-a-soul-s-bane": [
@@ -65172,7 +65615,7 @@
   "Transcript:Town Crier": {
     "source": {
       "page": "Transcript:Town Crier",
-      "revision": 15262006
+      "revision": 15416219
     },
     "participants": [],
     "npc_ids": [
@@ -66190,7 +66633,7 @@
   "Transcript:Twiggy O'Korn": {
     "source": {
       "page": "Transcript:Twiggy O'Korn",
-      "revision": 15013680
+      "revision": 15344570
     },
     "participants": [],
     "npc_ids": [
@@ -66211,7 +66654,7 @@
       ],
       "standard-dialogue-random-chance-about-2": [
         "Standard dialogue",
-        "Random chance about 2%"
+        "Random chance (about 2%)"
       ]
     }
   },
@@ -66324,7 +66767,7 @@
   "Transcript:Tyss": {
     "source": {
       "page": "Transcript:Tyss",
-      "revision": 15099557
+      "revision": 15371685
     },
     "participants": [],
     "npc_ids": [
@@ -66445,7 +66888,6 @@
       2177,
       2178,
       2179,
-      2187,
       7679
     ],
     "sections": {
@@ -66900,7 +67342,7 @@
   "Transcript:Ulizius": {
     "source": {
       "page": "Transcript:Ulizius",
-      "revision": 14630513
+      "revision": 15371577
     },
     "participants": [],
     "npc_ids": [
@@ -66909,9 +67351,6 @@
     "sections": {
       "before-starting-nature-spirit": [
         "Before starting Nature Spirit"
-      ],
-      "after-starting-nature-spirit": [
-        "After starting Nature Spirit"
       ],
       "after-completing-nature-spirit": [
         "After completing Nature Spirit"
@@ -67229,7 +67668,7 @@
   "Transcript:Uri": {
     "source": {
       "page": "Transcript:Uri",
-      "revision": 15267517
+      "revision": 15421969
     },
     "participants": [],
     "npc_ids": [
@@ -68057,7 +68496,7 @@
   "Transcript:Veronica": {
     "source": {
       "page": "Transcript:Veronica",
-      "revision": 15263191
+      "revision": 15392404
     },
     "participants": [],
     "npc_ids": [
@@ -68071,6 +68510,10 @@
       "standard-dialogue-post-quest": [
         "Standard dialogue",
         "Post-quest"
+      ],
+      "standard-dialogue-claiming-the-lamp-from-the-quest": [
+        "Standard dialogue",
+        "Claiming the lamp from the quest"
       ],
       "treasure-trails-beginner": [
         "Treasure Trails",
@@ -68183,7 +68626,7 @@
   "Transcript:Vet'ion": {
     "source": {
       "page": "Transcript:Vet'ion",
-      "revision": 15284218
+      "revision": 15397208
     },
     "participants": [],
     "npc_ids": [
@@ -68193,6 +68636,56 @@
     "sections": {
       "overhead-dialogue": [
         "Overhead dialogue"
+      ],
+      "overhead-dialogue-regular-form-auto-attacks": [
+        "Overhead dialogue",
+        "Regular form",
+        "Auto-attacks"
+      ],
+      "overhead-dialogue-regular-form-shield-bash-special-attacks": [
+        "Overhead dialogue",
+        "Regular form",
+        "Shield bash special attacks"
+      ],
+      "overhead-dialogue-regular-form-summoning-skeleton-hellhounds": [
+        "Overhead dialogue",
+        "Regular form",
+        "Summoning Skeleton Hellhounds"
+      ],
+      "overhead-dialogue-regular-form-after-killing-the-skeleton-hellhounds": [
+        "Overhead dialogue",
+        "Regular form",
+        "After killing the Skeleton Hellhounds"
+      ],
+      "overhead-dialogue-regular-form-upon-reaching-0-hp": [
+        "Overhead dialogue",
+        "Regular form",
+        "Upon reaching 0 HP"
+      ],
+      "overhead-dialogue-enraged-form-auto-attacks": [
+        "Overhead dialogue",
+        "Enraged form",
+        "Auto-attacks"
+      ],
+      "overhead-dialogue-enraged-form-shield-bash-special-attacks": [
+        "Overhead dialogue",
+        "Enraged form",
+        "Shield bash special attacks"
+      ],
+      "overhead-dialogue-enraged-form-summoning-skeleton-hellhounds": [
+        "Overhead dialogue",
+        "Enraged form",
+        "Summoning Skeleton Hellhounds"
+      ],
+      "overhead-dialogue-enraged-form-after-killing-the-skeleton-hellhounds": [
+        "Overhead dialogue",
+        "Enraged form",
+        "After killing the Skeleton Hellhounds"
+      ],
+      "overhead-dialogue-enraged-form-upon-killing-the-enraged-form": [
+        "Overhead dialogue",
+        "Enraged form",
+        "Upon killing the enraged form"
       ]
     }
   },
@@ -68436,7 +68929,7 @@
   "Transcript:Villia": {
     "source": {
       "page": "Transcript:Villia",
-      "revision": 15033727
+      "revision": 15347427
     },
     "participants": [],
     "npc_ids": [
@@ -68453,6 +68946,10 @@
       "standard-dialogue-while-finding-a-book-for-someone-else": [
         "Standard dialogue",
         "While finding a book for someone else"
+      ],
+      "standard-dialogue-using-the-wrong-book-on-them": [
+        "Standard dialogue",
+        "Using the wrong book on them"
       ],
       "standard-dialogue-turning-in-the-book": [
         "Standard dialogue",
@@ -68642,11 +69139,12 @@
   "Transcript:Volf Olafson": {
     "source": {
       "page": "Transcript:Volf Olafson",
-      "revision": 15095363
+      "revision": 15416065
     },
     "participants": [],
     "npc_ids": [
-      4489
+      4489,
+      16983
     ],
     "sections": {
       "before-the-fremennik-trials": [
@@ -68657,6 +69155,9 @@
       ],
       "after-olaf-s-quest": [
         "After Olaf's Quest"
+      ],
+      "after-the-graveyard": [
+        "After The Graveyard"
       ]
     }
   },
@@ -69250,7 +69751,7 @@
   "Transcript:Weast side49": {
     "source": {
       "page": "Transcript:Weast side49",
-      "revision": 15329372
+      "revision": 15385593
     },
     "participants": [],
     "npc_ids": [
@@ -69391,7 +69892,7 @@
   "Transcript:Werewolf (Werewolf Agility Course)": {
     "source": {
       "page": "Transcript:Werewolf (Werewolf Agility Course)",
-      "revision": 15317182
+      "revision": 15372466
     },
     "participants": [],
     "npc_ids": [
@@ -69560,7 +70061,7 @@
   "Transcript:Willow (Below Ice Mountain)": {
     "source": {
       "page": "Transcript:Willow (Below Ice Mountain)",
-      "revision": 15023738
+      "revision": 15356084
     },
     "participants": [],
     "npc_ids": [
@@ -69750,7 +70251,7 @@
   "Transcript:Winter Soldier": {
     "source": {
       "page": "Transcript:Winter Soldier",
-      "revision": 14310594
+      "revision": 15341121
     },
     "participants": [],
     "npc_ids": [
@@ -69765,7 +70266,7 @@
   "Transcript:Wise Old Man": {
     "source": {
       "page": "Transcript:Wise Old Man",
-      "revision": 15263714
+      "revision": 15393729
     },
     "participants": [],
     "npc_ids": [
@@ -69836,7 +70337,7 @@
       ],
       "after-observing-his-telescope-if-the-wise-old-man-is-in-the-old-man-s-coffin": [
         "After observing his telescope",
-        "If the Wise Old Man is in the Old man's coffin"
+        "If the Wise Old Man is in the Old Man's coffin"
       ],
       "wise-old-man-tasks-delivering-items-to-the-wise-old-man": [
         "Wise Old Man Tasks",
@@ -70236,7 +70737,8 @@
     },
     "participants": [],
     "npc_ids": [
-      5081
+      5081,
+      16906
     ],
     "sections": {
       "standard-dialogue": [
@@ -71026,7 +71528,7 @@
   "Transcript:Yama": {
     "source": {
       "page": "Transcript:Yama",
-      "revision": 15313812
+      "revision": 15371557
     },
     "participants": [],
     "npc_ids": [
@@ -71951,7 +72453,7 @@
   "Transcript:Zilyana Jr.": {
     "source": {
       "page": "Transcript:Zilyana Jr.",
-      "revision": 14353444
+      "revision": 15395374
     },
     "participants": [],
     "npc_ids": [
@@ -71962,8 +72464,8 @@
       "standard-dialogue": [
         "Standard dialogue"
       ],
-      "if-the-player-has-a-saradomin-godsword": [
-        "If the player has a Saradomin godsword"
+      "if-the-player-has-a-saradomin-godsword-in-their-inventory-or-bank": [
+        "If the player has a Saradomin godsword in their inventory or bank"
       ],
       "overhead-dialogue-interacting-with-a-scratching-post-built-in-the-menagerie": [
         "Overhead dialogue",
@@ -72027,7 +72529,7 @@
   "Transcript:Zombie (2005 Halloween event)": {
     "source": {
       "page": "Transcript:Zombie (2005 Halloween event)",
-      "revision": 14386017
+      "revision": 15350334
     },
     "participants": [],
     "npc_ids": [
@@ -72036,9 +72538,12 @@
       5574
     ],
     "sections": {
+      "standard-dialogue": [
+        "Standard dialogue"
+      ],
       "standard-dialogue-when-using-the-right-click-call-over-option": [
         "Standard dialogue",
-        "When using the right-click call-Over option"
+        "When using the right-click call-over option"
       ],
       "standard-dialogue-when-using-the-right-click-insult-option": [
         "Standard dialogue",
@@ -84045,7 +84550,7 @@
   "Transcript:A Kingdom Divided": {
     "source": {
       "page": "Transcript:A Kingdom Divided",
-      "revision": 15304643
+      "revision": 15358843
     },
     "participants": [
       "Assassin (A Kingdom Divided)",
@@ -84085,7 +84590,9 @@
       "Sophia Hughes",
       "Tomas Lawry",
       "Veos",
-      "Xamphur"
+      "Veos' Client",
+      "Xamphur",
+      "Xeric"
     ],
     "sections": {
       "the-disgraced-councillor-s-escape-talking-to-martin-holt": [
@@ -84209,6 +84716,11 @@
       "kourend-s-last-princess-talking-to-martin-holt-at-the-settlement-ruins": [
         "Kourend's Last Princess",
         "Talking to Martin Holt at the Settlement Ruins"
+      ],
+      "kourend-s-last-princess-talking-to-martin-holt-at-the-settlement-ruins-talking-to-martin-holt-again-before-defeating-the-assassin": [
+        "Kourend's Last Princess",
+        "Talking to Martin Holt at the Settlement Ruins",
+        "Talking to Martin Holt again before defeating the assassin"
       ],
       "kourend-s-last-princess-talking-to-martin-holt-at-the-settlement-ruins-talking-to-martin-holt-again-after-defeating-the-assassin": [
         "Kourend's Last Princess",
@@ -84473,6 +84985,11 @@
       "lady-lovakengj-s-favour-talking-to-jorra": [
         "Lady Lovakengj's favour",
         "Talking to Jorra"
+      ],
+      "lady-lovakengj-s-favour-talking-to-jorra-talking-to-jorra-again-before-defeating-the-assassin": [
+        "Lady Lovakengj's favour",
+        "Talking to Jorra",
+        "Talking to Jorra again before defeating the assassin"
       ],
       "lady-lovakengj-s-favour-talking-to-jorra-talking-to-jorra-again-after-defeating-the-assassin": [
         "Lady Lovakengj's favour",
@@ -85637,7 +86154,7 @@
   "Transcript:A Tail of Two Cats": {
     "source": {
       "page": "Transcript:A Tail of Two Cats",
-      "revision": 15326885
+      "revision": 15378917
     },
     "participants": [
       "Apothecary",
@@ -86157,7 +86674,7 @@
   "Transcript:Animal Magnetism": {
     "source": {
       "page": "Transcript:Animal Magnetism",
-      "revision": 15263367
+      "revision": 15398391
     },
     "participants": [
       "Alice",
@@ -86174,6 +86691,10 @@
       "starting-out-trying-to-trade-ava": [
         "Starting out",
         "Trying to trade Ava"
+      ],
+      "starting-out-talking-to-ava-without-meeting-the-requirements": [
+        "Starting out",
+        "Talking to Ava without meeting the requirements"
       ],
       "starting-out-talking-to-ava": [
         "Starting out",
@@ -86202,6 +86723,31 @@
         "Starting out",
         "Using items on Ava",
         "Raw chicken (undead)"
+      ],
+      "starting-out-using-items-on-ava-undead-chicken-after-handing-over-both": [
+        "Starting out",
+        "Using items on Ava",
+        "Undead chicken (after handing over both)"
+      ],
+      "starting-out-using-items-on-ava-selected-iron": [
+        "Starting out",
+        "Using items on Ava",
+        "Selected iron"
+      ],
+      "starting-out-using-items-on-ava-undead-twigs-after-handing-them-over": [
+        "Starting out",
+        "Using items on Ava",
+        "Undead twigs (after handing them over)"
+      ],
+      "starting-out-using-items-on-ava-research-notes": [
+        "Starting out",
+        "Using items on Ava",
+        "Research notes"
+      ],
+      "starting-out-using-items-on-ava-polished-buttons-or-hard-leather": [
+        "Starting out",
+        "Using items on Ava",
+        "Polished buttons or hard leather"
       ],
       "starting-out-using-items-on-ava-other-items": [
         "Starting out",
@@ -86286,10 +86832,21 @@
         "A matter of bank accounts",
         "Talking to Alice before obtaining the amulet"
       ],
+      "the-alive-undead-chickens-the-problem-a-matter-of-bank-accounts-talking-to-malcolm-before-obtaining-the-amulet": [
+        "The alive undead chickens",
+        "The Problem",
+        "A matter of bank accounts",
+        "Talking to Malcolm before obtaining the amulet"
+      ],
       "the-alive-undead-chickens-obtaining-the-amulet-speaking-to-the-old-crone": [
         "The alive undead chickens",
         "Obtaining the amulet",
         "Speaking to the old crone"
+      ],
+      "the-alive-undead-chickens-obtaining-the-amulet-speaking-to-the-old-crone-after-completing-ghosts-ahoy": [
+        "The alive undead chickens",
+        "Obtaining the amulet",
+        "Speaking to the old crone after completing Ghosts Ahoy"
       ],
       "the-alive-undead-chickens-obtaining-the-amulet-speaking-to-the-old-crone-without-a-ghostspeak-amulet": [
         "The alive undead chickens",
@@ -86350,6 +86907,11 @@
         "The alive undead chickens",
         "Returning to Alice",
         "Speaking to Alice again"
+      ],
+      "the-alive-undead-chickens-returning-to-alice-speaking-to-the-old-crone-after-delivering-the-amulet": [
+        "The alive undead chickens",
+        "Returning to Alice",
+        "Speaking to the old crone after delivering the amulet"
       ],
       "magnetism-the-next-task": [
         "Magnetism",
@@ -86463,6 +87025,11 @@
         "Handing the magnet to Ava",
         "Trying to chop an undead tree with mithril axe or better"
       ],
+      "the-bark-has-bite-handing-the-magnet-to-ava-talking-to-the-witch-after-handing-over-the-magnet": [
+        "The bark has bite",
+        "Handing the magnet to Ava",
+        "Talking to the Witch after handing over the magnet"
+      ],
       "the-bark-has-bite-returning-to-ava": [
         "The bark has bite",
         "Returning to Ava"
@@ -86481,6 +87048,11 @@
         "The bark has bite",
         "A slayer's perspective",
         "Talking to Turael or Aya again"
+      ],
+      "the-bark-has-bite-a-slayer-s-perspective-asking-for-a-replacement-blessed-axe": [
+        "The bark has bite",
+        "A slayer's perspective",
+        "Asking for a replacement blessed axe"
       ],
       "the-bark-has-bite-a-slayer-s-perspective-talking-to-ava-before-obtaining-a-blessed-axe": [
         "The bark has bite",
@@ -86520,10 +87092,20 @@
         "Talking to Ava again",
         "Talking to Ava with the notes"
       ],
+      "research-and-development-talking-to-ava-again-reading-the-research-notes": [
+        "Research and development",
+        "Talking to Ava again",
+        "Reading the research notes"
+      ],
       "research-and-development-talking-to-ava-again-successfully-translating-the-notes": [
         "Research and development",
         "Talking to Ava again",
         "Successfully translating the notes"
+      ],
+      "research-and-development-talking-to-ava-again-talking-to-ava-after-losing-the-translated-notes": [
+        "Research and development",
+        "Talking to Ava again",
+        "Talking to Ava after losing the translated notes"
       ],
       "the-final-component-handing-in-the-notes": [
         "The final component",
@@ -86573,7 +87155,7 @@
   "Transcript:Another Slice of H.A.M.": {
     "source": {
       "page": "Transcript:Another Slice of H.A.M.",
-      "revision": 15263379
+      "revision": 15399723
     },
     "participants": [
       "Ambassador Alvijar",
@@ -86593,9 +87175,9 @@
       "Zanik"
     ],
     "sections": {
-      "starting-off-talking-to-ur-tag-or-ambassador-alivjar": [
+      "starting-off-talking-to-ur-tag": [
         "Starting off",
-        "Talking to Ur-tag or Ambassador Alivjar"
+        "Talking to Ur-tag"
       ],
       "starting-off-talking-to-ambassador-alvijar": [
         "Starting off",
@@ -86764,9 +87346,9 @@
         "Talking to the Sergeants in the Lumbridge Swamp",
         "Talking to the Sergeants in the Lumbridge Swamp Caves"
       ],
-      "talking-to-the-sergeants-in-the-lumbridge-swamp-talking-to-the-sergeants-on-the-surface-after-talking-to-them-in-the-cave": [
+      "talking-to-the-sergeants-in-the-lumbridge-swamp-talking-to-the-sergeants-on-the-surface-again": [
         "Talking to the Sergeants in the Lumbridge Swamp",
-        "Talking to the Sergeants on the surface after talking to them in the cave"
+        "Talking to the Sergeants on the surface again"
       ],
       "the-under-underground": [
         "The under-underground"
@@ -86819,6 +87401,10 @@
       "climbing-down-to-the-railway-attempting-to-untie-zanik-during-the-fight": [
         "Climbing down to the railway",
         "Attempting to untie Zanik during the fight"
+      ],
+      "climbing-down-to-the-railway-talking-to-ambassador-alvijar": [
+        "Climbing down to the railway",
+        "Talking to Ambassador Alvijar"
       ],
       "attacking-him-with-the-ancient-mace-special": [
         "Attacking him with the ancient mace special"
@@ -87161,7 +87747,7 @@
   "Transcript:Barbarian Training": {
     "source": {
       "page": "Transcript:Barbarian Training",
-      "revision": 15263230
+      "revision": 15371660
     },
     "participants": [
       "Otto Godblessed"
@@ -87433,12 +88019,13 @@
   "Transcript:Beneath Cursed Sands": {
     "source": {
       "page": "Transcript:Beneath Cursed Sands",
-      "revision": 15314034
+      "revision": 15372813
     },
     "participants": [
       "Champion of Scabaras",
       "Citizen (Menaphos)",
       "Coenus",
+      "Head Menaphite Guard",
       "High Priest (Sophanem)",
       "High Priest of Scabaras",
       "Jamila",
@@ -87645,6 +88232,10 @@
         "Pulling levers",
         "Getting hit by darts"
       ],
+      "the-ruins-of-ullek-reading-the-plaques": [
+        "The Ruins of Ullek",
+        "Reading the plaques"
+      ],
       "the-ruins-of-ullek-inspecting-the-south-west-plaque": [
         "The Ruins of Ullek",
         "Inspecting the south-west plaque"
@@ -87731,6 +88322,16 @@
       "the-ruins-of-ullek-the-champion-of-scabaras": [
         "The Ruins of Ullek",
         "The Champion of Scabaras"
+      ],
+      "the-ruins-of-ullek-the-champion-of-scabaras-shadow-rift-attack": [
+        "The Ruins of Ullek",
+        "The Champion of Scabaras",
+        "Shadow rift attack"
+      ],
+      "the-ruins-of-ullek-the-champion-of-scabaras-shadow-flames-attack": [
+        "The Ruins of Ullek",
+        "The Champion of Scabaras",
+        "Shadow flames attack"
       ],
       "the-ruins-of-ullek-talking-to-mehhar-after-killing-the-high-priest-of-scabaras": [
         "The Ruins of Ullek",
@@ -88885,7 +89486,7 @@
   "Transcript:Bone Voyage": {
     "source": {
       "page": "Transcript:Bone Voyage",
-      "revision": 15248086
+      "revision": 15406846
     },
     "participants": [
       "Ahab",
@@ -89519,7 +90120,7 @@
   "Transcript:Client of Kourend": {
     "source": {
       "page": "Transcript:Client of Kourend",
-      "revision": 15320564
+      "revision": 15358844
     },
     "participants": [
       "Horace",
@@ -89528,7 +90129,8 @@
       "Munty",
       "Regath",
       "Veos",
-      "Veos' Client"
+      "Veos' Client",
+      "Xeric"
     ],
     "sections": {
       "starting-off": [
@@ -89590,17 +90192,9 @@
   "Transcript:Client of Kourend/Historical": {
     "source": {
       "page": "Transcript:Client of Kourend/Historical",
-      "revision": 14785764
+      "revision": 15366442
     },
-    "participants": [
-      "Horace",
-      "Jennifer (Shayzien)",
-      "Leenz",
-      "Munty",
-      "Regath",
-      "Veos",
-      "Veos' Client"
-    ],
+    "participants": [],
     "sections": {
       "starting-off": [
         "Starting off"
@@ -89962,7 +90556,7 @@
   "Transcript:Contact!": {
     "source": {
       "page": "Transcript:Contact!",
-      "revision": 15263370
+      "revision": 15355466
     },
     "participants": [
       "Coenus",
@@ -90092,7 +90686,7 @@
   "Transcript:Crab Quest": {
     "source": {
       "page": "Transcript:Crab Quest",
-      "revision": 15340855
+      "revision": 15391565
     },
     "participants": [
       "'Crab'",
@@ -90128,9 +90722,9 @@
         "Drinking from bottle",
         "Attempting to drop an item from your inventory"
       ],
-      "drinking-from-bottle-interacting-with-the-floatsam": [
+      "drinking-from-bottle-interacting-with-the-flotsam": [
         "Drinking from bottle",
-        "Interacting with the floatsam"
+        "Interacting with the flotsam"
       ],
       "handing-in-seashells": [
         "Handing in seashells"
@@ -90195,17 +90789,17 @@
         "Handing in seashells",
         "Last correct shell"
       ],
-      "making-the-string-instrument-fishing-up-floatsam": [
+      "making-the-string-instrument-fishing-up-flotsam": [
         "Making the string instrument",
-        "Fishing up floatsam"
+        "Fishing up flotsam"
       ],
       "making-the-string-instrument-using-other-items-on-the-instrument-materials": [
         "Making the string instrument",
         "Using other items on the instrument materials"
       ],
-      "making-the-string-instrument-combining-the-floatsam": [
+      "making-the-string-instrument-combining-the-flotsam": [
         "Making the string instrument",
-        "Combining the floatsam"
+        "Combining the flotsam"
       ],
       "making-the-string-instrument-handing-in-the-instrument": [
         "Making the string instrument",
@@ -90406,7 +91000,7 @@
   "Transcript:Creature of Fenkenstrain": {
     "source": {
       "page": "Transcript:Creature of Fenkenstrain",
-      "revision": 15343498
+      "revision": 15407230
     },
     "participants": [
       "Dr Fenkenstrain",
@@ -90431,6 +91025,10 @@
         "Dr Fenkenstrain",
         "Talking to Dr Fenkenstrain",
         "Talking to Dr Fenkenstrain again"
+      ],
+      "decapitated-head-talking-to-the-gardener-ghost-before-getting-the-job": [
+        "Decapitated head",
+        "Talking to the Gardener Ghost before getting the job"
       ],
       "decapitated-head-talking-to-the-gardener-ghost": [
         "Decapitated head",
@@ -90509,6 +91107,10 @@
       "talking-to-dr-fenkenstrain-with-the-body-parts": [
         "Talking to Dr Fenkenstrain with the body parts"
       ],
+      "talking-to-dr-fenkenstrain-with-the-body-parts-using-items-on-dr-fenkenstrain": [
+        "Talking to Dr Fenkenstrain with the body parts",
+        "Using items on Dr Fenkenstrain"
+      ],
       "talking-to-dr-fenkenstrain-with-the-body-parts-talking-to-dr-fenkenstrain-again": [
         "Talking to Dr Fenkenstrain with the body parts",
         "Talking to Dr Fenkenstrain again"
@@ -90565,6 +91167,10 @@
       ],
       "talking-to-dr-fenkenstrain-after-using-the-conductor": [
         "Talking to Dr Fenkenstrain after using the conductor"
+      ],
+      "talking-to-dr-fenkenstrain-after-using-the-conductor-talking-to-dr-fenkenstrain-again": [
+        "Talking to Dr Fenkenstrain after using the conductor",
+        "Talking to Dr Fenkenstrain again"
       ],
       "talking-to-the-gardener-ghost-after-using-the-conductor": [
         "Talking to the Gardener Ghost after using the conductor"
@@ -90880,7 +91486,7 @@
   "Transcript:Darkness of Hallowvale": {
     "source": {
       "page": "Transcript:Darkness of Hallowvale",
-      "revision": 15266228
+      "revision": 15403579
     },
     "participants": [
       "Aeonisig Raispher",
@@ -92263,21 +92869,23 @@
   "Transcript:Death to the Dorgeshuun": {
     "source": {
       "page": "Transcript:Death to the Dorgeshuun",
-      "revision": 15295844
+      "revision": 15399471
     },
     "participants": [
       "Banker tutor",
       "Bob",
+      "Cadmus",
       "Candle seller",
-      "Cook (Lumbridge",
+      "Captain Harlan",
+      "Cook (Lumbridge)",
       "Cooking tutor",
-      "Crafting tutor",
       "Donie",
       "Duke Horacio",
       "Dwarf (Death to the Dorgeshuun)",
       "Father Aereck",
       "Father Urhney",
-      "Fishing tutor",
+      "Feoras",
+      "Finlay",
       "Fred the Farmer",
       "Gee",
       "Goblin",
@@ -92291,21 +92899,19 @@
       "Juna",
       "Kazgar",
       "Lumbridge Guide",
-      "Magic combat tutor",
       "Man",
-      "Melee combat tutor",
+      "Mikasi",
       "Millie Miller",
-      "Mining tutor",
       "Mistag",
+      "Monlum",
       "Prayer tutor",
       "Ranged combat tutor",
       "Shop assistant (Lumbridge)",
       "Shop keeper (Lumbridge)",
       "Sigmund",
-      "Smithing apprentice",
       "Ur-tag",
+      "Wilfred",
       "Woman",
-      "Woodsman tutor",
       "Zanik"
     ],
     "sections": {
@@ -92362,22 +92968,18 @@
         "A tour of Lumbridge",
         "Duke Horacio"
       ],
-      "a-tour-of-lumbridge-duke-horacio-talking-to-duke-huracio-a-second-time": [
+      "a-tour-of-lumbridge-duke-horacio-talking-to-duke-horacio-a-second-time": [
         "A tour of Lumbridge",
         "Duke Horacio",
-        "Talking to Duke Huracio a second time"
+        "Talking to Duke Horacio a second time"
       ],
       "a-tour-of-lumbridge-cook": [
         "A tour of Lumbridge",
         "Cook"
       ],
-      "a-tour-of-lumbridge-crafting-tutor": [
+      "a-tour-of-lumbridge-cadmus": [
         "A tour of Lumbridge",
-        "Crafting tutor"
-      ],
-      "a-tour-of-lumbridge-banking-tutor": [
-        "A tour of Lumbridge",
-        "Banking tutor"
+        "Cadmus"
       ],
       "a-tour-of-lumbridge-hans": [
         "A tour of Lumbridge",
@@ -92391,10 +92993,6 @@
         "A tour of Lumbridge",
         "Lumbridge Guide"
       ],
-      "a-tour-of-lumbridge-cooking-tutor": [
-        "A tour of Lumbridge",
-        "Cooking tutor"
-      ],
       "a-tour-of-lumbridge-bob": [
         "A tour of Lumbridge",
         "Bob"
@@ -92407,37 +93005,30 @@
         "A tour of Lumbridge",
         "Woodsman tutor"
       ],
-      "a-tour-of-lumbridge-smithing-apprentice": [
+      "a-tour-of-lumbridge-feoras": [
         "A tour of Lumbridge",
-        "Smithing apprentice"
+        "Feoras"
       ],
-      "a-tour-of-lumbridge-ranged-combat-tutor": [
+      "a-tour-of-lumbridge-captain-harlan": [
         "A tour of Lumbridge",
-        "Ranged combat tutor"
+        "Captain Harlan"
       ],
-      "a-tour-of-lumbridge-magic-combat-tutor": [
+      "a-tour-of-lumbridge-monlum": [
         "A tour of Lumbridge",
-        "Magic combat tutor"
+        "Monlum"
       ],
-      "a-tour-of-lumbridge-melee-combat-tutor": [
+      "a-tour-of-lumbridge-finlay": [
         "A tour of Lumbridge",
-        "Melee combat tutor"
-      ],
-      "a-tour-of-lumbridge-prayer-tutor": [
-        "A tour of Lumbridge",
-        "Prayer tutor"
-      ],
-      "a-tour-of-lumbridge-mining-tutor": [
-        "A tour of Lumbridge",
-        "Mining tutor"
-      ],
-      "a-tour-of-lumbridge-fishing-tutor": [
-        "A tour of Lumbridge",
-        "Fishing tutor"
+        "Finlay"
       ],
       "a-tour-of-lumbridge-shop-keeper-assistant": [
         "A tour of Lumbridge",
         "Shop keeper/assistant"
+      ],
+      "a-tour-of-lumbridge-shop-keeper-assistant-talking-to-the-shop-keeper-or-assistant-again": [
+        "A tour of Lumbridge",
+        "Shop keeper/assistant",
+        "Talking to the shop keeper or assistant again"
       ],
       "a-tour-of-lumbridge-walking-near-the-goblins-in-the-forest": [
         "A tour of Lumbridge",
@@ -92512,6 +93103,10 @@
         "HAM infiltrators",
         "Talking to Zanik without talking to all the HAMs"
       ],
+      "ham-infiltrators-talking-to-zanik-after-talking-to-some-of-the-hams": [
+        "HAM infiltrators",
+        "Talking to Zanik after talking to some of the HAMs"
+      ],
       "ham-infiltrators-after-talking-to-hams": [
         "HAM infiltrators",
         "After talking to HAMs"
@@ -92519,6 +93114,10 @@
       "ham-infiltrators-walking-near-the-rubble": [
         "HAM infiltrators",
         "Walking near the rubble"
+      ],
+      "ham-infiltrators-talking-to-zanik-after-finding-the-trapdoor": [
+        "HAM infiltrators",
+        "Talking to Zanik after finding the trapdoor"
       ],
       "ham-infiltrators-trying-to-pick-the-lock-without-23-thieving": [
         "HAM infiltrators",
@@ -92616,13 +93215,17 @@
         "The Power of the Tears",
         "Talking to Jimmy the Chisel"
       ],
-      "the-power-of-the-tears-talking-to-a-ham-guard": [
+      "the-power-of-the-tears-talking-to-a-ham-guard-or-member": [
         "The Power of the Tears",
-        "Talking to a HAM guard"
+        "Talking to a HAM guard or member"
       ],
       "the-power-of-the-tears-talking-to-johanhus-ulsbrecht": [
         "The Power of the Tears",
         "Talking to Johanhus Ulsbrecht"
+      ],
+      "the-power-of-the-tears-talking-to-a-guard-below-the-trapdoor": [
+        "The Power of the Tears",
+        "Talking to a guard below the trapdoor"
       ],
       "the-power-of-the-tears-climbing-out-the-ladder": [
         "The Power of the Tears",
@@ -92730,6 +93333,10 @@
         "Showdown with Sigmund",
         "Attempting to summon a pet whilst carrying the crate"
       ],
+      "showdown-with-sigmund-arriving-in-the-water-mill-cellar": [
+        "Showdown with Sigmund",
+        "Arriving in the water mill cellar"
+      ],
       "showdown-with-sigmund-trying-to-unlock-the-water-mill-tunnel": [
         "Showdown with Sigmund",
         "Trying to unlock the water mill tunnel"
@@ -92786,6 +93393,10 @@
         "Showdown with Sigmund",
         "Trying to unlock the tunnel before destroying the machine"
       ],
+      "showdown-with-sigmund-leaving-and-returning-to-the-water-mill-cellar-before-smashing-the-machine": [
+        "Showdown with Sigmund",
+        "Leaving and returning to the water mill cellar before smashing the machine"
+      ],
       "showdown-with-sigmund-trying-to-leave-via-the-ladder": [
         "Showdown with Sigmund",
         "Trying to leave via the ladder"
@@ -92805,6 +93416,26 @@
       "showdown-with-sigmund-leaving-through-the-tunnel": [
         "Showdown with Sigmund",
         "Leaving through the tunnel"
+      ],
+      "historical-banking-tutor": [
+        "Historical",
+        "Banking tutor"
+      ],
+      "historical-magic-combat-tutor-mikasi": [
+        "Historical",
+        "Magic combat tutor (Mikasi)"
+      ],
+      "historical-ranged-combat-tutor": [
+        "Historical",
+        "Ranged combat tutor"
+      ],
+      "historical-prayer-tutor": [
+        "Historical",
+        "Prayer tutor"
+      ],
+      "historical-cooking-tutor": [
+        "Historical",
+        "Cooking tutor"
       ]
     }
   },
@@ -93123,7 +93754,7 @@
   "Transcript:Demon Slayer": {
     "source": {
       "page": "Transcript:Demon Slayer",
-      "revision": 15263169
+      "revision": 15393149
     },
     "participants": [
       "Aris",
@@ -93135,11 +93766,11 @@
       "Wizard Traiborn"
     ],
     "sections": {
-      "starting-demon-slayer": [
-        "Starting Demon Slayer"
+      "starting-off": [
+        "Starting off"
       ],
-      "starting-demon-slayer-aris-after-starting-the-quest": [
-        "Starting Demon Slayer",
+      "starting-off-aris-after-starting-the-quest": [
+        "Starting off",
         "Aris after starting the quest"
       ],
       "sir-prysin": [
@@ -93232,6 +93863,14 @@
       "the-final-battle-after-lowering-delrith-s-hitpoints-to-0": [
         "The final battle",
         "After lowering Delrith's Hitpoints to 0"
+      ],
+      "post-quest-talking-to-aris": [
+        "Post-quest",
+        "Talking to Aris"
+      ],
+      "post-quest-claiming-the-antique-lamp-from-aris": [
+        "Post-quest",
+        "Claiming the antique lamp from Aris"
       ]
     }
   },
@@ -93712,7 +94351,7 @@
   "Transcript:Desert Treasure II - The Fallen Empire": {
     "source": {
       "page": "Transcript:Desert Treasure II - The Fallen Empire",
-      "revision": 15317924
+      "revision": 15410007
     },
     "participants": [
       "Akthanakos",
@@ -94059,6 +94698,10 @@
         "Talking to Asgarnia Smith",
         "Talking to Asgarnia Smith after placing one medallion"
       ],
+      "praefectus-classis-perseriya-talking-to-apprentice-felix": [
+        "Praefectus Classis Perseriya",
+        "Talking to Apprentice Felix"
+      ],
       "praefectus-classis-perseriya-talking-to-the-catalytic-guardian": [
         "Praefectus Classis Perseriya",
         "Talking to the Catalytic Guardian"
@@ -94122,6 +94765,14 @@
         "Duke Sucellus of the Sixth Legion",
         "Talking to Captain Malleta"
       ],
+      "duke-sucellus-of-the-sixth-legion-talking-to-captain-malleta-again": [
+        "Duke Sucellus of the Sixth Legion",
+        "Talking to Captain Malleta again"
+      ],
+      "duke-sucellus-of-the-sixth-legion-searching-anything-before-inspecting-the-wall": [
+        "Duke Sucellus of the Sixth Legion",
+        "Searching anything before inspecting the wall"
+      ],
       "duke-sucellus-of-the-sixth-legion-inspecting-the-wall-in-the-prison-cell": [
         "Duke Sucellus of the Sixth Legion",
         "Inspecting the wall in the prison cell"
@@ -94135,6 +94786,10 @@
         "Duke Sucellus of the Sixth Legion",
         "Inspecting the wall in the prison cell",
         "Searching the bucket"
+      ],
+      "duke-sucellus-of-the-sixth-legion-searching-the-bed": [
+        "Duke Sucellus of the Sixth Legion",
+        "Searching the bed"
       ],
       "duke-sucellus-of-the-sixth-legion-searching-the-bed-with-a-knife": [
         "Duke Sucellus of the Sixth Legion",
@@ -94153,6 +94808,14 @@
         "Duke Sucellus of the Sixth Legion",
         "Searching the bed with a chisel"
       ],
+      "duke-sucellus-of-the-sixth-legion-reclaiming-the-lockpick": [
+        "Duke Sucellus of the Sixth Legion",
+        "Reclaiming the lockpick"
+      ],
+      "duke-sucellus-of-the-sixth-legion-using-the-lockpick-on-gate": [
+        "Duke Sucellus of the Sixth Legion",
+        "Using the lockpick on gate"
+      ],
       "duke-sucellus-of-the-sixth-legion-talking-to-the-mysterious-voice-after-getting-a-lockpick": [
         "Duke Sucellus of the Sixth Legion",
         "Talking to the mysterious voice after getting a lockpick"
@@ -94161,9 +94824,9 @@
         "Duke Sucellus of the Sixth Legion",
         "Escaping the prison cell"
       ],
-      "duke-sucellus-of-the-sixth-legion-seaching-the-books-in-the-administration-library": [
+      "duke-sucellus-of-the-sixth-legion-searching-the-books-in-the-administration-library": [
         "Duke Sucellus of the Sixth Legion",
-        "Seaching the books in the administration library"
+        "Searching the books in the administration library"
       ],
       "duke-sucellus-of-the-sixth-legion-getting-ambushed-by-jhallan": [
         "Duke Sucellus of the Sixth Legion",
@@ -94193,6 +94856,10 @@
       "duke-sucellus-of-the-sixth-legion-talking-to-the-assassin-after-jhallan-is-frozen": [
         "Duke Sucellus of the Sixth Legion",
         "Talking to the assassin after Jhallan is frozen"
+      ],
+      "duke-sucellus-of-the-sixth-legion-attempting-to-open-the-medallion-chest-before-talking-to-the-assassin": [
+        "Duke Sucellus of the Sixth Legion",
+        "Attempting to open the medallion chest before talking to the assassin"
       ],
       "duke-sucellus-of-the-sixth-legion-talking-to-the-assassin-after-unlocking-the-asylum-office": [
         "Duke Sucellus of the Sixth Legion",
@@ -94261,6 +94928,10 @@
         "The Whisperer",
         "Talking to Ketla with the icon"
       ],
+      "the-whisperer-talking-to-ketla-after-using-the-icon": [
+        "The Whisperer",
+        "Talking to Ketla after using the icon"
+      ],
       "the-whisperer-inspecting-the-totem-in-the-cistern": [
         "The Whisperer",
         "Inspecting the totem in the cistern"
@@ -94275,6 +94946,25 @@
         "Inspecting the totem in the cistern",
         "Talking to Ramarno before learning the truth about Ketla"
       ],
+      "the-desert-treasure-encountering-the-mysterious-figure-when-carrying-any-medallion": [
+        "The Desert Treasure",
+        "Encountering the mysterious figure when carrying any medallion"
+      ],
+      "the-desert-treasure-encountering-the-mysterious-figure-when-carrying-any-medallion-while-disguised-as-the-sandwich-lady": [
+        "The Desert Treasure",
+        "Encountering the mysterious figure when carrying any medallion",
+        "While disguised as the sandwich lady"
+      ],
+      "the-desert-treasure-encountering-the-mysterious-figure-when-carrying-any-medallion-inside-the-player-s-player-owned-house": [
+        "The Desert Treasure",
+        "Encountering the mysterious figure when carrying any medallion",
+        "Inside the player's player-owned house"
+      ],
+      "the-desert-treasure-encountering-the-mysterious-figure-when-carrying-any-medallion-when-attempting-to-use-a-fairy-ring": [
+        "The Desert Treasure",
+        "Encountering the mysterious figure when carrying any medallion",
+        "When attempting to use a fairy ring"
+      ],
       "the-desert-treasure-entering-the-ancient-vault-with-the-last-medallion": [
         "The Desert Treasure",
         "Entering the Ancient Vault with the last medallion"
@@ -94282,6 +94972,21 @@
       "the-desert-treasure-inspecting-the-altar-in-the-temple": [
         "The Desert Treasure",
         "Inspecting the altar in the temple"
+      ],
+      "the-desert-treasure-fighting-the-mysterious-figure-when-fighting-in-the-mysterious-figure-s-hideout": [
+        "The Desert Treasure",
+        "Fighting the Mysterious Figure",
+        "When fighting in the Mysterious Figure's hideout"
+      ],
+      "the-desert-treasure-fighting-the-mysterious-figure-upon-dying": [
+        "The Desert Treasure",
+        "Fighting the Mysterious Figure",
+        "Upon dying"
+      ],
+      "the-desert-treasure-fighting-the-mysterious-figure-upon-killing-the-player": [
+        "The Desert Treasure",
+        "Fighting the Mysterious Figure",
+        "Upon killing the player"
       ],
       "the-desert-treasure-disputes-of-the-mahjarrat": [
         "The Desert Treasure",
@@ -94447,11 +95152,12 @@
   "Transcript:Dragon Slayer I": {
     "source": {
       "page": "Transcript:Dragon Slayer I",
-      "revision": 15263213
+      "revision": 15366383
     },
     "participants": [
       "Ahab",
       "Cabin Boy Jenkins",
+      "Captain Barnaby",
       "Captain Tobias",
       "Duke Horacio",
       "General Bentnoze",
@@ -94466,6 +95172,7 @@
       "Sawmill operator",
       "Seaman Lorris",
       "Seaman Thresnor",
+      "Trader Crewmember",
       "Trader Stan",
       "Wormbrain"
     ],
@@ -94614,10 +95321,15 @@
         "Finding a willing captain",
         "Seaman Lorris/Thresnor/Captain Tobias"
       ],
-      "an-old-crandorian-ship-finding-a-willing-captain-trader-stan": [
+      "an-old-crandorian-ship-finding-a-willing-captain-trader-stan-trader-crewmember": [
         "An old crandorian ship",
         "Finding a willing captain",
-        "Trader Stan"
+        "Trader Stan/Trader Crewmember"
+      ],
+      "an-old-crandorian-ship-finding-a-willing-captain-captain-barnaby": [
+        "An old crandorian ship",
+        "Finding a willing captain",
+        "Captain Barnaby"
       ],
       "an-old-crandorian-ship-finding-a-willing-captain-ned": [
         "An old crandorian ship",
@@ -94679,7 +95391,7 @@
   "Transcript:Dragon Slayer II": {
     "source": {
       "page": "Transcript:Dragon Slayer II",
-      "revision": 15292952
+      "revision": 15417816
     },
     "participants": [
       "Aeonisig Raispher",
@@ -95983,7 +96695,7 @@
   "Transcript:Elemental Workshop I": {
     "source": {
       "page": "Transcript:Elemental Workshop I",
-      "revision": 15340192
+      "revision": 15349391
     },
     "participants": [],
     "sections": {
@@ -96032,6 +96744,11 @@
         "Getting the water flowing",
         "Activating the water wheel"
       ],
+      "entering-the-elemental-workshop-getting-the-water-flowing-de-activating-the-water-wheel": [
+        "Entering the Elemental Workshop",
+        "Getting the water flowing",
+        "De-activating the water wheel"
+      ],
       "entering-the-elemental-workshop-searching-the-leather-crate": [
         "Entering the Elemental Workshop",
         "Searching the leather crate"
@@ -96039,6 +96756,11 @@
       "entering-the-elemental-workshop-fixing-the-bellows": [
         "Entering the Elemental Workshop",
         "Fixing the bellows"
+      ],
+      "entering-the-elemental-workshop-fixing-the-bellows-attempting-to-fix-the-bellows-again": [
+        "Entering the Elemental Workshop",
+        "Fixing the bellows",
+        "Attempting to fix the bellows again"
       ],
       "entering-the-elemental-workshop-activating-the-bellows": [
         "Entering the Elemental Workshop",
@@ -96113,10 +96835,13 @@
   "Transcript:Elemental Workshop II": {
     "source": {
       "page": "Transcript:Elemental Workshop II",
-      "revision": 15340241
+      "revision": 15373040
     },
     "participants": [],
     "sections": {
+      "unsectioned": [
+        "Unsectioned"
+      ],
       "starting-out-searching-the-bookcase": [
         "Starting out",
         "Searching the Bookcase"
@@ -96277,7 +97002,7 @@
   "Transcript:Enakhra's Lament": {
     "source": {
       "page": "Transcript:Enakhra's Lament",
-      "revision": 15284168
+      "revision": 15356267
     },
     "participants": [
       "Akthanakos",
@@ -96717,7 +97442,7 @@
   "Transcript:Ernest the Chicken": {
     "source": {
       "page": "Transcript:Ernest the Chicken",
-      "revision": 15263198
+      "revision": 15393179
     },
     "participants": [
       "Ernest",
@@ -96804,6 +97529,14 @@
       ],
       "finishing-up": [
         "Finishing up"
+      ],
+      "post-quest-talking-to-veronica": [
+        "Post-quest",
+        "Talking to Veronica"
+      ],
+      "post-quest-claiming-the-antique-lamp-from-veronica": [
+        "Post-quest",
+        "Claiming the antique lamp from Veronica"
       ]
     }
   },
@@ -96954,7 +97687,7 @@
   "Transcript:Fairytale I - Growing Pains": {
     "source": {
       "page": "Transcript:Fairytale I - Growing Pains",
-      "revision": 15315322
+      "revision": 15411050
     },
     "participants": [
       "Fairy Godfather",
@@ -97099,6 +97832,9 @@
       "after-defeating-the-tanglefoot-returning-to-the-fairy-godfather": [
         "After defeating the Tanglefoot",
         "Returning to the Fairy Godfather"
+      ],
+      "notes": [
+        "Notes"
       ]
     }
   },
@@ -97945,24 +98681,9 @@
   "Transcript:Fight Arena/Historical": {
     "source": {
       "page": "Transcript:Fight Arena/Historical",
-      "revision": 15030367
+      "revision": 15366435
     },
-    "participants": [
-      "Door Guard",
-      "General Khazard",
-      "Head Guard (Fight Arena)",
-      "Hengrad",
-      "Joe (Fight Arena)",
-      "Justin Servil",
-      "Kelvin",
-      "Khazard Barman",
-      "Khazard Guard",
-      "Khazard Guard (Off duty)",
-      "Lady Servil",
-      "Sammy Servil",
-      "Slave (Fight Arena)",
-      "Spectator (Fight Arena)"
-    ],
+    "participants": [],
     "sections": {
       "getting-started": [
         "Getting started"
@@ -99013,11 +99734,11 @@
   "Transcript:Getting Ahead": {
     "source": {
       "page": "Transcript:Getting Ahead",
-      "revision": 14516193
+      "revision": 15408261
     },
     "participants": [
       "Gordon",
-      "Mary (Getting Ahead)",
+      "Mary (Kebos Lowlands)",
       "Sergeant (Kebos Lowlands)"
     ],
     "sections": {
@@ -99959,7 +100680,7 @@
   "Transcript:Hazeel Cult": {
     "source": {
       "page": "Transcript:Hazeel Cult",
-      "revision": 15263255
+      "revision": 15419146
     },
     "participants": [
       "Alomone",
@@ -100325,19 +101046,9 @@
   "Transcript:Hazeel Cult/Historical": {
     "source": {
       "page": "Transcript:Hazeel Cult/Historical",
-      "revision": 15030259
+      "revision": 15366436
     },
-    "participants": [
-      "Alomone",
-      "Butler Jones",
-      "Ceril Carnillean",
-      "Claus the Chef",
-      "Clivet",
-      "Guard (Carnillean)",
-      "Hazeel Cultist",
-      "Henryeta Carnillean",
-      "Philipe Carnillean"
-    ],
+    "participants": [],
     "sections": {
       "starting-off": [
         "Starting off"
@@ -100643,7 +101354,7 @@
   "Transcript:Heroes' Quest": {
     "source": {
       "page": "Transcript:Heroes' Quest",
-      "revision": 15275392
+      "revision": 15400788
     },
     "participants": [
       "Achietties",
@@ -100832,6 +101543,14 @@
         "Cooked lava eel",
         "Making an oily fishing rod",
         "Applying blamish oil to a fishing rod"
+      ],
+      "cooked-lava-eel-catching-a-lava-eel": [
+        "Cooked lava eel",
+        "Catching a lava eel"
+      ],
+      "cooked-lava-eel-cooking-a-lava-eel": [
+        "Cooked lava eel",
+        "Cooking a lava eel"
       ],
       "handing-in-the-items-trying-to-hand-in-an-uncooked-lava-eel": [
         "Handing in the items",
@@ -101047,7 +101766,7 @@
   "Transcript:Horror from the Deep": {
     "source": {
       "page": "Transcript:Horror from the Deep",
-      "revision": 15263295
+      "revision": 15396535
     },
     "participants": [
       "Dagannoth mother",
@@ -101234,7 +101953,7 @@
   "Transcript:Icthlarin's Little Helper": {
     "source": {
       "page": "Transcript:Icthlarin's Little Helper",
-      "revision": 15285199
+      "revision": 15355461
     },
     "participants": [
       "Amascut",
@@ -101243,6 +101962,7 @@
       "Embalmer",
       "High Priest (Sophanem)",
       "Icthlarin",
+      "Jex",
       "Klenter",
       "Priest (Sophanem)",
       "Raetul",
@@ -101251,9 +101971,13 @@
       "Wanderer"
     ],
     "sections": {
-      "starting-out-meeting-the-wanderer": [
+      "starting-out-meeting-the-wanderer-without-having-a-cat-with-you": [
         "Starting Out",
-        "Meeting the wanderer"
+        "Meeting the wanderer without having a cat with you"
+      ],
+      "starting-out-meeting-the-wanderer-while-having-a-cat-with-you": [
+        "Starting Out",
+        "Meeting the wanderer while having a cat with you"
       ],
       "starting-out-talking-to-the-wanderer-or-using-a-full-waterskin-or-tinderbox-on-her": [
         "Starting Out",
@@ -101340,6 +102064,11 @@
         "Flashback 1: Touching the door of Klenter's pyramid",
         "Attempting to climb up the ladder during the flashback"
       ],
+      "figuring-out-what-on-gielinor-is-going-on-flashback-1-touching-the-door-of-klenter-s-pyramid-trying-to-jump-the-gap-without-enough-run-energy": [
+        "Figuring out what on Gielinor is going on",
+        "Flashback 1: Touching the door of Klenter's pyramid",
+        "Trying to jump the gap without enough run energy"
+      ],
       "figuring-out-what-on-gielinor-is-going-on-flashback-1-touching-the-door-of-klenter-s-pyramid-solving-the-puzzle": [
         "Figuring out what on Gielinor is going on",
         "Flashback 1: Touching the door of Klenter's pyramid",
@@ -101376,10 +102105,6 @@
       "putting-things-right-talking-to-a-priest-in-the-temple-after-being-told-to-return-the-jar": [
         "Putting Things Right",
         "Talking to a priest in the temple after being told to return the jar"
-      ],
-      "putting-things-right-talking-to-jex-after-being-told-to-return-the-jar": [
-        "Putting Things Right",
-        "Talking to Jex after being told to return the jar"
       ],
       "putting-things-right-talking-to-the-sphinx-after-being-told-to-return-the-jar": [
         "Putting Things Right",
@@ -101425,6 +102150,10 @@
       "putting-things-right-attempting-to-take-a-jar-again": [
         "Putting Things Right",
         "Attempting to take a jar again"
+      ],
+      "putting-things-right-attempting-to-loot-the-sarcophagus": [
+        "Putting Things Right",
+        "Attempting to loot the sarcophagus"
       ],
       "putting-things-right-talking-to-a-priest-after-returning-the-jar": [
         "Putting Things Right",
@@ -102306,7 +103035,7 @@
   "Transcript:Iorwerth's message": {
     "source": {
       "page": "Transcript:Iorwerth's message",
-      "revision": 14330178
+      "revision": 15371632
     },
     "participants": [],
     "sections": {
@@ -102376,7 +103105,7 @@
   "Transcript:King's Ransom": {
     "source": {
       "page": "Transcript:King's Ransom",
-      "revision": 15289962
+      "revision": 15389571
     },
     "participants": [
       "Anna",
@@ -103396,11 +104125,12 @@
   "Transcript:Learning the Ropes": {
     "source": {
       "page": "Transcript:Learning the Ropes",
-      "revision": 15309360
+      "revision": 15415133
     },
     "participants": [
       "Account Guide",
       "Brother Brace",
+      "Death's Delegate",
       "Gielinor Guide",
       "Ironman tutor (Tutorial Island)",
       "Magic Instructor",
@@ -103872,6 +104602,9 @@
         "Ironman tutor",
         "Fresh Start Worlds dialogue"
       ],
+      "death-s-delegate": [
+        "Death's Delegate"
+      ],
       "magic-instructor-talking-to-the-magic-instructor": [
         "Magic Instructor",
         "Talking to the Magic Instructor"
@@ -103920,7 +104653,7 @@
   "Transcript:Legends' Quest": {
     "source": {
       "page": "Transcript:Legends' Quest",
-      "revision": 15321960
+      "revision": 15396886
     },
     "participants": [
       "Gujuo",
@@ -104079,6 +104812,10 @@
         "Freeing Ungadulu",
         "Touching the fire wall"
       ],
+      "freeing-ungadulu-using-a-bucket-of-water-on-the-fire-wall": [
+        "Freeing Ungadulu",
+        "Using a bucket of water on the fire wall"
+      ],
       "freeing-ungadulu-investigating-the-fire-wall": [
         "Freeing Ungadulu",
         "Investigating the fire wall"
@@ -104204,29 +104941,33 @@
         "Book of binding",
         "Searching the marked wall"
       ],
-      "book-of-binding-searching-the-marked-wall-using-a-soul-rune-on-the-marked-wall": [
+      "book-of-binding-using-the-wrong-rune-on-the-marked-wall": [
         "Book of binding",
-        "Searching the marked wall",
+        "Using the wrong rune on the marked wall"
+      ],
+      "book-of-binding-using-the-wrong-rune-on-the-marked-wall-using-a-soul-rune-on-the-marked-wall": [
+        "Book of binding",
+        "Using the wrong rune on the marked wall",
         "Using a soul rune on the marked wall"
       ],
-      "book-of-binding-searching-the-marked-wall-using-a-mind-rune-on-the-marked-wall": [
+      "book-of-binding-using-the-wrong-rune-on-the-marked-wall-using-a-mind-rune-on-the-marked-wall": [
         "Book of binding",
-        "Searching the marked wall",
+        "Using the wrong rune on the marked wall",
         "Using a mind rune on the marked wall"
       ],
-      "book-of-binding-searching-the-marked-wall-using-a-earth-rune-on-the-marked-wall": [
+      "book-of-binding-using-the-wrong-rune-on-the-marked-wall-using-a-earth-rune-on-the-marked-wall": [
         "Book of binding",
-        "Searching the marked wall",
+        "Using the wrong rune on the marked wall",
         "Using a earth rune on the marked wall"
       ],
-      "book-of-binding-searching-the-marked-wall-using-a-law-rune-on-the-marked-wall": [
+      "book-of-binding-using-the-wrong-rune-on-the-marked-wall-using-a-law-rune-on-the-marked-wall": [
         "Book of binding",
-        "Searching the marked wall",
+        "Using the wrong rune on the marked wall",
         "Using a law rune on the marked wall"
       ],
-      "book-of-binding-searching-the-marked-wall-using-another-law-rune-on-the-marked-wall": [
+      "book-of-binding-using-the-wrong-rune-on-the-marked-wall-using-another-law-rune-on-the-marked-wall": [
         "Book of binding",
-        "Searching the marked wall",
+        "Using the wrong rune on the marked wall",
         "Using another law rune on the marked wall"
       ],
       "book-of-binding-using-the-marked-wall-after-inserting-all-the-runes": [
@@ -104475,6 +105216,11 @@
         "Searching the furnace",
         "Looking at the heart crystal"
       ],
+      "into-the-viyeldi-caves-searching-the-furnace-placing-the-inactive-heart-crystal-in-the-recess": [
+        "Into the Viyeldi Caves",
+        "Searching the furnace",
+        "Placing the inactive heart crystal in the recess"
+      ],
       "into-the-viyeldi-caves-using-the-heart-crystal-on-the-mossy-rock": [
         "Into the Viyeldi Caves",
         "Using the heart crystal on the mossy rock"
@@ -104484,23 +105230,23 @@
         "Using the heart crystal on the mossy rock",
         "Looking at the activated heart crystal"
       ],
-      "into-the-viyeldi-caves-placing-the-heart-crystal-in-the-recess": [
+      "into-the-viyeldi-caves-placing-the-activated-heart-crystal-in-the-recess": [
         "Into the Viyeldi Caves",
-        "Placing the heart crystal in the recess"
+        "Placing the activated heart crystal in the recess"
       ],
-      "into-the-viyeldi-caves-placing-the-heart-crystal-in-the-recess-searching-the-recess-again": [
+      "into-the-viyeldi-caves-placing-the-activated-heart-crystal-in-the-recess-searching-the-recess-again": [
         "Into the Viyeldi Caves",
-        "Placing the heart crystal in the recess",
+        "Placing the activated heart crystal in the recess",
         "Searching the recess again"
       ],
-      "into-the-viyeldi-caves-placing-the-heart-crystal-in-the-recess-searching-the-filled-recess": [
+      "into-the-viyeldi-caves-placing-the-activated-heart-crystal-in-the-recess-searching-the-filled-recess": [
         "Into the Viyeldi Caves",
-        "Placing the heart crystal in the recess",
+        "Placing the activated heart crystal in the recess",
         "Searching the filled recess"
       ],
-      "into-the-viyeldi-caves-placing-the-heart-crystal-in-the-recess-passing-through-the-barrier": [
+      "into-the-viyeldi-caves-placing-the-activated-heart-crystal-in-the-recess-passing-through-the-barrier": [
         "Into the Viyeldi Caves",
-        "Placing the heart crystal in the recess",
+        "Placing the activated heart crystal in the recess",
         "Passing through the barrier"
       ],
       "the-source-of-the-spring": [
@@ -104822,7 +105568,7 @@
   "Transcript:Lunar Diplomacy": {
     "source": {
       "page": "Transcript:Lunar Diplomacy",
-      "revision": 15263347
+      "revision": 15345870
     },
     "participants": [
       "'Beedy-eye' Jones",
@@ -106732,7 +107478,7 @@
   "Transcript:Merlin's Crystal": {
     "source": {
       "page": "Transcript:Merlin's Crystal",
-      "revision": 15327973
+      "revision": 15356079
     },
     "participants": [
       "Arhein",
@@ -107260,7 +108006,7 @@
   "Transcript:Monkey Madness I": {
     "source": {
       "page": "Transcript:Monkey Madness I",
-      "revision": 15263300
+      "revision": 15402216
     },
     "participants": [
       "Awowogei",
@@ -107473,9 +108219,13 @@
         "Chapter 2",
         "Getting sent back to jail"
       ],
-      "chapter-2-talking-to-karam": [
+      "chapter-2-talking-to-karam-outside-the-town": [
         "Chapter 2",
-        "Talking to Karam"
+        "Talking to Karam outside the town"
+      ],
+      "chapter-2-talking-to-karam-inside-the-town": [
+        "Chapter 2",
+        "Talking to Karam inside the town"
       ],
       "chapter-2-talking-to-garkor": [
         "Chapter 2",
@@ -107649,9 +108399,13 @@
         "Chapter 3",
         "Talking to Garkor while disguised"
       ],
-      "chapter-3-talking-to-garkor-again-after-showing-him-a-karamjam-monkey-disguise": [
+      "chapter-3-returning-to-garkor-after-hearing-his-plan": [
         "Chapter 3",
-        "Talking to Garkor again after showing him a Karamjam monkey disguise"
+        "Returning to Garkor after hearing his plan"
+      ],
+      "chapter-3-talking-to-garkor-again-after-showing-him-a-karamjan-monkey-disguise": [
+        "Chapter 3",
+        "Talking to Garkor again after showing him a Karamjan monkey disguise"
       ],
       "chapter-3-talking-to-kruk-early": [
         "Chapter 3",
@@ -107684,6 +108438,10 @@
       "chapter-3-talking-to-awowogei-again-before-freeing-a-monkey": [
         "Chapter 3",
         "Talking to Awowogei again before freeing a monkey"
+      ],
+      "chapter-3-talking-to-the-monkey-minder": [
+        "Chapter 3",
+        "Talking to the monkey minder"
       ],
       "chapter-3-getting-captured-by-the-monkey-minder": [
         "Chapter 3",
@@ -107785,7 +108543,7 @@
   "Transcript:Monkey Madness II": {
     "source": {
       "page": "Transcript:Monkey Madness II",
-      "revision": 14999911
+      "revision": 15357465
     },
     "participants": [
       "Anita",
@@ -107987,6 +108745,10 @@
         "Chapter III",
         "After planting the last explosive"
       ],
+      "chapter-iii-talking-to-the-monkey-guard-after-the-sabotage": [
+        "Chapter III",
+        "Talking to the Monkey guard after the sabotage"
+      ],
       "chapter-iii-talking-to-garkor-3": [
         "Chapter III",
         "Talking to Garkor"
@@ -108006,15 +108768,20 @@
         "At Glough's secret lab",
         "After defeating all the tortured gorillas"
       ],
+      "chapter-iii-at-glough-s-secret-lab-inspecting-the-incubators": [
+        "Chapter III",
+        "At Glough's secret lab",
+        "Inspecting the incubators"
+      ],
       "chapter-iii-at-glough-s-secret-lab-tampering-the-device": [
         "Chapter III",
         "At Glough's secret lab",
         "Tampering the device"
       ],
-      "chapter-iii-at-glough-s-secret-lab-inspecting-the-incubators": [
+      "chapter-iii-at-glough-s-secret-lab-inspecting-the-incubators-again": [
         "Chapter III",
         "At Glough's secret lab",
-        "Inspecting the incubators"
+        "Inspecting the incubators again"
       ],
       "chapter-iii-talking-to-garkor-4": [
         "Chapter III",
@@ -108114,7 +108881,7 @@
   "Transcript:Mountain Daughter": {
     "source": {
       "page": "Transcript:Mountain Daughter",
-      "revision": 15263308
+      "revision": 15400603
     },
     "participants": [
       "Asleif Hamalsdotter",
@@ -108193,6 +108960,11 @@
         "Using the mud on the tree",
         "Listening to the center shining pool"
       ],
+      "crisis-using-the-mud-on-the-tree-talking-to-asleif-again": [
+        "Crisis",
+        "Using the mud on the tree",
+        "Talking to Asleif again"
+      ],
       "crisis-using-the-mud-on-the-tree-returning-to-shore": [
         "Crisis",
         "Using the mud on the tree",
@@ -108246,13 +109018,29 @@
         "Making peace",
         "Exiting tent with half a rock"
       ],
+      "making-peace-talking-to-svidi-with-half-a-rock": [
+        "Making peace",
+        "Talking to Svidi with half a rock"
+      ],
       "making-peace-talking-to-brundt-the-chieftain-after-obtaining-half-a-rock": [
         "Making peace",
         "Talking to Brundt the Chieftain after obtaining half a rock"
       ],
+      "making-peace-talking-to-brundt-the-chieftain-again": [
+        "Making peace",
+        "Talking to Brundt the Chieftain again"
+      ],
       "making-peace-returning-to-svidi-with-the-safety-guarantee": [
         "Making peace",
         "Returning to Svidi with the safety guarantee"
+      ],
+      "making-peace-talking-to-svidi-again": [
+        "Making peace",
+        "Talking to Svidi again"
+      ],
+      "making-peace-talking-to-brundt-the-chieftain-after-delivering-the-guarantee": [
+        "Making peace",
+        "Talking to Brundt the Chieftain after delivering the guarantee"
       ],
       "making-peace-returning-to-hamal": [
         "Making peace",
@@ -108286,13 +109074,22 @@
         "Finding food",
         "Talking to Jokul after giving Hamal the white pearl seed"
       ],
-      "finding-food-talking-to-hamal-before-fighting-the-kendal": [
-        "Finding food",
-        "Talking to Hamal before fighting the Kendal"
+      "fighting-the-kendal-talking-to-hamal-after-completing-both-tasks": [
+        "Fighting the Kendal",
+        "Talking to Hamal after completing both tasks"
       ],
       "fighting-the-kendal-shining-pool": [
         "Fighting the Kendal",
         "Shining Pool"
+      ],
+      "fighting-the-kendal-shining-pool-talking-to-asleif-again": [
+        "Fighting the Kendal",
+        "Shining Pool",
+        "Talking to Asleif again"
+      ],
+      "fighting-the-kendal-talking-to-hamal-before-fighting-the-kendal": [
+        "Fighting the Kendal",
+        "Talking to Hamal before fighting the Kendal"
       ],
       "fighting-the-kendal-entering-the-cave": [
         "Fighting the Kendal",
@@ -108317,6 +109114,11 @@
         "Fighting the Kendal",
         "The Kendal",
         "Talking to him"
+      ],
+      "fighting-the-kendal-the-kendal-trying-to-pick-up-the-corpse-of-woman-after-talking-to-him": [
+        "Fighting the Kendal",
+        "The Kendal",
+        "Trying to pick up the corpse of woman after talking to him"
       ],
       "fighting-the-kendal-the-kendal-killing-the-kendal": [
         "Fighting the Kendal",
@@ -108384,7 +109186,7 @@
   "Transcript:Mourning's End Part I": {
     "source": {
       "page": "Transcript:Mourning's End Part I",
-      "revision": 15276522
+      "revision": 15346113
     },
     "participants": [
       "Arianwyn",
@@ -108677,12 +109479,12 @@
   "Transcript:Mourning's End Part II": {
     "source": {
       "page": "Transcript:Mourning's End Part II",
-      "revision": 15272746
+      "revision": 15355649
     },
     "participants": [
       "Arianwyn",
       "Eluned",
-      "Essylt",
+      "Essyllt",
       "Thorgel"
     ],
     "sections": {
@@ -108693,23 +109495,23 @@
         "Starting the quest",
         "Talking to Arianwyn again"
       ],
-      "talking-to-essylt": [
-        "Talking to Essylt"
+      "talking-to-essyllt": [
+        "Talking to Essyllt"
       ],
-      "talking-to-essylt-talking-to-essylt-again": [
-        "Talking to Essylt",
-        "Talking to Essylt again"
+      "talking-to-essyllt-talking-to-essyllt-again": [
+        "Talking to Essyllt",
+        "Talking to Essyllt again"
       ],
-      "talking-to-essylt-searching-the-desk": [
-        "Talking to Essylt",
+      "talking-to-essyllt-searching-the-desk": [
+        "Talking to Essyllt",
         "Searching the desk"
       ],
       "reaching-the-temple": [
         "Reaching the temple"
       ],
-      "reaching-the-temple-searching-the-slaves": [
+      "reaching-the-temple-searching-the-slaves-and-some-of-the-slaves": [
         "Reaching the temple",
-        "Searching the slaves"
+        "Searching the slaves and some of the slaves"
       ],
       "reaching-the-temple-searching-the-dead-mourner-outside-the-temple": [
         "Reaching the temple",
@@ -108727,9 +109529,9 @@
         "Reaching the temple",
         "Using a chisel on the crystal"
       ],
-      "reaching-the-temple-talking-to-essylt-after-finding-the-temple": [
+      "reaching-the-temple-talking-to-essyllt-after-finding-the-temple": [
         "Reaching the temple",
-        "Talking to Essylt after finding the temple"
+        "Talking to Essyllt after finding the temple"
       ],
       "returning-to-arianwyn-after-being-given-access-to-the-mourner-tunnels": [
         "Returning to Arianwyn",
@@ -109024,7 +109826,7 @@
   "Transcript:Murder Mystery": {
     "source": {
       "page": "Transcript:Murder Mystery",
-      "revision": 15263270
+      "revision": 15416414
     },
     "participants": [
       "Anna",
@@ -109798,11 +110600,12 @@
   "Transcript:Nature Spirit": {
     "source": {
       "page": "Transcript:Nature Spirit",
-      "revision": 15328806
+      "revision": 15410883
     },
     "participants": [
       "Drezel",
-      "Filliman Tarlock"
+      "Filliman Tarlock",
+      "Ulizius"
     ],
     "sections": {
       "starting-off-talking-to-drezel": [
@@ -109812,6 +110615,10 @@
       "starting-off-talking-to-drezel-again": [
         "Starting off",
         "Talking to Drezel again"
+      ],
+      "finding-filliman-talking-to-ulizius": [
+        "Finding Filliman",
+        "Talking to Ulizius"
       ],
       "finding-filliman-entering-the-gate-to-mort-myre-swamp": [
         "Finding Filliman",
@@ -109859,6 +110666,10 @@
       "talking-to-filliman": [
         "Talking to Filliman"
       ],
+      "talking-to-filliman-talking-to-drezel-after-showing-filliman-the-fungus": [
+        "Talking to Filliman",
+        "Talking to Drezel after showing Filliman the fungus"
+      ],
       "talking-to-filliman-brown-stone": [
         "Talking to Filliman",
         "Brown stone"
@@ -109890,6 +110701,10 @@
         "Entering Filliman's grove",
         "Talking to Filliman inside his grove"
       ],
+      "entering-filliman-s-grove-talking-to-drezel": [
+        "Entering Filliman's grove",
+        "Talking to Drezel"
+      ],
       "entering-filliman-s-grove-talking-to-filliman-inside-his-grotto-again": [
         "Entering Filliman's grove",
         "Talking to Filliman inside his grotto again"
@@ -109902,7 +110717,7 @@
         "Entering Filliman's grove",
         "Subsequent dialogue with Filliman"
       ],
-      "entering-filliman-s-grove-talking-to-drezel": [
+      "entering-filliman-s-grove-talking-to-drezel-2": [
         "Entering Filliman's grove",
         "Talking to Drezel"
       ],
@@ -110137,7 +110952,7 @@
   "Transcript:Olaf's Quest": {
     "source": {
       "page": "Transcript:Olaf's Quest",
-      "revision": 15327398
+      "revision": 15421768
     },
     "participants": [
       "Ingrid Hradson",
@@ -110146,20 +110961,20 @@
       "Volf Olafson"
     ],
     "sections": {
-      "talking-to-olaf-if-the-fremennik-trials-has-not-been-completed": [
-        "Talking to Olaf",
+      "starting-off-if-the-fremennik-trials-has-not-been-completed": [
+        "Starting off",
         "If The Fremennik Trials has not been completed"
       ],
-      "talking-to-olaf-if-the-fremennik-trials-has-been-completed": [
-        "Talking to Olaf",
+      "starting-off-if-the-fremennik-trials-has-been-completed": [
+        "Starting off",
         "If The Fremennik Trials has been completed"
       ],
-      "talking-to-olaf-talking-to-olaf-again-without-the-windswept-logs": [
-        "Talking to Olaf",
+      "starting-off-talking-to-olaf-again-without-the-windswept-logs": [
+        "Starting off",
         "Talking to Olaf again without the windswept logs"
       ],
-      "talking-to-olaf-talking-to-olaf-with-the-windswept-logs": [
-        "Talking to Olaf",
+      "starting-off-talking-to-olaf-with-the-windswept-logs": [
+        "Starting off",
         "Talking to Olaf with the windswept logs"
       ],
       "delivering-the-presents-talking-to-olaf-again": [
@@ -110234,7 +111049,7 @@
   "Transcript:One Small Favour": {
     "source": {
       "page": "Transcript:One Small Favour",
-      "revision": 15270998
+      "revision": 15369194
     },
     "participants": [
       "Aggie",
@@ -110805,7 +111620,7 @@
   "Transcript:Pandemonium": {
     "source": {
       "page": "Transcript:Pandemonium",
-      "revision": 15312162
+      "revision": 15353988
     },
     "participants": [
       "'Squawking' Steve Beanie",
@@ -110878,6 +111693,10 @@
       "sailing-the-boat-if-the-player-sets-the-sails-before-starting-to-move-the-ship": [
         "Sailing the boat",
         "If the player sets the sails before starting to move the ship"
+      ],
+      "sailing-the-boat-capsizing": [
+        "Sailing the boat",
+        "Capsizing"
       ],
       "reaching-the-salvaging-point": [
         "Reaching the salvaging point"
@@ -111037,7 +111856,7 @@
   "Transcript:Perilous Moons": {
     "source": {
       "page": "Transcript:Perilous Moons",
-      "revision": 15237571
+      "revision": 15419301
     },
     "participants": [
       "Attala",
@@ -111534,7 +112353,7 @@
   "Transcript:Plague City": {
     "source": {
       "page": "Transcript:Plague City",
-      "revision": 15321974
+      "revision": 15387308
     },
     "participants": [
       "Alrena",
@@ -112119,14 +112938,9 @@
   "Transcript:Priest in Peril/Historical": {
     "source": {
       "page": "Transcript:Priest in Peril/Historical",
-      "revision": 15312206
+      "revision": 15366437
     },
-    "participants": [
-      "Drezel",
-      "King Roald",
-      "Monk",
-      "Monk of Zamorak"
-    ],
+    "participants": [],
     "sections": {
       "at-the-temple-before-starting-the-quest": [
         "At the temple before starting the quest"
@@ -112416,18 +113230,9 @@
   "Transcript:Prince Ali Rescue/Historical": {
     "source": {
       "page": "Transcript:Prince Ali Rescue/Historical",
-      "revision": 14785783
+      "revision": 15366438
     },
-    "participants": [
-      "Aggie",
-      "Chancellor Hassan",
-      "Joe (jail)",
-      "Lady Keli",
-      "Leela",
-      "Ned",
-      "Osman",
-      "Prince Ali"
-    ],
+    "participants": [],
     "sections": {
       "starting-out-talking-to-chancellor-hassan": [
         "Starting out",
@@ -112655,7 +113460,7 @@
   "Transcript:Rag and Bone Man I": {
     "source": {
       "page": "Transcript:Rag and Bone Man I",
-      "revision": 15330894
+      "revision": 15406127
     },
     "participants": [
       "Bones (NPC)",
@@ -112701,7 +113506,7 @@
   "Transcript:Rag and Bone Man II": {
     "source": {
       "page": "Transcript:Rag and Bone Man II",
-      "revision": 15263396
+      "revision": 15406128
     },
     "participants": [
       "Bones (NPC)",
@@ -113009,7 +113814,7 @@
   "Transcript:Ratcatchers": {
     "source": {
       "page": "Transcript:Ratcatchers",
-      "revision": 15297100
+      "revision": 15403704
     },
     "participants": [
       "Ali Morrisane",
@@ -113422,7 +114227,7 @@
   "Transcript:Recipe for Disaster/Defeating the Culinaromancer": {
     "source": {
       "page": "Transcript:Recipe for Disaster/Defeating the Culinaromancer",
-      "revision": 15263701
+      "revision": 15354817
     },
     "participants": [
       "Aris",
@@ -113449,25 +114254,55 @@
         "Facing the Culinaromancer",
         "Fighting Agrith-Na-Na"
       ],
+      "facing-the-culinaromancer-fighting-agrith-na-na-upon-killing-agrith-na-na": [
+        "Facing the Culinaromancer",
+        "Fighting Agrith-Na-Na",
+        "Upon killing Agrith-Na-Na"
+      ],
       "facing-the-culinaromancer-fighting-flambeed": [
         "Facing the Culinaromancer",
         "Fighting Flambeed"
+      ],
+      "facing-the-culinaromancer-fighting-flambeed-upon-killing-flambeed": [
+        "Facing the Culinaromancer",
+        "Fighting Flambeed",
+        "Upon killing Flambeed"
       ],
       "facing-the-culinaromancer-fighting-karamel": [
         "Facing the Culinaromancer",
         "Fighting Karamel"
       ],
+      "facing-the-culinaromancer-fighting-karamel-upon-killing-karamel": [
+        "Facing the Culinaromancer",
+        "Fighting Karamel",
+        "Upon killing Karamel"
+      ],
       "facing-the-culinaromancer-fighting-dessourt": [
         "Facing the Culinaromancer",
         "Fighting Dessourt"
+      ],
+      "facing-the-culinaromancer-fighting-dessourt-upon-killing-dessourt": [
+        "Facing the Culinaromancer",
+        "Fighting Dessourt",
+        "Upon killing Dessourt"
       ],
       "facing-the-culinaromancer-fighting-the-gelatinnoth-mother": [
         "Facing the Culinaromancer",
         "Fighting the Gelatinnoth Mother"
       ],
+      "facing-the-culinaromancer-fighting-the-gelatinnoth-mother-upon-killing-the-gelatinnoth-mother": [
+        "Facing the Culinaromancer",
+        "Fighting the Gelatinnoth Mother",
+        "Upon killing the Gelatinnoth Mother"
+      ],
       "facing-the-culinaromancer-fighting-the-culinaromancer": [
         "Facing the Culinaromancer",
         "Fighting the Culinaromancer"
+      ],
+      "facing-the-culinaromancer-fighting-the-culinaromancer-upon-killing-the-culinaromancer": [
+        "Facing the Culinaromancer",
+        "Fighting the Culinaromancer",
+        "Upon killing the Culinaromancer"
       ]
     }
   },
@@ -114567,7 +115402,7 @@
   "Transcript:Regicide": {
     "source": {
       "page": "Transcript:Regicide",
-      "revision": 15286135
+      "revision": 15371631
     },
     "participants": [
       "Arianwyn",
@@ -114830,7 +115665,7 @@
   "Transcript:Romeo & Juliet": {
     "source": {
       "page": "Transcript:Romeo & Juliet",
-      "revision": 15320551
+      "revision": 15393151
     },
     "participants": [
       "Apothecary",
@@ -114959,6 +115794,14 @@
       "rescuing-juliet-talking-to-romeo": [
         "Rescuing Juliet",
         "Talking to Romeo"
+      ],
+      "post-quest-talking-to-romeo": [
+        "Post-quest",
+        "Talking to Romeo"
+      ],
+      "post-quest-claiming-an-antique-lamp-from-romeo": [
+        "Post-quest",
+        "Claiming an antique lamp from Romeo"
       ]
     }
   },
@@ -115433,7 +116276,7 @@
   "Transcript:Rum Deal": {
     "source": {
       "page": "Transcript:Rum Deal",
-      "revision": 15263329
+      "revision": 15359833
     },
     "participants": [
       "50% Luke",
@@ -115870,13 +116713,9 @@
   "Transcript:Rune Mysteries/Historical": {
     "source": {
       "page": "Transcript:Rune Mysteries/Historical",
-      "revision": 14785787
+      "revision": 15366440
     },
-    "participants": [
-      "Aubury",
-      "Duke Horacio",
-      "Sedridor"
-    ],
+    "participants": [],
     "sections": {
       "starting-off-talking-to-duke-horacio": [
         "Starting off",
@@ -115978,7 +116817,7 @@
   "Transcript:Scrambled!": {
     "source": {
       "page": "Transcript:Scrambled!",
-      "revision": 15263409
+      "revision": 15356404
     },
     "participants": [
       "Acatzin",
@@ -116204,7 +117043,7 @@
   "Transcript:Sea Slug": {
     "source": {
       "page": "Transcript:Sea Slug",
-      "revision": 15329039
+      "revision": 15395161
     },
     "participants": [
       "Bailey",
@@ -116297,6 +117136,10 @@
         "Rescuing Kennith",
         "Attempting to go upstairs with an unlit torch"
       ],
+      "rescuing-kennith-going-upstairs-with-a-lit-torch": [
+        "Rescuing Kennith",
+        "Going upstairs with a lit torch"
+      ],
       "rescuing-kennith-talking-to-kennith": [
         "Rescuing Kennith",
         "Talking to Kennith"
@@ -116319,6 +117162,10 @@
       "freeing-kennith-using-the-crane": [
         "Freeing Kennith",
         "Using the crane"
+      ],
+      "freeing-kennith-attempting-to-use-the-crane-again": [
+        "Freeing Kennith",
+        "Attempting to use the crane again"
       ],
       "freeing-kennith-talking-to-bailey-after-freeing-kennith": [
         "Freeing Kennith",
@@ -117250,7 +118097,7 @@
   "Transcript:Shadows of Custodia": {
     "source": {
       "page": "Transcript:Shadows of Custodia",
-      "revision": 15303787
+      "revision": 15401737
     },
     "participants": [
       "Aemilia",
@@ -117469,7 +118316,7 @@
   "Transcript:Sheep Herder": {
     "source": {
       "page": "Transcript:Sheep Herder",
-      "revision": 15263256
+      "revision": 15404275
     },
     "participants": [
       "Blue Sheep",
@@ -117539,6 +118386,10 @@
         "Herding the sheep",
         "Prodding sheep already inside the enclosure"
       ],
+      "herding-the-sheep-prodding-sheep-while-carrying-that-sheep-s-bones": [
+        "Herding the sheep",
+        "Prodding sheep while carrying that sheep's bones"
+      ],
       "herding-the-sheep-using-sheep-feed-on-sheep-inside-enclosure-without-the-protection-clothing": [
         "Herding the sheep",
         "Using sheep feed on sheep inside enclosure without the protection clothing"
@@ -117555,6 +118406,10 @@
       "herding-the-sheep-using-sheep-bones-on-the-incinerator": [
         "Herding the sheep",
         "Using sheep bones on the incinerator"
+      ],
+      "herding-the-sheep-using-sheep-bones-on-the-incinerator-while-that-sheep-is-in-the-pen": [
+        "Herding the sheep",
+        "using sheep bones on the incinerator while that sheep is in the pen"
       ],
       "finishing-up-talking-to-councillor-halgrive-after-burning-all-bones": [
         "Finishing up",
@@ -117599,7 +118454,7 @@
   "Transcript:Shield of Arrav": {
     "source": {
       "page": "Transcript:Shield of Arrav",
-      "revision": 15263197
+      "revision": 15393150
     },
     "participants": [
       "Baraek",
@@ -117774,23 +118629,19 @@
       "post-quest-talking-to-katrine-as-a-member-of-the-black-arm-gang": [
         "Post-quest",
         "Talking to Katrine as a member of the Black Arm Gang"
+      ],
+      "post-quest-claiming-the-antique-lamp-from-king-roald": [
+        "Post-quest",
+        "Claiming the antique lamp from King Roald"
       ]
     }
   },
   "Transcript:Shield of Arrav/Historical": {
     "source": {
       "page": "Transcript:Shield of Arrav/Historical",
-      "revision": 15257755
+      "revision": 15366439
     },
-    "participants": [
-      "Baraek",
-      "Charlie the Tramp",
-      "Katrine",
-      "King Roald",
-      "Reldo",
-      "Straven",
-      "Weaponsmaster"
-    ],
+    "participants": [],
     "sections": {
       "shared-starting-talking-to-reldo": [
         "Shared starting",
@@ -117921,7 +118772,7 @@
   "Transcript:Shilo Village": {
     "source": {
       "page": "Transcript:Shilo Village",
-      "revision": 15314818
+      "revision": 15396507
     },
     "participants": [
       "Mosol Rei",
@@ -118232,6 +119083,10 @@
         "Visiting the Tomb of Rashiliyia",
         "Search Carved doors"
       ],
+      "visiting-the-tomb-of-rashiliyia-using-the-bone-shard-on-the-carved-doors": [
+        "Visiting the Tomb of Rashiliyia",
+        "Using the bone shard on the carved doors"
+      ],
       "visiting-the-tomb-of-rashiliyia-use-chisel-on-bone-shard": [
         "Visiting the Tomb of Rashiliyia",
         "Use chisel on Bone shard"
@@ -118251,6 +119106,10 @@
       "visiting-the-tomb-of-rashiliyia-climb-rocks": [
         "Visiting the Tomb of Rashiliyia",
         "Climb Rocks"
+      ],
+      "visiting-the-tomb-of-rashiliyia-attempting-to-pick-up-the-coins": [
+        "Visiting the Tomb of Rashiliyia",
+        "Attempting to pick up the coins"
       ],
       "visiting-the-tomb-of-rashiliyia-climb-rocks-back-up": [
         "Visiting the Tomb of Rashiliyia",
@@ -119362,7 +120221,7 @@
   "Transcript:Song of the Elves": {
     "source": {
       "page": "Transcript:Song of the Elves",
-      "revision": 15323386
+      "revision": 15346107
     },
     "participants": [
       "Aemad",
@@ -119370,7 +120229,6 @@
       "Arianwyn",
       "Baker",
       "Bartender (Flying Horse Inn)",
-      "Baxtorian",
       "Carla",
       "Chadwell",
       "Clerk",
@@ -119386,7 +120244,6 @@
       "Fur trader (East Ardougne)",
       "Gem merchant",
       "General Hining",
-      "Iestin",
       "Ilfeen",
       "Iona",
       "Iorwerth Archer",
@@ -119404,9 +120261,12 @@
       "Lady Ffion Meilyr",
       "Lady Kelyn Ithell",
       "Lady Tangwen Trahaearn",
+      "Lord Baxtorian Cadarn",
+      "Lord Iestin Iorwerth",
       "Lord Ieuan Amlodd",
       "Lord Iorwerth",
       "Lord Piquan Crwys",
+      "Man (Song of the Elves)",
       "Martha Rehnison",
       "Mawrth",
       "Memory of Seren",
@@ -119426,6 +120286,7 @@
       "Ted Rehnison",
       "Thorgel",
       "Town Crier",
+      "Woman (Song of the Elves)",
       "Woman (West Ardougne)",
       "Ysgawyn",
       "Zenesha"
@@ -120629,7 +121490,7 @@
   "Transcript:Swan Song": {
     "source": {
       "page": "Transcript:Swan Song",
-      "revision": 15263341
+      "revision": 15384858
     },
     "participants": [
       "Arnold Lydspor",
@@ -120934,6 +121795,10 @@
         "Finishing Up",
         "Talking to Arnold"
       ],
+      "finishing-up-using-an-item-on-arnold": [
+        "Finishing Up",
+        "Using an item on Arnold"
+      ],
       "finishing-up-talking-to-franklin": [
         "Finishing Up",
         "Talking to Franklin"
@@ -120955,10 +121820,11 @@
   "Transcript:Tai Bwo Wannai Trio": {
     "source": {
       "page": "Transcript:Tai Bwo Wannai Trio",
-      "revision": 15302415
+      "revision": 15404225
     },
     "participants": [
       "Lubufu",
+      "Monkey (monster)",
       "Tamayu",
       "Tiadeche",
       "Timfraku",
@@ -120999,6 +121865,10 @@
       "talking-to-tiadeche-subsequent-dialogue-with-tiadeche": [
         "Talking to Tiadeche",
         "Subsequent dialogue with Tiadeche"
+      ],
+      "talking-to-tiadeche-fishing-at-the-karambwan-fishing-spot-without-a-karambwan-vessel": [
+        "Talking to Tiadeche",
+        "Fishing at the Karambwan fishing spot without a Karambwan vessel"
       ],
       "talking-to-tamayu": [
         "Talking to Tamayu"
@@ -121052,6 +121922,10 @@
       "reaching-tinsay-talking-to-tinsay-again": [
         "Reaching Tinsay",
         "Talking to Tinsay again"
+      ],
+      "reaching-tinsay-attacking-monkeys-with-melee-attacks": [
+        "Reaching Tinsay",
+        "Attacking monkeys with melee attacks"
       ],
       "reaching-tinsay-talking-to-tinsay-again-with-his-second-request": [
         "Reaching Tinsay",
@@ -121231,7 +122105,7 @@
   "Transcript:Tears of Guthix": {
     "source": {
       "page": "Transcript:Tears of Guthix",
-      "revision": 15340444
+      "revision": 15416963
     },
     "participants": [
       "Juna"
@@ -121260,7 +122134,7 @@
   "Transcript:Temple of Ikov": {
     "source": {
       "page": "Transcript:Temple of Ikov",
-      "revision": 15324881
+      "revision": 15353675
     },
     "participants": [
       "Fire Warrior of Lesarkus",
@@ -122085,7 +122959,7 @@
   "Transcript:The Blood Moon Rises": {
     "source": {
       "page": "Transcript:The Blood Moon Rises",
-      "revision": 15323845
+      "revision": 15372770
     },
     "participants": [
       "Aranei",
@@ -123099,7 +123973,7 @@
   "Transcript:The Curse of Arrav": {
     "source": {
       "page": "Transcript:The Curse of Arrav",
-      "revision": 15263391
+      "revision": 15409937
     },
     "participants": [
       "Arrav",
@@ -123240,7 +124114,7 @@
   "Transcript:The Depths of Despair": {
     "source": {
       "page": "Transcript:The Depths of Despair",
-      "revision": 14761118
+      "revision": 15346735
     },
     "participants": [
       "Artur Hosidius",
@@ -123370,7 +124244,7 @@
   "Transcript:The Dig Site": {
     "source": {
       "page": "Transcript:The Dig Site",
-      "revision": 15341876
+      "revision": 15397425
     },
     "participants": [
       "Curator Haig Halen",
@@ -123724,11 +124598,11 @@
   "Transcript:The Eyes of Glouphrie": {
     "source": {
       "page": "Transcript:The Eyes of Glouphrie",
-      "revision": 15317126
+      "revision": 15368917
     },
     "participants": [
       "Brimstail",
-      "Glouphrie",
+      "Glouphrie the Untrusted",
       "Goblin (Battle of Atarisundri)",
       "Hazelmere",
       "King Healthorg",
@@ -126472,7 +127346,7 @@
   "Transcript:The Fremennik Trials": {
     "source": {
       "page": "Transcript:The Fremennik Trials",
-      "revision": 15263294
+      "revision": 15417726
     },
     "participants": [
       "Agnar",
@@ -126483,6 +127357,7 @@
       "Council workman",
       "Eldgrim",
       "Fisherman (Rellekka)",
+      "Fossegrimen",
       "Freygerd",
       "Fridgeir",
       "Inga",
@@ -127595,7 +128470,7 @@
   "Transcript:The Giant Dwarf": {
     "source": {
       "page": "Transcript:The Giant Dwarf",
-      "revision": 15327912
+      "revision": 15397111
     },
     "participants": [
       "Black Guard Berserker",
@@ -127678,6 +128553,10 @@
         "Clothes fit for a king",
         "Returning to Vermundi"
       ],
+      "clothes-fit-for-a-king-loading-the-spinning-machine": [
+        "Clothes fit for a king",
+        "Loading the spinning machine"
+      ],
       "clothes-fit-for-a-king-lighting-the-spinning-machine": [
         "Clothes fit for a king",
         "Lighting the spinning machine"
@@ -127730,6 +128609,10 @@
         "Boots fit for a king",
         "Trying to pick up the left or right boot while already having the exquisite boots"
       ],
+      "boots-fit-for-a-king-trying-to-pick-up-a-boot-while-already-having-one-that-looks-similar": [
+        "Boots fit for a king",
+        "Trying to pick up a boot while already having one that looks similar"
+      ],
       "boots-fit-for-a-king-wearing-the-boots": [
         "Boots fit for a king",
         "Wearing the boots"
@@ -127768,9 +128651,21 @@
         "An axe fit for a king",
         "Talking to Thurgo"
       ],
+      "an-axe-fit-for-a-king-talking-to-thurgo-after-being-asked-for-an-iron-bar": [
+        "An axe fit for a king",
+        "Talking to Thurgo after being asked for an iron bar"
+      ],
+      "an-axe-fit-for-a-king-talking-to-thurgo-after-he-has-repaired-the-axe": [
+        "An axe fit for a king",
+        "Talking to Thurgo after he has repaired the axe"
+      ],
       "an-axe-fit-for-a-king-using-sapphires-on-the-axe-before-having-thurgo-repair-it": [
         "An axe fit for a king",
         "Using sapphires on the axe before having Thurgo repair it"
+      ],
+      "an-axe-fit-for-a-king-using-fewer-than-three-sapphires-on-the-axe": [
+        "An axe fit for a king",
+        "Using fewer than three sapphires on the axe"
       ],
       "an-axe-fit-for-a-king-using-the-sapphires-on-the-axe-after-having-thurgo-repair-it": [
         "An axe fit for a king",
@@ -127890,7 +128785,7 @@
   "Transcript:The Golem": {
     "source": {
       "page": "Transcript:The Golem",
-      "revision": 15263312
+      "revision": 15350187
     },
     "participants": [
       "Clay golem",
@@ -127929,19 +128824,20 @@
         "Using the soft clay on the golem",
         "Talking to the Golem again after learning about the demon"
       ],
-      "talking-to-elissa-in-the-digsite": [
+      "visiting-the-digsite-talking-to-elissa-in-the-digsite": [
+        "Visiting the Digsite",
         "Talking to Elissa in the Digsite"
       ],
-      "talking-to-elissa-in-the-digsite-talking-to-elissa-again-after-learning-where-the-notes-are": [
-        "Talking to Elissa in the Digsite",
+      "visiting-the-digsite-talking-to-elissa-again-after-learning-where-the-notes-are": [
+        "Visiting the Digsite",
         "Talking to Elissa again after learning where the notes are"
       ],
-      "talking-to-elissa-in-the-digsite-searching-the-bookcase": [
-        "Talking to Elissa in the Digsite",
+      "visiting-the-digsite-searching-the-bookcase": [
+        "Visiting the Digsite",
         "Searching the bookcase"
       ],
-      "talking-to-elissa-in-the-digsite-talking-to-elissa-after-reading-varmen-s-notes": [
-        "Talking to Elissa in the Digsite",
+      "visiting-the-digsite-talking-to-elissa-after-reading-varmen-s-notes": [
+        "Visiting the Digsite",
         "Talking to Elissa after reading Varmen's notes"
       ],
       "visiting-the-varrock-museum-talking-to-curator-haig-in-the-varrock-museum": [
@@ -128572,7 +129468,7 @@
   "Transcript:The Great Brain Robbery": {
     "source": {
       "page": "Transcript:The Great Brain Robbery",
-      "revision": 15263376
+      "revision": 15383317
     },
     "participants": [
       "Brother Tranquility",
@@ -129002,7 +129898,7 @@
   "Transcript:The Heart of Darkness": {
     "source": {
       "page": "Transcript:The Heart of Darkness",
-      "revision": 15263406
+      "revision": 15401725
     },
     "participants": [
       "Adrius",
@@ -129928,7 +130824,7 @@
   "Transcript:The Path of Glouphrie": {
     "source": {
       "page": "Transcript:The Path of Glouphrie",
-      "revision": 15263388
+      "revision": 15380076
     },
     "participants": [
       "Advisor",
@@ -129940,7 +130836,7 @@
       "King Bolren",
       "King Bolrie",
       "Longramble",
-      "Spirit tree",
+      "Spirit Tree (Incomitatus)",
       "Terrorbird Guard 21",
       "Terrorbird Guard 72"
     ],
@@ -130183,7 +131079,7 @@
   "Transcript:The Red Reef": {
     "source": {
       "page": "Transcript:The Red Reef",
-      "revision": 15263413
+      "revision": 15353287
     },
     "participants": [
       "Amma",
@@ -131053,7 +131949,7 @@
   "Transcript:The Tourist Trap": {
     "source": {
       "page": "Transcript:The Tourist Trap",
-      "revision": 15325014
+      "revision": 15401187
     },
     "participants": [
       "Al Shabim",
@@ -131161,6 +132057,14 @@
         "Getting into the camp",
         "Talking to the Mercenary to collect a bet",
         "Talking to a captain again"
+      ],
+      "getting-into-the-camp-talking-to-the-cart-camel": [
+        "Getting into the camp",
+        "Talking to the cart camel"
+      ],
+      "getting-into-the-camp-talking-to-an-ugthanki-in-the-desert": [
+        "Getting into the camp",
+        "Talking to an ugthanki in the desert"
       ],
       "inside-the-camp-entering-the-camp": [
         "Inside the camp",
@@ -131414,6 +132318,10 @@
         "The deeper mine",
         "Search gate to the prison mine"
       ],
+      "the-deeper-mine-talking-to-the-guard-outside-the-prison-mine": [
+        "The deeper mine",
+        "Talking to the guard outside the prison mine"
+      ],
       "the-deeper-mine-open-gate-to-enter-the-prison-mine": [
         "The deeper mine",
         "Open gate to enter the prison mine"
@@ -131502,6 +132410,10 @@
       "returning-to-the-surface-trying-to-exit-the-gates-while-holding-ana-in-a-barrel": [
         "Returning to the surface",
         "Trying to exit the gates while holding Ana in a barrel"
+      ],
+      "returning-to-the-surface-trying-to-teleport-while-holding-ana-in-a-barrel": [
+        "Returning to the surface",
+        "Trying to teleport while holding Ana in a barrel"
       ],
       "returning-to-the-surface-trying-to-escape-through-the-cell-window-while-holding-ana-in-a-barrel": [
         "Returning to the surface",
@@ -133305,7 +134217,7 @@
   "Transcript:Twilight's Promise": {
     "source": {
       "page": "Transcript:Twilight's Promise",
-      "revision": 15319500
+      "revision": 15403483
     },
     "participants": [
       "Ennius Tullus",
@@ -133600,7 +134512,7 @@
   "Transcript:Underground Pass": {
     "source": {
       "page": "Transcript:Underground Pass",
-      "revision": 15314876
+      "revision": 15397996
     },
     "participants": [
       "Disciple of Iban",
@@ -134128,10 +135040,11 @@
   "Transcript:Vampyre Slayer": {
     "source": {
       "page": "Transcript:Vampyre Slayer",
-      "revision": 15313161
+      "revision": 15393860
     },
     "participants": [
       "Dr Harlow",
+      "Maris",
       "Morgan"
     ],
     "sections": {
@@ -134141,6 +135054,10 @@
       "starting-off-talking-to-morgan-again": [
         "Starting off",
         "Talking to Morgan again"
+      ],
+      "starting-off-talking-to-maris": [
+        "Starting off",
+        "Talking to Maris"
       ],
       "dr-harlow": [
         "Dr Harlow"
@@ -134178,12 +135095,9 @@
   "Transcript:Vampyre Slayer/Historical": {
     "source": {
       "page": "Transcript:Vampyre Slayer/Historical",
-      "revision": 15253038
+      "revision": 15366441
     },
-    "participants": [
-      "Dr Harlow",
-      "Morgan"
-    ],
+    "participants": [],
     "sections": {
       "starting-off": [
         "Starting off"
@@ -134216,7 +135130,7 @@
   "Transcript:Wanted!": {
     "source": {
       "page": "Transcript:Wanted!",
-      "revision": 15330436
+      "revision": 15369370
     },
     "participants": [
       "Black Knight (Wanted!)",
@@ -135173,7 +136087,7 @@
   "Transcript:While Guthix Sleeps": {
     "source": {
       "page": "Transcript:While Guthix Sleeps",
-      "revision": 15319693
+      "revision": 15381904
     },
     "participants": [
       "Achtryn",
@@ -136146,6 +137060,10 @@
       "post-quest-dialogue-talking-to-aya": [
         "Post-quest dialogue",
         "Talking to Aya"
+      ],
+      "post-quest-dialogue-talking-to-ivy-sophista": [
+        "Post-quest dialogue",
+        "Talking to Ivy Sophista"
       ],
       "post-quest-dialogue-talking-to-spria": [
         "Post-quest dialogue",

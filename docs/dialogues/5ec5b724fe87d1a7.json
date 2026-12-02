@@ -242,28 +242,12 @@
           4878,
           4879
         ]
-      },
+      }
+    ],
+    "facing-the-culinaromancer-fighting-agrith-na-na-upon-killing-agrith-na-na": [
       {
-        "type": "condition",
-        "text": "Upon killing Agrith-Na-Na:",
-        "id": "O0-lz5"
-      },
-      {
-        "type": "line",
-        "speaker": "Culinaromancer",
-        "text": "NOOOooo...",
-        "speaker_ids": [
-          3400,
-          4849,
-          4872,
-          4873,
-          4874,
-          4875,
-          4876,
-          4877,
-          4878,
-          4879
-        ]
+        "type": "call",
+        "branch": "CrQV33"
       }
     ],
     "facing-the-culinaromancer-fighting-flambeed": [
@@ -301,28 +285,12 @@
           4878,
           4879
         ]
-      },
+      }
+    ],
+    "facing-the-culinaromancer-fighting-flambeed-upon-killing-flambeed": [
       {
-        "type": "condition",
-        "text": "Upon killing Flambeed:",
-        "id": "63H6kY"
-      },
-      {
-        "type": "line",
-        "speaker": "Culinaromancer",
-        "text": "NOOOooo...",
-        "speaker_ids": [
-          3400,
-          4849,
-          4872,
-          4873,
-          4874,
-          4875,
-          4876,
-          4877,
-          4878,
-          4879
-        ]
+        "type": "call",
+        "branch": "CrQV33"
       }
     ],
     "facing-the-culinaromancer-fighting-karamel": [
@@ -360,28 +328,12 @@
           4878,
           4879
         ]
-      },
+      }
+    ],
+    "facing-the-culinaromancer-fighting-karamel-upon-killing-karamel": [
       {
-        "type": "condition",
-        "text": "Upon killing Karamel:",
-        "id": "23p0xN"
-      },
-      {
-        "type": "line",
-        "speaker": "Culinaromancer",
-        "text": "NOOOooo...",
-        "speaker_ids": [
-          3400,
-          4849,
-          4872,
-          4873,
-          4874,
-          4875,
-          4876,
-          4877,
-          4878,
-          4879
-        ]
+        "type": "call",
+        "branch": "CrQV33"
       }
     ],
     "facing-the-culinaromancer-fighting-dessourt": [
@@ -419,28 +371,12 @@
           4878,
           4879
         ]
-      },
+      }
+    ],
+    "facing-the-culinaromancer-fighting-dessourt-upon-killing-dessourt": [
       {
-        "type": "condition",
-        "text": "Upon killing Dessourt:",
-        "id": "Awnw1q"
-      },
-      {
-        "type": "line",
-        "speaker": "Culinaromancer",
-        "text": "NOOOooo...",
-        "speaker_ids": [
-          3400,
-          4849,
-          4872,
-          4873,
-          4874,
-          4875,
-          4876,
-          4877,
-          4878,
-          4879
-        ]
+        "type": "call",
+        "branch": "CrQV33"
       }
     ],
     "facing-the-culinaromancer-fighting-the-gelatinnoth-mother": [
@@ -478,12 +414,9 @@
           4878,
           4879
         ]
-      },
-      {
-        "type": "condition",
-        "text": "Upon killing the Gelatinnoth Mother:",
-        "id": "rQKrwF"
-      },
+      }
+    ],
+    "facing-the-culinaromancer-fighting-the-gelatinnoth-mother-upon-killing-the-gelatinnoth-mother": [
       {
         "type": "line",
         "speaker": "Culinaromancer",
@@ -519,16 +452,13 @@
           4878,
           4879
         ]
-      },
-      {
-        "type": "condition",
-        "text": "Upon killing the Culinaromancer:",
-        "id": "ahP2DX"
-      },
+      }
+    ],
+    "facing-the-culinaromancer-fighting-the-culinaromancer-upon-killing-the-culinaromancer": [
       {
         "type": "action",
         "text": "His head and chest inflates before popping into a variety of desserts that go flying everywhere.",
-        "id": "Uz6t5O"
+        "id": "kz-YqN"
       },
       {
         "type": "line",
@@ -543,11 +473,32 @@
       {
         "type": "action",
         "text": "Congratulations! Quest complete!",
-        "id": "ILo79M"
+        "id": "Y1npno"
       },
       {
         "type": "unavailable",
-        "id": "oi35G-"
+        "id": "SF6_tQ"
+      }
+    ]
+  },
+  "branches": {
+    "CrQV33": [
+      {
+        "type": "line",
+        "speaker": "Culinaromancer",
+        "text": "NOOOooo...",
+        "speaker_ids": [
+          3400,
+          4849,
+          4872,
+          4873,
+          4874,
+          4875,
+          4876,
+          4877,
+          4878,
+          4879
+        ]
       }
     ]
   }

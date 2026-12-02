@@ -7,7 +7,10 @@
         "speaker": "Ivy Sophista",
         "text": "Good, you're here. I take it you received Idria's message?",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -22,7 +25,10 @@
             "speaker": "Ivy Sophista",
             "text": "It was not delivered to you? This is concerning... Still, the point is you're here. Now, are you willing to help us?",
             "speaker_ids": [
-              13510
+              13510,
+              16698,
+              16726,
+              16729
             ]
           },
           {
@@ -45,7 +51,10 @@
             "speaker": "Ivy Sophista",
             "text": "They will have to wait. There is only one question of importance at the moment: Are you willing to help us?",
             "speaker_ids": [
-              13510
+              13510,
+              16698,
+              16726,
+              16729
             ]
           },
           {
@@ -71,7 +80,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Good. Meet Thaerisk upstairs. There is much to discuss and Lucien's spies are everywhere.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -109,7 +121,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Upstairs. Now!",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               }
             ],
@@ -127,7 +142,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "So be it. You know where to find me if you change your mind.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               }
             ]
@@ -141,7 +159,10 @@
         "speaker": "Ivy Sophista",
         "text": "What are you waiting for? Thaerisk is waiting for you upstairs.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -152,7 +173,10 @@
         "speaker": "Ivy Sophista",
         "text": "Upstairs. Now!",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       }
     ],
@@ -4590,7 +4614,10 @@
         "speaker": "Ivy Sophista",
         "text": "Hello there, friend. I hope things are going well for you. If you're in need of any help with... anything, perhaps you might want to talk to Thaerisk upstairs...",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       }
     ],
@@ -8133,7 +8160,18 @@
               },
               {
                 "type": "condition",
-                "text": "If the player already has an assignment:",
+                "text": "If the player already has an assignment that is from Mortimer:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "QX6UDd"
+                  }
+                ],
+                "id": "HSCf00"
+              },
+              {
+                "type": "condition",
+                "text": "If the player already has an assignment that is not from Mortimer:",
                 "steps": [
                   {
                     "type": "line",
@@ -8171,7 +8209,7 @@
                             "steps": [
                               {
                                 "type": "missing",
-                                "id": "DERQEZ"
+                                "id": "7QEwPC"
                               }
                             ]
                           },
@@ -8189,10 +8227,10 @@
                         ]
                       }
                     ],
-                    "id": "jmh5Ze"
+                    "id": "2Lh9xY"
                   }
                 ],
-                "id": "qN9PlA"
+                "id": "jDliL2"
               },
               {
                 "type": "condition",
@@ -11404,12 +11442,16 @@
         "type": "line",
         "speaker": "Idria",
         "text": "True, but we'll just have to work with what we've got. You said the spy gave you a description?",
+        "speaker_ids": [
+          13540,
+          13541,
+          13542
+        ]
+      },
+      {
+        "type": "condition",
+        "text": "If the player has the sketch:",
         "steps": [
-          {
-            "type": "condition",
-            "text": "If the player has the sketch",
-            "id": "3E4qX2"
-          },
           {
             "player": "Yes, I made a sketch of what he described."
           },
@@ -11426,7 +11468,7 @@
           {
             "type": "message",
             "text": "You give the sketch to Idria.",
-            "id": "jRTuWB"
+            "id": "yAqkFo"
           },
           {
             "type": "line",
@@ -11477,15 +11519,11 @@
             "type": "end"
           }
         ],
-        "speaker_ids": [
-          13540,
-          13541,
-          13542
-        ]
+        "id": "ySrC_s"
       },
       {
         "type": "condition",
-        "text": "If the player does not have the sketch",
+        "text": "If the player does not have the sketch:",
         "steps": [
           {
             "player": "Yes, and I made a sketch... though I seem to have misplaced it."
@@ -11500,7 +11538,7 @@
             ]
           }
         ],
-        "id": "Xz5LGu"
+        "id": "DLHSpT"
       }
     ],
     "forming-a-fellowship-second-recruitment-talking-to-akrisae-after-getting-the-second-recruitment-task-but-before-finishing-recruitment": [
@@ -18785,7 +18823,18 @@
               },
               {
                 "type": "condition",
-                "text": "If the player already has an assignment:",
+                "text": "If the player already has an assignment that is from Mortimer:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "QX6UDd"
+                  }
+                ],
+                "id": "HSCf00"
+              },
+              {
+                "type": "condition",
+                "text": "If the player already has an assignment that is not from Mortimer:",
                 "steps": [
                   {
                     "type": "line",
@@ -18823,7 +18872,7 @@
                             "steps": [
                               {
                                 "type": "missing",
-                                "id": "DERQEZ"
+                                "id": "7QEwPC"
                               }
                             ]
                           },
@@ -18841,10 +18890,10 @@
                         ]
                       }
                     ],
-                    "id": "jmh5Ze"
+                    "id": "2Lh9xY"
                   }
                 ],
-                "id": "qN9PlA"
+                "id": "jDliL2"
               },
               {
                 "type": "condition",
@@ -19205,6 +19254,26 @@
         ]
       }
     ],
+    "post-quest-dialogue-talking-to-ivy-sophista": [
+      {
+        "player": "Hello again."
+      },
+      {
+        "type": "line",
+        "speaker": "Ivy Sophista",
+        "text": "Hello, there, friend. I heard about your exploits on your recent... journey. Good work!",
+        "speaker_ids": [
+          13510,
+          16698,
+          16726,
+          16729
+        ]
+      },
+      {
+        "type": "unavailable",
+        "id": "93hgtX"
+      }
+    ],
     "post-quest-dialogue-talking-to-spria": [
       {
         "type": "line",
@@ -19274,7 +19343,18 @@
               },
               {
                 "type": "condition",
-                "text": "If the player already has an assignment:",
+                "text": "If the player already has an assignment that is from Mortimer:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "QX6UDd"
+                  }
+                ],
+                "id": "HSCf00"
+              },
+              {
+                "type": "condition",
+                "text": "If the player already has an assignment that is not from Mortimer:",
                 "steps": [
                   {
                     "type": "line",
@@ -19312,7 +19392,7 @@
                             "steps": [
                               {
                                 "type": "missing",
-                                "id": "DERQEZ"
+                                "id": "7QEwPC"
                               }
                             ]
                           },
@@ -19330,10 +19410,10 @@
                         ]
                       }
                     ],
-                    "id": "jmh5Ze"
+                    "id": "2Lh9xY"
                   }
                 ],
-                "id": "qN9PlA"
+                "id": "jDliL2"
               },
               {
                 "type": "condition",
@@ -21767,6 +21847,27 @@
         "type": "line",
         "speaker": "Aya",
         "text": "Excellent, you're doing great. Your new task is to kill [amount] [task monster].",
+        "speaker_ids": [
+          13619
+        ]
+      },
+      {
+        "type": "end"
+      }
+    ],
+    "QX6UDd": [
+      {
+        "type": "line",
+        "speaker": "Aya",
+        "text": "You're still hunting [task monster] for Mortimer, with [amount] to go.",
+        "speaker_ids": [
+          13619
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Aya",
+        "text": "I'm afraid I cannot offer you a replacement assignment for his tasks. You'll have to find some way of completing it on your own.",
         "speaker_ids": [
           13619
         ]

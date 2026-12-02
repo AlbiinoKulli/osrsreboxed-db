@@ -2633,7 +2633,7 @@
                     "steps": [
                       {
                         "type": "call",
-                        "branch": "UJZAjw"
+                        "branch": "Kgpw0u"
                       }
                     ]
                   },
@@ -2747,7 +2747,7 @@
                     "steps": [
                       {
                         "type": "call",
-                        "branch": "UJZAjw"
+                        "branch": "Kgpw0u"
                       }
                     ]
                   },
@@ -2881,7 +2881,7 @@
                     "steps": [
                       {
                         "type": "call",
-                        "branch": "UJZAjw"
+                        "branch": "Kgpw0u"
                       }
                     ]
                   },
@@ -4219,14 +4219,14 @@
         "type": "end"
       }
     ],
-    "UJZAjw": [
+    "Kgpw0u": [
       {
         "player": "Alright, I'll buy a cabbage."
       },
       {
         "type": "action",
-        "text": "1 GP is deducted from inventory and and a cabbage gets placed.",
-        "id": "a5ku52"
+        "text": "1 GP is deducted from inventory and a cabbage gets placed.",
+        "id": "G5XspI"
       },
       {
         "type": "line",

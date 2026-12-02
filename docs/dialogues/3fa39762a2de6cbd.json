@@ -302,7 +302,7 @@
         ]
       }
     ],
-    "talking-to-elissa-in-the-digsite": [
+    "visiting-the-digsite-talking-to-elissa-in-the-digsite": [
       {
         "type": "line",
         "speaker": "Elissa",
@@ -450,7 +450,7 @@
         ]
       }
     ],
-    "talking-to-elissa-in-the-digsite-talking-to-elissa-again-after-learning-where-the-notes-are": [
+    "visiting-the-digsite-talking-to-elissa-again-after-learning-where-the-notes-are": [
       {
         "type": "line",
         "speaker": "Elissa",
@@ -467,11 +467,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "81xA1u",
+                "id": "rQCz0P",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-cc64f24ca222b537"
+                    "branch": "jump-b712686f5c827ca3"
                   }
                 ]
               }
@@ -482,11 +482,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "cy-L1-",
+                "id": "Ak9mKS",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-b8b9a47fdd745f8b"
+                    "branch": "jump-ae39fb2a07a188f2"
                   }
                 ]
               }
@@ -519,24 +519,24 @@
         ]
       }
     ],
-    "talking-to-elissa-in-the-digsite-searching-the-bookcase": [
+    "visiting-the-digsite-searching-the-bookcase": [
       {
         "type": "message",
         "text": "You search the bookcase",
-        "id": "HzX_0E"
+        "id": "qw0EOz"
       },
       {
         "type": "message",
         "text": "You find Varmen's expedition notes.",
-        "id": "p9VM-p"
+        "id": "cVJFK3"
       },
       {
         "type": "message",
         "text": "You find Varmen's expedition notes.",
-        "id": "Ubp4JN"
+        "id": "XYXfnJ"
       }
     ],
-    "talking-to-elissa-in-the-digsite-talking-to-elissa-after-reading-varmen-s-notes": [
+    "visiting-the-digsite-talking-to-elissa-after-reading-varmen-s-notes": [
       {
         "type": "line",
         "speaker": "Elissa",
@@ -553,11 +553,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "34T_jp",
+                "id": "_DZ55Q",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-cc64f24ca222b537"
+                    "branch": "jump-b712686f5c827ca3"
                   }
                 ]
               }
@@ -568,11 +568,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "r_eIwi",
+                "id": "627Q67",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-b8b9a47fdd745f8b"
+                    "branch": "jump-ae39fb2a07a188f2"
                   }
                 ]
               }
@@ -1556,7 +1556,7 @@
     ]
   },
   "branches": {
-    "jump-cc64f24ca222b537": [
+    "jump-b712686f5c827ca3": [
       {
         "player": "What do you do here?"
       },
@@ -1572,7 +1572,7 @@
         "type": "end"
       }
     ],
-    "jump-b8b9a47fdd745f8b": [
+    "jump-ae39fb2a07a188f2": [
       {
         "player": "What is this place?"
       },

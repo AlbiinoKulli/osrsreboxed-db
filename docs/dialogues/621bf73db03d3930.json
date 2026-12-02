@@ -414,6 +414,50 @@
       },
       {
         "type": "condition",
+        "text": "If the player attempts to deposit a plague sample:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Imp",
+            "text": "Eww, keep that thing away from me; I don't wanna get infected."
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "IVsf5E"
+      },
+      {
+        "type": "condition",
+        "text": "If the player attempts to deposit a Book of Arcane Knowledge:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Imp",
+            "text": "Nope, that book's a bit too magical for my likes. If you don't want to carry it, maybe give it to someone else."
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "EnZH8M"
+      },
+      {
+        "type": "missing",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Imp",
+            "text": "Oooh no, I wouldn't want to cross a Fremennik. You'll have to solve this one yourself."
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "wqFOxX"
+      },
+      {
+        "type": "condition",
         "text": "If the player attempts to deposit an unbankable item that is not listed above:",
         "steps": [
           {
@@ -423,6 +467,13 @@
           }
         ],
         "id": "hDT55m"
+      }
+    ],
+    "attempting-to-enter-puro-puro": [
+      {
+        "type": "message",
+        "text": "Something prevents you from entering. You think the portal is offended by your imp boxes. They're not popular on imp and impling planes.",
+        "id": "3cCnP9"
       }
     ]
   }

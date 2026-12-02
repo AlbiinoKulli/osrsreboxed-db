@@ -7,7 +7,10 @@
         "speaker": "Ivy Sophista",
         "text": "Hello agai-",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -25,7 +28,10 @@
         "speaker": "Ivy Sophista",
         "text": "Armacus, this is [player name], the adventurer I told you about.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -56,7 +62,10 @@
         "speaker": "Ivy Sophista",
         "text": "Thank you. This is Eva Cashien and Armacus Selles. They are leading the Temple Knights and the Guardians of Armadyl who have mobilised to defend the Archive.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -71,7 +80,10 @@
             "speaker": "Ivy Sophista",
             "text": "You didn't receive my message? Concerning...",
             "speaker_ids": [
-              13510
+              13510,
+              16698,
+              16726,
+              16729
             ]
           },
           {
@@ -79,7 +91,10 @@
             "speaker": "Ivy Sophista",
             "text": "It seems the Stone of Jas wasn't the only thing Guthix hid down here. This Archive was built to house various other powerful artefacts, to stop them falling into the wrong hands.",
             "speaker_ids": [
-              13510
+              13510,
+              16698,
+              16726,
+              16729
             ]
           },
           {
@@ -87,7 +102,10 @@
             "speaker": "Ivy Sophista",
             "text": "However, thanks to Lucien, it is now at risk. His followers are preparing to attack the Archive. Not only that, but it seems various other groups are also mobilising their forces.",
             "speaker_ids": [
-              13510
+              13510,
+              16698,
+              16726,
+              16729
             ]
           },
           {
@@ -154,7 +172,10 @@
         "speaker": "Ivy Sophista",
         "text": "It is likely one of Guthix's creations, left behind to defend the Archive from intruders.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -165,7 +186,10 @@
         "speaker": "Ivy Sophista",
         "text": "I'm afraid not... It might hold off some of the intruders, but it won't manage all of them. And without getting in there to establish defences of our own, we won't stand a much better of a chance.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -226,7 +250,10 @@
         "speaker": "Ivy Sophista",
         "text": "It seems to be all manner of things. Most of them likely aren't too valuable to our foes, but the Archive has an inner vault.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -234,7 +261,10 @@
         "speaker": "Ivy Sophista",
         "text": "We're not sure exactly what's inside, but we can't take any risks. We need to assume that the contents could have the potential to be on par with the Stone of Jas itself.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -265,7 +295,10 @@
         "speaker": "Ivy Sophista",
         "text": "There is also a goblin warband that has somehow found out about this place. I fear we may have other foes as well that have not yet revealed themselves.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -286,7 +319,10 @@
         "speaker": "Ivy Sophista",
         "text": "We'll be leaning heavily on you once again, [player name]. Our forces will do what they can to lift your burden, but our enemies are powerful, and you have more experience than most.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -330,7 +366,10 @@
         "speaker": "Ivy Sophista",
         "text": "Good luck, [player name].",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1135,7 +1174,10 @@
         "speaker": "Ivy Sophista",
         "text": "We're not sure. The defence has been a success. Only a small number of enemies remain for us to deal with. We were preparing to do just that when we heard a disturbance coming from within the inner vault.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1146,7 +1188,10 @@
         "speaker": "Ivy Sophista",
         "text": "It shouldn't be. This is the only way in or out of the vault, and yet... someone... or something has managed to get in there all the same.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1154,7 +1199,10 @@
         "speaker": "Ivy Sophista",
         "text": "[player name], I wish I weren't asking this of you, but you are one of the most capable warriors amongst us.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1162,7 +1210,10 @@
         "speaker": "Ivy Sophista",
         "text": "Please, enter the vault with your allies and report back with what you find. Defend it if necessary. Given there are still other enemies for us to deal with, I'm afraid it is unlikely we will be able to help.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1173,7 +1224,10 @@
         "speaker": "Ivy Sophista",
         "text": "Thank you. Good luck.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       }
     ],
@@ -1183,7 +1237,10 @@
         "speaker": "Ivy Sophista",
         "text": "Good luck in there, [player name].",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       }
     ],
@@ -1193,7 +1250,10 @@
         "speaker": "Ivy Sophista",
         "text": "It seems Ocellus is trying to claim the Blade once more.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1204,7 +1264,10 @@
         "speaker": "Ivy Sophista",
         "text": "Thank you, [player name], and good luck.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1221,7 +1284,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Yes, we have every reason to be proud. My only regret is that we were unable to convince more people to form the coalition.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1232,7 +1298,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "With the current state of affairs, practically anybody willing to help. But if I had my choice, I would try to make the alliance less... lopsided.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1240,7 +1309,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "We represent one side of the sphere too much. Order, justice... They are in a similar space. Even I myself lean outside of my usual balance due to Lucien.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1251,7 +1323,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Perhaps, but there is also danger in imbalance. I would not trust the Dagon'hai quickly, but they've seemingly realised the error of their ways in supporting Lucien.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1259,7 +1334,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "It's unlikely, but they could take that further now. They could consider joining the fight against him.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1270,7 +1348,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Yes, but it would potentially be one fewer enemy to fight. Besides, it would be easier to watch them carefully as tense allies than to defend from them as an unseen threat.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1281,7 +1362,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "That is the way of the world. Rivers twist and turn, alliances shift and change. Guthix believed in the natural process. So do I.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1292,7 +1376,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "That... is a complicated question to answer. It has, partially, but Lucien's plans and hunger for power can be traced back to the ages in which the gods walked Gielinor. In that way, it has not.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1303,7 +1390,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "The gods once granted powers that rushed mortals through the natural process. This has its advantages, but it creates brittle and volatile ecosystems. Imbalance. The Stone is one such power.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1311,7 +1401,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Lucien will use the Stone to do as the gods once did. He will upset the balance so drastically, that it may not recover. This cannot be allowed to happen.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1319,7 +1412,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "That is why Crux Eqal intervened. Both because Lucien acts outside of the natural balance, and also because our actions are inherently natural. After all, we are a part of Gielinor.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1330,7 +1426,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Yes, quite. Now, I believe I have kept you long enough. Let us return to the Archive's defence.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               }
             ]
@@ -1346,7 +1445,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "We are still recovering from our losses... but our enemies are not affording us much time. The opening of the Archive is taking its toll.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1357,7 +1459,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "That is the burden carried by those of us who care for the world.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1368,7 +1473,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "I have considered that myself, [player name], and you are right that it may bring us some much needed breathing room. However, I do not believe Guthix intended for it to be sealed forever.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1379,7 +1487,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "I cannot say for certain, but it is my belief that he didn't. You are correct that the artefacts within are dangerous, but fire is also dangerous. It can burn down forests and raze cities.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1387,7 +1498,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "But tamed, fire gives us food and warmth. A dangerous thing isn't inherently bad, it just needs to be learned slowly and carefully.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1395,7 +1509,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "The problem with things like the Blade or the Stone of Jas is that the world was not prepared for their power.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1406,7 +1523,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Yes, but it's clear that now is very much not the right time for it to be opened. And so our duty now is to guard it rather than bury it.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               },
               {
@@ -1414,7 +1534,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Speaking of which, I believe I have kept you long enough. Let us return to the Archive's defence.",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               }
             ]
@@ -1430,7 +1553,10 @@
                 "speaker": "Ivy Sophista",
                 "text": "Take care, [player name].",
                 "speaker_ids": [
-                  13510
+                  13510,
+                  16698,
+                  16726,
+                  16729
                 ]
               }
             ]
@@ -1444,7 +1570,10 @@
         "speaker": "Ivy Sophista",
         "text": "Good luck in there, [player name]. Leave the rest of the defence to us. We're almost there.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       }
     ],
@@ -1598,7 +1727,10 @@
         "speaker": "Ivy Sophista",
         "text": "[player name]! What happened?",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1622,7 +1754,10 @@
         "speaker": "Ivy Sophista",
         "text": "They opposed you? Who were they?",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1643,7 +1778,10 @@
         "speaker": "Ivy Sophista",
         "text": "Surely it can't be so...",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1661,7 +1799,10 @@
         "speaker": "Ivy Sophista",
         "text": "I have heard only stories... and very few at that. It is said that when the God Wars ended, Guthix tasked a select few with guarding items and areas of great power.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1669,7 +1810,10 @@
         "speaker": "Ivy Sophista",
         "text": "There is Juna of course, but also Valluta... Aeternam... These are just some of the names passed down through our order. Ocellus was another.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1677,7 +1821,10 @@
         "speaker": "Ivy Sophista",
         "text": "It is never said exactly what it was he was tasked with, but the stories call him the Guardian of Ascension.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1718,7 +1865,10 @@
         "speaker": "Ivy Sophista",
         "text": "I'm afraid not, but for Ocellus to be guarding it, I fear it is of a power far beyond our understanding.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1742,7 +1892,10 @@
         "speaker": "Ivy Sophista",
         "text": "Forgive me, [player name], but I suspect that is unlikely. Ocellus will have been granted power by Guthix himself. He will not die easily.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1770,7 +1923,10 @@
         "speaker": "Ivy Sophista",
         "text": "I suspect you're right. Thank you, [player name], for all of your help here, but it seems we must prepare to resume our defence. Any help you can continue to provide would be greatly appreciated.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {
@@ -1781,7 +1937,10 @@
         "speaker": "Ivy Sophista",
         "text": "That is all we can ever ask. Now, best we begin our preparations for the next wave of attacks.",
         "speaker_ids": [
-          13510
+          13510,
+          16698,
+          16726,
+          16729
         ]
       },
       {

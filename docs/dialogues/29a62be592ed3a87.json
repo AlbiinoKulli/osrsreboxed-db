@@ -32,7 +32,7 @@
           {
             "type": "message",
             "text": "Before starting this quest, be aware that your combat level is lower than the recommended level of 20.",
-            "id": "KjL0_I"
+            "id": "ncknC9"
           }
         ],
         "id": "dOMp9g"
@@ -313,6 +313,19 @@
             ]
           }
         ]
+      }
+    ],
+    "starting-off-talking-to-maris": [
+      {
+        "type": "line",
+        "speaker": "Maris",
+        "text": "Hello there. You must be the adventurer that my husband mentioned. I wish you good luck in your quest.",
+        "speaker_ids": [
+          16844
+        ]
+      },
+      {
+        "player": "Thank you."
       }
     ],
     "dr-harlow": [

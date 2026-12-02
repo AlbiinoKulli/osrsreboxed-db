@@ -624,10 +624,14 @@ def test_fairytale_start_continues_reach_the_source_start_prompt():
     ]
     assert len(farming) == 2
     for condition in farming:
-        line, continuation = condition["steps"]
-        assert line["type"] == "line"
-        assert continuation["reference"] == "continues"
-        assert "steps" not in continuation
+        assert condition["steps"][0]["type"] == "line"
+        # Revision 15411050 asks the farmer a question first; its "right!" answer continues.
+        continuations = [
+            node for node in walk(condition["steps"])
+            if node.get("type") == "jump"
+        ]
+        assert [node["reference"] for node in continuations] == ["continues"]
+        assert "steps" not in continuations[0]
     start = next(node for node in help_option["steps"] if node.get("type") == "choice")
     assert start["prompt"] == "Start the Fairytale I - Growing Pains quest?"
     assert [option["text"] for option in start["options"]] == ["Yes.", "No."]

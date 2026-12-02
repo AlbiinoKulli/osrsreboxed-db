@@ -120,25 +120,77 @@
               },
               {
                 "type": "condition",
-                "text": "If the player has none of the three upgrades unlocked:",
+                "text": "If the player doesn't have all upgrades unlocked:",
                 "steps": [
                   {
                     "npc": "Let me have a think..."
                   },
                   {
-                    "npc": "If ye've got level 57 Mining, ye could pay to use my restricted mine, up the ladder. 100 nuggets gives unlimited access."
+                    "type": "condition",
+                    "text": "If restricted mine access hasn't been purchased:",
+                    "steps": [
+                      {
+                        "npc": "If ye've got level 57 Mining, ye could pay to use my restricted mine, up the ladder. 100 nuggets gives unlimited access."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continues",
+                        "id": "OKRbiR"
+                      }
+                    ],
+                    "id": "hDwDOk"
                   },
                   {
-                    "npc": "How would ye like it if the sack were bigger? I'll let ye have more ore in there if ye pays me 200 nuggets."
+                    "type": "condition",
+                    "text": "If the sack upgrade hasn't been purchased:",
+                    "steps": [
+                      {
+                        "npc": "How would ye like it if the sack were bigger? I'll let ye have more ore in there if ye pays me 200 nuggets."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continues",
+                        "id": "c_Ihmv"
+                      }
+                    ],
+                    "id": "pOdwSn"
                   },
                   {
-                    "npc": "I can give ye access to a special hopper in the restricted mine for 50 nuggets, but you'll need access to the restricted mine first."
+                    "type": "condition",
+                    "text": "If the special hopper hasn't been purchased and the player doesn't have restricted mine access:",
+                    "steps": [
+                      {
+                        "npc": "I can give ye access to a special hopper in the restricted mine for 50 nuggets, but you'll need access to the restricted mine first."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continues",
+                        "id": "gRnTGc"
+                      }
+                    ],
+                    "id": "7tV5Iw"
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the special hopper hasn't been purchased and the player has restricted mine access:",
+                    "steps": [
+                      {
+                        "npc": "I can give ye access to a special hopper in the restricted mine for 50 nuggets, it connects to the hopper down here."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continues",
+                        "id": "a6NGn9"
+                      }
+                    ],
+                    "id": "O1D3a4"
                   },
                   {
                     "type": "choice",
                     "options": [
                       {
                         "text": "Restricted mine access: 100 nuggets",
+                        "condition": "If it hasn't been purchased yet:",
                         "steps": [
                           {
                             "player": "I'd like to buy access to the restricted mine, please."
@@ -150,21 +202,39 @@
                               {
                                 "type": "message",
                                 "text": "You pay Percy 100 nuggets.",
-                                "id": "oc01u6"
+                                "id": "gdvBqK"
                               },
                               {
                                 "npc": "Right, ye can go up there whenever ye likes. Just behave yerself, or my Ma will tan yer hide."
                               },
                               {
-                                "player": "Is there anything else I can unlock here?"
+                                "type": "condition",
+                                "text": "If there are other unowned upgrades:",
+                                "steps": [
+                                  {
+                                    "player": "Is there anything else I can unlock here?"
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "reference": "other",
+                                    "id": "V-dwKi"
+                                  }
+                                ],
+                                "id": "pScPRm"
                               },
                               {
-                                "type": "jump",
-                                "reference": "below",
-                                "id": "gDIrfC"
+                                "type": "condition",
+                                "text": "If all upgrades are owned:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "xaltbg"
+                                  }
+                                ],
+                                "id": "x6yXQX"
                               }
                             ],
-                            "id": "NWLyzF"
+                            "id": "UqETl8"
                           },
                           {
                             "type": "condition",
@@ -178,11 +248,11 @@
                               },
                               {
                                 "type": "jump",
-                                "reference": "above",
-                                "id": "zZbpUq"
+                                "reference": "other",
+                                "id": "3kmnPK"
                               }
                             ],
-                            "id": "2QIYv4"
+                            "id": "natLMk"
                           },
                           {
                             "type": "condition",
@@ -196,16 +266,18 @@
                               },
                               {
                                 "type": "jump",
-                                "reference": "above",
-                                "id": "A63syc"
+                                "reference": "other",
+                                "id": "Azmz7n"
                               }
                             ],
-                            "id": "tIxEMT"
+                            "id": "Y90x9E"
                           }
-                        ]
+                        ],
+                        "id": "d_aBZt"
                       },
                       {
                         "text": "Bigger sack: 200 nuggets",
+                        "condition": "If it hasn't been purchased yet:",
                         "steps": [
                           {
                             "player": "I'd like to get the bigger sack, please."
@@ -220,14 +292,33 @@
                                 "id": "percyBiggerSack"
                               },
                               {
-                                "player": "Is there anything else I can unlock here?"
+                                "type": "condition",
+                                "text": "If there are other unowned upgrades:",
+                                "steps": [
+                                  {
+                                    "player": "Is there anything else I can unlock here?"
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "reference": "other",
+                                    "id": "V-dwKi"
+                                  }
+                                ],
+                                "id": "pScPRm"
                               },
                               {
-                                "type": "jump",
-                                "reference": "below"
+                                "type": "condition",
+                                "text": "If all upgrades are owned:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "xaltbg"
+                                  }
+                                ],
+                                "id": "x6yXQX"
                               }
                             ],
-                            "id": "3KwYrB"
+                            "id": "K2MAeP"
                           },
                           {
                             "type": "condition",
@@ -241,218 +332,18 @@
                               },
                               {
                                 "type": "jump",
-                                "id": "1BW_xO",
-                                "steps": [
-                                  {
-                                    "type": "call",
-                                    "branch": "jump-26420cc1b9c6d888"
-                                  }
-                                ]
+                                "reference": "other",
+                                "id": "YeEj_6"
                               }
                             ],
-                            "id": "9S11oi"
+                            "id": "ZKCYPB"
                           }
-                        ]
+                        ],
+                        "id": "qY44Uq"
                       },
-                      {
-                        "text": "Cancel",
-                        "steps": [
-                          {
-                            "type": "jump",
-                            "reference": "initial",
-                            "id": "NaxSH8"
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "id": "zvLeYG"
-              },
-              {
-                "type": "condition",
-                "text": "If the player has only the upper level unlocked:",
-                "steps": [
-                  {
-                    "npc": "Ye can already climb the ladder to the restricted mine. But how would ye like it if the sack were bigger? I'll let ye have more ore in there if ye pays me 200 nuggets."
-                  },
-                  {
-                    "type": "choice",
-                    "options": [
-                      {
-                        "text": "Bigger sack: 200 nuggets",
-                        "steps": [
-                          {
-                            "player": "I'd like to get the bigger sack, please."
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player has 200 nuggets:",
-                            "steps": [
-                              {
-                                "type": "message",
-                                "text": "You pay Percy 200 nuggets.",
-                                "id": "percyBiggerSack"
-                              },
-                              {
-                                "player": "Is there anything else I can unlock here?"
-                              },
-                              {
-                                "type": "jump",
-                                "reference": "below"
-                              }
-                            ],
-                            "id": "pL1CUD"
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player does not have 200 nuggets:",
-                            "steps": [
-                              {
-                                "npc": "That'll be 200 nuggets. If ye ain't got enough, ye'd better do some more mining - that's how ye gets stuff round here!"
-                              },
-                              {
-                                "player": "Is there anything else I can unlock here?"
-                              },
-                              {
-                                "type": "jump",
-                                "id": "Tlo77k",
-                                "steps": [
-                                  {
-                                    "type": "call",
-                                    "branch": "jump-e0e0580ad3039f86"
-                                  }
-                                ]
-                              }
-                            ],
-                            "id": "YE6ElR"
-                          }
-                        ]
-                      },
-                      {
-                        "text": "Cancel",
-                        "steps": [
-                          {
-                            "type": "jump",
-                            "reference": "initial",
-                            "id": "-dxcuQ"
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "id": "jgc8hZ"
-              },
-              {
-                "type": "condition",
-                "text": "If the player has only the bigger sack unlocked:",
-                "steps": [
-                  {
-                    "npc": "Let me have a think..."
-                  },
-                  {
-                    "npc": "If ye've got level 57 Mining, ye could pay to use my restricted mine, up the ladder. 100 nuggets gives unlimited access."
-                  },
-                  {
-                    "npc": "I can give ye access to a special hopper in the restricted mine for 50 nuggets, but you'll need access to the restricted mine first."
-                  },
-                  {
-                    "type": "choice",
-                    "options": [
-                      {
-                        "text": "Restricted mine access: 100 nuggets",
-                        "steps": [
-                          {
-                            "player": "I'd like to buy access to the restricted mine, please."
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player has 100 nuggets and is at least level 54 Mining:",
-                            "steps": [
-                              {
-                                "type": "message",
-                                "text": "You pay Percy 100 nuggets.",
-                                "id": "oc01u6"
-                              },
-                              {
-                                "npc": "Right, ye can go up there whenever ye likes. Just behave yerself, or my Ma will tan yer hide."
-                              },
-                              {
-                                "player": "Is there anything else I can unlock here?"
-                              },
-                              {
-                                "type": "jump",
-                                "reference": "below",
-                                "id": "gDIrfC"
-                              }
-                            ],
-                            "id": "NWLyzF"
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player is not at least level 57 Mining:",
-                            "steps": [
-                              {
-                                "npc": "Ye'll need level 57 Mining first. An' don't think ye can fool me with yer potions and fancy stat-boosts. Get yer level up for real."
-                              },
-                              {
-                                "player": "Is there anything else I can unlock here?"
-                              },
-                              {
-                                "type": "jump",
-                                "reference": "above",
-                                "id": "zZbpUq"
-                              }
-                            ],
-                            "id": "2QIYv4"
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player does not have 100 nuggets:",
-                            "steps": [
-                              {
-                                "npc": "That'll be 100 nuggets. If ye ain't got enough, ye'd better do some more mining - that's how ye gets stuff round here!"
-                              },
-                              {
-                                "player": "Is there anything else I can unlock here?"
-                              },
-                              {
-                                "type": "jump",
-                                "reference": "above",
-                                "id": "A63syc"
-                              }
-                            ],
-                            "id": "tIxEMT"
-                          }
-                        ]
-                      },
-                      {
-                        "text": "Cancel",
-                        "steps": [
-                          {
-                            "type": "jump",
-                            "reference": "initial"
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "id": "TfuNDw"
-              },
-              {
-                "type": "condition",
-                "text": "If the player has both the upper level and bigger sack unlocked without the super hopper unlocked:",
-                "steps": [
-                  {
-                    "npc": "I can give ye access to a special hopper in the restricted mine for 50 nuggets, it connects to the hopper down here."
-                  },
-                  {
-                    "type": "choice",
-                    "options": [
                       {
                         "text": "Restricted hopper: 50 nuggets",
+                        "condition": "If it hasn't been purchased yet:",
                         "steps": [
                           {
                             "type": "condition",
@@ -461,16 +352,39 @@
                               {
                                 "type": "message",
                                 "text": "You pay Percy 50 nuggets.",
-                                "id": "gj_wc0"
+                                "id": "VkouZI"
                               },
                               {
                                 "npc": "Ye can now use that fancy new hopper in the restricted mine."
                               },
                               {
-                                "npc": "Well, now, I think ye've got everything already. Ye can already go climb the ladder to the restricted mine, ye've got the bigger sack capacity too and ye have access to that restricted hopper."
+                                "type": "condition",
+                                "text": "If there are other unowned upgrades:",
+                                "steps": [
+                                  {
+                                    "player": "Is there anything else I can unlock here?"
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "reference": "other",
+                                    "id": "x3sYvF"
+                                  }
+                                ],
+                                "id": "SsTUrD"
+                              },
+                              {
+                                "type": "condition",
+                                "text": "If all upgrades are owned:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "xaltbg"
+                                  }
+                                ],
+                                "id": "DELfOV"
                               }
                             ],
-                            "id": "jn4mlQ"
+                            "id": "sL69r7"
                           },
                           {
                             "type": "condition",
@@ -484,38 +398,29 @@
                               },
                               {
                                 "type": "jump",
-                                "id": "SUS28_",
-                                "steps": [
-                                  {
-                                    "type": "call",
-                                    "branch": "jump-13a5cf97f53fe8a9"
-                                  }
-                                ]
+                                "reference": "other",
+                                "id": "pPdQvt"
                               }
                             ],
-                            "id": "FZDMV9"
-                          },
-                          {
-                            "type": "jump",
-                            "reference": "other",
-                            "id": "Plujds"
+                            "id": "wvxft2"
                           }
-                        ]
+                        ],
+                        "id": "DDF7Ww"
                       },
                       {
                         "text": "Cancel",
                         "steps": [
                           {
                             "type": "jump",
-                            "reference": "other",
-                            "id": "PcP0Ov"
+                            "reference": "initial",
+                            "id": "F86_pb"
                           }
                         ]
                       }
                     ]
                   }
                 ],
-                "id": "1hHwkR"
+                "id": "qSfVXa"
               },
               {
                 "type": "condition",
@@ -717,35 +622,12 @@
     ]
   },
   "branches": {
-    "jump-26420cc1b9c6d888": [
+    "xaltbg": [
       {
-        "type": "jump",
-        "reference": "above",
-        "id": "A63syc"
-      }
-    ],
-    "jump-e0e0580ad3039f86": [
+        "npc": "Well, now, I think ye've got everything already. Ye can already go climb the ladder to the restricted mine, ye've got the bigger sack capacity too and ye have access to that restricted hopper."
+      },
       {
-        "type": "jump",
-        "id": "1BW_xO",
-        "steps": [
-          {
-            "type": "call",
-            "branch": "jump-26420cc1b9c6d888"
-          }
-        ]
-      }
-    ],
-    "jump-13a5cf97f53fe8a9": [
-      {
-        "type": "jump",
-        "id": "Tlo77k",
-        "steps": [
-          {
-            "type": "call",
-            "branch": "jump-e0e0580ad3039f86"
-          }
-        ]
+        "type": "end"
       }
     ]
   }

@@ -1556,7 +1556,7 @@
                                           },
                                           {
                                             "type": "condition",
-                                            "text": "(If the player with the Guardians of Armadyl:)",
+                                            "text": "(If the player sided with the Guardians of Armadyl:)",
                                             "action_source": "text",
                                             "steps": [
                                               {
@@ -1566,7 +1566,7 @@
                                                 "npc": "That is an impressive feat, adventurer. Truly you must be beloved in the eyes of Saradomin."
                                               }
                                             ],
-                                            "id": "rH46G-"
+                                            "id": "TXXQoY"
                                           },
                                           {
                                             "type": "condition",
@@ -6000,7 +6000,7 @@
                   },
                   {
                     "type": "condition",
-                    "text": "(If the player with the Guardians of Armadyl:)",
+                    "text": "(If the player sided with the Guardians of Armadyl:)",
                     "action_source": "text",
                     "steps": [
                       {
@@ -6010,7 +6010,7 @@
                         "npc": "That is an impressive feat, adventurer. Truly you must be beloved in the eyes of Saradomin."
                       }
                     ],
-                    "id": "rH46G-"
+                    "id": "TXXQoY"
                   },
                   {
                     "type": "condition",

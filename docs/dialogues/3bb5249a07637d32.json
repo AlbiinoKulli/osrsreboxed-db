@@ -1171,7 +1171,8 @@
                 "speaker": "Wizard Traiborn",
                 "text": "Hello there. I don't know anything about that. I'm far too concerned about thingummywuts.",
                 "speaker_ids": [
-                  5081
+                  5081,
+                  16906
                 ]
               },
               {
@@ -1182,7 +1183,8 @@
                 "speaker": "Wizard Traiborn",
                 "text": "If anyone were to know anything about that, it would probably be Mizgog. You can find him on the top floor. I think I see one! Right there!",
                 "speaker_ids": [
-                  5081
+                  5081,
+                  16906
                 ]
               },
               {
@@ -1193,7 +1195,8 @@
                 "speaker": "Wizard Traiborn",
                 "text": "Hmmm yes thingummywuts.",
                 "speaker_ids": [
-                  5081
+                  5081,
+                  16906
                 ]
               }
             ]

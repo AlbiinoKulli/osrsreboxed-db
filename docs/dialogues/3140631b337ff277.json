@@ -1,232 +1,6 @@
 {
   "default": null,
   "variants": {
-    "dialogue-in-free-to-play-before-ever-being-member-or-without-an-active-membership": [
-      {
-        "type": "choice",
-        "options": [
-          {
-            "text": "Can you teach me the basics of cooking please?",
-            "condition": "At level 1-? Cooking:",
-            "steps": [
-              {
-                "player": "Can you teach me the basics of cooking please?"
-              },
-              {
-                "npc": "The simplest thing to cook is raw meat or fish."
-              },
-              {
-                "npc": "Fish can be caught, speak to the fishing tutor south of here in the swamp. Killing cows or chickens will yield raw meat to cook too."
-              },
-              {
-                "type": "message",
-                "text": "When you have a full inventory of meat or fish, find a range. Look for this icon on your minimap.",
-                "id": "cCt6Nu"
-              },
-              {
-                "npc": "You can use your own fire... but it's not as effective and you'll burn more. To build a fire use a tinderbox on logs."
-              },
-              {
-                "npc": "Once you've found your range, click on it. This will bring up a menu of the food you can cook."
-              },
-              {
-                "type": "message",
-                "text": "When you have a full inventory of cooked food, drop the useless burnt food and find a bank. Look for this symbol on your minimap after climbing the stairs of the Lumbridge Castle to the top. There are numerous banks around the world, all marked with that symbol.",
-                "id": "Dmhuwr"
-              },
-              {
-                "type": "condition",
-                "text": "If the player hasn't completed Cook's Assistant:",
-                "steps": [
-                  {
-                    "npc": "If you're interested in quests, I heard my friend the cook in Lumbridge Castle is in need of a hand. Just talk to him and he'll set you off."
-                  }
-                ],
-                "id": "cC1aBt"
-              },
-              {
-                "type": "jump",
-                "reference": "previous",
-                "id": "-EUu2R"
-              }
-            ],
-            "id": "1_ocmd"
-          },
-          {
-            "text": "I already know the basics of cooking. Got any tips?",
-            "condition": "At level 26-36:",
-            "steps": [
-              {
-                "player": "I already know the basics of cooking. Got any tips?"
-              },
-              {
-                "npc": "Using a range cuts down the possibility of burning the food. In fact, the range in the Lumbridge Castle is particularly good for some foods, I hear."
-              },
-              {
-                "npc": "Compare the skills you learn to the effort put into making the food and the health that it heals, find a good combination for you."
-              }
-            ],
-            "id": "imhwcm"
-          },
-          {
-            "text": "How can I train my cooking?",
-            "condition": "At level 36-98 Cooking:",
-            "steps": [
-              {
-                "player": "Any advice for an advanced chef?"
-              },
-              {
-                "npc": "As you get better and better you'll find that you can cook better food such as pizza! These are very good for healing you when fighting the big monsters."
-              }
-            ],
-            "id": "Aaio51"
-          },
-          {
-            "text": "Any advice for an advanced chef?",
-            "condition": "At level 99 Cooking:",
-            "steps": [
-              {
-                "player": "How can I train my cooking?"
-              },
-              {
-                "npc": "It seems we have a real master chef in our mists. Maybe you should be the one giving me cooking advice."
-              },
-              {
-                "npc": "If you feel up to the task, you could try your hand at making pizza. A pizza is comprised of flour with water/ Put some tomato on there, sprinkle on some cheese then cook it. You might consider adding a topping too."
-              },
-              {
-                "npc": "Potatoes are another great food, but I won't go into much detail about those I'm afraid."
-              },
-              {
-                "type": "condition",
-                "text": "If on a Members world:",
-                "steps": [
-                  {
-                    "npc": "Of course, you can try making a curry or baked potato if you feel up to it."
-                  }
-                ],
-                "id": "Ba5Qd0"
-              },
-              {
-                "type": "jump",
-                "reference": "initial",
-                "id": "sedTpQ"
-              }
-            ],
-            "id": "xlhA6Q"
-          },
-          {
-            "text": "Tell me about different food I can make.",
-            "steps": [
-              {
-                "player": "Tell me about different foods."
-              },
-              {
-                "type": "choice",
-                "options": [
-                  {
-                    "text": "Fish and Meat",
-                    "steps": [
-                      {
-                        "type": "unavailable",
-                        "id": "dR1tzi"
-                      },
-                      {
-                        "type": "jump",
-                        "reference": "previous",
-                        "id": "7zvzCW"
-                      }
-                    ]
-                  },
-                  {
-                    "text": "Brewing",
-                    "steps": [
-                      {
-                        "type": "unavailable",
-                        "id": "hqoagu"
-                      },
-                      {
-                        "type": "unavailable",
-                        "id": "j1tFW7"
-                      },
-                      {
-                        "type": "unavailable",
-                        "id": "iy_Wz1"
-                      },
-                      {
-                        "type": "jump",
-                        "reference": "other",
-                        "id": "CmBxpJ"
-                      }
-                    ]
-                  },
-                  {
-                    "text": "Vegetables",
-                    "steps": [
-                      {
-                        "type": "unavailable",
-                        "id": "v0027D"
-                      },
-                      {
-                        "type": "unavailable",
-                        "id": "jWj1Ga"
-                      },
-                      {
-                        "type": "jump",
-                        "reference": "other",
-                        "id": "i_D0n9"
-                      }
-                    ]
-                  },
-                  {
-                    "text": "Pies and Pizza",
-                    "steps": [
-                      {
-                        "type": "unavailable",
-                        "id": "oudbGS"
-                      },
-                      {
-                        "type": "unavailable",
-                        "id": "hgBou4"
-                      },
-                      {
-                        "npc": "Finally cook your pie by using the unbaked pie on a cooking range. Mmmm...pie."
-                      },
-                      {
-                        "npc": "There's pizza too! Find yourself some tomato and cheese, use on the Pizza dough. Cook the pizza on a range then add any other toppings you want, such as anchovies."
-                      },
-                      {
-                        "type": "jump",
-                        "reference": "previous",
-                        "id": "AcG3mM"
-                      }
-                    ]
-                  },
-                  {
-                    "text": "Go back to teaching",
-                    "steps": [
-                      {
-                        "type": "jump",
-                        "reference": "initial",
-                        "id": "z2gKAw"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Goodbye.",
-            "steps": [
-              {
-                "player": "Goodbye."
-              }
-            ]
-          }
-        ]
-      }
-    ],
     "dialogue-on-free-to-play-worlds": [
       {
         "player": "Hello."
@@ -244,50 +18,149 @@
                 "player": "How can I train my cooking?"
               },
               {
-                "npc": "The simplest thing to cook is raw meat or fish. Shrimp can be caught south of here, to the east of Lumbridge Swamp. You could ask the fishing tutor for a net if you have not got one."
-              },
-              {
-                "npc": "Alternatively, you could acquire some raw beef or chicken. You can find cows and chickens north of here. Go over the bridge then follow the path north, you can't miss them!"
-              },
-              {
-                "type": "message",
-                "text": "When you have a full inventory of meat or fish, find a range. Look for this icon on your minimap.",
-                "id": "_SwTO7"
-              },
-              {
-                "npc": "You could use my range here if you like."
-              },
-              {
-                "npc": "If you wanted to, my friend the cook in Lumbridge Castle has a range you could use. You might find you burn even less on that range as its top notch."
-              },
-              {
-                "npc": "Alternatively, you can use your own fire, but it's not as effective and the food will burn more frequently. To make a fire, use a tinderbox on some logs."
-              },
-              {
-                "npc": "Once you've found your range or fire, use your raw food on it. This will bring up a menu of the food you can cook. Then select the food you want."
-              },
-              {
-                "npc": "When you have a full inventory of cooked food, drop the useless burnt food and find a bank."
-              },
-              {
-                "type": "message",
-                "text": "Look for this symbol on your minimap after climbing the stairs of the Lumbridge Castle to the top. There are numerous banks around the world, all marked with that symbol.",
-                "id": "FrjYjZ"
-              },
-              {
                 "type": "condition",
-                "text": "If the player hasn't completed Cook's Assistant:",
+                "text": "If the player has level 1-25 Cooking:",
                 "steps": [
                   {
-                    "npc": "If you're interested in quests, I heard my friend the cook in Lumbridge Castle is in need of a hand. Just talk to him and he'll set you off."
+                    "npc": "The simplest thing to cook is raw meat or fish. Shrimp can be caught south of here, to the east of Lumbridge Swamp. You could ask the fishing tutor for a net if you have not got one."
+                  },
+                  {
+                    "npc": "Alternatively, you could acquire some raw beef or chicken. You can find cows and chickens north of here. Go over the bridge then follow the path north, you can't miss them!"
+                  },
+                  {
+                    "type": "message",
+                    "text": "When you have a full inventory of meat or fish, find a range. Look for this icon on your minimap.",
+                    "id": "A7gC3Q"
+                  },
+                  {
+                    "npc": "You could use my range here if you like."
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player has completed Cook's Assistant:",
+                    "steps": [
+                      {
+                        "npc": "If you wanted to, my friend the cook in Lumbridge Castle has a range you could use. You might find you burn even less on that range as its top notch."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "D6R99M"
+                      }
+                    ],
+                    "id": "AMtkDO"
+                  },
+                  {
+                    "npc": "Alternatively, you can use your own fire, but it's not as effective and the food will burn more frequently. To make a fire, use a tinderbox on some logs."
+                  },
+                  {
+                    "npc": "Once you've found your range or fire, use your raw food on it. This will bring up a menu of the food you can cook. Then select the food you want."
+                  },
+                  {
+                    "npc": "When you have a full inventory of cooked food, drop the useless burnt food and find a bank."
+                  },
+                  {
+                    "type": "message",
+                    "text": "Look for this symbol on your minimap after climbing the stairs of the Lumbridge Castle to the top. There are numerous banks around the world, all marked with that symbol.",
+                    "id": "eBYk98"
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player hasn't started Cook's Assistant:",
+                    "steps": [
+                      {
+                        "npc": "If you're interested in quests, I heard my friend the cook in Lumbridge Castle is in need of a hand. Just talk to him and he'll set you off."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "dQ4BJH"
+                      }
+                    ],
+                    "id": "YUqYPa"
                   },
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "IrILPW"
+                    "id": "0cHg_z"
                   }
                 ],
-                "id": "r0rAn_"
+                "id": "ac7BeG"
+              },
+              {
+                "type": "condition",
+                "text": "If the player has level 26-35 Cooking:",
+                "steps": [
+                  {
+                    "npc": "Using a range cuts down the possibilty of burning the food. In fact, the range in the Lumbridge Castle is particularly good for some foods, I hear."
+                  },
+                  {
+                    "npc": "The river north of here has an abundance of fish you could fish for, if you have the required fishing level to catch them. Alternatively, you could make stews."
+                  },
+                  {
+                    "npc": "As you increase your cooking skill you will gain access to making more complicated dishes. The dishes may require more than two different ingredients to make, they could even require a new way of cooking them."
+                  },
+                  {
+                    "npc": "Those foods may heal you for more in return though. Stews are a good option."
+                  },
+                  {
+                    "npc": "To make a stew you will need a bowl of water, a potato and some cooked meat. You can find all these things in Lumbridge. Then use them on the bowl of water and cook it!"
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "continue",
+                    "id": "ZuLS9D"
+                  }
+                ],
+                "id": "SBOuLO"
+              },
+              {
+                "type": "condition",
+                "text": "If the player has level 36-99 Cooking:",
+                "steps": [
+                  {
+                    "type": "condition",
+                    "text": "If the player has 99 Cooking:",
+                    "steps": [
+                      {
+                        "npc": "It seems we have a real master chef in our mists. Maybe you should be the one giving me cooking advice."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "flkK9H"
+                      }
+                    ],
+                    "id": "Hl0NAb"
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player has level 36-98 Cooking:",
+                    "steps": [
+                      {
+                        "npc": "Now you have gained some experience in cooking, you can look forward to creating many more dishes."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "JXwuJm"
+                      }
+                    ],
+                    "id": "iMJDaT"
+                  },
+                  {
+                    "npc": "If you feel up to the task, you could try your hand at making pizza. A pizza is comprised of flour with water. Put some tomato on there, sprinkle on some cheese then cook it. You might consider adding a topping too."
+                  },
+                  {
+                    "npc": "Potatoes are another great food, but I won't go into much detail about those I'm afraid."
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "continue",
+                    "id": "zf_9bj"
+                  }
+                ],
+                "id": "utmWDB"
               },
               {
                 "npc": "Is there anything else you want to know?"
@@ -465,50 +338,136 @@
                 "player": "How can I train my cooking?"
               },
               {
-                "npc": "The simplest thing to cook is raw meat or fish. Shrimp can be caught south of here, to the east of Lumbridge Swamp. You could ask the fishing tutor for a net if you have not got one."
-              },
-              {
-                "npc": "Alternatively, you could acquire some raw beef or chicken. You can find cows and chickens north of here. Go over the bridge then follow the path north, you can't miss them!"
-              },
-              {
-                "type": "message",
-                "text": "When you have a full inventory of meat or fish, find a range. Look for this icon on your minimap.",
-                "id": "jntwN4"
-              },
-              {
-                "npc": "You could use my range here if you like."
-              },
-              {
-                "npc": "If you wanted to, my friend the cook in Lumbridge Castle has a range you could use. You might find you burn even less on that range as its top notch."
-              },
-              {
-                "npc": "Alternatively, you can use your own fire, but it's not as effective and the food will burn more frequently. To make a fire, use a tinderbox on some logs."
-              },
-              {
-                "npc": "Once you've found your range or fire, use your raw food on it. This will bring up a menu of the food you can cook. Then select the food you want."
-              },
-              {
-                "npc": "When you have a full inventory of cooked food, drop the useless burnt food and find a bank."
-              },
-              {
-                "type": "message",
-                "text": "Look for this symbol on your minimap after climbing the stairs of the Lumbridge Castle to the top. There are numerous banks around the world, all marked with that symbol.",
-                "id": "qpqdr1"
-              },
-              {
                 "type": "condition",
-                "text": "If the player hasn't completed Cook's Assistant:",
+                "text": "If the player has level 1-25 Cooking:",
                 "steps": [
                   {
-                    "npc": "If you're interested in quests, I heard my friend the cook in Lumbridge Castle is in need of a hand. Just talk to him and he'll set you off."
+                    "npc": "The simplest thing to cook is raw meat or fish. Shrimp can be caught south of here, to the east of Lumbridge Swamp. You could ask the fishing tutor for a net if you have not got one."
+                  },
+                  {
+                    "npc": "Alternatively, you could acquire some raw beef or chicken. You can find cows and chickens north of here. Go over the bridge then follow the path north, you can't miss them!"
+                  },
+                  {
+                    "type": "message",
+                    "text": "When you have a full inventory of meat or fish, find a range. Look for this icon on your minimap.",
+                    "id": "08FWZ9"
+                  },
+                  {
+                    "npc": "You could use my range here if you like."
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player has completed Cook's Assistant:",
+                    "steps": [
+                      {
+                        "npc": "If you wanted to, my friend the cook in Lumbridge Castle has a range you could use. You might find you burn even less on that range as its top notch."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "3G7kKp"
+                      }
+                    ],
+                    "id": "5KcucN"
+                  },
+                  {
+                    "npc": "Alternatively, you can use your own fire, but it's not as effective and the food will burn more frequently. To make a fire, use a tinderbox on some logs."
+                  },
+                  {
+                    "npc": "Once you've found your range or fire, use your raw food on it. This will bring up a menu of the food you can cook. Then select the food you want."
+                  },
+                  {
+                    "npc": "When you have a full inventory of cooked food, drop the useless burnt food and find a bank."
+                  },
+                  {
+                    "type": "message",
+                    "text": "Look for this symbol on your minimap after climbing the stairs of the Lumbridge Castle to the top. There are numerous banks around the world, all marked with that symbol.",
+                    "id": "Doo_iD"
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player hasn't started Cook's Assistant:",
+                    "steps": [
+                      {
+                        "npc": "If you're interested in quests, I heard my friend the cook in Lumbridge Castle is in need of a hand. Just talk to him and he'll set you off."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "vBEYm8"
+                      }
+                    ],
+                    "id": "IyeFP6"
                   },
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "t4I4Yo"
+                    "id": "XYHtu0"
                   }
                 ],
-                "id": "ry1GUd"
+                "id": "mOV3dw"
+              },
+              {
+                "type": "condition",
+                "text": "If the player has level 26-35 Cooking:",
+                "steps": [
+                  {
+                    "type": "missing",
+                    "id": "EksQNF"
+                  }
+                ],
+                "id": "Vb7X5A"
+              },
+              {
+                "type": "condition",
+                "text": "If the player has level 36-99 Cooking:",
+                "steps": [
+                  {
+                    "type": "condition",
+                    "text": "If the player has 99 Cooking:",
+                    "steps": [
+                      {
+                        "npc": "It seems we have a real master chef in our mists. Maybe you should be the one giving me cooking advice."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "GSpSpP"
+                      }
+                    ],
+                    "id": "9ptBix"
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player has level 36-98 Cooking:",
+                    "steps": [
+                      {
+                        "npc": "Now you have gained some experience in cooking, you can look forward to creating many more dishes."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "continue",
+                        "id": "jcmeVO"
+                      }
+                    ],
+                    "id": "oJSaxD"
+                  },
+                  {
+                    "npc": "If you feel up to the task, you could try your hand at making pizza. A pizza is comprised of flour with water. Put some tomato on there, sprinkle on some cheese then cook it. You might consider adding a topping too."
+                  },
+                  {
+                    "npc": "Potatoes are another great food, but I won't go into much detail about those I'm afraid."
+                  },
+                  {
+                    "npc": "Of course, you can try making a curry or baked potato if you feel up to it."
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "continue",
+                    "id": "_Ukuyy"
+                  }
+                ],
+                "id": "7nRlON"
               },
               {
                 "npc": "Is there anything else you want to know?"
@@ -677,6 +636,232 @@
               {
                 "type": "call",
                 "branch": "6mz66Y"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "historical": [
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "Can you teach me the basics of cooking please?",
+            "condition": "At level 1-? Cooking:",
+            "steps": [
+              {
+                "player": "Can you teach me the basics of cooking please?"
+              },
+              {
+                "npc": "The simplest thing to cook is raw meat or fish."
+              },
+              {
+                "npc": "Fish can be caught, speak to the fishing tutor south of here in the swamp. Killing cows or chickens will yield raw meat to cook too."
+              },
+              {
+                "type": "message",
+                "text": "When you have a full inventory of meat or fish, find a range. Look for this icon on your minimap.",
+                "id": "zLeATj"
+              },
+              {
+                "npc": "You can use your own fire... but it's not as effective and you'll burn more. To build a fire use a tinderbox on logs."
+              },
+              {
+                "npc": "Once you've found your range, click on it. This will bring up a menu of the food you can cook."
+              },
+              {
+                "type": "message",
+                "text": "When you have a full inventory of cooked food, drop the useless burnt food and find a bank. Look for this symbol on your minimap after climbing the stairs of the Lumbridge Castle to the top. There are numerous banks around the world, all marked with that symbol.",
+                "id": "INiGaC"
+              },
+              {
+                "type": "condition",
+                "text": "If the player hasn't completed Cook's Assistant:",
+                "steps": [
+                  {
+                    "npc": "If you're interested in quests, I heard my friend the cook in Lumbridge Castle is in need of a hand. Just talk to him and he'll set you off."
+                  }
+                ],
+                "id": "jg0KdU"
+              },
+              {
+                "type": "jump",
+                "reference": "previous",
+                "id": "u_ScRz"
+              }
+            ],
+            "id": "9bTQlo"
+          },
+          {
+            "text": "I already know the basics of cooking. Got any tips?",
+            "condition": "At level 26-36:",
+            "steps": [
+              {
+                "player": "I already know the basics of cooking. Got any tips?"
+              },
+              {
+                "npc": "Using a range cuts down the possibility of burning the food. In fact, the range in the Lumbridge Castle is particularly good for some foods, I hear."
+              },
+              {
+                "npc": "Compare the skills you learn to the effort put into making the food and the health that it heals, find a good combination for you."
+              }
+            ],
+            "id": "y-pth_"
+          },
+          {
+            "text": "How can I train my cooking?",
+            "condition": "At level 36-98 Cooking:",
+            "steps": [
+              {
+                "player": "Any advice for an advanced chef?"
+              },
+              {
+                "npc": "As you get better and better you'll find that you can cook better food such as pizza! These are very good for healing you when fighting the big monsters."
+              }
+            ],
+            "id": "s-EpBc"
+          },
+          {
+            "text": "Any advice for an advanced chef?",
+            "condition": "At level 99 Cooking:",
+            "steps": [
+              {
+                "player": "How can I train my cooking?"
+              },
+              {
+                "npc": "It seems we have a real master chef in our mists. Maybe you should be the one giving me cooking advice."
+              },
+              {
+                "npc": "If you feel up to the task, you could try your hand at making pizza. A pizza is comprised of flour with water/ Put some tomato on there, sprinkle on some cheese then cook it. You might consider adding a topping too."
+              },
+              {
+                "npc": "Potatoes are another great food, but I won't go into much detail about those I'm afraid."
+              },
+              {
+                "type": "condition",
+                "text": "If on a Members world:",
+                "steps": [
+                  {
+                    "npc": "Of course, you can try making a curry or baked potato if you feel up to it."
+                  }
+                ],
+                "id": "s8rS2B"
+              },
+              {
+                "type": "jump",
+                "reference": "initial",
+                "id": "9Zwwii"
+              }
+            ],
+            "id": "Bd3MM4"
+          },
+          {
+            "text": "Tell me about different food I can make.",
+            "steps": [
+              {
+                "player": "Tell me about different foods."
+              },
+              {
+                "type": "choice",
+                "options": [
+                  {
+                    "text": "Fish and Meat",
+                    "steps": [
+                      {
+                        "type": "unavailable",
+                        "id": "mSm6j8"
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "previous",
+                        "id": "LnYql-"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Brewing",
+                    "steps": [
+                      {
+                        "type": "unavailable",
+                        "id": "gbOWHL"
+                      },
+                      {
+                        "type": "unavailable",
+                        "id": "bWDVKe"
+                      },
+                      {
+                        "type": "unavailable",
+                        "id": "ax-X8O"
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "other",
+                        "id": "tn1Y0F"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Vegetables",
+                    "steps": [
+                      {
+                        "type": "unavailable",
+                        "id": "xXsR0u"
+                      },
+                      {
+                        "type": "unavailable",
+                        "id": "dtik6p"
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "other",
+                        "id": "TbqxAa"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Pies and Pizza",
+                    "steps": [
+                      {
+                        "type": "unavailable",
+                        "id": "dL2Vbe"
+                      },
+                      {
+                        "type": "unavailable",
+                        "id": "NyOL1r"
+                      },
+                      {
+                        "npc": "Finally cook your pie by using the unbaked pie on a cooking range. Mmmm...pie."
+                      },
+                      {
+                        "npc": "There's pizza too! Find yourself some tomato and cheese, use on the Pizza dough. Cook the pizza on a range then add any other toppings you want, such as anchovies."
+                      },
+                      {
+                        "type": "jump",
+                        "reference": "previous",
+                        "id": "GBrRDP"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Go back to teaching",
+                    "steps": [
+                      {
+                        "type": "jump",
+                        "reference": "initial",
+                        "id": "OAviFd"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Goodbye.",
+            "steps": [
+              {
+                "player": "Goodbye."
               }
             ]
           }

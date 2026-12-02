@@ -192,6 +192,11 @@
                                     "speaker_ids": [
                                       5832
                                     ]
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "reference": "continues",
+                                    "id": "OyV7pL"
                                   }
                                 ]
                               },
@@ -212,11 +217,6 @@
                                 ]
                               }
                             ]
-                          },
-                          {
-                            "type": "jump",
-                            "reference": "continues",
-                            "id": "oi_oLn"
                           }
                         ],
                         "id": "qeSx96"
@@ -1085,6 +1085,9 @@
             "text": "Where's the Fairy Queen?",
             "steps": [
               {
+                "player": "Where's the Fairy Queen?"
+              },
+              {
                 "type": "line",
                 "speaker": "Fairy Godfather",
                 "text": "Ah, eet iz a trageec-a tale. Da Queen Bee she iz-a, how-you-say, seek?",
@@ -1170,6 +1173,11 @@
               },
               {
                 "player": "?"
+              },
+              {
+                "type": "message",
+                "text": "The Godfather is no longer paying attention to you.",
+                "id": "-4y610"
               }
             ]
           },
@@ -1450,6 +1458,12 @@
         ]
       },
       {
+        "type": "action",
+        "action": "receive",
+        "text": "Symptoms list",
+        "id": "Agv-ZJ"
+      },
+      {
         "type": "line",
         "speaker": "Fairy Nuff",
         "text": "When the Queen got back here, she was clearly weakening fast. It appears as if the magic force that is her life essence is slowly unravelling.",
@@ -1627,6 +1641,11 @@
             "player": "So I guess I need to go and kill this Tanglefoot and get back her magic essence if I am to help her?"
           },
           {
+            "type": "action",
+            "text": "The symptoms list is taken.",
+            "id": "wTtUMe"
+          },
+          {
             "type": "line",
             "speaker": "Zandar Horfyre",
             "text": "Yes, but if I were you I would seek Malignus Mortifer, the necromancer. He's been seen near Port Sarim with his followers recently. I believe he once fought a Tanglefoot.",
@@ -1781,7 +1800,7 @@
                   {
                     "type": "line",
                     "speaker": "Malignius Mortifer",
-                    "text": "Obviously you will need a pair of secateurs, you will also need to gather [item 1], [item 2] and [item 3].",
+                    "text": "Obviously you will need a pair of secateurs, you will also need to gather [item 1], [item 2] and [item 3].{{efn|The three items are consecutive entries of the [[Fairytale I - Growing Pains#Blessed secateurs|list]], e.g. \"an uncut ruby, some Jogre bones and a kingworm\".}}",
                     "speaker_ids": [
                       1783
                     ]
@@ -1864,7 +1883,7 @@
               },
               {
                 "type": "condition",
-                "text": "If the player has brought the skull:",
+                "text": "If the player has the skull:",
                 "steps": [
                   {
                     "player": "Yes, I have it right here."
@@ -1922,11 +1941,11 @@
                     "type": "end"
                   }
                 ],
-                "id": "203tWF"
+                "id": "vnwjOY"
               },
               {
                 "type": "condition",
-                "text": "If the player has not brought the skull:",
+                "text": "If the player does not have the skull:",
                 "steps": [
                   {
                     "player": "No, not yet."
@@ -1940,7 +1959,7 @@
                     ]
                   }
                 ],
-                "id": "L-7k8Q"
+                "id": "QdgUiO"
               }
             ]
           },
@@ -2246,6 +2265,11 @@
         "text": "I've received orders to let you through if you want. Good luck."
       },
       {
+        "type": "message",
+        "text": "You squeeze past the thorny vines into a small tunnel.",
+        "id": "s-mZXJ"
+      },
+      {
         "type": "action",
         "text": "The player appears in the grove.",
         "id": "EwGK2L"
@@ -2256,6 +2280,11 @@
         "type": "line",
         "speaker": "Gate Keeper",
         "text": "Be careful in there, there are still some of those baby Tanglefootii around."
+      },
+      {
+        "type": "message",
+        "text": "You squeeze past the thorny vines into a small tunnel.",
+        "id": "zyexAU"
       },
       {
         "type": "action",
@@ -2333,6 +2362,12 @@
         "type": "action",
         "text": "Congratulations! Quest complete!",
         "id": "Z_ZWiI"
+      }
+    ],
+    "notes": [
+      {
+        "type": "unavailable",
+        "id": "sdy_yA"
       }
     ]
   },
@@ -2440,6 +2475,11 @@
                     "speaker_ids": [
                       5832
                     ]
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "continues",
+                    "id": "OyV7pL"
                   }
                 ]
               },
@@ -2460,11 +2500,6 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "jump",
-            "reference": "continues",
-            "id": "oi_oLn"
           }
         ],
         "id": "qeSx96"

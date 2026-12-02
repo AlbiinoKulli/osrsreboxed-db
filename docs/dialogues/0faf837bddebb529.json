@@ -52,17 +52,17 @@
                                 "steps": [
                                   {
                                     "npc": "Looks like you don't have any room to carry it just now, come back when you do."
+                                  },
+                                  {
+                                    "type": "end"
                                   }
                                 ],
                                 "id": "O2hAH6"
                               },
                               {
-                                "type": "end"
-                              },
-                              {
                                 "type": "message",
-                                "text": "You hand over the coins... and receive a law talisman.",
-                                "id": "EmTbaj"
+                                "text": "You hand over the coins...  and receive a law talisman.",
+                                "id": "kfgEhn"
                               },
                               {
                                 "type": "action",
@@ -111,6 +111,24 @@
                               },
                               {
                                 "type": "condition",
+                                "text": "If the player doesn't have climbing boots in their inventory:",
+                                "steps": [
+                                  {
+                                    "player": "I don't have them on me."
+                                  },
+                                  {
+                                    "npc": "Anything else before I get on with my work?"
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "reference": "previous2",
+                                    "id": "HNNubm"
+                                  }
+                                ],
+                                "id": "0LAcgY"
+                              },
+                              {
+                                "type": "condition",
                                 "text": "If the player doesn't have an iron bar in their inventory:",
                                 "steps": [
                                   {
@@ -126,6 +144,41 @@
                                   }
                                 ],
                                 "id": "BRhCHm"
+                              },
+                              {
+                                "type": "condition",
+                                "text": "If the player has climbing boots and an iron bar in their inventory:",
+                                "steps": [
+                                  {
+                                    "type": "message",
+                                    "text": "You give Dunstan an Iron bar and the climbing boots.",
+                                    "id": "MIrhyS"
+                                  },
+                                  {
+                                    "type": "message",
+                                    "text": "You give Dunstan an Iron bar and the climbing boots.",
+                                    "id": "eRbaN5"
+                                  },
+                                  {
+                                    "type": "message",
+                                    "text": "Dunstan has given you the Spiked boots.",
+                                    "id": "zOtCaZ"
+                                  },
+                                  {
+                                    "type": "message",
+                                    "text": "Dunstan has given you the Spiked boots.",
+                                    "id": "5o0njP"
+                                  },
+                                  {
+                                    "npc": "Anything else before I get on with my work?"
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "reference": "previous2",
+                                    "id": "8MiG2z"
+                                  }
+                                ],
+                                "id": "wED-TN"
                               }
                             ]
                           },
@@ -565,17 +618,17 @@
                 "steps": [
                   {
                     "npc": "Looks like you don't have any room to carry it just now, come back when you do."
+                  },
+                  {
+                    "type": "end"
                   }
                 ],
                 "id": "O2hAH6"
               },
               {
-                "type": "end"
-              },
-              {
                 "type": "message",
-                "text": "You hand over the coins... and receive a law talisman.",
-                "id": "EmTbaj"
+                "text": "You hand over the coins...  and receive a law talisman.",
+                "id": "kfgEhn"
               },
               {
                 "type": "action",
@@ -626,6 +679,24 @@
               },
               {
                 "type": "condition",
+                "text": "If the player doesn't have climbing boots in their inventory:",
+                "steps": [
+                  {
+                    "player": "I don't have them on me."
+                  },
+                  {
+                    "npc": "Anything else before I get on with my work?"
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "previous2",
+                    "id": "HNNubm"
+                  }
+                ],
+                "id": "0LAcgY"
+              },
+              {
+                "type": "condition",
                 "text": "If the player doesn't have an iron bar in their inventory:",
                 "steps": [
                   {
@@ -641,6 +712,41 @@
                   }
                 ],
                 "id": "BRhCHm"
+              },
+              {
+                "type": "condition",
+                "text": "If the player has climbing boots and an iron bar in their inventory:",
+                "steps": [
+                  {
+                    "type": "message",
+                    "text": "You give Dunstan an Iron bar and the climbing boots.",
+                    "id": "MIrhyS"
+                  },
+                  {
+                    "type": "message",
+                    "text": "You give Dunstan an Iron bar and the climbing boots.",
+                    "id": "eRbaN5"
+                  },
+                  {
+                    "type": "message",
+                    "text": "Dunstan has given you the Spiked boots.",
+                    "id": "zOtCaZ"
+                  },
+                  {
+                    "type": "message",
+                    "text": "Dunstan has given you the Spiked boots.",
+                    "id": "5o0njP"
+                  },
+                  {
+                    "npc": "Anything else before I get on with my work?"
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "previous2",
+                    "id": "8MiG2z"
+                  }
+                ],
+                "id": "wED-TN"
               }
             ]
           },

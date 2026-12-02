@@ -91,7 +91,7 @@
                 "type": "choice",
                 "options": [
                   {
-                    "text": "Stunning.",
+                    "text": "Stunning",
                     "steps": [
                       {
                         "type": "call",
@@ -100,27 +100,27 @@
                     ]
                   },
                   {
-                    "text": "Awe-inspiring.",
+                    "text": "Awe-inspiring",
                     "steps": [
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "6IBMR3"
+                        "id": "qIlwLi"
                       }
                     ]
                   },
                   {
-                    "text": "Breathtaking.",
+                    "text": "Breathtaking",
                     "steps": [
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "dpbsfH"
+                        "id": "6uCWUx"
                       }
                     ]
                   },
                   {
-                    "text": "Braindead.",
+                    "text": "Braindead",
                     "steps": [
                       {
                         "type": "line",
@@ -142,41 +142,36 @@
                         "type": "choice",
                         "options": [
                           {
-                            "text": "Combat.",
+                            "text": "Combat",
                             "steps": [
                               {
-                                "player": "Combat.",
-                                "steps": [
-                                  {
-                                    "type": "call",
-                                    "branch": "Nbjx0k"
-                                  }
-                                ]
+                                "type": "call",
+                                "branch": "Nbjx0k"
                               }
                             ]
                           },
                           {
-                            "text": "Magic.",
+                            "text": "Magic",
                             "steps": [
                               {
                                 "type": "jump",
                                 "reference": "above",
-                                "id": "fste-9"
+                                "id": "t5ID97"
                               }
                             ]
                           },
                           {
-                            "text": "Cooking.",
+                            "text": "Cooking",
                             "steps": [
                               {
                                 "type": "jump",
                                 "reference": "above",
-                                "id": "_XYjS7"
+                                "id": "2-oOSE"
                               }
                             ]
                           },
                           {
-                            "text": "Grave-digging.",
+                            "text": "Grave-digging",
                             "steps": [
                               {
                                 "type": "line",
@@ -409,6 +404,23 @@
         ]
       }
     ],
+    "decapitated-head-talking-to-the-gardener-ghost-before-getting-the-job": [
+      {
+        "type": "condition",
+        "text": "If the player is not wearing the amulet of ghostspeak:",
+        "steps": [
+          {
+            "player": "Who are you?"
+          },
+          {
+            "type": "message",
+            "text": "The Headless Gardener's neck twitches at you, but the lack of any head prevents him from speaking.",
+            "id": "my1x9A"
+          }
+        ],
+        "id": "BdXA_P"
+      }
+    ],
     "decapitated-head-talking-to-the-gardener-ghost": [
       {
         "type": "choice",
@@ -439,9 +451,6 @@
                     "type": "message",
                     "text": "You feel power emanate from the Amulet of Ghostspeak, and the air around you vibrates with the ghostly voice of the Headless Gardener...",
                     "id": "W4MDwK"
-                  },
-                  {
-                    "player": "Can you tell me anything about Fenkenstrain?"
                   },
                   {
                     "type": "line",
@@ -528,7 +537,7 @@
             "text": "What happened to your head?",
             "steps": [
               {
-                "player": "Can you tell me anything about Fenkenstrain?"
+                "player": "What happened to your head?"
               },
               {
                 "type": "condition",
@@ -550,9 +559,6 @@
                     "type": "message",
                     "text": "You feel power emanate from the Amulet of Ghostspeak, and the air around you vibrates with the ghostly voice of the Headless Gardener...",
                     "steps": [
-                      {
-                        "player": "What happened to your head?"
-                      },
                       {
                         "type": "line",
                         "speaker": "Gardener Ghost",
@@ -808,8 +814,8 @@
           },
           {
             "type": "message",
-            "text": "'Here lies Unknown - REST IN PEACE'",
-            "id": "eDbDRy"
+            "text": "'Here lies  Unknown - REST IN PEACE'",
+            "id": "pg6JKp"
           },
           {
             "type": "end"
@@ -828,8 +834,8 @@
           },
           {
             "type": "message",
-            "text": "...but the grave is empty.",
-            "id": "8-R9IJ"
+            "text": "... but the grave is empty.",
+            "id": "Bnrwe1"
           }
         ],
         "id": "SBxNOV"
@@ -857,8 +863,8 @@
         "steps": [
           {
             "type": "message",
-            "text": "The coffin is incredible heavy, and does not budge.",
-            "id": "tICnoJ"
+            "text": "The coffin is incredibly heavy, and does not budge.",
+            "id": "zxU-7_"
           }
         ],
         "id": "DK7XBo"
@@ -876,8 +882,8 @@
           },
           {
             "type": "message",
-            "text": "'Here lies Unknown - REST IN PEACE'",
-            "id": "8Wl_cQ"
+            "text": "'Here lies  Unknown - REST IN PEACE'",
+            "id": "ZoakYb"
           },
           {
             "type": "end"
@@ -896,8 +902,8 @@
           },
           {
             "type": "message",
-            "text": "...but the grave is empty.",
-            "id": "CyUz2D"
+            "text": "... but the grave is empty.",
+            "id": "9V9f-n"
           }
         ],
         "id": "WUOrYA"
@@ -925,8 +931,8 @@
         "steps": [
           {
             "type": "message",
-            "text": "The coffin is incredible heavy, and does not budge.",
-            "id": "XKilpL"
+            "text": "The coffin is incredibly heavy, and does not budge.",
+            "id": "bzfDd0"
           }
         ],
         "id": "MoXGr2"
@@ -991,8 +997,8 @@
           },
           {
             "type": "message",
-            "text": "...but the grave is empty.",
-            "id": "rVB46C"
+            "text": "... but the grave is empty.",
+            "id": "wvm2rm"
           }
         ],
         "id": "EBk39q"
@@ -1027,8 +1033,8 @@
           },
           {
             "type": "message",
-            "text": "...but the grave is empty.",
-            "id": "p-OLqK"
+            "text": "... but the grave is empty.",
+            "id": "giYZbV"
           }
         ],
         "id": "8UVdkl"
@@ -1063,8 +1069,8 @@
           },
           {
             "type": "message",
-            "text": "...but the grave is empty.",
-            "id": "85aoiR"
+            "text": "... but the grave is empty.",
+            "id": "8MrcqV"
           }
         ],
         "id": "OXWl2i"
@@ -1082,8 +1088,8 @@
           },
           {
             "type": "message",
-            "text": "'Here lies Ed Lestwit - REST IN PEACE'",
-            "id": "IDtVnX"
+            "text": "'Here lies  Ed Lestwit - REST IN PEACE'",
+            "id": "DBuCzf"
           }
         ],
         "id": "_ZvzNq"
@@ -1310,6 +1316,36 @@
       },
       {
         "type": "condition",
+        "text": "If the player reads the letter:",
+        "steps": [
+          {
+            "type": "message",
+            "text": "You read the letter.",
+            "id": "trxYYk"
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "b942Bi"
+      },
+      {
+        "type": "condition",
+        "text": "If the player searches either bookcase before getting the job:",
+        "steps": [
+          {
+            "type": "message",
+            "text": "It is a bookcase full of books.",
+            "id": "t72gi-"
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "qqd4mO"
+      },
+      {
+        "type": "condition",
         "text": "If the player searches the bookcase to the north-west:",
         "steps": [
           {
@@ -1317,13 +1353,43 @@
             "prompt": "Which book would you like to read?",
             "options": [
               {
-                "text": "1001 Ways To Eat Fried Gizzards"
+                "text": "1001 Ways To Eat Fried Gizzards",
+                "steps": [
+                  {
+                    "type": "message",
+                    "text": "This book leaves you contemplating vegetarianism.",
+                    "id": "VagZjV"
+                  },
+                  {
+                    "type": "end"
+                  }
+                ]
               },
               {
-                "text": "Practical Gardening For The Headless"
+                "text": "Practical Gardening For The Headless",
+                "steps": [
+                  {
+                    "type": "message",
+                    "text": "This book has some very enlightening points to make, but you are at a loss to know how anyone without a head could possibly read it.",
+                    "id": "bB0WIf"
+                  },
+                  {
+                    "type": "end"
+                  }
+                ]
               },
               {
-                "text": "Human Taxidermy for Nincompoops"
+                "text": "Human Taxidermy for Nincompoops",
+                "steps": [
+                  {
+                    "type": "message",
+                    "text": "This book seems to have been read hundreds of times, and has scribbles and formulae on every page. One such scribble says 'None good enough - have had to lock them in the caverns...'",
+                    "id": "BBBsa5"
+                  },
+                  {
+                    "type": "end"
+                  }
+                ]
               },
               {
                 "text": "The Joy of Gravedigging",
@@ -1385,7 +1451,17 @@
             "prompt": "Which book would you like to read?",
             "options": [
               {
-                "text": "Chimney Sweeping on a Budget"
+                "text": "Chimney Sweeping on a Budget",
+                "steps": [
+                  {
+                    "type": "action",
+                    "text": "The player reads the book. Page 26: \"...that sometimes a sweep may find themselves brushless and without the funds to purchase the one tool that is most essential to their trade. What is a chimney sweep without his or her brush? In this kind of situation any normal long-handled brush might be a suitable replacement, although when attaching extensions to the handle make sure to use something sturdy like wire, otherwise a sweep may find themselves losing their brush and livelyhood to the forces of gravity\"",
+                    "id": "7toqjf"
+                  },
+                  {
+                    "type": "end"
+                  }
+                ]
               },
               {
                 "text": "Handy Maggot Avoidance Techniques",
@@ -1428,7 +1504,34 @@
                 ]
               },
               {
-                "text": "My Family and Other Zombies"
+                "text": "My Family and Other Zombies",
+                "steps": [
+                  {
+                    "type": "condition",
+                    "text": "One of the following:",
+                    "steps": [
+                      {
+                        "type": "message",
+                        "text": "The book is appallingly dull.",
+                        "id": "1DYIZ9"
+                      },
+                      {
+                        "type": "message",
+                        "text": "The book is a mediocre read.",
+                        "id": "92JRpK"
+                      },
+                      {
+                        "type": "message",
+                        "text": "The book is mildly amusing.",
+                        "id": "w3N-zb"
+                      }
+                    ],
+                    "id": "gMXBJ6"
+                  },
+                  {
+                    "type": "end"
+                  }
+                ]
               }
             ]
           }
@@ -1484,6 +1587,21 @@
       }
     ],
     "finding-the-torso-arms-and-legs-reaching-the-mausoleum-mausoleum": [
+      {
+        "type": "condition",
+        "text": "If the player tries to build the bridge to the mausoleum's island with less than 59 Construction:",
+        "steps": [
+          {
+            "type": "message",
+            "text": "You need at least level 59 Construction to build that.",
+            "id": "3HuAcw"
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "uHRlb6"
+      },
       {
         "type": "condition",
         "text": "If the player searches the memorial right next to the entrance:",
@@ -1792,6 +1910,14 @@
                   {
                     "type": "line",
                     "speaker": "Dr Fenkenstrain",
+                    "text": "Oh bother! I haven't got a needle or thread!",
+                    "speaker_ids": [
+                      1269
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Dr Fenkenstrain",
                     "text": "Go and get me a needle, and I'll need 5 lots of thread.",
                     "speaker_ids": [
                       1269
@@ -1863,6 +1989,56 @@
             ]
           }
         ]
+      }
+    ],
+    "talking-to-dr-fenkenstrain-with-the-body-parts-using-items-on-dr-fenkenstrain": [
+      {
+        "type": "condition",
+        "text": "If the player uses a body part on Dr Fenkenstrain:",
+        "steps": [
+          {
+            "type": "action",
+            "text": "He takes that part with the same line as above (and, if it is the last one, the lines that follow).",
+            "id": "-Q6BSa"
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "OB1Ej5"
+      },
+      {
+        "type": "condition",
+        "text": "If the player uses the decapitated head without a brain on Dr Fenkenstrain:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Dr Fenkenstrain",
+            "text": "I can't use this head, [player name]. It's missing the most important part - the old grey matter.",
+            "speaker_ids": [
+              1269
+            ]
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "rPJBaJ"
+      },
+      {
+        "type": "condition",
+        "text": "If the player uses the pickled brain on Dr Fenkenstrain:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Dr Fenkenstrain",
+            "text": "A pickled brain? What do you expect me to do with it - eat it with a packet of crisps?!?",
+            "speaker_ids": [
+              1269
+            ]
+          }
+        ],
+        "id": "mfAR-H"
       }
     ],
     "talking-to-dr-fenkenstrain-with-the-body-parts-talking-to-dr-fenkenstrain-again": [
@@ -2142,7 +2318,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-0911c5c033ac1a49"
+                    "branch": "jump-1113b45aa91ed906"
                   }
                 ]
               }
@@ -2220,6 +2396,21 @@
       }
     ],
     "making-an-extended-brush": [
+      {
+        "type": "condition",
+        "text": "If the player takes a cane from the pile of canes:",
+        "steps": [
+          {
+            "type": "message",
+            "text": "You take a garden cane from the pile.",
+            "id": "l6xkRm"
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "d02IPI"
+      },
       {
         "type": "condition",
         "text": "If the player uses the garden cane on the garden brush (or vice versa):",
@@ -2593,9 +2784,29 @@
         "speaker_ids": [
           1269
         ]
+      },
+      {
+        "type": "message",
+        "text": "Dr Fenkenstrain doesn't want this.",
+        "id": "-bgyIM"
       }
     ],
     "getting-the-conductor-at-the-roof": [
+      {
+        "type": "condition",
+        "text": "If the player tries to open the door to the lightning conductor before the creature has been sewn together:",
+        "steps": [
+          {
+            "type": "message",
+            "text": "The door to the lightning conductor is locked.",
+            "id": "ELMwnN"
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "mAdADD"
+      },
       {
         "type": "condition",
         "text": "If the player attempts to place the conductor without fixing the lightning conductor stand:",
@@ -2636,7 +2847,7 @@
       {
         "type": "line",
         "speaker": "Dr Fenkenstrain",
-        "text": "Yes, I'm afraid it did, LogWarden - all too well.",
+        "text": "Yes, I'm afraid it did, [player name] - all too well.",
         "speaker_ids": [
           1269
         ]
@@ -2687,6 +2898,61 @@
         "speaker_ids": [
           1269
         ]
+      }
+    ],
+    "talking-to-dr-fenkenstrain-after-using-the-conductor-talking-to-dr-fenkenstrain-again": [
+      {
+        "type": "line",
+        "speaker": "Dr Fenkenstrain",
+        "text": "So have you destroyed it?!!?",
+        "speaker_ids": [
+          1269
+        ]
+      },
+      {
+        "type": "condition",
+        "text": "If the player has the Tower key:",
+        "steps": [
+          {
+            "player": "Not yet."
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Fenkenstrain",
+            "text": "Please, hurry - save me!!!!",
+            "speaker_ids": [
+              1269
+            ]
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "BGmkwK"
+      },
+      {
+        "type": "condition",
+        "text": "If the player has lost the Tower key:",
+        "steps": [
+          {
+            "player": "I seem to have lost the Tower key."
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Fenkenstrain",
+            "text": "Oh, for goodness sake. Here's a copy I had made.",
+            "speaker_ids": [
+              1269
+            ]
+          },
+          {
+            "type": "action",
+            "action": "receive",
+            "text": "a Tower key",
+            "id": "rHdLzJ"
+          }
+        ],
+        "id": "GuxT7K"
       }
     ],
     "talking-to-the-gardener-ghost-after-using-the-conductor": [
@@ -3099,9 +3365,6 @@
             "id": "W4MDwK"
           },
           {
-            "player": "Can you tell me anything about Fenkenstrain?"
-          },
-          {
             "type": "line",
             "speaker": "Gardener Ghost",
             "text": "Oi could tell you a few things about old Fenky, yeah.",
@@ -3181,9 +3444,9 @@
         "id": "TmaBI8"
       }
     ],
-    "jump-0911c5c033ac1a49": [
+    "jump-1113b45aa91ed906": [
       {
-        "player": "Can you tell me anything about Fenkenstrain?"
+        "player": "What happened to your head?"
       },
       {
         "type": "condition",
@@ -3205,9 +3468,6 @@
             "type": "message",
             "text": "You feel power emanate from the Amulet of Ghostspeak, and the air around you vibrates with the ghostly voice of the Headless Gardener...",
             "steps": [
-              {
-                "player": "What happened to your head?"
-              },
               {
                 "type": "line",
                 "speaker": "Gardener Ghost",

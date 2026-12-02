@@ -74,7 +74,7 @@ def test_annotation_changes_only_the_two_reviewed_bullet_depths():
         for number, pair in enumerate(zip(before, after), 1)
         if pair[0] != pair[1]
     ]
-    assert changed == [259, 415]
+    assert changed == [292, 448]
     for number in changed:
         assert before[number - 1].lstrip("*") == after[number - 1].lstrip("*")
 
@@ -101,7 +101,7 @@ def test_annotation_rejects_a_changed_source_line():
     stale["lines"][0]["sha256"] = "0" * 64
     with pytest.raises(
         ValueError,
-        match="Stale dialogue structure annotation: Icthlarin's Little Helper line 259",
+        match="Stale dialogue structure annotation: Icthlarin's Little Helper line 292",
     ):
         update.apply_structure_annotations(NAME, source()["wikitext"], stale)
 

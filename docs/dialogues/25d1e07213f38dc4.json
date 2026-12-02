@@ -142,8 +142,8 @@
               },
               {
                 "type": "action",
-                "text": "Monkey Madness: Chapter 1 In which our hero finds themselves drawn back into Glough's web of deception and deceit.",
-                "id": "YejCF1"
+                "text": "Monkey Madness: Chapter 1 In which our hero finds [himself/herself] drawn back into Glough's web of deception and deceit.",
+                "id": "7Mivpt"
               }
             ],
             "hook": "quest:monkey-madness-i:start",
@@ -503,7 +503,7 @@
         ]
       },
       {
-        "player": "He was plotting to start a war between Gnomes and humankind."
+        "player": "He was plotting to start a war between the Gnomes and humankind."
       },
       {
         "player": "Anyway, I am here on a separate mission. I am investigating the mysterious disappearance of the 10th squad of King Narnode's Royal Guard. They were to carry out some work in the area."
@@ -533,7 +533,7 @@
       {
         "type": "line",
         "speaker": "G.L.O. Caranock",
-        "text": "Decommission the shipyard... I see. Well, we have had some seriously strong southerly winds of late. They may have been blown off course during flight.",
+        "text": "Decommission the shipyard ... I see. Well, we have had some seriously strong southerly winds of late. They may have been blown off course during flight.",
         "speaker_ids": [
           1460
         ]
@@ -541,7 +541,7 @@
       {
         "type": "line",
         "speaker": "G.L.O. Caranock",
-        "text": "I shall personally see to the decommission. You should report to the King immediately.",
+        "text": "I shall see personally to the decommission. You should report to the King immediately.",
         "speaker_ids": [
           1460
         ]
@@ -592,7 +592,7 @@
         ]
       },
       {
-        "player": "He calls himself a Gnome Liaison Officer. He seemed a little... odd"
+        "player": "He calls himself a Gnome Liaison Officer. He seemed a little ... odd"
       },
       {
         "type": "line",
@@ -604,7 +604,7 @@
         ]
       },
       {
-        "player": "Caranock suggested they were blown off course by extreme southern winds."
+        "player": "Caranock suggested they were blown off course by extreme southerly winds."
       },
       {
         "type": "line",
@@ -841,7 +841,7 @@
       {
         "type": "line",
         "speaker": "Daero",
-        "text": "... because you are going to get one.",
+        "text": "... because you're going to get one.",
         "speaker_ids": [
           1444,
           1445
@@ -996,7 +996,7 @@
                       {
                         "type": "line",
                         "speaker": "Daero",
-                        "text": "The Royal Guard is composed of particularly elite soldiers who have proven themselves in battle. They are duty bound to protect the Grand Tree its King and his interests.",
+                        "text": "The Royal Guard is composed of particularly elite soldiers who have proven themselves in battle. They are duty bound to protect the Grand Tree, its King and his interests.",
                         "speaker_ids": [
                           1444,
                           1445
@@ -1110,7 +1110,7 @@
             ]
           },
           {
-            "text": "Talk about Caranock",
+            "text": "Talk about Caranock...",
             "steps": [
               {
                 "type": "choice",
@@ -1133,7 +1133,7 @@
                       {
                         "type": "jump",
                         "reference": "other",
-                        "id": "U9hXLA"
+                        "id": "FRL9wq"
                       }
                     ]
                   },
@@ -1155,7 +1155,7 @@
                       {
                         "type": "jump",
                         "reference": "other",
-                        "id": "reww9T"
+                        "id": "iFrJgw"
                       }
                     ]
                   },
@@ -1189,7 +1189,7 @@
                       {
                         "type": "jump",
                         "reference": "other",
-                        "id": "tgpGUO"
+                        "id": "K92EQN"
                       }
                     ]
                   },
@@ -1199,7 +1199,7 @@
                       {
                         "type": "jump",
                         "reference": "previous",
-                        "id": "sYEmzc"
+                        "id": "_HyATb"
                       }
                     ]
                   }
@@ -2502,10 +2502,10 @@
             ]
           },
           {
-            "text": "Do you recognize the gnome on the beach?",
+            "text": "Do you recognise the gnome on the beach?",
             "steps": [
               {
-                "player": "Do you recognize the gnome on the beach?"
+                "player": "Do you recognise the gnome on the beach?"
               },
               {
                 "type": "line",
@@ -2817,8 +2817,8 @@
               },
               {
                 "type": "action",
-                "text": "Monkey Madness: Chapter 2 In which our hero finds themselves engaging in severe quantities of monkey business.",
-                "id": "LVBPKN"
+                "text": "Monkey Madness: Chapter 2 In which our hero finds [himself/herself] engaging in severe quantities of monkey business.",
+                "id": "vc98a7"
               }
             ]
           }
@@ -3814,7 +3814,7 @@
               {
                 "type": "line",
                 "speaker": "Bunkdo",
-                "text": "Hey look, they've come round!",
+                "text": "Hey look, [he's/she's/they've] come round!",
                 "speaker_ids": [
                   1436,
                   7162,
@@ -4410,7 +4410,7 @@
         "id": "YoHOAf"
       }
     ],
-    "chapter-2-talking-to-karam": [
+    "chapter-2-talking-to-karam-outside-the-town": [
       {
         "player": "Hello? Is anybody there?"
       },
@@ -4476,7 +4476,7 @@
               {
                 "type": "jump",
                 "reference": "other",
-                "id": "0kqiXX"
+                "id": "2fYxXG"
               }
             ]
           },
@@ -4514,7 +4514,7 @@
               {
                 "type": "jump",
                 "reference": "other",
-                "id": "FqJ-Vh"
+                "id": "u1CPu5"
               }
             ]
           },
@@ -4538,7 +4538,7 @@
               {
                 "type": "jump",
                 "reference": "other",
-                "id": "SJUWmZ"
+                "id": "FgtLB_"
               }
             ]
           },
@@ -4551,6 +4551,13 @@
             ]
           }
         ]
+      }
+    ],
+    "chapter-2-talking-to-karam-inside-the-town": [
+      {
+        "type": "message",
+        "text": "He seems too busy to talk.",
+        "id": "NiZRuk"
       }
     ],
     "chapter-2-talking-to-garkor": [
@@ -5524,12 +5531,11 @@
     "chapter-2-monkey-amulet-searching-the-mould-crate": [
       {
         "type": "message",
-        "text": "This crate is full of ...  monkey amulet moulds!",
-        "id": "yxebWo"
+        "text": "This crate is full of... monkey amulet moulds!Do you wish to take one?",
+        "id": "YyIepN"
       },
       {
         "type": "choice",
-        "prompt": "Do you wish to take one?",
         "options": [
           {
             "text": "Yes",
@@ -5538,7 +5544,7 @@
                 "type": "action",
                 "action": "receive",
                 "text": "M'amulet mould",
-                "id": "zVVEXd"
+                "id": "K1x01y"
               }
             ]
           },
@@ -5581,12 +5587,11 @@
     "chapter-2-monkey-amulet-searching-the-denture-crate": [
       {
         "type": "message",
-        "text": "This crate is full of ...  magical monkey talking dentures!",
-        "id": "JYIxFw"
+        "text": "This crate is full of... magical monkey talking dentures!Do you wish to take one?",
+        "id": "_jco8u"
       },
       {
         "type": "choice",
-        "prompt": "Do you wish to take one?",
         "options": [
           {
             "text": "Yes",
@@ -5595,7 +5600,7 @@
                 "type": "action",
                 "action": "receive",
                 "text": "Monkey dentures",
-                "id": "7s1ZAu"
+                "id": "7qrIPj"
               }
             ]
           },
@@ -6627,8 +6632,8 @@
       },
       {
         "type": "action",
-        "text": "Monkey Madness: Chapter 3 In which our hero finds themselves contending with life as a monkey.",
-        "id": "qNLIG9"
+        "text": "Monkey Madness: Chapter 3 In which our hero finds [himself/herself] contending with life as a monkey.",
+        "id": "xOaWg_"
       }
     ],
     "chapter-3-talking-to-zooknock": [
@@ -6882,7 +6887,70 @@
         "id": "CdRyEO"
       }
     ],
-    "chapter-3-talking-to-garkor-again-after-showing-him-a-karamjam-monkey-disguise": [
+    "chapter-3-returning-to-garkor-after-hearing-his-plan": [
+      {
+        "type": "condition",
+        "text": "If the player is not transformed into a Karamjan monkey:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Garkor",
+            "text": "You don't look very much like a Karamjan monkey to me. It definitely will not fool Awowogei.",
+            "speaker_ids": [
+              1434,
+              7111,
+              7158,
+              7159
+            ]
+          },
+          {
+            "type": "line",
+            "speaker": "Garkor",
+            "text": "Come back when you look like a Karamjan monkey, and hurry!",
+            "speaker_ids": [
+              1434,
+              7111,
+              7158,
+              7159
+            ]
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "NImOeo"
+      },
+      {
+        "type": "condition",
+        "text": "If the player is transformed into a Karamjan monkey:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Garkor",
+            "text": "Well done - you look just like a Karamjan monkey.",
+            "speaker_ids": [
+              1434,
+              7111,
+              7158,
+              7159
+            ]
+          },
+          {
+            "type": "line",
+            "speaker": "Garkor",
+            "text": "I need you now to seek audience with Awowogei. Claim you are an envoy from the monkeys of Karamja and are seeking an alliance.",
+            "speaker_ids": [
+              1434,
+              7111,
+              7158,
+              7159
+            ]
+          }
+        ],
+        "id": "6sveZc"
+      }
+    ],
+    "chapter-3-talking-to-garkor-again-after-showing-him-a-karamjan-monkey-disguise": [
       {
         "type": "line",
         "speaker": "Garkor",
@@ -7063,7 +7131,7 @@
       {
         "type": "line",
         "speaker": "Muruwoi",
-        "text": "Good day, visitor.",
+        "text": "Good day, visitor. You should speak to Awowogei.",
         "speaker_ids": [
           5266
         ]
@@ -7248,6 +7316,109 @@
         "text": "Then hurry, visitor. I am beginning to lose my faith in you.",
         "speaker_ids": [
           3396
+        ]
+      }
+    ],
+    "chapter-3-talking-to-the-monkey-minder": [
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "Why have the monkeys been multiplying?"
+          },
+          {
+            "text": "What are you going to do about the monkeys?"
+          },
+          {
+            "text": "Try to convince the minder to let the monkeys escape...",
+            "steps": [
+              {
+                "player": "Don't you think this is all a bit cruel?"
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey minder",
+                "text": "What do you mean?",
+                "speaker_ids": [
+                  5235
+                ]
+              },
+              {
+                "player": "Keeping so many monkeys locked up in that crowded pen. I bet they dream of being back in the jungle..."
+              },
+              {
+                "player": "Don't you ever dream?"
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey minder",
+                "text": "I ... er ... used to dream to be a Monkey Minder when I was young boy...",
+                "speaker_ids": [
+                  5235
+                ]
+              },
+              {
+                "player": "And look at you now ... all grown up having achieved your dreams! Would you deny me my dreams? Would you deny a monkey its dreams?"
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey minder",
+                "text": "Er, look, stop wasting my time.",
+                "speaker_ids": [
+                  5235
+                ]
+              },
+              {
+                "player": "I -"
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey minder",
+                "text": "Leave me alone now. Some of us have work to do.",
+                "speaker_ids": [
+                  5235
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Ask the minder for a monkey...",
+            "steps": [
+              {
+                "player": "I've just thought of a way to solve your little monkey problem..."
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey minder",
+                "text": "Oh, what's that then?",
+                "speaker_ids": [
+                  5235
+                ]
+              },
+              {
+                "player": "Well, you have too many monkeys, don't you?"
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey minder",
+                "text": "Yes...",
+                "speaker_ids": [
+                  5235
+                ]
+              },
+              {
+                "player": "Well, you could give away your monkeys to people who would look after them. You could even start with me!"
+              },
+              {
+                "type": "line",
+                "speaker": "Monkey minder",
+                "text": "I'm sorry, I don't think I'm allowed to do that. I've just been ordered to not let any monkeys escape.",
+                "speaker_ids": [
+                  5235
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -7507,9 +7678,32 @@
             "type": "line",
             "speaker": "King Awowogei",
             "text": "We are still pondering your proposition...We will let you know when we have an answer..."
+          },
+          {
+            "type": "end"
           }
         ],
         "id": "0Uwg_-"
+      },
+      {
+        "type": "condition",
+        "text": "As another kind of monkey:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "King Awowogei",
+            "text": "Hello stranger, what can I do for you?"
+          },
+          {
+            "player": "Nothing, just looking around.  Nice place you have here."
+          },
+          {
+            "type": "line",
+            "speaker": "King Awowogei",
+            "text": "Thanks. Now I have regal business to get on with, enjoy your stay here."
+          }
+        ],
+        "id": "k05qzQ"
       }
     ],
     "chapter-3-talking-to-muruwoi-after-bringing-awowogei-a-monkey": [
@@ -8617,6 +8811,51 @@
                         "type": "action",
                         "text": "Several hours later...",
                         "id": "2R3K5Y"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Daero",
+                        "text": "Well done. You make an excellent soldier. If you ever have to return to the Ape Atoll then let me know.",
+                        "speaker_ids": [
+                          1444,
+                          1445
+                        ]
+                      },
+                      {
+                        "player": "Do you know what will happen to the 10th squad?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Daero",
+                        "text": "They have been posted to the Ape Atoll. They will remain there, working as undercover operatives.",
+                        "speaker_ids": [
+                          1444,
+                          1445
+                        ]
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Daero",
+                        "text": "In case the threat of the monkeys rises again, which it likely will, we shall need them there. We would probably also need you.",
+                        "speaker_ids": [
+                          1444,
+                          1445
+                        ]
+                      },
+                      {
+                        "player": "How will I know if I am needed?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Daero",
+                        "text": "Do not lose that sigil. Zooknock will use it to locate you.",
+                        "speaker_ids": [
+                          1444,
+                          1445
+                        ]
+                      },
+                      {
+                        "player": "Understood."
                       }
                     ]
                   }

@@ -387,7 +387,8 @@
         "speaker": "Volf Olafson",
         "text": "Hello again! Does my father send any word... or treasures like before?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -415,7 +416,8 @@
             "speaker": "Volf Olafson",
             "text": "Treasure... adjacent?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -431,7 +433,8 @@
             "speaker": "Volf Olafson",
             "text": "Who was the captain to my great-grandfather Sven! Yes!",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -444,7 +447,8 @@
             "speaker": "Volf Olafson",
             "text": "How did my father come across this?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -455,7 +459,8 @@
             "speaker": "Volf Olafson",
             "text": "Why did he want to give this to me? Surely he would want to go and find the treasure himself?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -466,7 +471,8 @@
             "speaker": "Volf Olafson",
             "text": "That's very thoughtful of him... but surely if he's finished his adventure, he would come home?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -477,7 +483,8 @@
             "speaker": "Volf Olafson",
             "text": "So where do we think this treasure is?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -488,7 +495,8 @@
             "speaker": "Volf Olafson",
             "text": "Following in the footsteps of my father, and his grandfather before him? I was born for this!",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -496,7 +504,8 @@
             "speaker": "Volf Olafson",
             "text": "I, Volf Olafson, will find the lost treasure of my family and make my name as an explorer!",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -507,7 +516,8 @@
             "speaker": "Volf Olafson",
             "text": "Absolutely.",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -518,7 +528,8 @@
             "speaker": "Volf Olafson",
             "text": "Weissmere... I remember seeing a fishing chart with that blocked out. Not a place to take a boat unless you're willing to lose it.",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -529,7 +540,8 @@
             "speaker": "Volf Olafson",
             "text": "What do you mean?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -540,7 +552,8 @@
             "speaker": "Volf Olafson",
             "text": "Okay, I see it. Say you're right though, how would we get there?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -551,7 +564,8 @@
             "speaker": "Volf Olafson",
             "text": "Can your boat handle the icy waters out there?",
             "speaker_ids": [
-              4489
+              4489,
+              16983
             ]
           },
           {
@@ -571,7 +585,8 @@
                     "speaker": "Volf Olafson",
                     "text": "I'll try my best to!",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -579,7 +594,8 @@
                     "speaker": "Volf Olafson",
                     "text": "I don't want to be distracted as we sail though, so would you mind having any crew wait behind when we sail?",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -600,7 +616,8 @@
                     "speaker": "Volf Olafson",
                     "text": "Hmm... okay. We might be able to use mine, but I'd need you to cover some potential costs.",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -611,7 +628,8 @@
                     "speaker": "Volf Olafson",
                     "text": "Just the recovery ones, in case we run into any trouble out there.",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -622,7 +640,8 @@
                     "speaker": "Volf Olafson",
                     "text": "5,000 coins, upfront. I don't want to become an adventurer just to lose my main means of adventure!",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -649,7 +668,8 @@
                                 "speaker": "Volf Olafson",
                                 "text": "Thank you, [Fremennik name]. Let me know when you want to head off, and I'll lead you down to my boat.",
                                 "speaker_ids": [
-                                  4489
+                                  4489,
+                                  16983
                                 ]
                               },
                               {
@@ -702,7 +722,8 @@
                     "speaker": "Volf Olafson",
                     "text": "Very well. I'll join you on your boat when the time comes..",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   }
                 ]
@@ -718,7 +739,8 @@
                     "speaker": "Volf Olafson",
                     "text": "Hmm... okay. We might be able to use mine, but I'd need you to cover some potential costs.",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -752,7 +774,8 @@
                 "speaker": "Volf Olafson",
                 "text": "You should head off to your own boat, [Fremennik name]. I'll meet you there once you are ready to set off.",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -760,7 +783,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Unless you've changed your mind?",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -775,7 +799,8 @@
                         "speaker": "Volf Olafson",
                         "text": "Hmm... okay. We might be able to use mine, but I'd need you to cover some potential costs.",
                         "speaker_ids": [
-                          4489
+                          4489,
+                          16983
                         ]
                       },
                       {
@@ -949,7 +974,8 @@
         "speaker": "Volf Olafson",
         "text": "Imagine all the treasures lost at sea from the Acheron expedition.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -960,7 +986,8 @@
         "speaker": "Volf Olafson",
         "text": "I hope so, [Fremennik name]. I want to bring it home to prove to everyone that I'm an explorer like my father.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -973,7 +1000,8 @@
         "speaker": "Volf Olafson",
         "text": "Does adventuring ever make you nervous?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -984,7 +1012,8 @@
         "speaker": "Volf Olafson",
         "text": "There's something in the pit of my stomach... It's probably nothing, but...",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -995,7 +1024,8 @@
         "speaker": "Volf Olafson",
         "text": "No, I'm being silly. Don't worry.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       }
     ],
@@ -1011,7 +1041,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Look! You can leave the boat on the rock there and we can grab all that treasure!",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               }
             ]
@@ -1024,7 +1055,8 @@
                 "speaker": "Volf Olafson",
                 "text": "There! Just under the water! I'll go and grab it if you let me jump off.",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               }
             ]
@@ -1037,7 +1069,8 @@
                 "speaker": "Volf Olafson",
                 "text": "I can hear it... Just below...",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               }
             ]
@@ -1050,7 +1083,8 @@
                 "speaker": "Volf Olafson",
                 "text": "[Fremennik name], we should swap. I can captain this boat.",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               }
             ]
@@ -1063,7 +1097,8 @@
                 "speaker": "Volf Olafson",
                 "text": "I can see the treasure [Fremennik name], hurry up and dock!",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               }
             ]
@@ -1078,7 +1113,8 @@
         "speaker": "Volf Olafson",
         "text": "Just fine.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       }
     ],
@@ -1125,7 +1161,8 @@
         "speaker": "Volf Olafson",
         "text": "Fine, why do you ask?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1136,7 +1173,8 @@
         "speaker": "Volf Olafson",
         "text": "I was just thinking about all the treasure that must be here!",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1144,7 +1182,8 @@
         "speaker": "Volf Olafson",
         "text": "Don't be worried on my behalf at all, I was made for this sort of thing.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1155,7 +1194,8 @@
         "speaker": "Volf Olafson",
         "text": "So now that we're here, what do we do?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1169,7 +1209,8 @@
         "speaker": "Volf Olafson",
         "text": "What do I tell him if I lose you instead?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1194,7 +1235,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Not yet. If I'm honest, I'm not seeing anything here. Are you sure this is where we're meant to be?",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -1205,7 +1247,8 @@
                 "speaker": "Volf Olafson",
                 "text": "I'll keep looking then.",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -1337,7 +1380,8 @@
                 "speaker": "Volf Olafson",
                 "text": "What have you got there?",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -1348,7 +1392,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Let me have a go with it. I've got a knack for things like this.",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -1364,7 +1409,8 @@
                 "speaker": "Volf Olafson",
                 "text": "You're quite a worrier, aren't you?",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -1375,7 +1421,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Well. Whilst I work on this, why don't you try and get the lay of the land by climbing up that mast? It looks like a good vantage point.",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -1387,7 +1434,8 @@
                     "speaker": "Volf Olafson",
                     "text": "This should help you get a good view of the island.",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -1443,7 +1491,8 @@
                 "speaker": "Volf Olafson",
                 "text": "I'm still working on that book you found. Why don't you try and get the lay of the land by climbing up that mast? It looks like a good vantage point.",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -1454,7 +1503,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Other than that book, I'm not seeing any treasure here...",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               }
             ]
@@ -1532,7 +1582,8 @@
         "speaker": "Volf Olafson",
         "text": "We went to Weissmere and-",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1559,7 +1610,8 @@
         "speaker": "Volf Olafson",
         "text": "Shipwrecks. Masses of them.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1614,7 +1666,8 @@
         "speaker": "Volf Olafson",
         "text": "I did, here you go.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1649,7 +1702,8 @@
         "speaker": "Volf Olafson",
         "text": "There were dozens of them...",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -1859,7 +1913,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Did they bring any of those back with them?",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -2432,7 +2487,7 @@
                           {
                             "type": "line",
                             "speaker": "Fossegrimen",
-                            "text": "You have given me a worthy offering, and I will bestow my enchantment whenever you bring me a suitable lyre. I regret I cannot return any of your fish in future, even if you become closer to the Fremenniks.",
+                            "text": "You have given me a worthy offering, and I will bestow my enchantment whenever you bring me a suitable lyre. I regret I cannot return any of your fish in future , even if you become closer to the Fremenniks.",
                             "speaker_ids": [
                               808
                             ]
@@ -3344,7 +3399,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Does this mean the prophecy is wrong?",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -3374,7 +3430,8 @@
                 "speaker": "Volf Olafson",
                 "text": "Chieftain, what does the prophecy say about stopping her?",
                 "speaker_ids": [
-                  4489
+                  4489,
+                  16983
                 ]
               },
               {
@@ -3848,7 +3905,8 @@
         "speaker": "Volf Olafson",
         "text": "Good luck.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       }
     ],
@@ -4370,7 +4428,8 @@
         "speaker": "Volf Olafson",
         "text": "Did you do it? Did you stop Ræun?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4381,7 +4440,8 @@
         "speaker": "Volf Olafson",
         "text": "You think?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4392,7 +4452,8 @@
         "speaker": "Volf Olafson",
         "text": "What if they don't hold her?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4557,7 +4618,8 @@
         "speaker": "Volf Olafson",
         "text": "Why would you take me there?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4568,7 +4630,8 @@
         "speaker": "Volf Olafson",
         "text": "That place... Why would you lead me to my death?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       }
     ],
@@ -4861,7 +4924,8 @@
         "speaker": "Volf Olafson",
         "text": "[Fremennik name], look who made it home!",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4891,7 +4955,8 @@
         "speaker": "Volf Olafson",
         "text": "Speaking of missing you, how was the venture back to Weissmere?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4902,7 +4967,8 @@
         "speaker": "Volf Olafson",
         "text": "All of them? Perhaps Brundt was wise to keep me from joining you.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4940,7 +5006,8 @@
         "speaker": "Volf Olafson",
         "text": "Father...",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4969,7 +5036,8 @@
         "speaker": "Volf Olafson",
         "text": "Just the recovery ones, in case we run into any trouble out there.",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -4980,7 +5048,8 @@
         "speaker": "Volf Olafson",
         "text": "5,000 coins, upfront. I don't want to become an adventurer just to lose my main means of adventure!",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -5007,7 +5076,8 @@
                     "speaker": "Volf Olafson",
                     "text": "Thank you, [Fremennik name]. Let me know when you want to head off, and I'll lead you down to my boat.",
                     "speaker_ids": [
-                      4489
+                      4489,
+                      16983
                     ]
                   },
                   {
@@ -5263,7 +5333,8 @@
         "speaker": "Volf Olafson",
         "text": "Does this mean the prophecy is wrong?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {
@@ -5293,7 +5364,8 @@
         "speaker": "Volf Olafson",
         "text": "Chieftain, what does the prophecy say about stopping her?",
         "speaker_ids": [
-          4489
+          4489,
+          16983
         ]
       },
       {

@@ -1,0 +1,138 @@
+{
+  "branches": {
+    "jump-7bee9def6a46d52d": [
+      {
+        "player": "Do you know how many lizardmen I've killed?"
+      },
+      {
+        "npc": "The Shayzien records say you've killed [number] lizardmen since they began tracking your kills. [number] were lizardman shamans."
+      },
+      {
+        "type": "end"
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "I'll leave you to it.",
+            "steps": [
+              {
+                "player": "I'll leave you to it."
+              },
+              {
+                "type": "end"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    {
+      "type": "random",
+      "options": [
+        {
+          "text": "Dialogue 1",
+          "steps": [
+            {
+              "npc": "I don't understand why the Captain is always happy."
+            }
+          ]
+        },
+        {
+          "text": "Dialogue 2",
+          "steps": [
+            {
+              "npc": "I hope we get to leave this place soon."
+            }
+          ]
+        },
+        {
+          "text": "Dialogue 3",
+          "steps": [
+            {
+              "npc": "I'm hungry..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "jump",
+      "reference": "continue",
+      "id": "5OrGJ0"
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Why are you here?",
+          "steps": [
+            {
+              "player": "Why are you here?"
+            },
+            {
+              "npc": "The Captain led us here to wipe out the lizardmen. He knows we haven't got the forces to finish them off, but he's too proud to retreat without finishing the mission."
+            },
+            {
+              "type": "choice",
+              "options": [
+                {
+                  "text": "Do you know how many lizardmen I've killed?",
+                  "steps": [
+                    {
+                      "player": "Do you know how many lizardmen I've killed?"
+                    },
+                    {
+                      "npc": "The Shayzien records say you've killed [number] lizardmen since they began tracking your kills. [number] were lizardman shamans."
+                    },
+                    {
+                      "type": "end"
+                    },
+                    {
+                      "type": "choice",
+                      "options": [
+                        {
+                          "text": "I'll leave you to it.",
+                          "steps": [
+                            {
+                              "player": "I'll leave you to it."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Do you know how many lizardmen I've killed?",
+          "steps": [
+            {
+              "type": "jump",
+              "id": "p9oD-x",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-7bee9def6a46d52d"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "I'll leave you to it.",
+          "steps": [
+            {
+              "player": "I'll leave you to it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

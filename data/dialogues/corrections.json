@@ -8287,5 +8287,951 @@
         "expected": "3d029e1c721623ff1e663c89d56f6c6c454a475830bd03908c70ea1104814082"
       }
     ]
+  },
+  "Garden of Tranquillity": {
+    "reason": "Live differs from the Wiki transcript in these places, all added here: Queen Ellamaria says \"One suggests\" where the transcript has \"One suggest\"; each of the seven palace patches has an Inspect line like the two plantpots' one; she answers a player who still has the list; Bernald answers \"I accept the deal.\"; Dantaera reminds a player who agreed to take the White Tree's cutting but has not cut it; Brother Althric follows his seeds line with the well warning; Alain says \"weak-minded\" while the player's line keeps \"weak- minded\"; and five recorded lines use live's punctuation (\"would you...\", \"...and you retrieve\", and hyphens where the transcript has en dashes). New conditions carry their own ids and end the talk where live closes it.",
+    "sources": [
+      "RSProx recording GardenOfTraquility of live OSRS, revision 243: \"would you... good sir\" (tick 125), \"What I am supposed to be getting again?\" with the list (ticks 163-167), Dantaera's reminder (ticks 2261-2268), cutting the White Tree shoot (tick 2441), Brother Althric after the ring went down the well (ticks 2701-2711), the well mesbox (tick 3018), Bernald's deal (ticks 3358-3360), Alain's [Charm] reply (ticks 3537-3538), Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897), \"so pleased-\" and \"Roald - sorry\" (ticks 7690 and 7694), Lyra's \"Whatever you've done, I'm sure you had just cause.\" and \"*Yawn* Could you get to the point please?\" spoken by the player, and her \"this much I will say - that\" (ticks 1191-1195); the deal menus shown again after Elstan's, Lyra's and Kragen's Charm refusals (ticks 908, 1316, 1755), King Roald's \"Not really.\" in his first menu (7733-7736) and \"I thought you were going.\" after \"Get out of my castle!\" (7807-7812)"
+    ],
+    "base_sha256": "1e52f77597f6768498df4cc909f25638de0ec051a36f6e61473a0537e00b824d",
+    "audited_sha256": "0ad9f353eb68d7e42f416165a3cceb1b21822010bf2c4d193749e02c33511642",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          11,
+          "text"
+        ],
+        "expected": "321ef197838ef7e2712b2dfc43ccdb8c4cc4052d7b45d6114d03d8e5f5c7c279",
+        "value": "One suggests you learn a little patience. These plants should not take long to grow - these patches have been filled with extremely fertile soil that was very expensive to import."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the delphinium patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow delphiniums there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIDel"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the snowdrop patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow snowdrops there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtISnw"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the vine patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow Burthorpe Vine there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIVin"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the white tree patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a White Tree there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtITre"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the pink rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a pink rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsP"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the red rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a red rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsR"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the white rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a white rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsW"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-talking-to-queen-ellamaria-again",
+          0,
+          "options",
+          2,
+          "steps",
+          2
+        ],
+        "expected": "239cfeed8ef75a96e2b6c5e2245bd3da8b32ae163180c231fce7d59354b7a227",
+        "insert": {
+          "type": "condition",
+          "text": "If the player has the list:",
+          "steps": [
+            {
+              "player": "Err ... yes I do have a list..."
+            },
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "Well read it then! That should tell you everything you need to know!!"
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtHasL"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-bernald",
+          10,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "I accept the deal."
+          },
+          {
+            "type": "line",
+            "speaker": "Bernald",
+            "text": "Oh thank you! Please speak to me again when you have cured the vines for me, and hence saved my livelihood."
+          },
+          {
+            "type": "end"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-dantaera-getting-the-white-tree-shoot-talking-to-dantaera-again",
+          0
+        ],
+        "expected": "4918416701bf8e3c08fbd9f17708e12af2e3f8f7319b629c817ceff700a83c26",
+        "insert": {
+          "type": "condition",
+          "text": "If the player has agreed to take the White Tree's cutting and has not cut the shoot yet:",
+          "steps": [
+            {
+              "player": "Can you remind me what we agreed about the White Tree?"
+            },
+            {
+              "type": "line",
+              "speaker": "Dantaera",
+              "text": "The last of the White Trees stands dying atop Ice Mountain. I would greatly desire that you take her last cutting - although she is then certain to die - and cultivate her offspring."
+            },
+            {
+              "player": "Oh yes, that was it. Off to Ice mountain then, I suppose."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtDRem"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "player": "I threw it down the Edgeville well like you told me."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Brother Althric",
+          "text": "That is good. Although it could always be regained by someone using an implement long enough to reach the bottom of the well, something with a hook on the end to catch the ring with."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Brother Althric",
+          "text": "I hope I haven't put any ideas into your head."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "player": "Oh no, I definitely wouldn't try something like that..."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-alain",
+          0,
+          "options",
+          0,
+          "steps",
+          8,
+          "options",
+          1,
+          "steps",
+          3,
+          "text"
+        ],
+        "expected": "b96092e9c8f7ddb7fc0d9f674fd417e0d429ec8e19d6de090f37a6ecd7d72c6b",
+        "value": "You, [player name], are the one who must be weak-minded, if you consider using such a dreadful weapon. Beware - it may one day be your downfall."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-talking-to-ellamaria",
+          15,
+          "steps",
+          2,
+          "text"
+        ],
+        "expected": "c44bdf5890777e11090ca6c13300a4e98b8e2c813ffe4fa92a07e753928a5c36",
+        "value": "Oh, what I have to deal with these days - to think this is what being a Queen has become. Very well then: would you... good sir help me with a little project of mine?"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-dantaera-getting-the-white-tree-shoot",
+          0,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "a30b04072740aec0e1cd21ca801427d8423daabcdb33a70e3ac7f9b19a14ccb3",
+        "value": "Here is the shoot that Dantaera spoke of. Everything she told me is true - this tree will die once I cut this shoot. Well, here goes..."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-the-edgeville-well",
+          4,
+          "steps",
+          4,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "0d1b9efb491cdcf257d897bb6536cc64db7b0195aa5d53e1b6780cc584652033",
+        "value": "...and you retrieve the Ring of Charos."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          12,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "6182ac1414327c1512f15e9fbbe4b2324e1a532ba85e2fe1d8f481f04d456347",
+        "value": "Oh yes, very nice, if a little yobbish. Rollie will be so pleased-"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          12,
+          "steps",
+          3,
+          "player"
+        ],
+        "expected": "823c972f0fce2a5cc55d326197d4a612a4baabb1732514f5d27e761352aa0dd4",
+        "value": "Oh, you want me to go and get Roald - sorry ... King Roald ... and bring him here. Fair enough, wait here then, I'll be back in a mo."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "5f2bc7426bc3866e46b58342d3ae010b43f95721d402ad558aff81f9d5f9200b",
+        "value": "You say this, but you know nothing of my crimes. I cannot tell you all, but this much I will say - that being allowed to exist in this land is a privilege that must be paid for, and the cost is dear."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          1,
+          "options",
+          0,
+          "steps",
+          0
+        ],
+        "expected": "7c99f653ba278c3ddd4239e3b9b2306fc8175d7a8185cbb6456bcecfd766a97b",
+        "insert": {
+          "player": "*Yawn* Could you get to the point please?"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          0
+        ],
+        "expected": "9a263686a2f76670126cb39d1f2035a3b42b39553bfb813059c84aa13e5e3c01",
+        "insert": {
+          "player": "Whatever you've done, I'm sure you had just cause."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-elstan",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          10,
+          "options",
+          2,
+          "steps",
+          2,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          1,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          4,
+          "options",
+          2,
+          "steps",
+          2,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-kragen",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          6,
+          "options",
+          2,
+          "steps",
+          5,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          4
+        ],
+        "expected": "a784f7f9fe6072a86480d55509afe2237d709a0be34911bf83b48125dd24b42c"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          1
+        ],
+        "expected": null,
+        "insert": {
+          "text": "Not really.",
+          "steps": [
+            {
+              "player": "Not really."
+            },
+            {
+              "type": "line",
+              "speaker": "King Roald",
+              "text": "You will have to excuse me then. I am very busy as I have a kingdom to run!"
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          27
+        ],
+        "expected": "773e787fc7cfc2b5cdb9b5aa14f4539db15ec18f5012a6514c6e14cc84da25fe"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          28
+        ],
+        "expected": "913b6301ee9314c0d61c07e9a98bb480cd64f501d8fb731a1fa5698acc92f090"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          29
+        ],
+        "expected": "baa2ebd9de86b1a392549dbaa01f275b9c01b50ca27c6c2a0cf0e4e6d4caa6d2"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          30
+        ],
+        "expected": "5dbab7ac0030af080e36e569f890e7845ed439882f5ff2a6aa383a0a987af100"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          31
+        ],
+        "expected": "35c34c814a032c4d58bbe6334b05f3faaa751c21c06734eef2d51cad515c3fa4"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "I thought you were going."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "player": "I was until you spoke to me again."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "I'm sorry, I'll stop speaking to you then."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "player": "See you around."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "Yes, see you later."
+        }
+      }
+    ]
   }
 }

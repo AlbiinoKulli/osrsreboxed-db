@@ -44915,9 +44915,19 @@
       "raw": "{{tact|previous}}"
     },
     {
+      "line": 324,
+      "reason": "Recovered positional option condition",
+      "raw": "{{topt|If the player has marigolds:|I have those marigolds for you.}}"
+    },
+    {
       "line": 433,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|previous}}"
+    },
+    {
+      "line": 468,
+      "reason": "Recovered positional option condition",
+      "raw": "{{topt|If the player lost the seeds:|Can I have some more orchid seeds?}}"
     },
     {
       "line": 495,

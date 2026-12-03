@@ -8293,8 +8293,8 @@
     "sources": [
       "RSProx recording GardenOfTraquility of live OSRS, revision 243: \"would you... good sir\" (tick 125), \"What I am supposed to be getting again?\" with the list (ticks 163-167), Dantaera's reminder (ticks 2261-2268), cutting the White Tree shoot (tick 2441), Brother Althric after the ring went down the well (ticks 2701-2711), the well mesbox (tick 3018), Bernald's deal (ticks 3358-3360), Alain's [Charm] reply (ticks 3537-3538), Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897), \"so pleased-\" and \"Roald - sorry\" (ticks 7690 and 7694)"
     ],
-    "base_sha256": "543714c2fcbdbd2cf7e7ef2bd78b5b5c3c647e51b82d531a2d6a48deb8989723",
-    "audited_sha256": "7424883fb9340c1c0f9cfb7c605f3167e30c9a9de4626a10492edaf5de844272",
+    "base_sha256": "c65592721157293dc8714b9e94c87867b71db5755a255d7b049480f175683e43",
+    "audited_sha256": "bc788ac19636c77f892816045af1143ee87690d1c13dd4b90d88287c4022d8f7",
     "changes": [
       {
         "path": [
@@ -8489,9 +8489,9 @@
           "Garden of Tranquillity",
           "variants",
           "starting-off-talking-to-queen-ellamaria-again",
-          2,
+          0,
           "options",
-          1,
+          2,
           "steps",
           2
         ],

@@ -241,12 +241,22 @@ def resolve_navigation(record, anchors=None):
                 conditions.append((condition, branch[0], option))
                 end += 1
 
+            trailing = nodes[end] if end < len(nodes) else {}
+            # One guarded option may also lead the menu, the rest being plain `{{topt}}` lines after it with no
+            # `{{tselect}}` of their own (Queen Ellamaria's "Can I have another list?" only while the List is lost).
+            leads = (
+                len(conditions) == 1
+                and len(trailing.get("options", [])) >= 1
+                and not trailing.get("prompt")
+                and not trailing.get("_tselect")
+            )
             if (
-                len(conditions) < 2
+                not conditions
+                or (len(conditions) < 2 and not leads)
                 or end >= len(nodes)
-                or nodes[end].get("type") != "choice"
-                or len(nodes[end].get("options", [])) != 1
-                or nodes[end].get("_anchors")
+                or trailing.get("type") != "choice"
+                or (len(trailing.get("options", [])) != 1 and not leads)
+                or trailing.get("_anchors")
             ):
                 index += 1
                 continue

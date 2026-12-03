@@ -276,49 +276,36 @@
     "starting-off-talking-to-queen-ellamaria-again": [
       {
         "type": "choice",
-        "options": []
-      },
-      {
-        "type": "condition",
-        "text": "If the player does not have a list:",
-        "steps": [
-          {
-            "type": "choice",
-            "options": [
-              {
-                "text": "Can I have another list?",
-                "steps": [
-                  {
-                    "player": "Can I have another list?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Queen Ellamaria",
-                    "text": "Take better care with this one.",
-                    "speaker_ids": [
-                      1390,
-                      11025
-                    ]
-                  },
-                  {
-                    "type": "action",
-                    "action": "receive",
-                    "text": "another List",
-                    "id": "uPDn0-"
-                  },
-                  {
-                    "type": "end"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "id": "cvWn-w"
-      },
-      {
-        "type": "choice",
         "options": [
+          {
+            "text": "Can I have another list?",
+            "steps": [
+              {
+                "player": "Can I have another list?"
+              },
+              {
+                "type": "line",
+                "speaker": "Queen Ellamaria",
+                "text": "Take better care with this one.",
+                "speaker_ids": [
+                  1390,
+                  11025
+                ]
+              },
+              {
+                "type": "action",
+                "action": "receive",
+                "text": "another List",
+                "id": "uPDn0-"
+              },
+              {
+                "type": "end"
+              }
+            ],
+            "id": "Vp3f-P",
+            "condition": "If the player does not have a list:",
+            "condition_id": "cvWn-w"
+          },
           {
             "text": "How am I supposed to move statues all the way here?",
             "steps": [

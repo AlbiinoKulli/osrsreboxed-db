@@ -70,7 +70,7 @@ def spoken(steps):
 
 
 def test_ellamaria_answers_a_player_who_has_the_list():
-    menu = record()["variants"]["starting-off-talking-to-queen-ellamaria-again"][2]
+    menu = record()["variants"]["starting-off-talking-to-queen-ellamaria-again"][0]
     steps = next(
         option["steps"]
         for option in menu["options"]

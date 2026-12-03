@@ -7,40 +7,24 @@
       },
       {
         "type": "choice",
-        "options": []
-      },
-      {
-        "type": "condition",
-        "text": "Before completing Pirate's Treasure:",
-        "steps": [
-          {
-            "type": "choice",
-            "options": [
-              {
-                "text": "I'm looking for Redbeard Frank.",
-                "steps": [
-                  {
-                    "player": "I'm looking for Redbeard Frank."
-                  },
-                  {
-                    "npc": "Redbeard Frank ye say? He be outside. Says he likes the feel of the wind on his cheeks."
-                  },
-                  {
-                    "player": "Thanks."
-                  },
-                  {
-                    "type": "end"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "id": "bvfuyI"
-      },
-      {
-        "type": "choice",
         "options": [
+          {
+            "text": "I'm looking for Redbeard Frank.",
+            "steps": [
+              {
+                "player": "I'm looking for Redbeard Frank."
+              },
+              {
+                "npc": "Redbeard Frank ye say? He be outside. Says he likes the feel of the wind on his cheeks."
+              },
+              {
+                "player": "Thanks."
+              }
+            ],
+            "id": "HicMJS",
+            "condition": "Before completing Pirate's Treasure:",
+            "condition_id": "bvfuyI"
+          },
           {
             "text": "Arrr!",
             "steps": [

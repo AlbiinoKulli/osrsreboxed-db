@@ -8287,5 +8287,202 @@
         "expected": "3d029e1c721623ff1e663c89d56f6c6c454a475830bd03908c70ea1104814082"
       }
     ]
+  },
+  "Garden of Tranquillity": {
+    "reason": "Queen Ellamaria says \"One suggests you learn a little patience.\" where the Wiki transcript has \"One suggest\", and live gives each of the seven palace patches an Inspect line like the two plantpots' one, which the transcript leaves out. The patch lines are added beside the plantpot conditions with their own ids, each ending the talk.",
+    "sources": [
+      "RSProx recording GardenOfTraquility of live OSRS, revision 243: Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897)"
+    ],
+    "base_sha256": "543714c2fcbdbd2cf7e7ef2bd78b5b5c3c647e51b82d531a2d6a48deb8989723",
+    "audited_sha256": "90db3e9bd1e50764f84e32db3eaa846512d92f95d840b88b4a2fbe776ce03abb",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          11,
+          "text"
+        ],
+        "expected": "321ef197838ef7e2712b2dfc43ccdb8c4cc4052d7b45d6114d03d8e5f5c7c279",
+        "value": "One suggests you learn a little patience. These plants should not take long to grow - these patches have been filled with extremely fertile soil that was very expensive to import."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the delphinium patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow delphiniums there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIDel"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the snowdrop patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow snowdrops there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtISnw"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the vine patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow Burthorpe Vine there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIVin"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the white tree patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a White Tree there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtITre"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the pink rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a pink rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsP"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the red rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a red rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsR"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the white rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a white rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsW"
+        }
+      }
+    ]
   }
 }

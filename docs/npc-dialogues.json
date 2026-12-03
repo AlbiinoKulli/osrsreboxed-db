@@ -506649,6 +506649,139 @@
             }
           ],
           "id": "rR0Uxm"
+        },
+        {
+          "type": "condition",
+          "text": "If the player inspects the delphinium patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow delphiniums there.",
+              "speaker_ids": [
+                1390,
+                11025
+              ]
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIDel"
+        },
+        {
+          "type": "condition",
+          "text": "If the player inspects the snowdrop patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow snowdrops there.",
+              "speaker_ids": [
+                1390,
+                11025
+              ]
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtISnw"
+        },
+        {
+          "type": "condition",
+          "text": "If the player inspects the vine patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow Burthorpe Vine there.",
+              "speaker_ids": [
+                1390,
+                11025
+              ]
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIVin"
+        },
+        {
+          "type": "condition",
+          "text": "If the player inspects the white tree patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a White Tree there.",
+              "speaker_ids": [
+                1390,
+                11025
+              ]
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtITre"
+        },
+        {
+          "type": "condition",
+          "text": "If the player inspects the pink rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a pink rosebush there.",
+              "speaker_ids": [
+                1390,
+                11025
+              ]
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsP"
+        },
+        {
+          "type": "condition",
+          "text": "If the player inspects the red rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a red rosebush there.",
+              "speaker_ids": [
+                1390,
+                11025
+              ]
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsR"
+        },
+        {
+          "type": "condition",
+          "text": "If the player inspects the white rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a white rosebush there.",
+              "speaker_ids": [
+                1390,
+                11025
+              ]
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsW"
         }
       ],
       "starting-off-reading-the-list": [
@@ -529254,7 +529387,7 @@
         {
           "type": "line",
           "speaker": "Ellamaria",
-          "text": "One suggest you learn a little patience. These plants should not take long to grow - these patches have been filled with extremely fertile soil that was very expensive to import.",
+          "text": "One suggests you learn a little patience. These plants should not take long to grow - these patches have been filled with extremely fertile soil that was very expensive to import.",
           "speaker_ids": [
             1390,
             11025

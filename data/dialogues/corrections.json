@@ -8291,10 +8291,10 @@
   "Garden of Tranquillity": {
     "reason": "Live differs from the Wiki transcript in these places, all added here: Queen Ellamaria says \"One suggests\" where the transcript has \"One suggest\"; each of the seven palace patches has an Inspect line like the two plantpots' one; she answers a player who still has the list; Bernald answers \"I accept the deal.\"; Dantaera reminds a player who agreed to take the White Tree's cutting but has not cut it; Brother Althric follows his seeds line with the well warning; Alain says \"weak-minded\" while the player's line keeps \"weak- minded\"; and five recorded lines use live's punctuation (\"would you...\", \"...and you retrieve\", and hyphens where the transcript has en dashes). New conditions carry their own ids and end the talk where live closes it.",
     "sources": [
-      "RSProx recording GardenOfTraquility of live OSRS, revision 243: \"would you... good sir\" (tick 125), \"What I am supposed to be getting again?\" with the list (ticks 163-167), Dantaera's reminder (ticks 2261-2268), cutting the White Tree shoot (tick 2441), Brother Althric after the ring went down the well (ticks 2701-2711), the well mesbox (tick 3018), Bernald's deal (ticks 3358-3360), Alain's [Charm] reply (ticks 3537-3538), Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897), \"so pleased-\" and \"Roald - sorry\" (ticks 7690 and 7694)"
+      "RSProx recording GardenOfTraquility of live OSRS, revision 243: \"would you... good sir\" (tick 125), \"What I am supposed to be getting again?\" with the list (ticks 163-167), Dantaera's reminder (ticks 2261-2268), cutting the White Tree shoot (tick 2441), Brother Althric after the ring went down the well (ticks 2701-2711), the well mesbox (tick 3018), Bernald's deal (ticks 3358-3360), Alain's [Charm] reply (ticks 3537-3538), Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897), \"so pleased-\" and \"Roald - sorry\" (ticks 7690 and 7694), Lyra's \"Whatever you've done, I'm sure you had just cause.\" and \"*Yawn* Could you get to the point please?\" spoken by the player, and her \"this much I will say - that\" (ticks 1191-1195); the deal menus shown again after Elstan's, Lyra's and Kragen's Charm refusals (ticks 908, 1316, 1755), King Roald's \"Not really.\" in his first menu (7733-7736) and \"I thought you were going.\" after \"Get out of my castle!\" (7807-7812)"
     ],
-    "base_sha256": "c65592721157293dc8714b9e94c87867b71db5755a255d7b049480f175683e43",
-    "audited_sha256": "bc788ac19636c77f892816045af1143ee87690d1c13dd4b90d88287c4022d8f7",
+    "base_sha256": "1e52f77597f6768498df4cc909f25638de0ec051a36f6e61473a0537e00b824d",
+    "audited_sha256": "0ad9f353eb68d7e42f416165a3cceb1b21822010bf2c4d193749e02c33511642",
     "changes": [
       {
         "path": [
@@ -8733,6 +8733,504 @@
         ],
         "expected": "823c972f0fce2a5cc55d326197d4a612a4baabb1732514f5d27e761352aa0dd4",
         "value": "Oh, you want me to go and get Roald - sorry ... King Roald ... and bring him here. Fair enough, wait here then, I'll be back in a mo."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "5f2bc7426bc3866e46b58342d3ae010b43f95721d402ad558aff81f9d5f9200b",
+        "value": "You say this, but you know nothing of my crimes. I cannot tell you all, but this much I will say - that being allowed to exist in this land is a privilege that must be paid for, and the cost is dear."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          1,
+          "options",
+          0,
+          "steps",
+          0
+        ],
+        "expected": "7c99f653ba278c3ddd4239e3b9b2306fc8175d7a8185cbb6456bcecfd766a97b",
+        "insert": {
+          "player": "*Yawn* Could you get to the point please?"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          0
+        ],
+        "expected": "9a263686a2f76670126cb39d1f2035a3b42b39553bfb813059c84aa13e5e3c01",
+        "insert": {
+          "player": "Whatever you've done, I'm sure you had just cause."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-elstan",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          10,
+          "options",
+          2,
+          "steps",
+          2,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          1,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          4,
+          "options",
+          2,
+          "steps",
+          2,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-kragen",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          6,
+          "options",
+          2,
+          "steps",
+          5,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          4
+        ],
+        "expected": "a784f7f9fe6072a86480d55509afe2237d709a0be34911bf83b48125dd24b42c"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          1
+        ],
+        "expected": null,
+        "insert": {
+          "text": "Not really.",
+          "steps": [
+            {
+              "player": "Not really."
+            },
+            {
+              "type": "line",
+              "speaker": "King Roald",
+              "text": "You will have to excuse me then. I am very busy as I have a kingdom to run!"
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          27
+        ],
+        "expected": "773e787fc7cfc2b5cdb9b5aa14f4539db15ec18f5012a6514c6e14cc84da25fe"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          28
+        ],
+        "expected": "913b6301ee9314c0d61c07e9a98bb480cd64f501d8fb731a1fa5698acc92f090"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          29
+        ],
+        "expected": "baa2ebd9de86b1a392549dbaa01f275b9c01b50ca27c6c2a0cf0e4e6d4caa6d2"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          30
+        ],
+        "expected": "5dbab7ac0030af080e36e569f890e7845ed439882f5ff2a6aa383a0a987af100"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          31
+        ],
+        "expected": "35c34c814a032c4d58bbe6334b05f3faaa751c21c06734eef2d51cad515c3fa4"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "I thought you were going."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "player": "I was until you spoke to me again."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "I'm sorry, I'll stop speaking to you then."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "player": "See you around."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "Yes, see you later."
+        }
       }
     ]
   }

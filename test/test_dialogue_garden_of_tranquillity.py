@@ -175,3 +175,71 @@ def test_recorded_lines_use_live_punctuation():
     assert roald[3] == (
         "Oh, you want me to go and get Roald - sorry ... King Roald ... and bring him here. Fair enough, wait here then, I'll be back in a mo."
     )
+
+
+def option(steps, text):
+    """The first option with `text` anywhere under `steps`."""
+    stack = list(steps)
+    while stack:
+        node = stack.pop(0)
+        if not isinstance(node, dict):
+            continue
+        for entry in node.get("options", []):
+            if entry.get("text") == text:
+                return entry
+            stack.extend(entry.get("steps", []))
+        stack.extend(node.get("steps", []))
+    raise AssertionError(text)
+
+
+def test_condition_first_options_keep_their_text_and_condition():
+    variants = record()["variants"]
+    marigolds = variants["talking-to-elstan-talking-to-elstan-again"][0]["options"][0]
+    assert (marigolds["text"], marigolds["condition"]) == (
+        "I have those marigolds for you.",
+        "If the player has marigolds:",
+    )
+    orchids = option(variants["talking-to-lyra-subsequent-dialogue-with-lyra"], "Can I have some more orchid seeds?")
+    assert orchids["condition"] == "If the player lost the seeds:"
+
+
+def test_lyra_player_speaks_her_charm_lines_with_the_recorded_dash():
+    lyra = record()["variants"]["talking-to-lyra"]
+    just = option(lyra, "[Charm] Whatever you've done, I'm sure you had just cause.")
+    assert just["steps"][0] == {"player": "Whatever you've done, I'm sure you had just cause."}
+    assert "this much I will say - that" in just["steps"][1]["text"]
+    yawn = option(lyra, "*Yawn* Could you get to the point please?")
+    assert yawn["steps"][0] == {"player": "*Yawn* Could you get to the point please?"}
+
+
+def test_charm_refusals_show_the_deal_menu_again():
+    variants = record()["variants"]
+    for variant, text in (
+        ("talking-to-elstan", "[Charm] Are you sure you don't just want to give me the seeds now?"),
+        ("talking-to-lyra", "[Charm] Oh for Saradomin's sake, just give me the seeds!"),
+        ("talking-to-kragen", "[Charm] Aarrrrrghhhh! I hate cabbages!!!! Give me the seeds!!!!!"),
+    ):
+        jump = option(variants[variant], text)["steps"][-1]
+        assert (jump["type"], jump["reference"]) == ("jump", "other"), variant
+
+
+def test_king_roald_menu_and_lines_as_recorded():
+    steps = record()["variants"]["talking-to-king-roald"]
+    menu = steps[2]
+    assert [entry["text"] for entry in menu["options"]] == ["Would you like to follow me for a minute?", "Not really."]
+    follow = menu["options"][0]["steps"]
+    assert not any(node.get("type") == "choice" for node in follow[3:])
+    argued = spoken(follow[2]["steps"])
+    assert argued[-3:] == ["See you around.", "Yes, see you later.", "end"]
+    assert "I thought you were going." not in argued
+    quit_ = option(steps, "That's it - I've had it with royalty.")
+    assert spoken(quit_["steps"]) == [
+        "That's it - I've had it with royalty.",
+        "And I've had enough of peasantry! Get out of my castle!",
+        "I thought you were going.",
+        "I was until you spoke to me again.",
+        "I'm sorry, I'll stop speaking to you then.",
+        "See you around.",
+        "Yes, see you later.",
+        "end",
+    ]

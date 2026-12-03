@@ -264,6 +264,21 @@ def parse_step(raw, issues, line):
                         raw=raw,
                     )
                 )
+            elif (
+                "cond" not in args
+                and args.get("2")
+                and re.fullmatch(r"(?:If|When|Before|After|Unless|While)\b.*:", text)
+            ):
+                # The condition written first without `cond=` (Elstan's "I have those marigolds for you." only
+                # while the player has them, in Transcript:Garden of Tranquillity).
+                node.update(text=args["2"], condition=text)
+                issues.append(
+                    dict(
+                        line=line,
+                        reason="Recovered positional option condition",
+                        raw=raw,
+                    )
+                )
             if "cond" in args:
                 node["condition"] = args["cond"]
             if args.get("quest", "").casefold() == "no":

@@ -62998,27 +62998,32 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 80,
+      "line": 70,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
+    },
+    {
+      "line": 91,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 135,
+      "line": 146,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 137,
+      "line": 148,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 245,
+      "line": 256,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 273,
+      "line": 284,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     }

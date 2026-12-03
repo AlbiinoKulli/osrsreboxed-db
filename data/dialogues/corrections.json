@@ -8289,12 +8289,12 @@
     ]
   },
   "Garden of Tranquillity": {
-    "reason": "Queen Ellamaria says \"One suggests you learn a little patience.\" where the Wiki transcript has \"One suggest\", and live gives each of the seven palace patches an Inspect line like the two plantpots' one, which the transcript leaves out. The patch lines are added beside the plantpot conditions with their own ids, each ending the talk.",
+    "reason": "Live differs from the Wiki transcript in these places, all added here: Queen Ellamaria says \"One suggests\" where the transcript has \"One suggest\"; each of the seven palace patches has an Inspect line like the two plantpots' one; she answers a player who still has the list; Bernald answers \"I accept the deal.\"; Dantaera reminds a player who agreed to take the White Tree's cutting but has not cut it; Brother Althric follows his seeds line with the well warning; Alain says \"weak-minded\" while the player's line keeps \"weak- minded\"; and five recorded lines use live's punctuation (\"would you...\", \"...and you retrieve\", and hyphens where the transcript has en dashes). New conditions carry their own ids and end the talk where live closes it.",
     "sources": [
-      "RSProx recording GardenOfTraquility of live OSRS, revision 243: Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897)"
+      "RSProx recording GardenOfTraquility of live OSRS, revision 243: \"would you... good sir\" (tick 125), \"What I am supposed to be getting again?\" with the list (ticks 163-167), Dantaera's reminder (ticks 2261-2268), cutting the White Tree shoot (tick 2441), Brother Althric after the ring went down the well (ticks 2701-2711), the well mesbox (tick 3018), Bernald's deal (ticks 3358-3360), Alain's [Charm] reply (ticks 3537-3538), Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897), \"so pleased-\" and \"Roald - sorry\" (ticks 7690 and 7694)"
     ],
     "base_sha256": "543714c2fcbdbd2cf7e7ef2bd78b5b5c3c647e51b82d531a2d6a48deb8989723",
-    "audited_sha256": "90db3e9bd1e50764f84e32db3eaa846512d92f95d840b88b4a2fbe776ce03abb",
+    "audited_sha256": "7424883fb9340c1c0f9cfb7c605f3167e30c9a9de4626a10492edaf5de844272",
     "changes": [
       {
         "path": [
@@ -8482,6 +8482,257 @@
           ],
           "id": "gtIRsW"
         }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-talking-to-queen-ellamaria-again",
+          2,
+          "options",
+          1,
+          "steps",
+          2
+        ],
+        "expected": "239cfeed8ef75a96e2b6c5e2245bd3da8b32ae163180c231fce7d59354b7a227",
+        "insert": {
+          "type": "condition",
+          "text": "If the player has the list:",
+          "steps": [
+            {
+              "player": "Err ... yes I do have a list..."
+            },
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "Well read it then! That should tell you everything you need to know!!"
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtHasL"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-bernald",
+          10,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "I accept the deal."
+          },
+          {
+            "type": "line",
+            "speaker": "Bernald",
+            "text": "Oh thank you! Please speak to me again when you have cured the vines for me, and hence saved my livelihood."
+          },
+          {
+            "type": "end"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-dantaera-getting-the-white-tree-shoot-talking-to-dantaera-again",
+          0
+        ],
+        "expected": "4918416701bf8e3c08fbd9f17708e12af2e3f8f7319b629c817ceff700a83c26",
+        "insert": {
+          "type": "condition",
+          "text": "If the player has agreed to take the White Tree's cutting and has not cut the shoot yet:",
+          "steps": [
+            {
+              "player": "Can you remind me what we agreed about the White Tree?"
+            },
+            {
+              "type": "line",
+              "speaker": "Dantaera",
+              "text": "The last of the White Trees stands dying atop Ice Mountain. I would greatly desire that you take her last cutting - although she is then certain to die - and cultivate her offspring."
+            },
+            {
+              "player": "Oh yes, that was it. Off to Ice mountain then, I suppose."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtDRem"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "player": "I threw it down the Edgeville well like you told me."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Brother Althric",
+          "text": "That is good. Although it could always be regained by someone using an implement long enough to reach the bottom of the well, something with a hook on the end to catch the ring with."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Brother Althric",
+          "text": "I hope I haven't put any ideas into your head."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "player": "Oh no, I definitely wouldn't try something like that..."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-alain",
+          0,
+          "options",
+          0,
+          "steps",
+          8,
+          "options",
+          1,
+          "steps",
+          3,
+          "text"
+        ],
+        "expected": "b96092e9c8f7ddb7fc0d9f674fd417e0d429ec8e19d6de090f37a6ecd7d72c6b",
+        "value": "You, [player name], are the one who must be weak-minded, if you consider using such a dreadful weapon. Beware - it may one day be your downfall."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-talking-to-ellamaria",
+          15,
+          "steps",
+          2,
+          "text"
+        ],
+        "expected": "c44bdf5890777e11090ca6c13300a4e98b8e2c813ffe4fa92a07e753928a5c36",
+        "value": "Oh, what I have to deal with these days - to think this is what being a Queen has become. Very well then: would you... good sir help me with a little project of mine?"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-dantaera-getting-the-white-tree-shoot",
+          0,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "a30b04072740aec0e1cd21ca801427d8423daabcdb33a70e3ac7f9b19a14ccb3",
+        "value": "Here is the shoot that Dantaera spoke of. Everything she told me is true - this tree will die once I cut this shoot. Well, here goes..."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-the-edgeville-well",
+          4,
+          "steps",
+          4,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "0d1b9efb491cdcf257d897bb6536cc64db7b0195aa5d53e1b6780cc584652033",
+        "value": "...and you retrieve the Ring of Charos."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          12,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "6182ac1414327c1512f15e9fbbe4b2324e1a532ba85e2fe1d8f481f04d456347",
+        "value": "Oh yes, very nice, if a little yobbish. Rollie will be so pleased-"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          12,
+          "steps",
+          3,
+          "player"
+        ],
+        "expected": "823c972f0fce2a5cc55d326197d4a612a4baabb1732514f5d27e761352aa0dd4",
+        "value": "Oh, you want me to go and get Roald - sorry ... King Roald ... and bring him here. Fair enough, wait here then, I'll be back in a mo."
       }
     ]
   }

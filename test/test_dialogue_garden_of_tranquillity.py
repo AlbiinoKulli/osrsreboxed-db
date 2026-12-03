@@ -63,3 +63,115 @@ def test_each_palace_patch_has_its_inspect_line():
             line,
         )
         assert end == {"type": "end"}
+
+
+def spoken(steps):
+    return [step.get("player", step.get("text", step.get("type"))) for step in steps]
+
+
+def test_ellamaria_answers_a_player_who_has_the_list():
+    menu = record()["variants"]["starting-off-talking-to-queen-ellamaria-again"][2]
+    steps = next(
+        option["steps"]
+        for option in menu["options"]
+        if option["text"] == "What I am supposed to be getting again?"
+    )
+    has_list, lost_list = steps[2], steps[3]
+    assert (has_list["id"], has_list["type"]) == ("gtHasL", "condition")
+    assert spoken(has_list["steps"]) == [
+        "Err ... yes I do have a list...",
+        "Well read it then! That should tell you everything you need to know!!",
+        "end",
+    ]
+    assert lost_list["id"] == "CEvbLN"
+
+
+def test_bernald_answers_the_accepted_deal():
+    found = []
+
+    def visit(value):
+        if isinstance(value, dict):
+            if value.get("text") == "I accept the deal." and "steps" in value:
+                found.append(value["steps"])
+            for child in value.values():
+                visit(child)
+        elif isinstance(value, list):
+            for child in value:
+                visit(child)
+
+    visit(record()["variants"]["talking-to-bernald"])
+    assert [spoken(steps) for steps in found] == [
+        [
+            "I accept the deal.",
+            "Oh thank you! Please speak to me again when you have cured the vines for me, and hence saved my livelihood.",
+            "end",
+        ]
+    ]
+
+
+def test_dantaera_reminds_a_player_of_the_white_tree():
+    first = record()["variants"][
+        "talking-to-dantaera-getting-the-white-tree-shoot-talking-to-dantaera-again"
+    ][0]
+    assert (first["id"], first["type"]) == ("gtDRem", "condition")
+    assert spoken(first["steps"]) == [
+        "Can you remind me what we agreed about the White Tree?",
+        "The last of the White Trees stands dying atop Ice Mountain. I would greatly desire that you take her last cutting - although she is then certain to die - and cultivate her offspring.",
+        "Oh yes, that was it. Off to Ice mountain then, I suppose.",
+        "end",
+    ]
+    assert first["steps"][1]["speaker"] == "Dantaera"
+
+
+def test_althric_warns_about_the_well():
+    condition = record()["variants"][
+        "talking-to-brother-althric-talking-to-brother-althric-again"
+    ][2]
+    assert condition["id"] == "Ks4RFG"
+    assert spoken(condition["steps"])[2:] == [
+        "Ah, I sense that you speak so without the use of the evil power you carried before. That is good. As you have taken the road back towards the light, you may take any seeds that you wish.",
+        "I threw it down the Edgeville well like you told me.",
+        "That is good. Although it could always be regained by someone using an implement long enough to reach the bottom of the well, something with a hook on the end to catch the ring with.",
+        "I hope I haven't put any ideas into your head.",
+        "Oh no, I definitely wouldn't try something like that...",
+    ]
+
+
+def test_alain_says_weak_minded_without_the_space():
+    lines = list(texts(record()["variants"]["talking-to-alain"]))
+    assert (
+        "You, [player name], are the one who must be weak-minded, if you consider using such a dreadful weapon. Beware - it may one day be your downfall."
+        in lines
+    )
+    assert not any(line.startswith("You, [player name]") and "weak- minded" in line for line in lines)
+    players = []
+
+    def visit(value):
+        if isinstance(value, dict):
+            if "player" in value:
+                players.append(value["player"])
+            for child in value.values():
+                visit(child)
+        elif isinstance(value, list):
+            for child in value:
+                visit(child)
+
+    visit(record()["variants"]["talking-to-alain"])
+    assert "Oh, sorry. I forgot that it only works on the weak- minded." in players
+
+
+def test_recorded_lines_use_live_punctuation():
+    variants = record()["variants"]
+    assert spoken(variants["starting-off-talking-to-ellamaria"][15]["steps"])[2].endswith(
+        "Very well then: would you... good sir help me with a little project of mine?"
+    )
+    assert spoken(variants["talking-to-dantaera-getting-the-white-tree-shoot"][0]["steps"])[0] == (
+        "Here is the shoot that Dantaera spoke of. Everything she told me is true - this tree will die once I cut this shoot. Well, here goes..."
+    )
+    well = variants["talking-to-brother-althric-the-edgeville-well"][4]["steps"][4]
+    assert well["steps"][0]["text"] == "...and you retrieve the Ring of Charos."
+    roald = spoken(variants["planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds"][12]["steps"])
+    assert roald[0] == "Oh yes, very nice, if a little yobbish. Rollie will be so pleased-"
+    assert roald[3] == (
+        "Oh, you want me to go and get Roald - sorry ... King Roald ... and bring him here. Fair enough, wait here then, I'll be back in a mo."
+    )

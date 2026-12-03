@@ -1081,7 +1081,9 @@ def test_one_guarded_option_leading_a_menu_joins_the_options_after_it():
     """A `{{tselect}}`, one `{{tcond}}` guarding a single `{{topt}}`, then the menu's other `{{topt}}` lines is one
     menu (Queen Ellamaria's "Can I have another list?" only while the List is lost; live showed it with the other
     three options, RSProx recording GardenOfTraquility, revision 243, tick 6191)."""
-    pages = json.loads((config.DATA_PATH / "dialogues" / "quest-pages.json").read_text())
+    pages = json.loads(
+        (config.DATA_PATH / "dialogues" / "quest-pages.json").read_text()
+    )
     page = pages["Transcript:Garden of Tranquillity"]
     name = "Garden of Tranquillity"
     value = record(name, page["wikitext"])

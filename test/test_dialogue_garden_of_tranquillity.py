@@ -143,7 +143,10 @@ def test_alain_says_weak_minded_without_the_space():
         "You, [player name], are the one who must be weak-minded, if you consider using such a dreadful weapon. Beware - it may one day be your downfall."
         in lines
     )
-    assert not any(line.startswith("You, [player name]") and "weak- minded" in line for line in lines)
+    assert not any(
+        line.startswith("You, [player name]") and "weak- minded" in line
+        for line in lines
+    )
     players = []
 
     def visit(value):
@@ -162,16 +165,26 @@ def test_alain_says_weak_minded_without_the_space():
 
 def test_recorded_lines_use_live_punctuation():
     variants = record()["variants"]
-    assert spoken(variants["starting-off-talking-to-ellamaria"][15]["steps"])[2].endswith(
+    assert spoken(variants["starting-off-talking-to-ellamaria"][15]["steps"])[
+        2
+    ].endswith(
         "Very well then: would you... good sir help me with a little project of mine?"
     )
-    assert spoken(variants["talking-to-dantaera-getting-the-white-tree-shoot"][0]["steps"])[0] == (
+    assert spoken(
+        variants["talking-to-dantaera-getting-the-white-tree-shoot"][0]["steps"]
+    )[0] == (
         "Here is the shoot that Dantaera spoke of. Everything she told me is true - this tree will die once I cut this shoot. Well, here goes..."
     )
     well = variants["talking-to-brother-althric-the-edgeville-well"][4]["steps"][4]
     assert well["steps"][0]["text"] == "...and you retrieve the Ring of Charos."
-    roald = spoken(variants["planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds"][12]["steps"])
-    assert roald[0] == "Oh yes, very nice, if a little yobbish. Rollie will be so pleased-"
+    roald = spoken(
+        variants["planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds"][
+            12
+        ]["steps"]
+    )
+    assert (
+        roald[0] == "Oh yes, very nice, if a little yobbish. Rollie will be so pleased-"
+    )
     assert roald[3] == (
         "Oh, you want me to go and get Roald - sorry ... King Roald ... and bring him here. Fair enough, wait here then, I'll be back in a mo."
     )
@@ -199,14 +212,19 @@ def test_condition_first_options_keep_their_text_and_condition():
         "I have those marigolds for you.",
         "If the player has marigolds:",
     )
-    orchids = option(variants["talking-to-lyra-subsequent-dialogue-with-lyra"], "Can I have some more orchid seeds?")
+    orchids = option(
+        variants["talking-to-lyra-subsequent-dialogue-with-lyra"],
+        "Can I have some more orchid seeds?",
+    )
     assert orchids["condition"] == "If the player lost the seeds:"
 
 
 def test_lyra_player_speaks_her_charm_lines_with_the_recorded_dash():
     lyra = record()["variants"]["talking-to-lyra"]
     just = option(lyra, "[Charm] Whatever you've done, I'm sure you had just cause.")
-    assert just["steps"][0] == {"player": "Whatever you've done, I'm sure you had just cause."}
+    assert just["steps"][0] == {
+        "player": "Whatever you've done, I'm sure you had just cause."
+    }
     assert "this much I will say - that" in just["steps"][1]["text"]
     yawn = option(lyra, "*Yawn* Could you get to the point please?")
     assert yawn["steps"][0] == {"player": "*Yawn* Could you get to the point please?"}
@@ -215,9 +233,15 @@ def test_lyra_player_speaks_her_charm_lines_with_the_recorded_dash():
 def test_charm_refusals_show_the_deal_menu_again():
     variants = record()["variants"]
     for variant, text in (
-        ("talking-to-elstan", "[Charm] Are you sure you don't just want to give me the seeds now?"),
+        (
+            "talking-to-elstan",
+            "[Charm] Are you sure you don't just want to give me the seeds now?",
+        ),
         ("talking-to-lyra", "[Charm] Oh for Saradomin's sake, just give me the seeds!"),
-        ("talking-to-kragen", "[Charm] Aarrrrrghhhh! I hate cabbages!!!! Give me the seeds!!!!!"),
+        (
+            "talking-to-kragen",
+            "[Charm] Aarrrrrghhhh! I hate cabbages!!!! Give me the seeds!!!!!",
+        ),
     ):
         jump = option(variants[variant], text)["steps"][-1]
         assert (jump["type"], jump["reference"]) == ("jump", "other"), variant
@@ -226,7 +250,10 @@ def test_charm_refusals_show_the_deal_menu_again():
 def test_king_roald_menu_and_lines_as_recorded():
     steps = record()["variants"]["talking-to-king-roald"]
     menu = steps[2]
-    assert [entry["text"] for entry in menu["options"]] == ["Would you like to follow me for a minute?", "Not really."]
+    assert [entry["text"] for entry in menu["options"]] == [
+        "Would you like to follow me for a minute?",
+        "Not really.",
+    ]
     follow = menu["options"][0]["steps"]
     assert not any(node.get("type") == "choice" for node in follow[3:])
     argued = spoken(follow[2]["steps"])

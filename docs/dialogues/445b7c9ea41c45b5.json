@@ -182,7 +182,63 @@
                 "prompt": "Trade venator teeth for dragon arrowtips and dart tips?",
                 "options": [
                   {
-                    "text": "Yes"
+                    "text": "Yes",
+                    "steps": [
+                      {
+                        "type": "condition",
+                        "text": "If the player has at least one venator tooth:",
+                        "steps": [
+                          {
+                            "type": "message",
+                            "text": "You trade some venator fangs in for [number] dragon arrowtips.",
+                            "id": "tQCjOh"
+                          },
+                          {
+                            "type": "jump",
+                            "reference": "other",
+                            "id": "OaAYUm"
+                          }
+                        ],
+                        "id": "d8iQd4"
+                      },
+                      {
+                        "type": "condition",
+                        "text": "If the player has at least one venator fang:",
+                        "steps": [
+                          {
+                            "type": "message",
+                            "text": "You trade some venator teeth in for [number] dragon dart tips.",
+                            "id": "1FY4YT"
+                          },
+                          {
+                            "type": "jump",
+                            "reference": "other",
+                            "id": "VSkH_e"
+                          }
+                        ],
+                        "id": "zx5ZAJ"
+                      },
+                      {
+                        "type": "condition",
+                        "text": "If the player has at least one venator tooth and one venator fang:",
+                        "steps": [
+                          {
+                            "type": "message",
+                            "text": "You trade some venator teeth in for [number] dragon arrowtips and [number] dragon dart tips.",
+                            "id": "d-FPmp"
+                          },
+                          {
+                            "type": "jump",
+                            "reference": "other",
+                            "id": "eCmedO"
+                          }
+                        ],
+                        "id": "zIXhGf"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "No"
                   }
                 ]
               },
@@ -236,65 +292,6 @@
                   }
                 ],
                 "id": "ZcgYHO"
-              },
-              {
-                "type": "choice",
-                "options": [
-                  {
-                    "text": "No"
-                  }
-                ]
-              },
-              {
-                "type": "condition",
-                "text": "If the player has at least one venator tooth:",
-                "steps": [
-                  {
-                    "type": "message",
-                    "text": "You trade some venator fangs in for [number] dragon arrowtips.",
-                    "id": "2rVYaP"
-                  },
-                  {
-                    "type": "jump",
-                    "reference": "other",
-                    "id": "f4eQRl"
-                  }
-                ],
-                "id": "njoxHd"
-              },
-              {
-                "type": "condition",
-                "text": "If the player has at least one venator fang:",
-                "steps": [
-                  {
-                    "type": "message",
-                    "text": "You trade some venator teeth in for [number] dragon dart tips.",
-                    "id": "RK58dt"
-                  },
-                  {
-                    "type": "jump",
-                    "reference": "other",
-                    "id": "9LiAhs"
-                  }
-                ],
-                "id": "sfXTFR"
-              },
-              {
-                "type": "condition",
-                "text": "If the player has at least one venator tooth and one venator fang:",
-                "steps": [
-                  {
-                    "type": "message",
-                    "text": "You trade some venator teeth in for [number] dragon arrowtips and [number] dragon dart tips.",
-                    "id": "otw34e"
-                  },
-                  {
-                    "type": "jump",
-                    "reference": "other",
-                    "id": "v-U7fX"
-                  }
-                ],
-                "id": "WOCZJX"
               }
             ]
           },

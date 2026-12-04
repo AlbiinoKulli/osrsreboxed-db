@@ -1,6 +1,8 @@
 """Structural source navigation: labels, menus, sections and complement conditions."""
 
 import copy
+import json
+from pathlib import Path
 
 import pytest
 
@@ -565,6 +567,175 @@ def test_lone_player_condition_option_is_a_condition():
         "I'm sorry, but I can't do that right now."
     )
     assert steps[-1]["text"] == "Continues with shop dialogue."
+
+
+def test_post_option_condition_stays_with_its_option_in_one_menu():
+    """Wise Old Man's tcond between two topts follows the option, not a second menu."""
+    value = record(
+        "Wise Old Man",
+        """==Subsequent dialogue==
+* '''Wise Old Man:''' Greetings.
+* {{tselect|Select an option}}
+* {{topt|Can I get another hood for my Quest Point Cape?}}
+** '''Player:''' Can I get another hood for my Quest Point Cape?
+** {{tbox|The Wise Old Man hands you a free hood.}}
+* {{tcond|If the player has no inventory space:}}
+** '''Wise Old Man:''' You don't appear to have enough space in your inventory.
+** {{tact|above}}
+* {{topt|Can I buy a Quest Point Cape, please?}}
+** '''Player:''' Can I buy a Quest Point Cape, please?
+* {{topt|More...}}
+** {{topt|Could you check my items for junk, please?}}
+""",
+    )
+    steps = value["variants"]["subsequent-dialogue"]
+    menus = [step for step in steps if step.get("type") == "choice"]
+    assert len(menus) == 1
+    assert [option["text"] for option in menus[0]["options"]] == [
+        "Can I get another hood for my Quest Point Cape?",
+        "Can I buy a Quest Point Cape, please?",
+        "More...",
+    ]
+    hood = menus[0]["options"][0]
+    conditions = [step for step in hood["steps"] if step.get("type") == "condition"]
+    assert [condition["text"] for condition in conditions] == [
+        "If the player has no inventory space:"
+    ]
+    assert follow(value, conditions[0]["steps"])[0]["npc"].startswith(
+        "You don't appear"
+    )
+    more = menus[0]["options"][2]
+    more_menu = next(step for step in more["steps"] if step.get("type") == "choice")
+    assert [option["text"] for option in more_menu["options"]] == [
+        "Could you check my items for junk, please?"
+    ]
+
+
+def test_wise_old_man_cached_transcript_keeps_one_cape_menu():
+    """The real cached page, not just the synthetic shape, produces one cape menu."""
+    pages = json.loads(
+        Path("data/dialogues/wiki-pages.json").read_text(encoding="utf-8")
+    )
+    value = record("Wise Old Man", pages["Transcript:Wise Old Man"]["wikitext"])
+    steps = value["variants"]["standard-dialogue-subsequent-dialogue"]
+    menus = [step for step in steps if step.get("type") == "choice"]
+    assert len(menus) == 1
+    assert [option["text"] for option in menus[0]["options"]] == [
+        "Can I get another hood for my Quest Point Cape?",
+        "Can I buy a Quest Point Cape, please?",
+        "More...",
+    ]
+    hood = menus[0]["options"][0]
+    assert hood["steps"][-1]["type"] == "condition"
+    assert hood["steps"][-1]["text"] == "If the player has no inventory space:"
+    more = menus[0]["options"][2]
+    more_menu = next(step for step in more["steps"] if step.get("type") == "choice")
+    assert [option["text"] for option in more_menu["options"]] == [
+        "Is there anything I can do for you?",
+        "What did you ask me to do?",
+        "Could you check my items for junk, please?",
+        "I'd just like to ask you something.",
+    ]
+
+
+def test_empty_condition_before_an_option_stays_a_gate():
+    """An empty tcond before a sibling option gates it; it is not the last option's check."""
+    value = record(
+        "Skully",
+        """==Standard dialogue==
+* '''Skully:''' Eyup.
+* {{tselect|Select an Option}}
+* {{topt|How does the chest work?}}
+** '''Skully:''' Well, you know how...
+* {{tcond|If the player has not bought loot keys access yet:}}
+* {{topt|Can I have access to the chest?}}
+** '''Player:''' Can I have access to the chest?
+""",
+    )
+    steps = value["variants"]["standard-dialogue"]
+    assert steps[1]["type"] == "choice"
+    assert [option["text"] for option in steps[1]["options"]] == [
+        "How does the chest work?"
+    ]
+    assert steps[2]["type"] == "condition"
+    assert steps[2]["text"] == "If the player has not bought loot keys access yet:"
+    assert steps[3]["type"] == "choice"
+    assert [option["text"] for option in steps[3]["options"]] == [
+        "Can I have access to the chest?"
+    ]
+
+
+def test_one_option_menu_before_a_gating_condition_stays_separate():
+    """Reldo's condition holds the next option, so it gates it rather than following the first."""
+    value = record(
+        "Reldo",
+        """==Before Shield of Arrav is started==
+* {{tselect|Select an Option}}
+* {{topt|I'm in search of a quest.}}
+** '''Player:''' I'm in search of a quest.
+* {{tcond|If the player has a message for him:}}
+** {{topt|The Wise Old Man of Draynor Village sent you this message.}}
+*** '''Player:''' The Wise Old Man of Draynor Village sent you this message.
+* {{topt|Do you have anything to trade?}}
+** '''Player:''' Do you have anything to trade?
+""",
+    )
+    steps = value["variants"]["before-shield-of-arrav-is-started"]
+    assert steps[0]["type"] == "choice"
+    assert [option["text"] for option in steps[0]["options"]] == [
+        "I'm in search of a quest."
+    ]
+    assert steps[1]["type"] == "condition"
+    assert steps[1]["text"] == "If the player has a message for him:"
+    assert steps[1]["steps"][0]["type"] == "choice"
+    assert steps[2]["type"] == "choice"
+
+
+def test_holy_grail_cached_transcript_keeps_one_percival_menu():
+    """The real cached page rejoin: the whistle checks stay under "Come with me"."""
+    pages = json.loads(
+        Path("data/dialogues/quest-pages.json").read_text(encoding="utf-8")
+    )
+    value = record("Holy Grail", pages["Transcript:Holy Grail"]["wikitext"])
+    steps = value["variants"]["talking-to-sir-percival"]
+    menus = [step for step in steps if step.get("type") == "choice"]
+    assert len(menus) == 1
+    assert [option["text"] for option in menus[0]["options"]] == [
+        "How did you end up in a sack?",
+        "Come with me, I shall make you a king.",
+        "Your father wishes to speak to you.",
+    ]
+    come = menus[0]["options"][1]
+    conditions = [step for step in come["steps"] if step.get("type") == "condition"]
+    assert [condition["text"] for condition in conditions] == [
+        "If the player does not have the whistle:",
+        "If the player has the magic whistle:",
+    ]
+
+
+def test_random_alternative_does_not_absorb_its_gating_condition():
+    """Bran's "If this dialogue is chosen while located..." gates the draw, not its tail."""
+    value = record(
+        "Bran",
+        """==Standard dialogue==
+* {{trandom}}
+* {{topt|Dialogue 1}}
+** '''Player:''' Anywhere you want to go?
+** '''Bran:''' Home.
+** {{tact|end}}
+* {{tcond|If this dialogue is chosen while located near the Frozen Throne:}}
+** {{tact|continues}}
+* {{topt|Dialogue 2}}
+** '''Player:''' How is the weather down there?
+""",
+    )
+    steps = value["variants"]["standard-dialogue"]
+    random_set = next(step for step in steps if step.get("type") == "random")
+    first = random_set["options"][0]
+    assert first["steps"][-1]["type"] == "end"
+    assert not any(step.get("type") == "condition" for step in first["steps"])
+    condition = next(step for step in steps if step.get("type") == "condition")
+    assert condition["text"].startswith("If this dialogue is chosen while located")
 
 
 def test_condition_prose_stays_an_option_in_a_menu_or_random_set():

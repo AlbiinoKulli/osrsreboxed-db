@@ -213,29 +213,24 @@
                 "type": "message",
                 "text": "The Wise Old Man hands you a free hood.",
                 "id": "la4qMV"
+              },
+              {
+                "type": "condition",
+                "text": "If the player has no inventory space:",
+                "steps": [
+                  {
+                    "npc": "You don't appear to have enough space in your inventory. Come back and see me when you do."
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "above",
+                    "id": "ZaI-PM"
+                  }
+                ],
+                "id": "Sa_1wP"
               }
             ]
-          }
-        ]
-      },
-      {
-        "type": "condition",
-        "text": "If the player has no inventory space:",
-        "steps": [
-          {
-            "npc": "You don't appear to have enough space in your inventory. Come back and see me when you do."
           },
-          {
-            "type": "jump",
-            "reference": "above",
-            "id": "t8t0pg"
-          }
-        ],
-        "id": "YS7M9Q"
-      },
-      {
-        "type": "choice",
-        "options": [
           {
             "text": "Can I buy a Quest Point Cape, please?",
             "steps": [
@@ -257,12 +252,12 @@
                       {
                         "type": "message",
                         "text": "The Wise Old Man sells you a Quest Point Cape and a hood to wear with it.",
-                        "id": "UgRz4l"
+                        "id": "1syBvW"
                       },
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "8ZhTGu"
+                        "id": "k-V_Vf"
                       },
                       {
                         "type": "condition",
@@ -274,15 +269,15 @@
                           {
                             "type": "jump",
                             "reference": "above",
-                            "id": "rhi9vy"
+                            "id": "CpNJHh"
                           }
                         ],
-                        "id": "wWMuMZ"
+                        "id": "MYzQ7i"
                       },
                       {
                         "type": "condition",
                         "text": "If the player doesn't have enough coins:",
-                        "id": "3cYbPC"
+                        "id": "8Mfe0U"
                       },
                       {
                         "player": "I'll have to come back another time."
@@ -290,7 +285,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "WkGGzO"
+                        "id": "T_-3in"
                       }
                     ]
                   },
@@ -303,7 +298,7 @@
                       {
                         "type": "jump",
                         "reference": "above",
-                        "id": "EdxFE9"
+                        "id": "UcMi4O"
                       }
                     ]
                   }
@@ -318,42 +313,39 @@
                 "type": "choice",
                 "options": [
                   {
-                    "text": "Is there anything I can do for you?"
-                  }
-                ]
-              },
-              {
-                "type": "condition",
-                "text": "If the player is in a F2P world:",
-                "steps": [
-                  {
-                    "npc": "Thanks, but I don't have anything I need doing right now."
+                    "text": "Is there anything I can do for you?",
+                    "steps": [
+                      {
+                        "type": "condition",
+                        "text": "If the player is in a F2P world:",
+                        "steps": [
+                          {
+                            "npc": "Thanks, but I don't have anything I need doing right now."
+                          },
+                          {
+                            "type": "end"
+                          }
+                        ],
+                        "id": "3zLf0e"
+                      },
+                      {
+                        "type": "condition",
+                        "text": "If the player is in a members world:",
+                        "steps": [
+                          {
+                            "type": "reference",
+                            "target": "Transcript:Wise Old Man",
+                            "section": "Wise Old Man Tasks",
+                            "text": "Continues to his tasks",
+                            "id": "OwOjY1",
+                            "resolved": false,
+                            "page_available": true
+                          }
+                        ],
+                        "id": "DOtn4W"
+                      }
+                    ]
                   },
-                  {
-                    "type": "end"
-                  }
-                ],
-                "id": "0lAAmr"
-              },
-              {
-                "type": "condition",
-                "text": "If the player is in a members world:",
-                "steps": [
-                  {
-                    "type": "reference",
-                    "target": "Transcript:Wise Old Man",
-                    "section": "Wise Old Man Tasks",
-                    "text": "Continues to his tasks",
-                    "id": "E5TXS_",
-                    "resolved": false,
-                    "page_available": true
-                  }
-                ],
-                "id": "XCrFHe"
-              },
-              {
-                "type": "choice",
-                "options": [
                   {
                     "text": "What did you ask me to do?",
                     "steps": [
@@ -362,7 +354,7 @@
                         "target": "Transcript:Wise Old Man",
                         "section": "Wise Old Man Tasks",
                         "text": "Continues to his tasks",
-                        "id": "cE2n23",
+                        "id": "3sgt_O",
                         "resolved": false,
                         "page_available": true
                       }
@@ -380,7 +372,7 @@
                         "action": "open_interface",
                         "action_source": "text",
                         "target": "Wise Old Man's Recycling Center",
-                        "id": "Dhh9Gt"
+                        "id": "C83pq5"
                       }
                     ]
                   },
@@ -446,11 +438,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "M4dZdI",
+                                                        "id": "LRNkil",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-92c4f8f6ba680868"
+                                                            "branch": "jump-1914a1c9cf02835c"
                                                           }
                                                         ]
                                                       }
@@ -461,11 +453,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "Y4NRII",
+                                                        "id": "mJh8ti",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-d367ffa5ba77e9cf"
+                                                            "branch": "jump-f239c9e9de2f06fe"
                                                           }
                                                         ]
                                                       }
@@ -476,11 +468,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "o189k7",
+                                                        "id": "0UpWlV",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-468df58541516ec8"
+                                                            "branch": "jump-6712680f2e8147d4"
                                                           }
                                                         ]
                                                       }
@@ -491,11 +483,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "ui06Tn",
+                                                        "id": "z2dZQV",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-42fd9721caad2ee8"
+                                                            "branch": "jump-a3d6df8d55f366d9"
                                                           }
                                                         ]
                                                       }
@@ -506,11 +498,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "kaWMa6",
+                                                        "id": "8La5DM",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-d80d6c01886dc89d"
+                                                            "branch": "jump-92b66949fd806d38"
                                                           }
                                                         ]
                                                       }
@@ -563,10 +555,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "m--9RX"
+                                            "id": "aBO5lV"
                                           }
                                         ],
-                                        "id": "rWFT6M"
+                                        "id": "vL3Z4r"
                                       },
                                       {
                                         "npc": "Further south you'll find Shilo Village. It's been under attack by terrifying zombies in recent months, if my sources are correct."
@@ -581,10 +573,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "DRTNZA"
+                                            "id": "VWeyJD"
                                           }
                                         ],
-                                        "id": "qhi_xe"
+                                        "id": "1o4Wsf"
                                       },
                                       {
                                         "npc": "The jungle's filled with nasty creatures. There are vicious spiders that you can hardly see before they try to bite your legs off, and great big jungle ogres."
@@ -600,11 +592,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "w0N41S",
+                                                "id": "eJaA75",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -615,11 +607,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "SykeRN",
+                                                "id": "_0YZKe",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -664,11 +656,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "Ib9sxa",
+                                                "id": "JZe68L",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -679,11 +671,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "HbXkuV",
+                                                "id": "jdBXcA",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -721,10 +713,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "_yQr4a"
+                                            "id": "Jc2Wdc"
                                           }
                                         ],
-                                        "id": "1rr3uK"
+                                        "id": "kFXvXU"
                                       },
                                       {
                                         "npc": "Is there anything else you'd like to ask?"
@@ -737,11 +729,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "Du1n8G",
+                                                "id": "HXC1jT",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -752,11 +744,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "MEG2E3",
+                                                "id": "9wT9xU",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -807,10 +799,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "kn-RiR"
+                                            "id": "1QXRu1"
                                           }
                                         ],
-                                        "id": "DLmshv"
+                                        "id": "hrzqWh"
                                       },
                                       {
                                         "npc": "Is there anything else you'd like to ask?"
@@ -823,11 +815,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "r_ecp8",
+                                                "id": "QJt7yc",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -838,11 +830,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "VsU4CP",
+                                                "id": "xvnabJ",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -881,11 +873,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "L_t4yg",
+                                                "id": "22NDRW",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -896,11 +888,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "zKcagt",
+                                                "id": "leVQRZ",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -936,11 +928,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "gP8iLV",
+                                                "id": "DVZNOJ",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -951,11 +943,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "FUKWNN",
+                                                "id": "JYTHCH",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -991,11 +983,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "QSjjU5",
+                                                "id": "1nczPj",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -1006,11 +998,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "5kRlgc",
+                                                "id": "Uh8fb6",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -1049,10 +1041,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "go8j5N"
+                                            "id": "6DSRGv"
                                           }
                                         ],
-                                        "id": "ICbNfa"
+                                        "id": "0EKhtF"
                                       },
                                       {
                                         "type": "condition",
@@ -1064,10 +1056,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "W80hFA"
+                                            "id": "zaN1Ko"
                                           }
                                         ],
-                                        "id": "Ovw6yX"
+                                        "id": "FFA2g1"
                                       },
                                       {
                                         "npc": "But I suppose I could tell you of a couple..."
@@ -1098,11 +1090,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "LknBLR",
+                                                "id": "1ClnrX",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -1113,11 +1105,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "pkG19T",
+                                                "id": "FsD5Xn",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -1155,10 +1147,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "emwMV9"
+                                            "id": "4MRKav"
                                           }
                                         ],
-                                        "id": "Kzpsyi"
+                                        "id": "P8J4uC"
                                       },
                                       {
                                         "type": "condition",
@@ -1173,10 +1165,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "LY0V-1"
+                                            "id": "gXutBU"
                                           }
                                         ],
-                                        "id": "qWO_vD"
+                                        "id": "8XsccP"
                                       },
                                       {
                                         "npc": "Is there anything else you'd like to ask?"
@@ -1189,11 +1181,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "WBPVnX",
+                                                "id": "Dh34Xg",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -1204,11 +1196,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "iEul__",
+                                                "id": "JmwvFv",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -1246,10 +1238,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "DLUSKq"
+                                            "id": "kvCouo"
                                           }
                                         ],
-                                        "id": "XeNVtt"
+                                        "id": "EYf1Im"
                                       },
                                       {
                                         "npc": "Anyway, what was I saying? Ah, yes..."
@@ -1273,10 +1265,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "u7Cs2r"
+                                            "id": "kSWGom"
                                           }
                                         ],
-                                        "id": "1C_9Rs"
+                                        "id": "tO0Yx7"
                                       },
                                       {
                                         "type": "condition",
@@ -1291,10 +1283,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "Fp2UpN"
+                                            "id": "EnGNJc"
                                           }
                                         ],
-                                        "id": "WQOqTr"
+                                        "id": "s7f3GF"
                                       },
                                       {
                                         "npc": "Is there anything else you'd like to ask?"
@@ -1307,11 +1299,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "sedI4l",
+                                                "id": "RSU2wm",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -1322,11 +1314,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "gZuBpg",
+                                                "id": "k31Gb3",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -1409,10 +1401,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "5o-vbc"
+                                            "id": "z9_XK2"
                                           }
                                         ],
-                                        "id": "7ZW9qz"
+                                        "id": "U_c7_C"
                                       },
                                       {
                                         "npc": "Apart from all that, I've spent many a happy hour in dusty libraries, searching through ancient scrolls and texts for the wisdom of those who have passed on."
@@ -1428,11 +1420,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "a2wvXc",
+                                                "id": "y8iiCg",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -1443,11 +1435,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "tNqzY7",
+                                                "id": "wKUn85",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -1521,10 +1513,10 @@
                                                 "type": "end"
                                               }
                                             ],
-                                            "id": "SEvnfR"
+                                            "id": "w6P2ok"
                                           }
                                         ],
-                                        "id": "R1Idmz"
+                                        "id": "_cDQLr"
                                       },
                                       {
                                         "type": "condition",
@@ -1566,7 +1558,7 @@
                                                 "npc": "That is an impressive feat, adventurer. Truly you must be beloved in the eyes of Saradomin."
                                               }
                                             ],
-                                            "id": "rH46G-"
+                                            "id": "x1ZF5X"
                                           },
                                           {
                                             "type": "condition",
@@ -1583,13 +1575,13 @@
                                                 "npc": "Adventurer, I beg of you, do not meddle in the gods' affairs. No good can come of it."
                                               }
                                             ],
-                                            "id": "Vj-BZ_"
+                                            "id": "c6N8kX"
                                           },
                                           {
                                             "type": "condition",
                                             "text": "If the player has completed Icthlarin's Little Helper but not Desert Treasure I:",
                                             "action_source": "text",
-                                            "id": "Kwjkb8"
+                                            "id": "s7ATsg"
                                           },
                                           {
                                             "player": "How about Tumeken, Elindis, Icthlarin and the Devourer?"
@@ -1645,10 +1637,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "above",
-                                            "id": "b5qJnR"
+                                            "id": "PPrMpc"
                                           }
                                         ],
-                                        "id": "jJAv_q"
+                                        "id": "vzy2z_"
                                       }
                                     ]
                                   },
@@ -1671,10 +1663,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "mJB361"
+                                            "id": "yo5ZOR"
                                           }
                                         ],
-                                        "id": "QXlq9F"
+                                        "id": "77MrUc"
                                       },
                                       {
                                         "player": "How did it all end?"
@@ -1693,11 +1685,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "TTtZaL",
+                                                "id": "46bLiz",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -1708,11 +1700,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "JnT-jc",
+                                                "id": "090Jwp",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -1750,10 +1742,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "2cigwV"
+                                            "id": "XP-IIU"
                                           }
                                         ],
-                                        "id": "QPMTmQ"
+                                        "id": "yAzzKa"
                                       },
                                       {
                                         "type": "condition",
@@ -1768,10 +1760,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "WkFgWv"
+                                            "id": "c4add7"
                                           }
                                         ],
-                                        "id": "LfooAd"
+                                        "id": "ofZCNh"
                                       },
                                       {
                                         "type": "condition",
@@ -1786,10 +1778,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "NYZnsD"
+                                            "id": "kP1OGk"
                                           }
                                         ],
-                                        "id": "5z7vMk"
+                                        "id": "hZGyqB"
                                       },
                                       {
                                         "type": "condition",
@@ -1804,10 +1796,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "oFZtAY"
+                                            "id": "mZsCN8"
                                           }
                                         ],
-                                        "id": "RjR6Wm"
+                                        "id": "hm3IzC"
                                       },
                                       {
                                         "type": "condition",
@@ -1820,7 +1812,7 @@
                                             "npc": "Leave me, traveller; I am old, and your words fill me with horror."
                                           }
                                         ],
-                                        "id": "8icrYl"
+                                        "id": "xGpHic"
                                       }
                                     ]
                                   },
@@ -1840,10 +1832,10 @@
                                           {
                                             "type": "jump",
                                             "reference": "continue",
-                                            "id": "oy80LW"
+                                            "id": "u0mCpx"
                                           }
                                         ],
-                                        "id": "xV-55F"
+                                        "id": "H3EEKT"
                                       },
                                       {
                                         "type": "condition",
@@ -1853,7 +1845,7 @@
                                             "npc": "If you travel to the Mage Arena in the north-west reaches of the Wilderness, the battle mage Kolodion may be willing to let you learn to summon the power of Saradomin, should you be able to pass his test."
                                           }
                                         ],
-                                        "id": "wtrvzK"
+                                        "id": "Npm-Rz"
                                       },
                                       {
                                         "npc": "Is there anything else you'd like to ask?"
@@ -1866,11 +1858,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "DSmGaR",
+                                                "id": "p76awa",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -1881,11 +1873,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "zUoVth",
+                                                "id": "bkoqBs",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -1962,11 +1954,11 @@
                                                 "steps": [
                                                   {
                                                     "type": "jump",
-                                                    "id": "WjU8Tg",
+                                                    "id": "s_rnJd",
                                                     "steps": [
                                                       {
                                                         "type": "call",
-                                                        "branch": "jump-674188d3aea50e4f"
+                                                        "branch": "jump-82e9a5da00287602"
                                                       }
                                                     ]
                                                   }
@@ -1977,11 +1969,11 @@
                                                 "steps": [
                                                   {
                                                     "type": "jump",
-                                                    "id": "_IH4c2",
+                                                    "id": "gwAJZZ",
                                                     "steps": [
                                                       {
                                                         "type": "call",
-                                                        "branch": "ClxNGZ"
+                                                        "branch": "SD9nJc"
                                                       }
                                                     ]
                                                   }
@@ -1990,12 +1982,12 @@
                                             ]
                                           }
                                         ],
-                                        "id": "Miom49"
+                                        "id": "C2ATf8"
                                       },
                                       {
                                         "type": "condition",
                                         "text": "If the player has seen the recording of the Draynor Bank Robbery:",
-                                        "id": "75mlit"
+                                        "id": "tueYJ3"
                                       },
                                       {
                                         "type": "choice",
@@ -2065,11 +2057,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "pSWxo0",
+                                                        "id": "lqljlX",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-674188d3aea50e4f"
+                                                            "branch": "jump-82e9a5da00287602"
                                                           }
                                                         ]
                                                       }
@@ -2080,11 +2072,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "xzhhu4",
+                                                        "id": "GLelK6",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "ClxNGZ"
+                                                            "branch": "SD9nJc"
                                                           }
                                                         ]
                                                       }
@@ -2095,11 +2087,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "g2mvXl",
+                                                        "id": "Rh883M",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-e64892e9783defe8"
+                                                            "branch": "jump-42ccca7b009ea841"
                                                           }
                                                         ]
                                                       }
@@ -2132,11 +2124,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "uM9pQk",
+                                                        "id": "Jhdbgf",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-9ee0a940eb75b54f"
+                                                            "branch": "jump-28dcb4911752292c"
                                                           }
                                                         ]
                                                       }
@@ -2147,11 +2139,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "wYrNFW",
+                                                        "id": "hBjajm",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "ClxNGZ"
+                                                            "branch": "SD9nJc"
                                                           }
                                                         ]
                                                       }
@@ -2162,11 +2154,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "QVDhol",
+                                                        "id": "kzRrrw",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-e64892e9783defe8"
+                                                            "branch": "jump-42ccca7b009ea841"
                                                           }
                                                         ]
                                                       }
@@ -2199,11 +2191,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "qwJUDz",
+                                                        "id": "A3d4bY",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-674188d3aea50e4f"
+                                                            "branch": "jump-82e9a5da00287602"
                                                           }
                                                         ]
                                                       }
@@ -2214,11 +2206,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "3WCgAU",
+                                                        "id": "Gpgn-e",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "ClxNGZ"
+                                                            "branch": "SD9nJc"
                                                           }
                                                         ]
                                                       }
@@ -2229,11 +2221,11 @@
                                                     "steps": [
                                                       {
                                                         "type": "jump",
-                                                        "id": "17zvM1",
+                                                        "id": "3Xefzk",
                                                         "steps": [
                                                           {
                                                             "type": "call",
-                                                            "branch": "jump-e64892e9783defe8"
+                                                            "branch": "jump-42ccca7b009ea841"
                                                           }
                                                         ]
                                                       }
@@ -2248,11 +2240,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "ON8mmm",
+                                                "id": "6546aC",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "jump-674188d3aea50e4f"
+                                                    "branch": "jump-82e9a5da00287602"
                                                   }
                                                 ]
                                               }
@@ -2292,11 +2284,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "4vEQtb",
+                                                "id": "cnmxUJ",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -2307,11 +2299,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "szZgow",
+                                                "id": "HgRRGU",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -2320,7 +2312,7 @@
                                         ]
                                       }
                                     ],
-                                    "id": "iOda5C"
+                                    "id": "bTBflD"
                                   },
                                   {
                                     "text": "Your retirement",
@@ -2397,11 +2389,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "NfU2Jn",
+                                                "id": "Bbc1OR",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "ClxNGZ"
+                                                    "branch": "SD9nJc"
                                                   }
                                                 ]
                                               }
@@ -2412,11 +2404,11 @@
                                             "steps": [
                                               {
                                                 "type": "jump",
-                                                "id": "YJffX2",
+                                                "id": "4uCJdu",
                                                 "steps": [
                                                   {
                                                     "type": "call",
-                                                    "branch": "PHZDQz"
+                                                    "branch": "tiSg_A"
                                                   }
                                                 ]
                                               }
@@ -2425,7 +2417,7 @@
                                         ]
                                       }
                                     ],
-                                    "id": "eFuOf0"
+                                    "id": "WfSWWg"
                                   }
                                 ]
                               }
@@ -4848,7 +4840,7 @@
     ]
   },
   "branches": {
-    "jump-92c4f8f6ba680868": [
+    "jump-1914a1c9cf02835c": [
       {
         "type": "choice",
         "options": [
@@ -4896,11 +4888,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "M4dZdI",
+                                "id": "LRNkil",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-92c4f8f6ba680868"
+                                    "branch": "jump-1914a1c9cf02835c"
                                   }
                                 ]
                               }
@@ -4911,11 +4903,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "Y4NRII",
+                                "id": "mJh8ti",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-d367ffa5ba77e9cf"
+                                    "branch": "jump-f239c9e9de2f06fe"
                                   }
                                 ]
                               }
@@ -4926,11 +4918,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "o189k7",
+                                "id": "0UpWlV",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-468df58541516ec8"
+                                    "branch": "jump-6712680f2e8147d4"
                                   }
                                 ]
                               }
@@ -4941,11 +4933,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "ui06Tn",
+                                "id": "z2dZQV",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-42fd9721caad2ee8"
+                                    "branch": "jump-a3d6df8d55f366d9"
                                   }
                                 ]
                               }
@@ -4956,11 +4948,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "kaWMa6",
+                                "id": "8La5DM",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-d80d6c01886dc89d"
+                                    "branch": "jump-92b66949fd806d38"
                                   }
                                 ]
                               }
@@ -5016,10 +5008,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "m--9RX"
+                    "id": "aBO5lV"
                   }
                 ],
-                "id": "rWFT6M"
+                "id": "vL3Z4r"
               },
               {
                 "npc": "Further south you'll find Shilo Village. It's been under attack by terrifying zombies in recent months, if my sources are correct."
@@ -5034,10 +5026,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "DRTNZA"
+                    "id": "VWeyJD"
                   }
                 ],
-                "id": "qhi_xe"
+                "id": "1o4Wsf"
               },
               {
                 "npc": "The jungle's filled with nasty creatures. There are vicious spiders that you can hardly see before they try to bite your legs off, and great big jungle ogres."
@@ -5053,11 +5045,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "w0N41S",
+                        "id": "eJaA75",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5068,11 +5060,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "SykeRN",
+                        "id": "_0YZKe",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5117,11 +5109,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "Ib9sxa",
+                        "id": "JZe68L",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5132,11 +5124,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "HbXkuV",
+                        "id": "jdBXcA",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5174,10 +5166,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "_yQr4a"
+                    "id": "Jc2Wdc"
                   }
                 ],
-                "id": "1rr3uK"
+                "id": "kFXvXU"
               },
               {
                 "npc": "Is there anything else you'd like to ask?"
@@ -5190,11 +5182,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "Du1n8G",
+                        "id": "HXC1jT",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5205,11 +5197,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "MEG2E3",
+                        "id": "9wT9xU",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5222,7 +5214,7 @@
         ]
       }
     ],
-    "jump-d367ffa5ba77e9cf": [
+    "jump-f239c9e9de2f06fe": [
       {
         "type": "choice",
         "options": [
@@ -5257,10 +5249,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "kn-RiR"
+                    "id": "1QXRu1"
                   }
                 ],
-                "id": "DLmshv"
+                "id": "hrzqWh"
               },
               {
                 "npc": "Is there anything else you'd like to ask?"
@@ -5273,11 +5265,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "r_ecp8",
+                        "id": "QJt7yc",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5288,11 +5280,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "VsU4CP",
+                        "id": "xvnabJ",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5331,11 +5323,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "L_t4yg",
+                        "id": "22NDRW",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5346,11 +5338,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "zKcagt",
+                        "id": "leVQRZ",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5386,11 +5378,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "gP8iLV",
+                        "id": "DVZNOJ",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5401,11 +5393,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "FUKWNN",
+                        "id": "JYTHCH",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5441,11 +5433,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "QSjjU5",
+                        "id": "1nczPj",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5456,11 +5448,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "5kRlgc",
+                        "id": "Uh8fb6",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5473,7 +5465,7 @@
         ]
       }
     ],
-    "jump-468df58541516ec8": [
+    "jump-6712680f2e8147d4": [
       {
         "type": "choice",
         "options": [
@@ -5496,10 +5488,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "go8j5N"
+                    "id": "6DSRGv"
                   }
                 ],
-                "id": "ICbNfa"
+                "id": "0EKhtF"
               },
               {
                 "type": "condition",
@@ -5511,10 +5503,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "W80hFA"
+                    "id": "zaN1Ko"
                   }
                 ],
-                "id": "Ovw6yX"
+                "id": "FFA2g1"
               },
               {
                 "npc": "But I suppose I could tell you of a couple..."
@@ -5545,11 +5537,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "LknBLR",
+                        "id": "1ClnrX",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5560,11 +5552,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "pkG19T",
+                        "id": "FsD5Xn",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5602,10 +5594,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "emwMV9"
+                    "id": "4MRKav"
                   }
                 ],
-                "id": "Kzpsyi"
+                "id": "P8J4uC"
               },
               {
                 "type": "condition",
@@ -5620,10 +5612,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "LY0V-1"
+                    "id": "gXutBU"
                   }
                 ],
-                "id": "qWO_vD"
+                "id": "8XsccP"
               },
               {
                 "npc": "Is there anything else you'd like to ask?"
@@ -5636,11 +5628,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "WBPVnX",
+                        "id": "Dh34Xg",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5651,11 +5643,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "iEul__",
+                        "id": "JmwvFv",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5693,10 +5685,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "DLUSKq"
+                    "id": "kvCouo"
                   }
                 ],
-                "id": "XeNVtt"
+                "id": "EYf1Im"
               },
               {
                 "npc": "Anyway, what was I saying? Ah, yes..."
@@ -5720,10 +5712,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "u7Cs2r"
+                    "id": "kSWGom"
                   }
                 ],
-                "id": "1C_9Rs"
+                "id": "tO0Yx7"
               },
               {
                 "type": "condition",
@@ -5738,10 +5730,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "Fp2UpN"
+                    "id": "EnGNJc"
                   }
                 ],
-                "id": "WQOqTr"
+                "id": "s7f3GF"
               },
               {
                 "npc": "Is there anything else you'd like to ask?"
@@ -5754,11 +5746,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "sedI4l",
+                        "id": "RSU2wm",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5769,11 +5761,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "gZuBpg",
+                        "id": "k31Gb3",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5856,10 +5848,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "5o-vbc"
+                    "id": "z9_XK2"
                   }
                 ],
-                "id": "7ZW9qz"
+                "id": "U_c7_C"
               },
               {
                 "npc": "Apart from all that, I've spent many a happy hour in dusty libraries, searching through ancient scrolls and texts for the wisdom of those who have passed on."
@@ -5875,11 +5867,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "a2wvXc",
+                        "id": "y8iiCg",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -5890,11 +5882,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "tNqzY7",
+                        "id": "wKUn85",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -5907,7 +5899,7 @@
         ]
       }
     ],
-    "jump-42fd9721caad2ee8": [
+    "jump-a3d6df8d55f366d9": [
       {
         "type": "choice",
         "options": [
@@ -5965,10 +5957,10 @@
                         "type": "end"
                       }
                     ],
-                    "id": "SEvnfR"
+                    "id": "w6P2ok"
                   }
                 ],
-                "id": "R1Idmz"
+                "id": "_cDQLr"
               },
               {
                 "type": "condition",
@@ -6010,7 +6002,7 @@
                         "npc": "That is an impressive feat, adventurer. Truly you must be beloved in the eyes of Saradomin."
                       }
                     ],
-                    "id": "rH46G-"
+                    "id": "x1ZF5X"
                   },
                   {
                     "type": "condition",
@@ -6027,13 +6019,13 @@
                         "npc": "Adventurer, I beg of you, do not meddle in the gods' affairs. No good can come of it."
                       }
                     ],
-                    "id": "Vj-BZ_"
+                    "id": "c6N8kX"
                   },
                   {
                     "type": "condition",
                     "text": "If the player has completed Icthlarin's Little Helper but not Desert Treasure I:",
                     "action_source": "text",
-                    "id": "Kwjkb8"
+                    "id": "s7ATsg"
                   },
                   {
                     "player": "How about Tumeken, Elindis, Icthlarin and the Devourer?"
@@ -6089,10 +6081,10 @@
                   {
                     "type": "jump",
                     "reference": "above",
-                    "id": "b5qJnR"
+                    "id": "PPrMpc"
                   }
                 ],
-                "id": "jJAv_q"
+                "id": "vzy2z_"
               }
             ]
           },
@@ -6115,10 +6107,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "mJB361"
+                    "id": "yo5ZOR"
                   }
                 ],
-                "id": "QXlq9F"
+                "id": "77MrUc"
               },
               {
                 "player": "How did it all end?"
@@ -6137,11 +6129,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "TTtZaL",
+                        "id": "46bLiz",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -6152,11 +6144,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "JnT-jc",
+                        "id": "090Jwp",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -6194,10 +6186,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "2cigwV"
+                    "id": "XP-IIU"
                   }
                 ],
-                "id": "QPMTmQ"
+                "id": "yAzzKa"
               },
               {
                 "type": "condition",
@@ -6212,10 +6204,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "WkFgWv"
+                    "id": "c4add7"
                   }
                 ],
-                "id": "LfooAd"
+                "id": "ofZCNh"
               },
               {
                 "type": "condition",
@@ -6230,10 +6222,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "NYZnsD"
+                    "id": "kP1OGk"
                   }
                 ],
-                "id": "5z7vMk"
+                "id": "hZGyqB"
               },
               {
                 "type": "condition",
@@ -6248,10 +6240,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "oFZtAY"
+                    "id": "mZsCN8"
                   }
                 ],
-                "id": "RjR6Wm"
+                "id": "hm3IzC"
               },
               {
                 "type": "condition",
@@ -6264,7 +6256,7 @@
                     "npc": "Leave me, traveller; I am old, and your words fill me with horror."
                   }
                 ],
-                "id": "8icrYl"
+                "id": "xGpHic"
               },
               {
                 "type": "end"
@@ -6287,10 +6279,10 @@
                   {
                     "type": "jump",
                     "reference": "continue",
-                    "id": "oy80LW"
+                    "id": "u0mCpx"
                   }
                 ],
-                "id": "xV-55F"
+                "id": "H3EEKT"
               },
               {
                 "type": "condition",
@@ -6300,7 +6292,7 @@
                     "npc": "If you travel to the Mage Arena in the north-west reaches of the Wilderness, the battle mage Kolodion may be willing to let you learn to summon the power of Saradomin, should you be able to pass his test."
                   }
                 ],
-                "id": "wtrvzK"
+                "id": "Npm-Rz"
               },
               {
                 "npc": "Is there anything else you'd like to ask?"
@@ -6313,11 +6305,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "DSmGaR",
+                        "id": "p76awa",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -6328,11 +6320,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "zUoVth",
+                        "id": "bkoqBs",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -6345,7 +6337,7 @@
         ]
       }
     ],
-    "jump-d80d6c01886dc89d": [
+    "jump-92b66949fd806d38": [
       {
         "type": "choice",
         "options": [
@@ -6406,11 +6398,11 @@
                         "steps": [
                           {
                             "type": "jump",
-                            "id": "WjU8Tg",
+                            "id": "s_rnJd",
                             "steps": [
                               {
                                 "type": "call",
-                                "branch": "jump-674188d3aea50e4f"
+                                "branch": "jump-82e9a5da00287602"
                               }
                             ]
                           }
@@ -6421,11 +6413,11 @@
                         "steps": [
                           {
                             "type": "jump",
-                            "id": "_IH4c2",
+                            "id": "gwAJZZ",
                             "steps": [
                               {
                                 "type": "call",
-                                "branch": "jump-51043a477bf0a794"
+                                "branch": "jump-51a03f629fe4704f"
                               }
                             ]
                           }
@@ -6434,12 +6426,12 @@
                     ]
                   }
                 ],
-                "id": "Miom49"
+                "id": "C2ATf8"
               },
               {
                 "type": "condition",
                 "text": "If the player has seen the recording of the Draynor Bank Robbery:",
-                "id": "75mlit"
+                "id": "tueYJ3"
               },
               {
                 "type": "choice",
@@ -6509,11 +6501,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "pSWxo0",
+                                "id": "lqljlX",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-674188d3aea50e4f"
+                                    "branch": "jump-82e9a5da00287602"
                                   }
                                 ]
                               }
@@ -6524,11 +6516,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "xzhhu4",
+                                "id": "GLelK6",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-51043a477bf0a794"
+                                    "branch": "jump-51a03f629fe4704f"
                                   }
                                 ]
                               }
@@ -6539,11 +6531,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "g2mvXl",
+                                "id": "Rh883M",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-e64892e9783defe8"
+                                    "branch": "jump-42ccca7b009ea841"
                                   }
                                 ]
                               }
@@ -6576,11 +6568,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "uM9pQk",
+                                "id": "Jhdbgf",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-9ee0a940eb75b54f"
+                                    "branch": "jump-28dcb4911752292c"
                                   }
                                 ]
                               }
@@ -6591,11 +6583,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "wYrNFW",
+                                "id": "hBjajm",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-51043a477bf0a794"
+                                    "branch": "jump-51a03f629fe4704f"
                                   }
                                 ]
                               }
@@ -6606,11 +6598,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "QVDhol",
+                                "id": "kzRrrw",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-e64892e9783defe8"
+                                    "branch": "jump-42ccca7b009ea841"
                                   }
                                 ]
                               }
@@ -6643,11 +6635,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "qwJUDz",
+                                "id": "A3d4bY",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-674188d3aea50e4f"
+                                    "branch": "jump-82e9a5da00287602"
                                   }
                                 ]
                               }
@@ -6658,11 +6650,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "3WCgAU",
+                                "id": "Gpgn-e",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-51043a477bf0a794"
+                                    "branch": "jump-51a03f629fe4704f"
                                   }
                                 ]
                               }
@@ -6673,11 +6665,11 @@
                             "steps": [
                               {
                                 "type": "jump",
-                                "id": "17zvM1",
+                                "id": "3Xefzk",
                                 "steps": [
                                   {
                                     "type": "call",
-                                    "branch": "jump-e64892e9783defe8"
+                                    "branch": "jump-42ccca7b009ea841"
                                   }
                                 ]
                               }
@@ -6692,11 +6684,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "ON8mmm",
+                        "id": "6546aC",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-674188d3aea50e4f"
+                            "branch": "jump-82e9a5da00287602"
                           }
                         ]
                       }
@@ -6736,11 +6728,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "4vEQtb",
+                        "id": "cnmxUJ",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -6751,11 +6743,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "szZgow",
+                        "id": "HgRRGU",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -6764,7 +6756,7 @@
                 ]
               }
             ],
-            "id": "iOda5C"
+            "id": "bTBflD"
           },
           {
             "text": "Your retirement",
@@ -6841,11 +6833,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "NfU2Jn",
+                        "id": "Bbc1OR",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-51043a477bf0a794"
+                            "branch": "jump-51a03f629fe4704f"
                           }
                         ]
                       }
@@ -6856,11 +6848,11 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "YJffX2",
+                        "id": "4uCJdu",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-c5621a79febd6e4b"
+                            "branch": "jump-42c8471f4821ccdc"
                           }
                         ]
                       }
@@ -6869,12 +6861,12 @@
                 ]
               }
             ],
-            "id": "eFuOf0"
+            "id": "WfSWWg"
           }
         ]
       }
     ],
-    "jump-51043a477bf0a794": [
+    "jump-51a03f629fe4704f": [
       {
         "player": "Yes please."
       },
@@ -6886,11 +6878,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "M4dZdI",
+                "id": "LRNkil",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-92c4f8f6ba680868"
+                    "branch": "jump-1914a1c9cf02835c"
                   }
                 ]
               }
@@ -6901,11 +6893,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "Y4NRII",
+                "id": "mJh8ti",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-d367ffa5ba77e9cf"
+                    "branch": "jump-f239c9e9de2f06fe"
                   }
                 ]
               }
@@ -6916,11 +6908,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "o189k7",
+                "id": "0UpWlV",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-468df58541516ec8"
+                    "branch": "jump-6712680f2e8147d4"
                   }
                 ]
               }
@@ -6931,11 +6923,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "ui06Tn",
+                "id": "z2dZQV",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-42fd9721caad2ee8"
+                    "branch": "jump-a3d6df8d55f366d9"
                   }
                 ]
               }
@@ -6946,11 +6938,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "kaWMa6",
+                "id": "8La5DM",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-d80d6c01886dc89d"
+                    "branch": "jump-92b66949fd806d38"
                   }
                 ]
               }
@@ -6959,7 +6951,7 @@
         ]
       }
     ],
-    "jump-c5621a79febd6e4b": [
+    "jump-42c8471f4821ccdc": [
       {
         "player": "Thanks, maybe some other time."
       },
@@ -6970,7 +6962,7 @@
         "type": "end"
       }
     ],
-    "jump-674188d3aea50e4f": [
+    "jump-82e9a5da00287602": [
       {
         "player": "How can I get a hat like that?"
       },
@@ -6991,11 +6983,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "uM9pQk",
+                "id": "Jhdbgf",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-9ee0a940eb75b54f"
+                    "branch": "jump-28dcb4911752292c"
                   }
                 ]
               }
@@ -7006,11 +6998,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "wYrNFW",
+                "id": "hBjajm",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-51043a477bf0a794"
+                    "branch": "jump-51a03f629fe4704f"
                   }
                 ]
               }
@@ -7021,11 +7013,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "QVDhol",
+                "id": "kzRrrw",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-e64892e9783defe8"
+                    "branch": "jump-42ccca7b009ea841"
                   }
                 ]
               }
@@ -7034,7 +7026,7 @@
         ]
       }
     ],
-    "jump-e64892e9783defe8": [
+    "jump-42ccca7b009ea841": [
       {
         "npc": "As you wish. Farewell, [player name]."
       },
@@ -7042,7 +7034,7 @@
         "type": "end"
       }
     ],
-    "jump-9ee0a940eb75b54f": [
+    "jump-28dcb4911752292c": [
       {
         "player": "You should give it back, you know."
       },
@@ -7063,11 +7055,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "qwJUDz",
+                "id": "A3d4bY",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-674188d3aea50e4f"
+                    "branch": "jump-82e9a5da00287602"
                   }
                 ]
               }
@@ -7078,11 +7070,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "3WCgAU",
+                "id": "Gpgn-e",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-51043a477bf0a794"
+                    "branch": "jump-51a03f629fe4704f"
                   }
                 ]
               }
@@ -7093,11 +7085,11 @@
             "steps": [
               {
                 "type": "jump",
-                "id": "17zvM1",
+                "id": "3Xefzk",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-e64892e9783defe8"
+                    "branch": "jump-42ccca7b009ea841"
                   }
                 ]
               }
@@ -7106,16 +7098,16 @@
         ]
       }
     ],
-    "ClxNGZ": [
+    "SD9nJc": [
       {
         "type": "call",
-        "branch": "jump-51043a477bf0a794"
+        "branch": "jump-51a03f629fe4704f"
       }
     ],
-    "PHZDQz": [
+    "tiSg_A": [
       {
         "type": "call",
-        "branch": "jump-c5621a79febd6e4b"
+        "branch": "jump-42c8471f4821ccdc"
       }
     ]
   }

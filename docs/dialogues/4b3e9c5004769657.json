@@ -1955,52 +1955,47 @@
                   4057,
                   4058
                 ]
+              },
+              {
+                "type": "condition",
+                "text": "If the player does not have the whistle:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "Ss216z"
+                  }
+                ],
+                "id": "udz0Bq"
+              },
+              {
+                "type": "condition",
+                "text": "If the player has the magic whistle:",
+                "steps": [
+                  {
+                    "player": "Well, I do have the means to get us there - a magic whistle!"
+                  },
+                  {
+                    "type": "message",
+                    "text": "You give a whistle to Sir Percival. You tell sir Percival what to do with the whistle.",
+                    "id": "2gqQDZ"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Sir Percival",
+                    "text": "Ok, I will see you there then!",
+                    "speaker_ids": [
+                      4057,
+                      4058
+                    ]
+                  },
+                  {
+                    "type": "end"
+                  }
+                ],
+                "id": "vUtA_h"
               }
             ]
-          }
-        ]
-      },
-      {
-        "type": "condition",
-        "text": "If the player does not have the whistle:",
-        "steps": [
-          {
-            "type": "call",
-            "branch": "Ss216z"
-          }
-        ],
-        "id": "-pSraK"
-      },
-      {
-        "type": "condition",
-        "text": "If the player has the magic whistle:",
-        "steps": [
-          {
-            "player": "Well, I do have the means to get us there - a magic whistle!"
           },
-          {
-            "type": "message",
-            "text": "You give a whistle to Sir Percival. You tell sir Percival what to do with the whistle.",
-            "id": "xUC5cW"
-          },
-          {
-            "type": "line",
-            "speaker": "Sir Percival",
-            "text": "Ok, I will see you there then!",
-            "speaker_ids": [
-              4057,
-              4058
-            ]
-          },
-          {
-            "type": "end"
-          }
-        ],
-        "id": "tQ2kPV"
-      },
-      {
-        "type": "choice",
-        "options": [
           {
             "text": "Your father wishes to speak to you.",
             "steps": [
@@ -2050,7 +2045,7 @@
             "branch": "Ss216z"
           }
         ],
-        "id": "iK9GcL"
+        "id": "-pSraK"
       },
       {
         "type": "condition",
@@ -2062,7 +2057,7 @@
           {
             "type": "message",
             "text": "You give a whistle to Sir Percival. You tell sir Percival what to do with the whistle.",
-            "id": "RwrmfE"
+            "id": "xUC5cW"
           },
           {
             "type": "line",
@@ -2074,7 +2069,7 @@
             ]
           }
         ],
-        "id": "ZcNV4u"
+        "id": "tQ2kPV"
       }
     ],
     "talking-to-sir-percival-subsequent-dialogue-with-sir-percival": [

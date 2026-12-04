@@ -622,46 +622,43 @@
         "type": "choice",
         "options": [
           {
-            "text": "I lost the note."
-          }
-        ]
-      },
-      {
-        "type": "condition",
-        "text": "If the player has the note:",
-        "steps": [
-          {
-            "type": "line",
-            "speaker": "Sin Seer",
-            "text": "You already have one. Get on with you!",
-            "speaker_ids": [
-              3515
+            "text": "I lost the note.",
+            "steps": [
+              {
+                "type": "condition",
+                "text": "If the player has the note:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Sin Seer",
+                    "text": "You already have one. Get on with you!",
+                    "speaker_ids": [
+                      3515
+                    ]
+                  },
+                  {
+                    "type": "end"
+                  }
+                ],
+                "id": "YG771o"
+              },
+              {
+                "type": "condition",
+                "text": "If the player does not have the note:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Sin Seer",
+                    "text": "Here ya go. Take more care of it this time.",
+                    "speaker_ids": [
+                      3515
+                    ]
+                  }
+                ],
+                "id": "N5zD45"
+              }
             ]
           },
-          {
-            "type": "end"
-          }
-        ],
-        "id": "4PW9Li"
-      },
-      {
-        "type": "condition",
-        "text": "If the player does not have the note:",
-        "steps": [
-          {
-            "type": "line",
-            "speaker": "Sin Seer",
-            "text": "Here ya go. Take more care of it this time.",
-            "speaker_ids": [
-              3515
-            ]
-          }
-        ],
-        "id": "9UOHVH"
-      },
-      {
-        "type": "choice",
-        "options": [
           {
             "text": "Yes, I should get to that.",
             "steps": []

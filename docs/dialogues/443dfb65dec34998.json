@@ -3976,51 +3976,8 @@
             "text": "It's a very interesting house you have here.",
             "steps": [
               {
-                "player": "It's a very interesting house you have here. Does he have a name?"
-              },
-              {
-                "type": "line",
-                "speaker": "Baba Yaga",
-                "text": "Why of course. It's Berty.",
-                "speaker_ids": [
-                  3837
-                ]
-              },
-              {
-                "player": "Berty? Berty the Chicken leg house?"
-              },
-              {
-                "type": "line",
-                "speaker": "Baba Yaga",
-                "text": "Yes.",
-                "speaker_ids": [
-                  3837
-                ]
-              },
-              {
-                "player": "May I ask why?"
-              },
-              {
-                "type": "line",
-                "speaker": "Baba Yaga",
-                "text": "It just has that certain ring to it, don't you think? Beeerteeee!",
-                "speaker_ids": [
-                  3837
-                ]
-              },
-              {
-                "player": "You're ins..."
-              },
-              {
-                "type": "line",
-                "speaker": "Baba Yaga",
-                "text": "Insane? Very.",
-                "speaker_ids": [
-                  3837
-                ]
-              },
-              {
-                "type": "end"
+                "type": "call",
+                "branch": "Q65_n2"
               }
             ]
           },
@@ -4029,111 +3986,103 @@
             "steps": [
               {
                 "player": "I was wondering if you could help me make..."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "condition",
-        "text": "If the player has molten glass (i) in their inventory:",
-        "steps": [
-          {
-            "type": "line",
-            "speaker": "Baba Yaga",
-            "text": "Lunar Glass? But I can see you already have the Imbued Glass you need! You don't have to be a mind reader to see that...",
-            "speaker_ids": [
-              3837
-            ]
-          },
-          {
-            "type": "line",
-            "speaker": "Baba Yaga",
-            "text": "Remember, you'll need to enchant it by using it on the Astral Altar. This process will also require 100 Astral Runes.",
-            "speaker_ids": [
-              3837
-            ]
-          }
-        ],
-        "id": "Mw2A_K"
-      },
-      {
-        "type": "condition",
-        "text": "If the player does not have molten glass (i) in their inventory:",
-        "steps": [
-          {
-            "type": "line",
-            "speaker": "Baba Yaga",
-            "text": "Lunar Glass? You'll need some Imbued Glass first. Don't worry, I can make some more for you.",
-            "speaker_ids": [
-              3837
-            ]
-          },
-          {
-            "type": "condition",
-            "text": "If the player does not have molten glass in their inventory:",
-            "steps": [
-              {
-                "type": "line",
-                "speaker": "Baba Yaga",
-                "text": "You don't seem to have any Molten Glass. Come back when you do!",
-                "speaker_ids": [
-                  3837
-                ]
               },
               {
-                "type": "end"
-              }
-            ],
-            "id": "yj3IxO"
-          },
-          {
-            "type": "condition",
-            "text": "If the player has molten glass in their inventory:",
-            "steps": [
-              {
-                "type": "message",
-                "text": "Baba Yaga imbues a piece of Molten Glass for you.",
-                "id": "GEaVzt"
+                "type": "condition",
+                "text": "If the player has molten glass (i) in their inventory:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Baba Yaga",
+                    "text": "Lunar Glass? But I can see you already have the Imbued Glass you need! You don't have to be a mind reader to see that...",
+                    "speaker_ids": [
+                      3837
+                    ]
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Baba Yaga",
+                    "text": "Remember, you'll need to enchant it by using it on the Astral Altar. This process will also require 100 Astral Runes.",
+                    "speaker_ids": [
+                      3837
+                    ]
+                  }
+                ],
+                "id": "WsrhhY"
               },
               {
-                "type": "line",
-                "speaker": "Baba Yaga",
-                "text": "There you go. Remember, you'll need to enchant it by using it on the Astral Altar. This process will also require 100 Astral Runes.",
-                "speaker_ids": [
-                  3837
-                ]
+                "type": "condition",
+                "text": "If the player does not have molten glass (i) in their inventory:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Baba Yaga",
+                    "text": "Lunar Glass? You'll need some Imbued Glass first. Don't worry, I can make some more for you.",
+                    "speaker_ids": [
+                      3837
+                    ]
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player does not have molten glass in their inventory:",
+                    "steps": [
+                      {
+                        "type": "line",
+                        "speaker": "Baba Yaga",
+                        "text": "You don't seem to have any Molten Glass. Come back when you do!",
+                        "speaker_ids": [
+                          3837
+                        ]
+                      },
+                      {
+                        "type": "end"
+                      }
+                    ],
+                    "id": "GNSB41"
+                  },
+                  {
+                    "type": "condition",
+                    "text": "If the player has molten glass in their inventory:",
+                    "steps": [
+                      {
+                        "type": "message",
+                        "text": "Baba Yaga imbues a piece of Molten Glass for you.",
+                        "id": "EmHvKv"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Baba Yaga",
+                        "text": "There you go. Remember, you'll need to enchant it by using it on the Astral Altar. This process will also require 100 Astral Runes.",
+                        "speaker_ids": [
+                          3837
+                        ]
+                      },
+                      {
+                        "type": "end"
+                      }
+                    ],
+                    "id": "MaVS6z"
+                  }
+                ],
+                "id": "rKorlT"
               },
               {
-                "type": "end"
+                "type": "condition",
+                "text": "If the player has Lunar glass in their inventory or bank:",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Baba Yaga",
+                    "text": "Lunar Glass? But I can see you already have some! You don't have to be a mind reader to see that...",
+                    "speaker_ids": [
+                      3837
+                    ]
+                  }
+                ],
+                "id": "JpJCRQ"
               }
-            ],
-            "id": "OQRvzn"
-          }
-        ],
-        "id": "puIcJz"
-      },
-      {
-        "type": "condition",
-        "text": "If the player has Lunar glass in their inventory or bank:",
-        "steps": [
-          {
-            "type": "line",
-            "speaker": "Baba Yaga",
-            "text": "Lunar Glass? But I can see you already have some! You don't have to be a mind reader to see that...",
-            "speaker_ids": [
-              3837
             ]
           },
-          {
-            "type": "end"
-          }
-        ],
-        "id": "7Qi3Ua"
-      },
-      {
-        "type": "choice",
-        "options": [
           {
             "text": "I'm good, thanks, bye.",
             "steps": [

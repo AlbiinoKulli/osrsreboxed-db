@@ -305,52 +305,49 @@
                             "type": "choice",
                             "options": [
                               {
-                                "text": "You have a deal."
-                              }
-                            ]
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player does not have enough money:",
-                            "steps": [
-                              {
-                                "player": "Oh, I don't have enough money on me."
-                              },
-                              {
-                                "type": "end"
-                              }
-                            ],
-                            "id": "Q7t6lW"
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player has enough money:",
-                            "steps": [
-                              {
-                                "player": "You have a deal. Here you go..."
-                              },
-                              {
-                                "type": "message",
-                                "text": "You hand over the chocolate and money.",
-                                "id": "9KHClW"
-                              },
-                              {
-                                "type": "line",
-                                "speaker": "Emily",
-                                "text": "Mmmmm... the secret is in the gold. Drop a gold coin into asgarnian ale and you'll get this weird golden ale that the dwarves seem to love, I think they're genetically attracted to gold.",
-                                "speaker_ids": [
-                                  1315
+                                "text": "You have a deal.",
+                                "steps": [
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player does not have enough money:",
+                                    "steps": [
+                                      {
+                                        "player": "Oh, I don't have enough money on me."
+                                      },
+                                      {
+                                        "type": "end"
+                                      }
+                                    ],
+                                    "id": "Oumq6n"
+                                  },
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player has enough money:",
+                                    "steps": [
+                                      {
+                                        "player": "You have a deal. Here you go..."
+                                      },
+                                      {
+                                        "type": "message",
+                                        "text": "You hand over the chocolate and money.",
+                                        "id": "47j4vt"
+                                      },
+                                      {
+                                        "type": "line",
+                                        "speaker": "Emily",
+                                        "text": "Mmmmm... the secret is in the gold. Drop a gold coin into asgarnian ale and you'll get this weird golden ale that the dwarves seem to love, I think they're genetically attracted to gold.",
+                                        "speaker_ids": [
+                                          1315
+                                        ]
+                                      },
+                                      {
+                                        "type": "end"
+                                      }
+                                    ],
+                                    "id": "n-wCQS"
+                                  }
                                 ]
                               },
-                              {
-                                "type": "end"
-                              }
-                            ],
-                            "id": "w7YUwx"
-                          },
-                          {
-                            "type": "choice",
-                            "options": [
                               {
                                 "text": "Sorry, that chocolate is mine.",
                                 "steps": [
@@ -402,48 +399,42 @@
                             "type": "choice",
                             "options": [
                               {
-                                "text": "You have a deal."
-                              }
-                            ]
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player does not have enough money:",
-                            "steps": [
-                              {
-                                "player": "Oh, I don't have enough money on me."
+                                "text": "You have a deal.",
+                                "steps": [
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player does not have enough money:",
+                                    "steps": [
+                                      {
+                                        "player": "Oh, I don't have enough money on me."
+                                      },
+                                      {
+                                        "type": "end"
+                                      }
+                                    ],
+                                    "id": "CgPHnG"
+                                  },
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player has enough money:",
+                                    "steps": [
+                                      {
+                                        "player": "You have a deal. Here you go..."
+                                      },
+                                      {
+                                        "type": "message",
+                                        "text": "You hand over the pizza and money.",
+                                        "id": "jgX9Nd"
+                                      },
+                                      {
+                                        "type": "unavailable",
+                                        "id": "t5dgKt"
+                                      }
+                                    ],
+                                    "id": "cb-Mx3"
+                                  }
+                                ]
                               },
-                              {
-                                "type": "end"
-                              }
-                            ],
-                            "id": "1bnxLR"
-                          },
-                          {
-                            "type": "condition",
-                            "text": "If the player has enough money:",
-                            "steps": [
-                              {
-                                "player": "You have a deal. Here you go..."
-                              },
-                              {
-                                "type": "message",
-                                "text": "You hand over the pizza and money.",
-                                "id": "VIoVIB"
-                              },
-                              {
-                                "type": "unavailable",
-                                "id": "JNacLo"
-                              },
-                              {
-                                "type": "end"
-                              }
-                            ],
-                            "id": "tkGHyl"
-                          },
-                          {
-                            "type": "choice",
-                            "options": [
                               {
                                 "text": "Sorry, that pizza is mine.",
                                 "steps": [
@@ -452,7 +443,7 @@
                                   },
                                   {
                                     "type": "unavailable",
-                                    "id": "gp9UUq"
+                                    "id": "n52Q8v"
                                   }
                                 ]
                               }

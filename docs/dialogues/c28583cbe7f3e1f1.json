@@ -1102,54 +1102,48 @@
                 "type": "choice",
                 "options": [
                   {
-                    "text": "Yeah sure."
-                  }
-                ]
-              },
-              {
-                "type": "condition",
-                "text": "If the player still has items to turn in:",
-                "steps": [
-                  {
-                    "player": "Yeah sure."
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Thorgel",
-                    "text": "Thanks, I've updated your list for you.",
-                    "speaker_ids": [
-                      4010,
-                      8943
+                    "text": "Yeah sure.",
+                    "steps": [
+                      {
+                        "type": "condition",
+                        "text": "If the player still has items to turn in:",
+                        "steps": [
+                          {
+                            "player": "Yeah sure."
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Thorgel",
+                            "text": "Thanks, I've updated your list for you.",
+                            "speaker_ids": [
+                              4010,
+                              8943
+                            ]
+                          },
+                          {
+                            "type": "end"
+                          }
+                        ],
+                        "id": "g6Q3-3"
+                      },
+                      {
+                        "type": "condition",
+                        "text": "After the player has turned in all the items:",
+                        "steps": [
+                          {
+                            "type": "line",
+                            "speaker": "Thorgel",
+                            "text": "Great, thank you so much for getting all that for us! Here take this Death Talisman as a reward. Anytime you want another one of those Talismans come see me and I'll sort you out with another list.",
+                            "speaker_ids": [
+                              4010,
+                              8943
+                            ]
+                          }
+                        ],
+                        "id": "IP61t_"
+                      }
                     ]
                   },
-                  {
-                    "type": "end"
-                  }
-                ],
-                "id": "4mvfGW"
-              },
-              {
-                "type": "condition",
-                "text": "After the player has turned in all the items:",
-                "steps": [
-                  {
-                    "type": "line",
-                    "speaker": "Thorgel",
-                    "text": "Great, thank you so much for getting all that for us! Here take this Death Talisman as a reward. Anytime you want another one of those Talismans come see me and I'll sort you out with another list.",
-                    "speaker_ids": [
-                      4010,
-                      8943
-                    ]
-                  },
-                  {
-                    "type": "end"
-                  }
-                ],
-                "id": "D9BEmz"
-              },
-              {
-                "type": "choice",
-                "options": [
                   {
                     "text": "I'd rather you didn't.",
                     "steps": [

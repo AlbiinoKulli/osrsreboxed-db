@@ -391,6 +391,18 @@ def lone_condition_option(option_nodes):
     return bool(PLAYER_CONDITION.match(str(option.get("text", ""))))
 
 
+def clause_holds_option(node):
+    """A condition branch that contains a menu/option gates that option; it is not a post-option check."""
+    for step in node.get("steps", []):
+        if step.get("type") in ("option", "menu", "choice", "random"):
+            return True
+        if clause_holds_option(step):
+            return True
+        if any(clause_holds_option(option) for option in step.get("options", [])):
+            return True
+    return False
+
+
 def group_options(nodes, random_options=False):
     """Group menu alternatives.
 
@@ -457,14 +469,31 @@ def group_options(nodes, random_options=False):
                         next_option < len(nodes)
                         and nodes[next_option]["type"] == "option"
                         and between
+                        # The reviewed runtime rejoin only ever handled choices; a
+                        # random alternative's following condition gates that draw
+                        # (Bran's "If this dialogue is chosen while located...").
+                        and group["type"] == "choice"
                         and all(
-                            step["type"] in ("action", "end", "jump")
+                            step["type"] in ("action", "end", "jump", "condition")
+                            for step in between
+                        )
+                        # An empty {{tcond}} before an option gates that option
+                        # ("If the player has not bought loot keys access yet:"),
+                        # and a condition holding its own menu/option (Reldo's
+                        # "If the player has a message for him:") gates it too.
+                        # Only a condition with a plain branch is the preceding
+                        # option's post-option check.
+                        and all(
+                            step["type"] != "condition"
+                            or (step.get("steps") and not clause_holds_option(step))
                             for step in between
                         )
                     ):
                         # Some source pages put an option's action/end/"same as
-                        # above" body at the same bullet depth, before the next
-                        # alternative.
+                        # above" body, or a post-option {{tcond}}, at the same
+                        # bullet depth before the next alternative. Keep it with
+                        # the option it follows instead of closing the menu and
+                        # reopening it.
                         jumped = jumped or between[-1]["type"] == "jump"
                         option_nodes[-1].setdefault("steps", []).extend(between)
                         i = next_option

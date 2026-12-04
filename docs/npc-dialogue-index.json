@@ -8723,6 +8723,7 @@
         "on-the-trail-talking-to-the-carnillean-guard-after-talking-to-the-barman",
         "on-the-trail-talking-to-the-carnillean-guard-after-the-conversation-with-evelot",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard",
+        "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-being-allowed-to-question-the-family",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-obtaining-the-dusty-scroll",
         "more-mahjarrat-more-problems-talking-to-the-guard",
         "post-quest-talking-to-the-guard-post-quest"
@@ -9121,6 +9122,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -9132,6 +9134,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -26658,6 +26672,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -26670,6 +26685,82 @@
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
       ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
+      ]
+    }
+  ],
+  "3511": [
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "the-four-scouts-talking-to-a-scout-without-ghostly-robes",
+        "the-four-scouts-scout-east-of-tai-bwo-wannai",
+        "the-four-scouts-scout-south-of-the-tree-gnome-stronghold",
+        "the-four-scouts-scout-near-falador",
+        "the-four-scouts-scout-at-the-shantay-pass",
+        "the-four-scouts-when-the-last-scout-is-found",
+        "the-four-scouts-talking-to-a-scout-again",
+        "talking-to-khazard-again-talking-to-a-scout-after-receiving-the-severed-leg",
+        "talking-to-khazard-after-killing-bouncer-s-ghost-talking-to-a-scout-after-killing-bouncer-s-ghost"
+      ]
+    }
+  ],
+  "3512": [
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "the-four-scouts-talking-to-a-scout-without-ghostly-robes",
+        "the-four-scouts-scout-east-of-tai-bwo-wannai",
+        "the-four-scouts-scout-south-of-the-tree-gnome-stronghold",
+        "the-four-scouts-scout-near-falador",
+        "the-four-scouts-scout-at-the-shantay-pass",
+        "the-four-scouts-when-the-last-scout-is-found",
+        "the-four-scouts-talking-to-a-scout-again",
+        "talking-to-khazard-again-talking-to-a-scout-after-receiving-the-severed-leg",
+        "talking-to-khazard-after-killing-bouncer-s-ghost-talking-to-a-scout-after-killing-bouncer-s-ghost"
+      ]
+    }
+  ],
+  "3513": [
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "the-four-scouts-talking-to-a-scout-without-ghostly-robes",
+        "the-four-scouts-scout-east-of-tai-bwo-wannai",
+        "the-four-scouts-scout-south-of-the-tree-gnome-stronghold",
+        "the-four-scouts-scout-near-falador",
+        "the-four-scouts-scout-at-the-shantay-pass",
+        "the-four-scouts-when-the-last-scout-is-found",
+        "the-four-scouts-talking-to-a-scout-again",
+        "talking-to-khazard-again-talking-to-a-scout-after-receiving-the-severed-leg",
+        "talking-to-khazard-after-killing-bouncer-s-ghost-talking-to-a-scout-after-killing-bouncer-s-ghost"
+      ]
+    }
+  ],
+  "3514": [
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "the-four-scouts-talking-to-a-scout-without-ghostly-robes",
+        "the-four-scouts-scout-east-of-tai-bwo-wannai",
+        "the-four-scouts-scout-south-of-the-tree-gnome-stronghold",
+        "the-four-scouts-scout-near-falador",
+        "the-four-scouts-scout-at-the-shantay-pass",
+        "the-four-scouts-when-the-last-scout-is-found",
+        "the-four-scouts-talking-to-a-scout-again",
+        "talking-to-khazard-again-talking-to-a-scout-after-receiving-the-severed-leg",
+        "talking-to-khazard-after-killing-bouncer-s-ghost-talking-to-a-scout-after-killing-bouncer-s-ghost"
+      ]
     }
   ],
   "3515": [
@@ -26678,6 +26769,13 @@
       "variants": [
         "standard-dialogue",
         "during-the-general-s-shadow"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "talking-to-sin-seer",
+        "talking-to-sin-seer-talking-to-the-sin-seer-after-getting-the-note"
       ]
     }
   ],
@@ -104692,6 +104790,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -104703,6 +104802,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -104737,6 +104848,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -104748,6 +104860,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -104782,6 +104906,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -104793,6 +104918,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -104985,6 +105122,7 @@
         "on-the-trail-talking-to-the-carnillean-guard-after-talking-to-the-barman",
         "on-the-trail-talking-to-the-carnillean-guard-after-the-conversation-with-evelot",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard",
+        "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-being-allowed-to-question-the-family",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-obtaining-the-dusty-scroll",
         "more-mahjarrat-more-problems-talking-to-the-guard",
         "post-quest-talking-to-the-guard-post-quest"
@@ -105232,6 +105370,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -105243,6 +105382,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -105277,6 +105428,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -105288,6 +105440,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -105322,6 +105486,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -105333,6 +105498,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -105367,6 +105544,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -105378,6 +105556,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -105412,6 +105602,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -105423,6 +105614,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -105457,6 +105660,7 @@
       "page": "Transcript:Secrets of the North",
       "variants": [
         "on-the-trail-talking-to-hazeel-alomone",
+        "on-the-trail-talking-to-hazeel-after-he-is-summoned",
         "on-the-trail-talking-to-hazeel-or-general-khazard-after-khazard-is-summoned",
         "on-the-trail-talking-to-general-khazard",
         "the-mysterious-benefactor-talking-to-hazeel-or-general-khazard-after-reading-the-dusty-scroll",
@@ -105468,6 +105672,18 @@
         "more-mahjarrat-more-problems-defeating-the-creature",
         "more-mahjarrat-more-problems-entering-the-crevice-after-defeating-the-strange-creature",
         "more-mahjarrat-more-problems-talking-to-hazeel-or-general-khazard-after-the-strange-barrier-disappears"
+      ]
+    },
+    {
+      "page": "Transcript:The General's Shadow",
+      "variants": [
+        "starting-the-miniquest",
+        "starting-the-miniquest-talking-to-khazard-again",
+        "returning-to-khazard",
+        "returning-to-khazard-speaking-to-khazard-again",
+        "talking-to-khazard-after-finding-all-of-the-scouts",
+        "talking-to-khazard-again",
+        "talking-to-khazard-after-killing-bouncer-s-ghost"
       ]
     }
   ],
@@ -105697,6 +105913,7 @@
         "on-the-trail-talking-to-the-carnillean-guard-after-talking-to-the-barman",
         "on-the-trail-talking-to-the-carnillean-guard-after-the-conversation-with-evelot",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard",
+        "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-being-allowed-to-question-the-family",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-obtaining-the-dusty-scroll",
         "more-mahjarrat-more-problems-talking-to-the-guard",
         "post-quest-talking-to-the-guard-post-quest"
@@ -105756,6 +105973,7 @@
         "on-the-trail-talking-to-the-carnillean-guard-after-talking-to-the-barman",
         "on-the-trail-talking-to-the-carnillean-guard-after-the-conversation-with-evelot",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard",
+        "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-being-allowed-to-question-the-family",
         "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-obtaining-the-dusty-scroll",
         "more-mahjarrat-more-problems-talking-to-the-guard",
         "post-quest-talking-to-the-guard-post-quest"

@@ -1936,39 +1936,23 @@
           },
           {
             "type": "choice",
-            "options": []
-          },
-          {
-            "type": "condition",
-            "text": "If the player has at least 25 ectotokens in their inventory:",
-            "steps": [
-              {
-                "type": "choice",
-                "options": [
-                  {
-                    "text": "Okay, here's 25 ectotokens. Let's go.",
-                    "steps": [
-                      {
-                        "player": "Okay, here's 25 ectotokens. Let's go."
-                      },
-                      {
-                        "type": "action",
-                        "text": "After a long boat trip you arrive at Dragontooth Island.",
-                        "id": "Ct4wPs"
-                      },
-                      {
-                        "type": "end"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "id": "fHTbpw"
-          },
-          {
-            "type": "choice",
             "options": [
+              {
+                "text": "Okay, here's 25 ectotokens. Let's go.",
+                "steps": [
+                  {
+                    "player": "Okay, here's 25 ectotokens. Let's go."
+                  },
+                  {
+                    "type": "action",
+                    "text": "After a long boat trip you arrive at Dragontooth Island.",
+                    "id": "Ct4wPs"
+                  }
+                ],
+                "id": "nXXV6v",
+                "condition": "If the player has at least 25 ectotokens in their inventory:",
+                "condition_id": "fHTbpw"
+              },
               {
                 "text": "If I pay 500 ectotokens, can I get unlimited trips?",
                 "steps": [

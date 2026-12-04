@@ -103187,6 +103187,10 @@
         "The Mysterious Benefactor",
         "Reading the scroll"
       ],
+      "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-being-allowed-to-question-the-family": [
+        "The Mysterious Benefactor",
+        "Talking to the Carnillean guard after being allowed to question the family"
+      ],
       "the-mysterious-benefactor-talking-to-the-carnillean-guard-after-obtaining-the-dusty-scroll": [
         "The Mysterious Benefactor",
         "Talking to the Carnillean guard after obtaining the dusty scroll"
@@ -105891,6 +105895,30 @@
       "make-a-sword-handing-in-the-sword": [
         "Make-A-Sword",
         "Handing in the sword"
+      ],
+      "what-is-this-a-workshop-for-giants-talking-to-kovac-before-agreeing-to-start": [
+        "What is this? A workshop for giants?",
+        "Talking to Kovac before agreeing to start"
+      ],
+      "what-is-this-a-workshop-for-giants-inspecting-the-repaired-trip-hammer": [
+        "What is this? A workshop for giants?",
+        "Inspecting the repaired trip hammer"
+      ],
+      "what-is-this-a-workshop-for-giants-inspecting-the-repaired-grindstone": [
+        "What is this? A workshop for giants?",
+        "Inspecting the repaired grindstone"
+      ],
+      "what-is-this-a-workshop-for-giants-inspecting-the-repaired-polishing-wheel": [
+        "What is this? A workshop for giants?",
+        "Inspecting the repaired polishing wheel"
+      ],
+      "make-a-sword-talking-to-kovac-before-searching-the-crate": [
+        "Make a sword",
+        "Talking to Kovac before searching the crate"
+      ],
+      "make-a-sword-talking-to-kovac-before-pouring-the-metal": [
+        "Make a sword",
+        "Talking to Kovac before pouring the metal"
       ]
     }
   },
@@ -113827,6 +113855,99 @@
       ]
     }
   },
+  "Transcript:The General's Shadow": {
+    "source": {
+      "page": "Transcript:The General's Shadow",
+      "revision": 15404138
+    },
+    "participants": [
+      "General Khazard",
+      "Scout (Falador)",
+      "Scout (Shantay Pass)",
+      "Scout (Tai Bwo Wannai)",
+      "Scout (Tree Gnome Stronghold)",
+      "Sin Seer"
+    ],
+    "sections": {
+      "starting-the-miniquest": [
+        "Starting the miniquest"
+      ],
+      "starting-the-miniquest-talking-to-khazard-again": [
+        "Starting the miniquest",
+        "Talking to Khazard again"
+      ],
+      "talking-to-sin-seer": [
+        "Talking to Sin Seer"
+      ],
+      "talking-to-sin-seer-talking-to-the-sin-seer-after-getting-the-note": [
+        "Talking to Sin Seer",
+        "Talking to the Sin Seer after getting the note"
+      ],
+      "returning-to-khazard": [
+        "Returning to Khazard"
+      ],
+      "returning-to-khazard-speaking-to-khazard-again": [
+        "Returning to Khazard",
+        "Speaking to Khazard again"
+      ],
+      "the-four-scouts-talking-to-a-scout-without-ghostly-robes": [
+        "The four scouts",
+        "Talking to a scout without ghostly robes"
+      ],
+      "the-four-scouts-scout-east-of-tai-bwo-wannai": [
+        "The four scouts",
+        "Scout east of Tai Bwo Wannai"
+      ],
+      "the-four-scouts-scout-south-of-the-tree-gnome-stronghold": [
+        "The four scouts",
+        "Scout south of the Tree Gnome Stronghold"
+      ],
+      "the-four-scouts-scout-near-falador": [
+        "The four scouts",
+        "Scout near Falador"
+      ],
+      "the-four-scouts-scout-at-the-shantay-pass": [
+        "The four scouts",
+        "Scout at the Shantay Pass"
+      ],
+      "the-four-scouts-when-the-last-scout-is-found": [
+        "The four scouts",
+        "When the last scout is found"
+      ],
+      "the-four-scouts-talking-to-a-scout-again": [
+        "The four scouts",
+        "Talking to a scout again"
+      ],
+      "talking-to-khazard-after-finding-all-of-the-scouts": [
+        "Talking to Khazard after finding all of the scouts"
+      ],
+      "talking-to-khazard-again": [
+        "Talking to Khazard again"
+      ],
+      "talking-to-khazard-again-talking-to-a-scout-after-receiving-the-severed-leg": [
+        "Talking to Khazard again",
+        "Talking to a scout after receiving the severed leg"
+      ],
+      "entering-the-crevice-in-the-goblin-caves": [
+        "Entering the crevice in the Goblin Caves"
+      ],
+      "entering-the-crevice-in-the-goblin-caves-trying-to-enter-the-crevice-without-the-severed-leg": [
+        "Entering the crevice in the Goblin Caves",
+        "Trying to enter the crevice without the severed leg"
+      ],
+      "entering-the-crevice-in-the-goblin-caves-defeating-bouncer": [
+        "Entering the crevice in the Goblin Caves",
+        "Defeating Bouncer"
+      ],
+      "talking-to-khazard-after-killing-bouncer-s-ghost": [
+        "Talking to Khazard after killing Bouncer's ghost"
+      ],
+      "talking-to-khazard-after-killing-bouncer-s-ghost-talking-to-a-scout-after-killing-bouncer-s-ghost": [
+        "Talking to Khazard after killing Bouncer's ghost",
+        "Talking to a scout after killing Bouncer's ghost"
+      ]
+    }
+  },
   "Transcript:The Giant Dwarf": {
     "source": {
       "page": "Transcript:The Giant Dwarf",
@@ -119825,6 +119946,16 @@
       "slaying-count-draynor-upon-killing-count-draynor": [
         "Slaying Count Draynor",
         "Upon killing Count Draynor"
+      ],
+      "dr-harlow-after-giving-the-beer": [
+        "Dr Harlow",
+        "Talking to him again",
+        "Capture: talking again after the beer"
+      ],
+      "dr-harlow-using-a-beer-on-him": [
+        "Dr Harlow",
+        "Talking to him again",
+        "Capture: using a beer on him"
       ]
     }
   },

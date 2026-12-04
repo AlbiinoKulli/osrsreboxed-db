@@ -20822,12 +20822,12 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 53,
+      "line": 55,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 68,
+      "line": 70,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     }
@@ -44915,9 +44915,19 @@
       "raw": "{{tact|previous}}"
     },
     {
+      "line": 324,
+      "reason": "Recovered positional option condition",
+      "raw": "{{topt|If the player has marigolds:|I have those marigolds for you.}}"
+    },
+    {
       "line": 433,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|previous}}"
+    },
+    {
+      "line": 468,
+      "reason": "Recovered positional option condition",
+      "raw": "{{topt|If the player lost the seeds:|Can I have some more orchid seeds?}}"
     },
     {
       "line": 495,
@@ -54804,21 +54814,6 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 205,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 207,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 209,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|below}}"
-    },
-    {
       "line": 215,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
@@ -55009,39 +55004,29 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 834,
+      "line": 838,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 893,
+      "line": 897,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 912,
+      "line": 916,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 984,
+      "line": 988,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 997,
+      "line": 1001,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1007,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 1009,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
     },
     {
       "line": 1011,
@@ -55054,29 +55039,29 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1094,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1102,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1117,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1126,
+      "line": 1015,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1128,
+      "line": 1017,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
+    },
+    {
+      "line": 1098,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
+    },
+    {
+      "line": 1106,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
+    },
+    {
+      "line": 1121,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
     },
     {
       "line": 1130,
@@ -55089,7 +55074,12 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1218,
+      "line": 1134,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 1136,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
@@ -55099,12 +55089,17 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1228,
+      "line": 1226,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1230,
+      "line": 1232,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 1234,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     }
@@ -55690,23 +55685,13 @@
   ],
   "Transcript:Shadows of Custodia": [
     {
-      "line": 63,
+      "line": 174,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 172,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|above}}"
-    },
-    {
-      "line": 310,
+      "line": 316,
       "reason": "Transcript missing"
-    },
-    {
-      "line": 358,
-      "reason": "Unresolved dialogue reference",
-      "raw": "{{tact|below}}"
     }
   ],
   "Transcript:Sheep Herder": [
@@ -61680,6 +61665,118 @@
       "raw": "{{tact|continue}}"
     }
   ],
+  "Transcript:The General's Shadow": [
+    {
+      "line": 46,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 48,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 133,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 136,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 139,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 142,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 145,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 148,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 191,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 194,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 214,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 218,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 221,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 224,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 228,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 246,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 249,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 273,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 276,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 321,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 324,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continues}}"
+    },
+    {
+      "line": 383,
+      "reason": "Unrecognised markup retained",
+      "raw": "{{The General's Shadow}}"
+    }
+  ],
   "Transcript:The Giant Dwarf": [
     {
       "line": 29,
@@ -62911,27 +63008,32 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 80,
+      "line": 70,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|other}}"
+    },
+    {
+      "line": 91,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 135,
+      "line": 146,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 137,
+      "line": 148,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 245,
+      "line": 256,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 273,
+      "line": 284,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     }
@@ -65903,137 +66005,137 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 605,
+      "line": 606,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|previous}}"
     },
     {
-      "line": 615,
+      "line": 616,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 621,
+      "line": 622,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 623,
+      "line": 624,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 628,
+      "line": 629,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|previous}}"
     },
     {
-      "line": 634,
+      "line": 635,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|previous}}"
     },
     {
-      "line": 640,
+      "line": 641,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 642,
+      "line": 643,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 644,
+      "line": 645,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 646,
+      "line": 647,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 648,
+      "line": 649,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 650,
+      "line": 651,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 764,
+      "line": 765,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continues}}"
     },
     {
-      "line": 794,
+      "line": 795,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|initial}}"
     },
     {
-      "line": 798,
+      "line": 799,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|initial}}"
     },
     {
-      "line": 806,
+      "line": 807,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 808,
+      "line": 809,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 810,
+      "line": 811,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 821,
+      "line": 822,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 823,
+      "line": 824,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 825,
+      "line": 826,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 827,
+      "line": 828,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 829,
+      "line": 830,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 831,
+      "line": 832,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 852,
+      "line": 853,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continues}}"
     },
     {
-      "line": 935,
+      "line": 936,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 937,
+      "line": 938,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     }

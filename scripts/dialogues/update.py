@@ -264,6 +264,21 @@ def parse_step(raw, issues, line):
                         raw=raw,
                     )
                 )
+            elif (
+                "cond" not in args
+                and args.get("2")
+                and re.fullmatch(r"(?:If|When|Before|After|Unless|While)\b.*:", text)
+            ):
+                # The condition written first without `cond=` (Elstan's "I have those marigolds for you." only
+                # while the player has them, in Transcript:Garden of Tranquillity).
+                node.update(text=args["2"], condition=text)
+                issues.append(
+                    dict(
+                        line=line,
+                        reason="Recovered positional option condition",
+                        raw=raw,
+                    )
+                )
             if "cond" in args:
                 node["condition"] = args["cond"]
             if args.get("quest", "").casefold() == "no":
@@ -407,6 +422,9 @@ def group_options(nodes, random_options=False):
                 else "choice"
             )
             group = dict(type=kind, options=[])
+            # An {{anchor}} on the menu line names the whole menu; on an option, only it.
+            if node["type"] != "option" and node.get("_anchors"):
+                group["_anchors"] = node["_anchors"]
             if node["type"] == "random_marker" and node.get("count"):
                 group["count"] = node["count"]
                 group["non_repeating"] = bool(node.get("non_repeating"))
@@ -428,6 +446,7 @@ def group_options(nodes, random_options=False):
                         option_nodes[-1].setdefault("steps", []).append(child)
                 i += 1
             if not option_nodes or node["type"] == "option":
+                jumped = False
                 while i < len(nodes):
                     sibling = nodes[i]
                     if sibling["type"] == "option":
@@ -455,7 +474,7 @@ def group_options(nodes, random_options=False):
                         # (Bran's "If this dialogue is chosen while located...").
                         and group["type"] == "choice"
                         and all(
-                            step["type"] in ("action", "end", "condition")
+                            step["type"] in ("action", "end", "jump", "condition")
                             for step in between
                         )
                         # An empty {{tcond}} before an option gates that option
@@ -470,10 +489,22 @@ def group_options(nodes, random_options=False):
                             for step in between
                         )
                     ):
-                        # Some source pages put an option's action/end body, or a
-                        # post-option {{tcond}}, at the same bullet depth before the
-                        # next alternative. Keep it with the option it follows
-                        # instead of closing the menu and reopening it.
+                        # Some source pages put an option's action/end/"same as
+                        # above" body, or a post-option {{tcond}}, at the same
+                        # bullet depth before the next alternative. Keep it with
+                        # the option it follows instead of closing the menu and
+                        # reopening it.
+                        jumped = jumped or between[-1]["type"] == "jump"
+                        option_nodes[-1].setdefault("steps", []).extend(between)
+                        i = next_option
+                        continue
+                    if (
+                        jumped
+                        and next_option == len(nodes)
+                        and all(step["type"] == "jump" for step in between)
+                    ):
+                        # A menu written that way ends the same way: the last
+                        # option's jump is its own body too.
                         option_nodes[-1].setdefault("steps", []).extend(between)
                         i = next_option
                         continue

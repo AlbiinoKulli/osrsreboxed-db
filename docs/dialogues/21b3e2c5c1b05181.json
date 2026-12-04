@@ -86,7 +86,7 @@
                             "steps": [
                               {
                                 "type": "call",
-                                "branch": "jump-2ccf2e6b750d23a2"
+                                "branch": "jump-5273f1351cfdc19c"
                               }
                             ]
                           }
@@ -183,131 +183,7 @@
                   {
                     "type": "line",
                     "speaker": "Tomas Lawry",
-                    "text": "Well there is something I could use some help with. I'm here to investigate some unusual happenings in Port Piscarilius.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "What are you investigating?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "Port Piscarilius is home to various gangs. They're a nuisance, but up until now we haven't had much trouble in dealing with them.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "So what's the problem?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "A new gang calling themselves the Saviours of Kourend has recently formed. That's not surprising as gangs come and go all of the time, but this one is different.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "How so?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "The Saviours of Kourend have been absorbing many of the other gangs. Within a few weeks, they've already become the largest gang in Kourend and more join them each day.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "The talk amongst the people is that it's all down to their leader, a mysterious figure known only as the Queen of Thieves.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "Nice name. Why doesn't the ruler of Port Piscarilius do something about this?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "Shauna Piscarilius is the ruler of Port Piscarilius, but she spends most of her time galavanting around in that boat of hers rather than looking after her home.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "Fair enough. So what do you need me for?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "Well my original plan was to infiltrate the gang to get close to the queen and capture her. However, I've been unable to make any progress. Apparently, I don't look the part.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "Yeah not sure what that's all about. You clearly fit right in here."
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "Quite right. They're quite insistent though, so someone else will need to give it a go. You look like you might be just the type they're after.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "What are you trying to say?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "That you look poor.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "player": "Oh..."
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "Anyway, if you're up for the task you'll need to infiltrate the Saviours of Kourend, find the Queen of Thieves, apprehend her and then bring her to me.",
-                    "speaker_ids": [
-                      7904,
-                      10928,
-                      10929
-                    ]
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Tomas Lawry",
-                    "text": "So, do you think you can do it?",
+                    "text": "Well there is something I could use some help with. I'm here on behalf of the Kourend Council to investigate some unusual happenings in Port Piscarilius.",
                     "speaker_ids": [
                       7904,
                       10928,
@@ -316,43 +192,228 @@
                   },
                   {
                     "type": "choice",
-                    "prompt": "Start The Queen of Thieves quest?",
                     "options": [
                       {
-                        "text": "Yes.",
+                        "text": "What are you investigating?",
                         "steps": [
                           {
-                            "player": "Absolutely."
+                            "player": "What are you investigating?"
                           },
                           {
                             "type": "line",
                             "speaker": "Tomas Lawry",
-                            "text": "Excellent. The Saviours of Kourend must have their headquarters somewhere nearby. You should ask around town and see if anyone knows where they are. Good luck.",
+                            "text": "Port Piscarilius is home to various gangs. They're a nuisance, but up until now we haven't had much trouble in dealing with them.",
                             "speaker_ids": [
                               7904,
                               10928,
                               10929
+                            ]
+                          },
+                          {
+                            "player": "So what's the problem?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "A new gang calling themselves the Saviours of Kourend has recently formed. That's not surprising as gangs come and go all of the time, but this one is different.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "player": "How so?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "The Saviours of Kourend have been absorbing many of the other gangs. Within a few weeks, they've already become the largest gang in Kourend and more join them each day.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "The talk amongst the people is that it's all down to their leader, a mysterious figure known only as the Queen of Thieves.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "player": "Nice name. Why doesn't the ruler of Port Piscarilius do something about this?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "Shauna Piscarilius is the ruler of Port Piscarilius, but she spends most of her time galavanting around in that boat of hers rather than looking after her home.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "player": "Fair enough. So what do you need me for?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "Well my original plan was to infiltrate the gang to get close to the Queen and capture her. However, I've been unable to make any progress. Apparently, I don't look the part.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "player": "Yeah not sure what that's all about. You clearly fit right in here."
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "Quite right. They're quite insistent though, so someone else will need to give it a go. You look like you might be just the type they're after.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "player": "What are you trying to say?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "That you look poor.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "player": "Oh..."
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "Anyway, if you're up for the task you'll need to infiltrate the Saviours of Kourend, find the Queen of Thieves, apprehend her and then bring her to me.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "So, do you think you can do it?",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "type": "choice",
+                            "prompt": "Start The Queen of Thieves quest?",
+                            "options": [
+                              {
+                                "text": "Yes.",
+                                "steps": [
+                                  {
+                                    "player": "Absolutely."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Tomas Lawry",
+                                    "text": "Excellent. The Saviours of Kourend must have their headquarters somewhere nearby. You should ask around town and see if anyone knows where they are. Good luck.",
+                                    "speaker_ids": [
+                                      7904,
+                                      10928,
+                                      10929
+                                    ]
+                                  }
+                                ],
+                                "hook": "quest:the-queen-of-thieves:start",
+                                "quest": "The Queen of Thieves"
+                              },
+                              {
+                                "text": "No.",
+                                "steps": [
+                                  {
+                                    "player": "Nah."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Tomas Lawry",
+                                    "text": "Fair enough. I'll be here if you change your mind.",
+                                    "speaker_ids": [
+                                      7904,
+                                      10928,
+                                      10929
+                                    ]
+                                  }
+                                ]
+                              }
                             ]
                           }
-                        ],
-                        "hook": "quest:the-queen-of-thieves:start",
-                        "quest": "The Queen of Thieves"
+                        ]
                       },
                       {
-                        "text": "Nah.",
+                        "text": "What's the Kourend Council?",
                         "steps": [
                           {
-                            "player": "Nah."
+                            "player": "What's the Kourend Council?"
                           },
                           {
                             "type": "line",
                             "speaker": "Tomas Lawry",
-                            "text": "Fair enough. I'll be here if you change your mind.",
+                            "text": "Although it's called a kingdom, Great Kourend hasn't actually had a king for many years. These days Kourend is a republic and it is ruled by the Kourend Council.",
                             "speaker_ids": [
                               7904,
                               10928,
                               10929
                             ]
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "The Council consists of four councillors who are elected by the people every four years. The current councillors are Councillor Hughes, Councillor Unkar, Councillor Orson and Councillor Andrews.",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Tomas Lawry",
+                            "text": "Can I help you with anything else?",
+                            "speaker_ids": [
+                              7904,
+                              10928,
+                              10929
+                            ]
+                          },
+                          {
+                            "type": "jump",
+                            "reference": "other",
+                            "id": "XkEfh6"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Well good luck with that.",
+                        "steps": [
+                          {
+                            "player": "Well good luck with that."
                           }
                         ]
                       }
@@ -793,7 +854,7 @@
         ]
       },
       {
-        "player": "You want me to kill someone?"
+        "player": "So you want me to kill someone?"
       },
       {
         "type": "line",
@@ -890,12 +951,12 @@
         "prompt": "How would you like to kill him?",
         "options": [
           {
-            "text": "Brutally",
+            "text": "Brutally.",
             "steps": [
               {
                 "type": "message",
                 "text": "You brutally murder Conrad King. You monster.",
-                "id": "29NrrK"
+                "id": "We79QI"
               },
               {
                 "type": "line",
@@ -909,12 +970,12 @@
             ]
           },
           {
-            "text": "Softly",
+            "text": "Softly.",
             "steps": [
               {
                 "type": "message",
                 "text": "You realise that you can't really kill someone softly. You brutally murder him instead.",
-                "id": "ekB1KV"
+                "id": "bjKEMf"
               },
               {
                 "type": "line",
@@ -934,7 +995,7 @@
       {
         "type": "line",
         "speaker": "Devan Rutter",
-        "text": "Word on the streets is that Conrad King has met his maker. The queen is impressed. You should head on in and speak to her.",
+        "text": "Word on the streets is that Conrad King has met his maker. The Queen is impressed. You should head on in and speak to her.",
         "speaker_ids": [
           7906
         ]
@@ -1463,7 +1524,7 @@
     ]
   },
   "branches": {
-    "jump-2ccf2e6b750d23a2": [
+    "jump-5273f1351cfdc19c": [
       {
         "type": "line",
         "speaker": "Tomas Lawry",
@@ -1529,7 +1590,7 @@
       {
         "type": "line",
         "speaker": "Tomas Lawry",
-        "text": "Well my original plan was to infiltrate the gang to get close to the queen and capture her. However, I've been unable to make any progress. Apparently, I don't look the part.",
+        "text": "Well my original plan was to infiltrate the gang to get close to the Queen and capture her. However, I've been unable to make any progress. Apparently, I don't look the part.",
         "speaker_ids": [
           7904,
           10928,
@@ -1613,7 +1674,7 @@
             "quest": "The Queen of Thieves"
           },
           {
-            "text": "Nah.",
+            "text": "No.",
             "steps": [
               {
                 "player": "Nah."

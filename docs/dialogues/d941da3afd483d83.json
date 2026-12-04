@@ -102,7 +102,7 @@
               {
                 "type": "line",
                 "speaker": "Marcellus",
-                "text": "Ah, I see. So you're going to play dumb are you? Well I won't fall for your lies!",
+                "text": "Ah, I see. So you're going to play dumb are you? Well, I won't fall for your lies!",
                 "speaker_ids": [
                   12935,
                   12936,
@@ -128,7 +128,7 @@
               {
                 "type": "line",
                 "speaker": "Marcellus",
-                "text": "You want to go near them? Well then you're a fool! I will watch from a safe distance as they dine on your corpse!",
+                "text": "You want to go near them? Well, then you're a fool! I will watch from a safe distance as they dine on your corpse!",
                 "speaker_ids": [
                   12935,
                   12936,
@@ -136,7 +136,7 @@
                 ]
               },
               {
-                "player": "Okay then... Well provided that doesn't happen, I'll be back shortly to let you know what I've found."
+                "player": "Okay then... Well, provided that doesn't happen, I'll be back shortly to let you know what I've found."
               }
             ],
             "hook": "quest:the-ribbiting-tale-of-a-lily-pad-labour-dispute:start",
@@ -203,10 +203,10 @@
       {
         "type": "line",
         "speaker": "Frog",
-        "text": "Well of course we can talk, silly. Why wouldn't we be able to?"
+        "text": "Well, of course we can talk, silly. Why wouldn't we be able to?"
       },
       {
-        "player": "Well I guess I'd just never considered it before..."
+        "player": "Well, I guess I'd just never considered it before..."
       },
       {
         "type": "line",
@@ -214,12 +214,17 @@
         "text": "We live in a world where giant lizards with wings fly around and expel highly combustible fluids from their throats, but you never considered a frog could talk?"
       },
       {
-        "player": "Well when you put it like that..."
+        "player": "Well, when you put it like that..."
       },
       {
         "type": "line",
         "speaker": "Frog",
-        "text": "Well now that we've established our remarkable linguistic capabilities, how about some introductions. I'm Sue and this is Gary. Over there you have Dave and Jane, and good old Mr Lonesome over there is Cuthbert."
+        "text": "Well, now that we've established our remarkable linguistic capabilities, how about some introductions. I'm Sue and this is Gary. Over there you have Dave and Jane, and good old Mr Lonesome over there is"
+      },
+      {
+        "type": "line",
+        "speaker": "Frog",
+        "text": "Cuthbert."
       },
       {
         "player": "Pleased to meet you. I'm [player name]."
@@ -233,7 +238,7 @@
         ]
       },
       {
-        "player": "Well there's a guy over there that thinks you're all evil."
+        "player": "Well, there's a guy over there that thinks you're all evil."
       },
       {
         "type": "line",
@@ -260,7 +265,7 @@
       {
         "type": "line",
         "speaker": "Sue",
-        "text": "Oh... Well I can't really remember. It's been so long that I've gone and totally forgotten. Hey, Gary, why are we on strike?",
+        "text": "Oh... Well, I can't really remember. It's been so long that I've gone and totally forgotten. Hey, Gary, why are we on strike?",
         "speaker_ids": [
           12947
         ]
@@ -292,7 +297,7 @@
       {
         "type": "line",
         "speaker": "Gary",
-        "text": "Well he's one of them capitalists, isn't he. They see a worker demanding fair rights and they go loopy. Can't have anything getting in the way of their profit margins!",
+        "text": "Well, he's one of them capitalists, isn't he. They see a worker demanding fair rights and they go loopy. Can't have anything getting in the way of their profit margins!",
         "speaker_ids": [
           12939
         ]
@@ -338,7 +343,7 @@
       {
         "type": "line",
         "speaker": "Gary",
-        "text": "He wants to kill us?! Well now I think we should overthrow humanity!",
+        "text": "He wants to kill us?! Well, now I think we should overthrow humanity!",
         "speaker_ids": [
           12939
         ]
@@ -366,12 +371,12 @@
         ]
       },
       {
-        "player": "Right... Well how about I go and ask him what conditions he'd be willing to accept."
+        "player": "Right... Well, how about I go and ask him what conditions he'd be willing to accept."
       },
       {
         "type": "line",
         "speaker": "Sue",
-        "text": "Well that just sounds swell!",
+        "text": "Well, that just sounds swell!",
         "speaker_ids": [
           12947
         ]
@@ -457,7 +462,7 @@
         ]
       },
       {
-        "player": "Well I had a chat with them, and they're open to engaging in some peace talks."
+        "player": "Well, I had a chat with them, and they're open to engaging in some peace talks."
       },
       {
         "type": "line",
@@ -576,7 +581,7 @@
       {
         "type": "line",
         "speaker": "Marcellus",
-        "text": "Well do they have a leader?",
+        "text": "Well, do they have a leader?",
         "speaker_ids": [
           12935,
           12936,
@@ -589,7 +594,7 @@
       {
         "type": "line",
         "speaker": "Marcellus",
-        "text": "Well you go tell them that I'll only negotiate with their leader.",
+        "text": "Well, you go tell them that I'll only negotiate with their leader.",
         "speaker_ids": [
           12935,
           12936,
@@ -630,7 +635,7 @@
       {
         "type": "line",
         "speaker": "Sue",
-        "text": "Oh, well not really.",
+        "text": "Oh, well, not really.",
         "speaker_ids": [
           12947
         ]
@@ -644,7 +649,7 @@
         ]
       },
       {
-        "player": "Well would you be interested in having a leader?"
+        "player": "Well, would you be interested in having a leader?"
       },
       {
         "type": "line",
@@ -868,7 +873,7 @@
       {
         "type": "line",
         "speaker": "Dave",
-        "text": "Well I really could do with a bit of a rest, not to mention the fact that I'm starving. Still, the lily pads are our duty. It would be wrong of us to let someone else touch them.",
+        "text": "Well, I really could do with a bit of a rest, not to mention the fact that I'm starving. Still, the lily pads are our duty. It would be wrong of us to let someone else touch them.",
         "speaker_ids": [
           12943
         ]
@@ -1108,7 +1113,7 @@
       {
         "type": "line",
         "speaker": "Sue",
-        "text": "Well now that's all sorted, we can get these peace talks underway!",
+        "text": "Well, now that's all sorted, we can get these peace talks underway!",
         "speaker_ids": [
           12947
         ]
@@ -1144,7 +1149,7 @@
         ]
       },
       {
-        "player": "Well is there anything else you can offer him?"
+        "player": "Well, is there anything else you can offer him?"
       },
       {
         "type": "line",
@@ -1166,7 +1171,7 @@
         ]
       },
       {
-        "player": "Well maybe we can still work with that. I'm sure our friend doesn't like flies. Maybe you could deal with the flies around here for him?"
+        "player": "Well, maybe we can still work with that. I'm sure our friend doesn't like flies. Maybe you could deal with the flies around here for him?"
       },
       {
         "type": "line",
@@ -1193,7 +1198,7 @@
       {
         "type": "line",
         "speaker": "Sue",
-        "text": "Well normally I'd say in flies, but it seems we've got that covered.",
+        "text": "Well, normally I'd say in flies, but it seems we've got that covered.",
         "speaker_ids": [
           12947
         ]
@@ -1280,7 +1285,7 @@
       {
         "type": "line",
         "speaker": "Marcellus",
-        "text": "Well what are they?",
+        "text": "Well, what are they?",
         "speaker_ids": [
           12935,
           12936,
@@ -1301,7 +1306,7 @@
         ]
       },
       {
-        "player": "Well don't they spread disease and eat your food?"
+        "player": "Well, don't they spread disease and eat your food?"
       },
       {
         "type": "line",
@@ -1415,7 +1420,7 @@
       {
         "type": "line",
         "speaker": "Gary",
-        "text": "Well it could be worse. It could be murder!",
+        "text": "Well, it could be worse. It could be murder!",
         "speaker_ids": [
           12939
         ]
@@ -1712,7 +1717,7 @@
       {
         "type": "line",
         "speaker": "Marcellus",
-        "text": "I see my worst fears have come to pass. This is dark day not just for me, but for all of humanity.",
+        "text": "I see my worst fears have come to pass. This is a dark day not just for me, but for all of humanity.",
         "speaker_ids": [
           12935,
           12936,

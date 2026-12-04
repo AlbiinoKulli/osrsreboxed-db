@@ -3533,6 +3533,352 @@
         "text": "Congratulations! Quest complete!",
         "id": "Y7bMs-"
       }
+    ],
+    "what-is-this-a-workshop-for-giants-talking-to-kovac-before-agreeing-to-start": [
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Okay little one...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "ready to make sword now?",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "player": "Yes! I'm itching to get started."
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Kovac get few things ready first...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "then we can start.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      }
+    ],
+    "what-is-this-a-workshop-for-giants-inspecting-the-repaired-trip-hammer": [
+      {
+        "player": "What did this thing do again?"
+      },
+      {
+        "type": "message",
+        "text": "Kovac takes a long look at the trip hammer..."
+      },
+      {
+        "type": "message",
+        "text": "..."
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Kovac think Kovac figure it out.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "player": "Go on."
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Trip hammer power by water...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Water spin wheel and raise hammer.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Hammer fall and crump sword into shape.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "player": "That makes sense. Quite resourceful for giants to make something water powered."
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Mhm...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      }
+    ],
+    "what-is-this-a-workshop-for-giants-inspecting-the-repaired-grindstone": [
+      {
+        "player": "What did this thing do again?"
+      },
+      {
+        "type": "message",
+        "text": "Kovac takes a long look at the grindstone..."
+      },
+      {
+        "type": "message",
+        "text": "..."
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Grindstone important...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "We grind sword against stone...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "make sword sharp.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "player": "So we use it when making swords?"
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Yes.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      }
+    ],
+    "what-is-this-a-workshop-for-giants-inspecting-the-repaired-polishing-wheel": [
+      {
+        "player": "What did this thing do again?"
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Polishing sword impotan... important.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Create perfect killing edge...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "very good for sword.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "player": "That makes sense."
+      }
+    ],
+    "make-a-sword-talking-to-kovac-before-searching-the-crate": [
+      {
+        "player": "What was I suppose to be doing again?"
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Hmm...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "You need some metal to make a sword.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Look in that box-crate by the entry...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Take bars and weapons. Crucible can take both.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      }
+    ],
+    "make-a-sword-talking-to-kovac-before-pouring-the-metal": [
+      {
+        "player": "What do I need to do again?"
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Pour the metal from the crucible into the mould...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "then take out the preform.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Once you have done that...",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      },
+      {
+        "type": "line",
+        "speaker": "Kovac",
+        "text": "Kovac will tell how to work the preform.",
+        "speaker_ids": [
+          11467,
+          11468,
+          11469,
+          11470,
+          11472
+        ]
+      }
     ]
   },
   "branches": {

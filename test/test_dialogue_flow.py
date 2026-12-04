@@ -1075,3 +1075,29 @@ def test_a_tselect_after_a_guarded_option_still_opens_its_own_menu():
         ["D"],
     ]
     assert "_tselect" not in json.dumps(value)
+
+
+def test_one_guarded_option_leading_a_menu_joins_the_options_after_it():
+    """A `{{tselect}}`, one `{{tcond}}` guarding a single `{{topt}}`, then the menu's other `{{topt}}` lines is one
+    menu (Queen Ellamaria's "Can I have another list?" only while the List is lost; live showed it with the other
+    three options, RSProx recording GardenOfTraquility, revision 243, tick 6191)."""
+    pages = json.loads(
+        (config.DATA_PATH / "dialogues" / "quest-pages.json").read_text()
+    )
+    page = pages["Transcript:Garden of Tranquillity"]
+    name = "Garden of Tranquillity"
+    value = record(name, page["wikitext"])
+    enrich_records({}, {name: value}, {}, update.clean)
+    steps = value["variants"]["starting-off-talking-to-queen-ellamaria-again"]
+    menu = steps[0]
+    assert menu["type"] == "choice"
+    assert [option["text"] for option in menu["options"]] == [
+        "Can I have another list?",
+        "How am I supposed to move statues all the way here?",
+        "What I am supposed to be getting again?",
+        "Will these patches need much in the way of watering?",
+    ]
+    assert menu["options"][0]["condition"] == "If the player does not have a list:"
+    assert menu["options"][0]["condition_id"]
+    assert not any(option.get("condition") for option in menu["options"][1:])
+    assert steps[1]["type"] == "condition"

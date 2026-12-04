@@ -241,12 +241,22 @@ def resolve_navigation(record, anchors=None):
                 conditions.append((condition, branch[0], option))
                 end += 1
 
+            trailing = nodes[end] if end < len(nodes) else {}
+            # One guarded option may also lead the menu, the rest being plain `{{topt}}` lines after it with no
+            # `{{tselect}}` of their own (Queen Ellamaria's "Can I have another list?" only while the List is lost).
+            leads = (
+                len(conditions) == 1
+                and len(trailing.get("options", [])) >= 1
+                and not trailing.get("prompt")
+                and not trailing.get("_tselect")
+            )
             if (
-                len(conditions) < 2
+                not conditions
+                or (len(conditions) < 2 and not leads)
                 or end >= len(nodes)
-                or nodes[end].get("type") != "choice"
-                or len(nodes[end].get("options", [])) != 1
-                or nodes[end].get("_anchors")
+                or trailing.get("type") != "choice"
+                or (len(trailing.get("options", [])) != 1 and not leads)
+                or trailing.get("_anchors")
             ):
                 index += 1
                 continue
@@ -638,8 +648,30 @@ def resolve_navigation(record, anchors=None):
             ]
             matches.sort(key=lambda entry: abs(positions[id(entry[1])] - here))
             if matches:
-                _, _, siblings, at, *_ = matches[0]
+                _, _, siblings, at, *rest = matches[0]
                 target = siblings[at + 1 :]
+                # A reply repeated inside one conditional branch of its own option
+                # (Transcript:Rune Mysteries' "Okay, here you are." under "If the
+                # player does not have the talisman") names the whole option: the
+                # sibling branches belong to it as much as that one does. A jump
+                # from inside that option (Ajjat's "Skillcape") keeps to the branch.
+                enclosing = rest[-1]
+                if (
+                    enclosing is not None
+                    and parents.get(id(siblings), {}).get("type") == "condition"
+                    and player_text(previous) is not None
+                    and utterance_key(enclosing.get("text", ""))
+                    == utterance_key(player_text(previous))
+                    and not any(
+                        child is node
+                        for child, *_ in locations(enclosing.get("steps", []))
+                    )
+                ):
+                    body = enclosing.get("steps", [])
+                    if body and player_text(body[0]) is not None:
+                        body = body[1:]
+                    if body:
+                        target = body
             elif previous and (
                 "npc" in previous
                 or "player" in previous

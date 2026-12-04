@@ -6341,5 +6341,491 @@
         ]
       }
     ]
+  },
+  "Mage of Zamorak": {
+    "revision": 15225425,
+    "reason": "Under 'Can you tell me more about the Abyss?' after Enter the Abyss, a player who has finished Temple of the Eye also hears the Mage say the Z.M.I. handled the discovery safely, before 'Now, did you want something else?'. The Wiki lacks the line. The Temple of the Eye gate is read from the captures: the one finisher gets it, players who have not finished go straight to the follow-up question. Revision 242 spells 'accidentally' in this line and in the player's post-quest answer, where revision 232 (3218) had 'accidently'.",
+    "sources": [
+      "RSProx capture rsprox.net 3218 (revision 232.1, decoded transcript SHA-256 8995514cf215af2c257cbf6d2d06b68a4d4b3928bdc1d00b2662f52a7de6acb6): finisher, tick 2613, between ticks 2612 and 2614",
+      "RSProx captures rsprox.net 105527, 105707 and 105718 (revisions 241.1 and 242.1): not finished, no such line",
+      "Revision 242 recording 'Wanted!.bin' (not on rsprox.net), ticks 1903 and 1930, read in the review of this change (its local index 1002289)",
+      "Transcript:Mage of Zamorak revision 15225425 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 23,
+        "sha256": "d1142c5f26ddc0145dcc3eece5c95ea6a844191b4c1dfc40542fdd0850c36be7",
+        "text": "*** '''Player:''' Well maybe you should have asked first! Besides, you wouldn't have got anything useful out of it. In tracing that amulet, we accidentally managed to open an uncontrollable rift to the Abyss."
+      },
+      {
+        "line": 52,
+        "sha256": "68bfe3e3a19698ffcaa93c04a29c7dc4813d322145713b924dfc2f79ac42f291",
+        "insert_before": [
+          "** {{tcond|After [[Temple of the Eye]]:}}",
+          "*** '''Mage of Zamorak:''' Of course, once we realised what had happened, we knew exactly how to safely handle it. We're not incompetent like the Order of Wizards! You won't find the Z.M.I. accidentally opening abyssal rifts!"
+        ]
+      }
+    ]
+  },
+  "What Lies Below": {
+    "revision": 15263377,
+    "reason": "Wording as the revision 242 capture of a full playthrough sends it: Rat says the 'Varrock Palace Library' (tick 15704), says 'A letter for me? Let me see.' before taking Surok's letter (tick 16565), and Surok's delivery has the player say 'I have the things you wanted!' once (tick 16351).",
+    "sources": [
+      "RSProx capture 20261107T143932-d73fc6a (revision 242, SHA-256 e7ab2f5e0e83fbc90703416729bb8a1e556690da13495cdd3493443282ab93f8)",
+      "Transcript:What Lies Below revision 15263377 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 142,
+        "sha256": "dc526537ec54142cc6d8dde9f4691374afc0b968aef7e86f1361cad051f5e6d1",
+        "text": "* '''Rat Burgiss:''' Take it to a wizard named Surok Magis who resides in the Varrock Palace Library. I'll see about some sort of reward for your work when I get myself sorted out here."
+      },
+      {
+        "line": 466,
+        "sha256": "48fcfd5e3e84e44d89df6fe1282f715c5cb0314fbfcda7448340d26ac1cf9e9b",
+        "text": ""
+      },
+      {
+        "line": 560,
+        "sha256": "fb18b306d6bf6dd4fb74f07217c329f3900273fda5aba85444e36c3e888a90d3",
+        "insert_before": [
+          "** '''Rat Burgiss:''' A letter for me? Let me see."
+        ]
+      }
+    ]
+  },
+  "Tribal Totem": {
+    "revision": 15263239,
+    "reason": "The start prompt and Cromperty's greeting as a whole revision 242 run of the quest sends them (ticks 15978 and 16139).",
+    "sources": [
+      "RSProx capture 20261110T052324-57eba26 (local import 106061, revision 242, SHA-256 1b5d9cea407da226e840618b789e05b0c4f679f9b1dbc902cf9f1f8e032d784f)",
+      "Transcript:Tribal Totem revision 15263239 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 17,
+        "sha256": "ccf3e61360835d1a3f849c249934e1ec59e88dcdb2f13ee3c107c887eca9f063",
+        "text": "** {{tselect|Start the Tribal Totem quest?}}"
+      },
+      {
+        "line": 88,
+        "sha256": "56069d8ef8cd3e915666eb2029bdadc83df1b651f1832beccbc6fed0ab516d49",
+        "text": "* '''Wizard Cromperty:''' Hello there. My name is Cromperty. I am a wizard, and an inventor."
+      }
+    ]
+  },
+  "Wizard Cromperty": {
+    "revision": 15321972,
+    "reason": "Cromperty's greeting as the captures send it, with a lower-case 'wizard'.",
+    "sources": [
+      "RSProx capture 20261110T052324-57eba26 (local import 106061, revision 242, SHA-256 1b5d9cea407da226e840618b789e05b0c4f679f9b1dbc902cf9f1f8e032d784f)",
+      "RSProx captures 20261031T165049-df49f48 (SHA-256 0fefa53a2907bb2ef42b63fb361a9e0f7bf22a48ed039db614762d78a37ce2c7) and 20261031T200653-df49f48 (SHA-256 de689d9f6c510db757f814d96c7ad4f84edce0e2ff6ed30c4426db8093ba1d1e)",
+      "Transcript:Wizard Cromperty revision 15321972 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 5,
+        "sha256": "56069d8ef8cd3e915666eb2029bdadc83df1b651f1832beccbc6fed0ab516d49",
+        "text": "* '''Wizard Cromperty:''' Hello there. My name is Cromperty. I am a wizard, and an inventor."
+      }
+    ]
+  },
+  "Temple of the Eye": {
+    "revision": 15330441,
+    "reason": "Revision 242 sends 'accidentally' where the Wiki keeps the older 'accidently': in the closing report to Sedridor and in the post-quest answer to the Mage of Zamorak. Revision 226 and 232 recordings (1693, 3218) still have the old spelling.",
+    "sources": [
+      "RSProx capture 20261105T185452-d6b0139 (revision 242, SHA-256 3867169c65886f775c9d6e8f711f03d2a700d9214d8b4b8559fc3dffa3301096), tick 5766; a local recording, not on rsprox.net",
+      "The same line in three more local revision 242 recordings of the quest",
+      "Revision 242 recording 'Wanted!.bin' (not on rsprox.net), ticks 1903 and 1930, read in the review of this change (its local index 1002289): the post-quest answer, tick 1903",
+      "Transcript:Temple of the Eye revision 15330441 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 1376,
+        "sha256": "413db73a817c7fd2982c4c6b38c2c1d793a0607666f2d4d53b675b4a37e7f681",
+        "text": "* '''Player:''' Long ago, a rift to the Abyss was created in the temple, but it was sealed. At least it was, until Persten accidentally opened it again..."
+      },
+      {
+        "line": 1431,
+        "sha256": "05cbe50dfe40b5cca85180649cf38ca0ffcf13cb67f125d51e82cae7eb853445",
+        "text": "** '''Player:''' Well maybe you should have asked first! Besides, you wouldn't have got anything useful out of it. In tracing that amulet, we accidentally managed to open an uncontrollable rift to the Abyss."
+      }
+    ]
+  },
+  "Shadows of Custodia": {
+    "revision": 15303787,
+    "reason": "Wording as the captures send it; both endings of Captain Ariadna's longbow hand-in (revision 242 with the wall still to do, revisions 232 and 238 with it done); the bartender's answer to 'No thanks.'; and two navigation faults in the cached page: the hand-in's 'below' and the bartender repeat's 'above' resolved to nothing (the repeat's now names the first drink menu with an anchor), and the parents' reinforced-wall longbow case sat under 'not reinforced'.",
+    "sources": [
+      "RSProx capture 106074 (revision 242, SHA-256 a528767058bb5ad818339f2bea8ab9c582d2cf8e5b5752856e5f54c04892bf8d)",
+      "RSProx capture 4190 (revision 238, SHA-256 4620f5759171953f9d9ac21ca4670fcc703c376f41af2053cd1216425809aac7)",
+      "RSProx capture 3127 (revision 232, SHA-256 7313823bdcb9cce6870712c31ff93b907c0a240be4de69c312dcfc1b42ad4834)",
+      "Transcript:Shadows of Custodia revision 15303787 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 58,
+        "sha256": "5849809ffa39fb4556f84af582f58c5113bc14657a73302578e5b52ba8e12fa0",
+        "text": "*** {{anchor|soc-bartender-drink}}{{tselect|Select an option}}"
+      },
+      {
+        "line": 61,
+        "sha256": "a0385da7e72910cca7806f29d6a32f118653cb94d828a2c5a31c32aedce4d2a3",
+        "insert_before": [
+          "**** '''Player:''' No thanks.",
+          "**** '''Bartender:''' As you wish."
+        ]
+      },
+      {
+        "line": 63,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": "*** {{tact|above|soc-bartender-drink}}"
+      },
+      {
+        "line": 72,
+        "sha256": "cd10b8fa63f4b6cea1feb81fd60c3fcca45d7d4f11f155c55b5d201c1a5b038d",
+        "text": "* '''Player:''' Could that not just be a dog scratching at a post?"
+      },
+      {
+        "line": 75,
+        "sha256": "3c7ac0340d9288dd237ddeda3c1e28238f00e185dbc66823b60561f80364f9a3",
+        "text": "* '''Ictus:''' An ent wouldn't go around scraping against things! They're far too careful for that!"
+      },
+      {
+        "line": 152,
+        "sha256": "b48893a8664abae3e238052cf1699174fbfdc2db6fc1d3fdc60b0e0dfeb4d30d",
+        "text": "** '''Player:''' However, there are some who think something more sinister is going on. If that's the case, I intend to find out. I'm [player name] and I promise I'm here to help."
+      },
+      {
+        "line": 157,
+        "sha256": "a1ddca3e41fb19e193a36fa2e58a85993d8564f938e0c3acefedc888759b140f",
+        "text": "** '''Player:''' First up, what can you tell me about the disappearance of your sons?"
+      },
+      {
+        "line": 158,
+        "sha256": "b594749e9503ae34ab288fc5d632347a61bef4acbd575c57eae2b059f03bdde1",
+        "text": "** '''Aemilia:''' That's the thing... They just seemed to vanish! One moment they were playing upstairs, but the next, they'd gone."
+      },
+      {
+        "line": 197,
+        "sha256": "f22d4c8ae2cde6b59cbbfea68ff2d09e81b7f84aa359b10ae3c8a27e29d1c7da",
+        "text": "* '''Player:''' That's odd... There are some scratches going up the wall, along with a strange sticky red substance. It's not blood... What is it?"
+      },
+      {
+        "line": 279,
+        "sha256": "d02a669d8020884d997a899c640eaeaf49967e9161fcab88d1ed68459b4d1b0a",
+        "text": "* '''Francis:''' In the meantime, you should go and see Ariadna, the guard captain. People can't ignore this now. If something did take our boys, she needs to know about it. You'll find her by the main entrance into town."
+      },
+      {
+        "line": 281,
+        "sha256": "ebcbc501bbd64742b5d270b11358cabd7f2d3685781b562e9148a6d4cd33abeb",
+        "text": "* '''Aemilia:''' The boys were upstairs when they disappeared. What if whatever took them climbed our wall and came through the window? If that's the case, we need to stop it happening again!"
+      },
+      {
+        "line": 295,
+        "sha256": "2dc79d4cf37bba0b67704bde2bf399d726af81b179375a2836e4eab00fac97b1",
+        "insert_before": [
+          "** {{tcond|If the player has agreed to get some longbows:}}",
+          "*** '''Player:''' I've got your wall all sorted. Now I'm helping Captain Ariadna source some new bows to equip the guards a bit better.",
+          "*** '''Aemilia:''' Thank you so much for doing all this, iknami. It means everything to us.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 300,
+        "sha256": "b3eb939ea885480f55ee38d4b77ccfa2d671a97f1048df3fa8a7ec6d1b206d39",
+        "text": ""
+      },
+      {
+        "line": 301,
+        "sha256": "c671d053272566fab23ba016a1084741be76e5474ade2ff476eb0d438371fbbb",
+        "text": ""
+      },
+      {
+        "line": 302,
+        "sha256": "74538b0a053e4bc6b006b04c7bcd9cf1127eb75747689785a3176a50a9e2c72c",
+        "text": ""
+      },
+      {
+        "line": 303,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": ""
+      },
+      {
+        "line": 337,
+        "sha256": "647fcab7198379fc587763b6638c663f22ce9d5c7b320a3ac46bb15bc54ea699",
+        "text": "* '''Captain Ariadna:''' Yes, I saw you bringing those boys back into town. Where did you find them?"
+      },
+      {
+        "line": 339,
+        "sha256": "0bbe36a8b5c030f8a715fa70cf84e6682e6974cfa6db764bcfd3bef67b0309eb",
+        "text": "* '''Captain Ariadna:''' Did you see any sign of the other missing people?"
+      },
+      {
+        "line": 358,
+        "sha256": "620540fea892d1a4cdfece9f1ade873bce4c0f7e2164c5573cda34f7ceb79b71",
+        "text": "",
+        "insert_before": [
+          "** '''Captain Ariadna:''' Well, not a lot really. We'll increase the number of guards posted at the entrances into town, but without knowing what we're looking for, we can't do much else.",
+          "** {{tcond|If the player has already reinforced the wall:}}",
+          "*** '''Player:''' Right... Not quite the solution I was after, but it's a start. I guess I'd better go check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "*** {{tact|end}}",
+          "** {{tcond|If the player has yet to reinforce the wall:}}",
+          "*** '''Player:''' Right... Not quite the solution I was after, but it's a start. I have a wall I need to look at, but then I'll check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 366,
+        "sha256": "ed943a49eeb473df6e8196cb252be68b42f863ec799257963ac04307d65a7e4d",
+        "text": "",
+        "insert_before": [
+          "* {{tcond|If the player has already reinforced the wall:}}",
+          "** '''Player:''' Right... Not quite the solution I was after, but it's a start. I guess I'd better go check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "** {{tact|end}}",
+          "* {{tcond|If the player has yet to reinforce the wall:}}",
+          "** '''Player:''' Right... Not quite the solution I was after, but it's a start. I have a wall I need to look at, but then I'll check in with those boys and see if I can find out more about how they ended up in that cave.",
+          "** {{tact|end}}"
+        ]
+      }
+    ]
+  },
+  "Secrets of the North": {
+    "revision": 15263404,
+    "reason": "The guard's report as RSProx recording 1694 sends it (ticks 6097-6125): one menu of the findings not just given, 'I have to go.' and, once all three are told, 'I think that's everything.'. The Wiki writes that menu twice, the second time as 'same as above' and 'below' options with no bodies of their own, which the export merges into one menu with duplicate entries; they are dropped. Asked again after being sent to the family, the guard says a line the Wiki lacks (tick 6699), added as its own section.",
+    "sources": [
+      "RSProx recording 1694 (revision 226, https://rsprox.net/database), ticks 6097-6125 and 6699",
+      "Transcript:Secrets of the North revision 15263404 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 204,
+        "sha256": "9dd754b70bf0a859be5ad2bf56f3efa934fb8fcecb3c1d16da639ba187a3a6f9",
+        "text": ""
+      },
+      {
+        "line": 205,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": ""
+      },
+      {
+        "line": 206,
+        "sha256": "2ac9600732548de18bc20838150d9e0f6d650afd25450bb0039c10f9de6dc8a0",
+        "text": ""
+      },
+      {
+        "line": 207,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": ""
+      },
+      {
+        "line": 208,
+        "sha256": "ea8de6334e49a10b7b9ef15039cf2d71cc1ae29bf1af9711a6529557fff8c2ac",
+        "text": ""
+      },
+      {
+        "line": 209,
+        "sha256": "620540fea892d1a4cdfece9f1ade873bce4c0f7e2164c5573cda34f7ceb79b71",
+        "text": ""
+      },
+      {
+        "line": 764,
+        "sha256": "873912ae5254d5ce297dcd9dd6fc46041a2165ed4f474edaf927315bfa4c9f60",
+        "insert_before": [
+          "===Talking to the Carnillean guard after being allowed to question the family===",
+          "* '''Guard:''' Hello there. If you wish to ask some questions, you'll find Lady Carnillean and Philipe just inside. There's also Claus, who's down in the kitchen.",
+          "* {{tact|end}}",
+          ""
+        ]
+      }
+    ]
+  },
+  "The Queen of Thieves": {
+    "revision": 14962997,
+    "reason": "Wording and menus as the revision 242 capture sends them: Tomas speaks 'on behalf of the Kourend Council' and then offers a menu (tick 3667) where the Wiki has the player's line alone; 'the Queen' is capitalised in his and Devan's lines; the start prompt's second option is 'No.'; Devan is asked 'So you want me to kill someone?'; Conrad's options end in full stops. The capture picks 'What are you investigating?': the other two options of Tomas's new menu carry the Wiki's lines for the same options of his other menu, and the player's 'Nah.' after 'No.' is the Wiki's, neither seen in the capture.",
+    "sources": [
+      "RSProx capture 20261111T212730-120e6a7 (local import 106155, revision 242, SHA-256 d8100c5b6b1453bcab192430e9b003d5b6b56fe1053c3a4eeac979ff0f586055)",
+      "Transcript:The Queen of Thieves revision 14962997 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 35,
+        "sha256": "af9505569e6b7f9374abf45755365910ddfec247f3bee0c1d61f5cf7c41e3194",
+        "text": "*** '''Tomas Lawry:''' Well there is something I could use some help with. I'm here on behalf of the Kourend Council to investigate some unusual happenings in Port Piscarilius."
+      },
+      {
+        "line": 36,
+        "sha256": "ec8bc1861316da666f758d18e7ab6352b516b8ea9f3b8f406fe92970bc6933b9",
+        "insert_before": [
+          "*** {{tselect}}",
+          "*** {{topt|What are you investigating?}}"
+        ],
+        "text": "**** '''Player:''' What are you investigating?"
+      },
+      {
+        "line": 37,
+        "sha256": "1b51ee263352fb9e9010b64f690f569d98ad08fe1b64289f27e1032d7e4710a3",
+        "text": "**** '''Tomas Lawry:''' Port Piscarilius is home to various gangs. They're a nuisance, but up until now we haven't had much trouble in dealing with them."
+      },
+      {
+        "line": 38,
+        "sha256": "0b518a45a64b4b7ad1fbc09388af66cb06d95a7bda2ec4062fea8e5ee8a08a9e",
+        "text": "**** '''Player:''' So what's the problem?"
+      },
+      {
+        "line": 39,
+        "sha256": "68b19e3a870d491bccfbf5cb4f31b743c425057cc127d74c7e731d518bf38486",
+        "text": "**** '''Tomas Lawry:''' A new gang calling themselves the Saviours of Kourend has recently formed. That's not surprising as gangs come and go all of the time, but this one is different."
+      },
+      {
+        "line": 40,
+        "sha256": "031f40d5eebad6244239bf812db8c580a90011b39bd3b39339e5a0f838ed6dcb",
+        "text": "**** '''Player:''' How so?"
+      },
+      {
+        "line": 41,
+        "sha256": "8d2c5544eba57302208a7ec87cf0ef4e437b6cf24e12241281235c80f8e5f05f",
+        "text": "**** '''Tomas Lawry:''' The Saviours of Kourend have been absorbing many of the other gangs. Within a few weeks, they've already become the largest gang in Kourend and more join them each day."
+      },
+      {
+        "line": 42,
+        "sha256": "302076428db9774816e82fb1da454fee861864b1d2f9ee3da32da67627d0ebeb",
+        "text": "**** '''Tomas Lawry:''' The talk amongst the people is that it's all down to their leader, a mysterious figure known only as the Queen of Thieves."
+      },
+      {
+        "line": 43,
+        "sha256": "09a05c366f358f07c4b2ff37e84180b5a510f53a78cb8c22a534f7015a75c3c4",
+        "text": "**** '''Player:''' Nice name. Why doesn't the ruler of Port Piscarilius do something about this?"
+      },
+      {
+        "line": 44,
+        "sha256": "6c76f2cfbc255b9402064766c0c39be82dafddad717319e5008ef615068e321d",
+        "text": "**** '''Tomas Lawry:''' Shauna Piscarilius is the ruler of Port Piscarilius, but she spends most of her time galavanting around in that boat of hers rather than looking after her home."
+      },
+      {
+        "line": 45,
+        "sha256": "bd238f0b0597b784f0b517da6a6287acc4a7c260c96d97655fe8d83bde7fb37d",
+        "text": "**** '''Player:''' Fair enough. So what do you need me for?"
+      },
+      {
+        "line": 46,
+        "sha256": "25d0e776fefec447134dba0759c7ddb5d5b927ba0da4dc30f8c5898e2daa374f",
+        "text": "**** '''Tomas Lawry:''' Well my original plan was to infiltrate the gang to get close to the Queen and capture her. However, I've been unable to make any progress. Apparently, I don't look the part."
+      },
+      {
+        "line": 47,
+        "sha256": "d6d8c2414a2f187b56788e26a74a41842d9e459e92bbd6d072d5d45861a4ea89",
+        "text": "**** '''Player:''' Yeah not sure what that's all about. You clearly fit right in here."
+      },
+      {
+        "line": 48,
+        "sha256": "0f8b5805b7cafe2d5eba59e7b89758ea217f162472ca30bde0008fedb9d40a48",
+        "text": "**** '''Tomas Lawry:''' Quite right. They're quite insistent though, so someone else will need to give it a go. You look like you might be just the type they're after."
+      },
+      {
+        "line": 49,
+        "sha256": "dbe37c4c73f9c7c4939d37eb016d0eea7c70753ea4f99e64e549255df9b5d0f0",
+        "text": "**** '''Player:''' What are you trying to say?"
+      },
+      {
+        "line": 50,
+        "sha256": "27e0ef52fa4642b129c664ef4b2283570968233207e47c2db3210fb57344d665",
+        "text": "**** '''Tomas Lawry:''' That you look poor."
+      },
+      {
+        "line": 51,
+        "sha256": "e4906bfcc76971ba4dffc642308e6c83e9c58498a91302ca7c98b57704c1f7a0",
+        "text": "**** '''Player:''' Oh..."
+      },
+      {
+        "line": 52,
+        "sha256": "5aa8acfa607c2ed307c5ebabefba4af3eef72f88df1189640b8a78c1c8161ad1",
+        "text": "**** '''Tomas Lawry:''' Anyway, if you're up for the task you'll need to infiltrate the Saviours of Kourend, find the Queen of Thieves, apprehend her and then bring her to me."
+      },
+      {
+        "line": 53,
+        "sha256": "65a25e29e6f1554e7dc3d1a5c382f918b5e3d51111776508c5f577f4c6c67a63",
+        "text": "**** '''Tomas Lawry:''' So, do you think you can do it?"
+      },
+      {
+        "line": 54,
+        "sha256": "5fa694565ffbb434558c05e96e3a752c886b37a891d7791425b2839db58fc82f",
+        "text": "**** {{tselect|Start The Queen of Thieves quest?}}"
+      },
+      {
+        "line": 55,
+        "sha256": "d7cbe318aff13bb64f64070511383dd38e4c71ff0dc851558cc668e73d226454",
+        "text": "**** {{topt|Yes.}}"
+      },
+      {
+        "line": 56,
+        "sha256": "a29cd62ec912af12af95fd320d526a89aaf42140312492d90cd35cd5a45738ed",
+        "text": "***** '''Player:''' Absolutely."
+      },
+      {
+        "line": 57,
+        "sha256": "142205bf2412e70f809f327fd21ade39891b2110577117593b3e1e1506ff7647",
+        "text": "***** '''Tomas Lawry:''' Excellent. The Saviours of Kourend must have their headquarters somewhere nearby. You should ask around town and see if anyone knows where they are. Good luck."
+      },
+      {
+        "line": 58,
+        "sha256": "f49bdf2d89cf9cd52f3e39d6f84498f4582022e54ca4f70ed00367748cdb9e93",
+        "text": "***** {{tact|end}}"
+      },
+      {
+        "line": 59,
+        "sha256": "16bbddd48dffa6a48b1f606a9f137f12df1c8d6b5dbb90b7099973aeeb7d57f7",
+        "text": "**** {{topt|No.}}"
+      },
+      {
+        "line": 60,
+        "sha256": "40a644733d951d96e5f6e9ecc26d5088849643e8a063af6892d1a99fa7ccab69",
+        "text": "***** '''Player:''' Nah."
+      },
+      {
+        "line": 61,
+        "sha256": "da091cbddfdc7f8c8b225e0929971cf34cc2dc172ac7600f494532cf9adba5df",
+        "text": "***** '''Tomas Lawry:''' Fair enough. I'll be here if you change your mind."
+      },
+      {
+        "line": 62,
+        "sha256": "f49bdf2d89cf9cd52f3e39d6f84498f4582022e54ca4f70ed00367748cdb9e93",
+        "text": "***** {{tact|end}}"
+      },
+      {
+        "line": 63,
+        "sha256": "11fd653e288c51f05651013e0ee555658ff93c09dbdd5418e05672fadc988088",
+        "insert_before": [
+          "*** {{topt|What's the Kourend Council?}}",
+          "**** '''Player:''' What's the Kourend Council?",
+          "**** '''Tomas Lawry:''' Although it's called a kingdom, Great Kourend hasn't actually had a king for many years. These days Kourend is a republic and it is ruled by the Kourend Council.",
+          "**** '''Tomas Lawry:''' The Council consists of four councillors who are elected by the people every four years. The current councillors are Councillor Hughes, Councillor Unkar, Councillor Orson and Councillor Andrews.",
+          "**** '''Tomas Lawry:''' Can I help you with anything else?",
+          "**** {{tact|other}}",
+          "*** {{topt|Well good luck with that.}}",
+          "**** '''Player:''' Well good luck with that.",
+          "**** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 160,
+        "sha256": "97cee55ae3d8588bc62ef2fb97816d6c261cf99347d6ce688540a824b3b7055a",
+        "text": "* '''Player:''' So you want me to kill someone?"
+      },
+      {
+        "line": 185,
+        "sha256": "88bdcf4583da2dfa6d29c3274e89482093c40c3af248df1fe3c9c998928840c7",
+        "text": "* {{topt|Brutally.}}"
+      },
+      {
+        "line": 189,
+        "sha256": "b49419349c9202a78f53c5a3e3294f77f81e7f1ae760035971a6a579b4dbfd07",
+        "text": "* {{topt|Softly.}}"
+      },
+      {
+        "line": 195,
+        "sha256": "f6860355cb85d55b852f6ed917da741361da9eaec8c1c3c4f9ed06cd46ba9125",
+        "text": "* '''Devan Rutter:''' Word on the streets is that Conrad King has met his maker. The Queen is impressed. You should head on in and speak to her."
+      }
+    ]
   }
 }

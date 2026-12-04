@@ -227,8 +227,8 @@
       "https://github.com/RSPSApp/tsps/commit/062768d56aac9c98e726f582bf8e90411644b1d3",
       "RSProx capture of live OSRS, revision 242.1, world 360, 2026-11-06 (20261106T225358-5ab63b4.bin, sha256 63491fb1fe6f160446a0e7a811c706cf3154f478ffbcb825177757f5023e08d1)"
     ],
-    "base_sha256": "33d60bf078c286369f74a15535378a2a69015708d7dfbe0846a0453273b3446d",
-    "audited_sha256": "930fe165b286341bbf0201c48ddba7c6f0b87e14a56a31b3560a7ef82f7fdd26",
+    "base_sha256": "b170766591e72fdafa71015b493780c6ca53331d72c7750c08dec4d7a56281f9",
+    "audited_sha256": "a7bb82dabf65d4adb2e1a49ae2f3b72a165874e2bce7e7a629a37cd4e26f30b3",
     "changes": [
       {
         "path": [
@@ -1360,6 +1360,327 @@
             "text": "The curator gives you two half-certificates.",
             "id": "2pltJk"
           }
+        ]
+      }
+    ]
+  },
+  "Sleeping Giants": {
+    "reason": "Add the lines live plays that the Wiki transcript leaves out: the shorter talks to a player who walked off (\"Okay little one...\", \"What was I suppose to be doing again?\", \"What do I need to do again?\") and \"What did this thing do again?\" at each repaired tool.",
+    "sources": [
+      "RSProx capture 20261014 of live OSRS, revision 241 (local recording 105403): re-inspecting the repaired polishing wheel (tick 2878), grindstone (tick 2990) and trip hammer (tick 3064), \"Okay little one...\" (tick 3132), \"What was I suppose to be doing again?\" (tick 3378)",
+      "RSProx capture 20261015 of live OSRS, revision 241 (local recording 105410): \"What do I need to do again?\" (tick 4005)"
+    ],
+    "base_sha256": "8f63fade7202c6b19838a96d627b1ae82f6f46d36c574dedd005167cc8599bed",
+    "audited_sha256": "5515ad3b7a9cdd19568bd0534a8a81ad5102d67e13cc44f9e1cfa1d06b7d3fd9",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-talking-to-kovac-before-agreeing-to-start"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Okay little one..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "ready to make sword now?"
+          },
+          {
+            "player": "Yes! I'm itching to get started."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Kovac get few things ready first..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "then we can start."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-trip-hammer"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What did this thing do again?"
+          },
+          {
+            "type": "message",
+            "text": "Kovac takes a long look at the trip hammer..."
+          },
+          {
+            "type": "message",
+            "text": "..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Kovac think Kovac figure it out."
+          },
+          {
+            "player": "Go on."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Trip hammer power by water..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Water spin wheel and raise hammer."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Hammer fall and crump sword into shape."
+          },
+          {
+            "player": "That makes sense. Quite resourceful for giants to make something water powered."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Mhm..."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-grindstone"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What did this thing do again?"
+          },
+          {
+            "type": "message",
+            "text": "Kovac takes a long look at the grindstone..."
+          },
+          {
+            "type": "message",
+            "text": "..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Grindstone important..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "We grind sword against stone..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "make sword sharp."
+          },
+          {
+            "player": "So we use it when making swords?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Yes."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-polishing-wheel"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What did this thing do again?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Polishing sword impotan... important."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Create perfect killing edge..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "very good for sword."
+          },
+          {
+            "player": "That makes sense."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "make-a-sword-talking-to-kovac-before-searching-the-crate"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What was I suppose to be doing again?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Hmm..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "You need some metal to make a sword."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Look in that box-crate by the entry..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Take bars and weapons. Crucible can take both."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Sleeping Giants",
+          "variants",
+          "make-a-sword-talking-to-kovac-before-pouring-the-metal"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "What do I need to do again?"
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Pour the metal from the crucible into the mould..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "then take out the preform."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Once you have done that..."
+          },
+          {
+            "type": "line",
+            "speaker": "Kovac",
+            "text": "Kovac will tell how to work the preform."
+          }
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-talking-to-kovac-before-agreeing-to-start"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Talking to Kovac before agreeing to start"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-trip-hammer"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Inspecting the repaired trip hammer"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-grindstone"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Inspecting the repaired grindstone"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "what-is-this-a-workshop-for-giants-inspecting-the-repaired-polishing-wheel"
+        ],
+        "expected": null,
+        "value": [
+          "What is this? A workshop for giants?",
+          "Inspecting the repaired polishing wheel"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "make-a-sword-talking-to-kovac-before-searching-the-crate"
+        ],
+        "expected": null,
+        "value": [
+          "Make a sword",
+          "Talking to Kovac before searching the crate"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Sleeping Giants",
+          "sections",
+          "make-a-sword-talking-to-kovac-before-pouring-the-metal"
+        ],
+        "expected": null,
+        "value": [
+          "Make a sword",
+          "Talking to Kovac before pouring the metal"
         ]
       }
     ]
@@ -2663,113 +2984,384 @@
     ]
   },
   "X Marks the Spot": {
-    "reason": "Retain captured start menus, scroll handover and Veos continuations.",
+    "reason": "Retain captured start menus, scroll handover and Veos continuations, and the wording and menus the quest's live playthroughs send.",
     "sources": [
-      "https://github.com/RSPSApp/tsps/commit/062768d56aac9c98e726f582bf8e90411644b1d3"
+      "https://github.com/RSPSApp/tsps/commit/062768d56aac9c98e726f582bf8e90411644b1d3",
+      "RSProx capture 20260815T221841-59bcb26 (revision 240, SHA-256 8d647a391d297f849dd404257107e27700ee9d77b74166720d38462f1d623358): not-visited start and menus, first-clue help, casket dig",
+      "RSProx capture 20261016T092607-df49f48 (revision 241, SHA-256 cf63657e66965e61ec7a16284590d45bc1121a01c97b98d254e5a19c853e28af): visited start prompt, mid-quest menu, casket Open",
+      "RSProx capture 20261022T184907-d0ad0dc (revision 241, SHA-256 f9073360630928ae1550aa4e8631fa390a27dd33a2bc8fe06332a300f9386272): visited start, casket used on Veos",
+      "'Tell me more about Great Kourend.' replies are Transcript:Veos's; no capture picks that option"
     ],
     "base_sha256": "af660b6474336365f78ee6f7f71be576bd668eee44e7d991466b519dc5e2bfaa",
-    "audited_sha256": "8eed3eaaa1e6c298178c13efd67627faee95344f6bad1cc9e82ae7f2a55f790c",
+    "audited_sha256": "d687866e799b387ec5da9dbd723f59663fc5b77227e2da78bceac2520e7544af",
     "changes": [
       {
         "path": [
           "records",
           "X Marks the Spot",
           "variants",
-          "starting-off-if-the-player-has-not-visited-great-kourend-before",
-          1,
-          "options",
-          0,
-          "steps",
-          7,
-          "options",
-          0,
-          "steps"
+          "starting-off-if-the-player-has-not-visited-great-kourend-before"
         ],
-        "expected": "e714ea7237f521de07fade782b103e43bd2e0aefaf98a2840b016f0a688a6aae",
+        "expected": "61a48567e27d7e90cff494c941802107f78e575788ad0f9314c236bfbd5fcb60",
         "value": [
-          {
-            "player": "Can I help?"
-          },
           {
             "type": "line",
             "speaker": "Veos",
-            "text": "Hmmm. Maybe you can. You probably know this area better than I do. You might be able to work the scroll out. I'll be able to reward you if you help."
+            "text": "Hello there."
           },
           {
             "type": "choice",
             "options": [
               {
-                "text": "Yes.",
+                "text": "Who are you?",
                 "steps": [
                   {
-                    "player": "Sounds good, what should I do?"
-                  },
-                  {
-                    "type": "condition",
-                    "text": "If the player does not have any free inventory space:",
-                    "steps": [
-                      {
-                        "type": "call",
-                        "branch": "A8qY2A"
-                      }
-                    ],
-                    "id": "eWfCON"
-                  },
-                  {
-                    "type": "condition",
-                    "text": "If the player has a free inventory space:",
-                    "steps": [
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
-                      },
-                      {
-                        "type": "message",
-                        "text": "Veos has given you a scroll.",
-                        "id": "vNA0zu"
-                      },
-                      {
-                        "player": "Awesome. Anything else I should know?"
-                      },
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one. If you need any extra help, just let me know."
-                      },
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
-                      },
-                      {
-                        "player": "Okay, thanks Veos."
-                      },
-                      {
-                        "type": "line",
-                        "speaker": "Veos",
-                        "text": "Good luck."
-                      }
-                    ],
-                    "id": "ds0BER"
-                  }
-                ]
-              },
-              {
-                "text": "No.",
-                "steps": [
-                  {
-                    "player": "I'm good thanks."
+                    "player": "Who are you?"
                   },
                   {
                     "type": "line",
                     "speaker": "Veos",
-                    "text": "Fair enough. I'll be here if you change your mind."
+                    "text": "The name's Veos. I'm a treasure hunter from the wonderous Kingdom of Great Kourend."
+                  },
+                  {
+                    "player": "Great Kourend? Where's that?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Across the sea to the far west. It is a truly magnificent place."
+                  },
+                  {
+                    "player": "Interesting. So what brings you to Lumbridge?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "I am here on a bit of a hunt. The hunt for treasure. Back in my home of Great Kourend I came across a scroll. I believe it will lead me to something of great value."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Alas, I've hit a bit of a blocker. The scroll has led me here but as I don't really know the area, I'm not sure what to do next."
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "Can I help?",
+                        "steps": [
+                          {
+                            "player": "Can I help?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Hmmm. Maybe you can. You probably know this area better than I do. You might be able to work the scroll out. I'll be able to reward you if you help."
+                          },
+                          {
+                            "type": "choice",
+                            "options": [
+                              {
+                                "text": "Yes.",
+                                "steps": [
+                                  {
+                                    "player": "Sounds good, what should I do?"
+                                  },
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player does not have any free inventory space:",
+                                    "steps": [
+                                      {
+                                        "type": "call",
+                                        "branch": "A8qY2A"
+                                      }
+                                    ],
+                                    "id": "eWfCON"
+                                  },
+                                  {
+                                    "type": "condition",
+                                    "text": "If the player has a free inventory space:",
+                                    "steps": [
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+                                      },
+                                      {
+                                        "type": "message",
+                                        "text": "Veos has given you a scroll.",
+                                        "id": "vNA0zu"
+                                      },
+                                      {
+                                        "player": "Awesome. Anything else I should know?"
+                                      },
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
+                                      },
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
+                                      },
+                                      {
+                                        "type": "choice",
+                                        "options": [
+                                          {
+                                            "text": "Okay, thanks Veos.",
+                                            "steps": [
+                                              {
+                                                "player": "Okay, thanks Veos."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "Good luck."
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "text": "Tell me more about Great Kourend.",
+                                            "steps": [
+                                              {
+                                                "player": "Tell me more about Great Kourend."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                                              },
+                                              {
+                                                "type": "line",
+                                                "speaker": "Veos",
+                                                "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ],
+                                    "id": "ds0BER"
+                                  }
+                                ]
+                              },
+                              {
+                                "text": "No.",
+                                "steps": [
+                                  {
+                                    "player": "I'm good thanks."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Veos",
+                                    "text": "Fair enough. I'll be here if you change your mind."
+                                  }
+                                ]
+                              }
+                            ],
+                            "prompt": "Start the X Marks the Spot quest?"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Well good luck with it.",
+                        "steps": [
+                          {
+                            "player": "Well good luck with it."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "I'm looking for a quest.",
+                "steps": [
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Hmmm. Well now that you mention it, I could do with some help. The name's Veos. I'm a treasure hunter from the wonderous Kingdom of Great Kourend."
+                  },
+                  {
+                    "player": "Great Kourend? Where's that?"
+                  },
+                  {
+                    "type": "jump",
+                    "id": "yEQ3ts",
+                    "steps": [
+                      {
+                        "type": "line",
+                        "speaker": "Veos",
+                        "text": "Across the sea to the far west. It is a truly magnificent place."
+                      },
+                      {
+                        "player": "Interesting. So what brings you to Lumbridge?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Veos",
+                        "text": "I am here on a bit of a hunt. The hunt for treasure. Back in my home of Great Kourend I came across a scroll. I believe it will lead me to something of great value."
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Veos",
+                        "text": "Alas, I've hit a bit of a blocker. The scroll has led me here but as I don't really know the area, I'm not sure what to do next."
+                      },
+                      {
+                        "type": "choice",
+                        "options": [
+                          {
+                            "text": "Can I help?",
+                            "steps": [
+                              {
+                                "player": "Can I help?"
+                              },
+                              {
+                                "type": "line",
+                                "speaker": "Veos",
+                                "text": "Hmmm. Maybe you can. You probably know this area better than I do. You might be able to work the scroll out. I'll be able to reward you if you help."
+                              },
+                              {
+                                "type": "choice",
+                                "options": [
+                                  {
+                                    "text": "Yes.",
+                                    "steps": [
+                                      {
+                                        "player": "Sounds good, what should I do?"
+                                      },
+                                      {
+                                        "type": "condition",
+                                        "text": "If the player does not have any free inventory space:",
+                                        "steps": [
+                                          {
+                                            "type": "call",
+                                            "branch": "A8qY2A"
+                                          }
+                                        ],
+                                        "id": "eWfCON"
+                                      },
+                                      {
+                                        "type": "condition",
+                                        "text": "If the player has a free inventory space:",
+                                        "steps": [
+                                          {
+                                            "type": "line",
+                                            "speaker": "Veos",
+                                            "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+                                          },
+                                          {
+                                            "type": "message",
+                                            "text": "Veos has given you a scroll.",
+                                            "id": "vNA0zu"
+                                          },
+                                          {
+                                            "player": "Awesome. Anything else I should know?"
+                                          },
+                                          {
+                                            "type": "line",
+                                            "speaker": "Veos",
+                                            "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
+                                          },
+                                          {
+                                            "type": "line",
+                                            "speaker": "Veos",
+                                            "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
+                                          },
+                                          {
+                                            "type": "choice",
+                                            "options": [
+                                              {
+                                                "text": "Okay, thanks Veos.",
+                                                "steps": [
+                                                  {
+                                                    "player": "Okay, thanks Veos."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "Good luck."
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "text": "Tell me more about Great Kourend.",
+                                                "steps": [
+                                                  {
+                                                    "player": "Tell me more about Great Kourend."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                                                  },
+                                                  {
+                                                    "type": "line",
+                                                    "speaker": "Veos",
+                                                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "id": "ds0BER"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "text": "No.",
+                                    "steps": [
+                                      {
+                                        "player": "I'm good thanks."
+                                      },
+                                      {
+                                        "type": "line",
+                                        "speaker": "Veos",
+                                        "text": "Fair enough. I'll be here if you change your mind."
+                                      }
+                                    ]
+                                  }
+                                ],
+                                "prompt": "Start the X Marks the Spot quest?"
+                              }
+                            ]
+                          },
+                          {
+                            "text": "Well good luck with it.",
+                            "steps": [
+                              {
+                                "player": "Well good luck with it."
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "I have to go.",
+                "steps": [
+                  {
+                    "player": "I have to go."
                   }
                 ]
               }
-            ],
-            "prompt": "Start the X Marks the Spot quest?"
+            ]
           }
         ]
       },
@@ -2778,28 +3370,22 @@
           "records",
           "X Marks the Spot",
           "variants",
-          "starting-off-if-the-player-has-not-visited-great-kourend-before",
-          1,
-          "options",
-          1,
-          "steps",
-          2,
-          "steps"
+          "starting-off-if-the-player-has-visited-great-kourend-before"
         ],
-        "expected": "89e7c7f67b6c9575fbc0e757ae0cedc6094dbb1839576f1006eb5f2589dcfd5b",
+        "expected": "829f59c993f996b9f30f1f25fdb27c6daac03b35ff4cabcf28960bb172f1084f",
         "value": [
           {
             "type": "line",
             "speaker": "Veos",
-            "text": "Across the sea to the far west. It is a truly magnificent place."
+            "text": "Hello there."
           },
           {
-            "player": "Interesting. So what brings you to Lumbridge?"
+            "player": "Hello Veos. What brings you to Lumbridge?"
           },
           {
             "type": "line",
             "speaker": "Veos",
-            "text": "I'm here on a bit of a hunt. The hunt for treasure. Back in my home of Great Kourend, I came across a scroll. I believe it will lead me to something of great value."
+            "text": "I'm here on a bit of a treasure hunt. Back in Kourend I came across a scroll. I believe it will lead me to something of great value."
           },
           {
             "type": "line",
@@ -2838,7 +3424,7 @@
                                 "branch": "A8qY2A"
                               }
                             ],
-                            "id": "eWfCON"
+                            "id": "mr8wL6"
                           },
                           {
                             "type": "condition",
@@ -2852,7 +3438,7 @@
                               {
                                 "type": "message",
                                 "text": "Veos has given you a scroll.",
-                                "id": "vNA0zu"
+                                "id": "6c4VUj"
                               },
                               {
                                 "player": "Awesome. Anything else I should know?"
@@ -2860,7 +3446,7 @@
                               {
                                 "type": "line",
                                 "speaker": "Veos",
-                                "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one. If you need any extra help, just let me know."
+                                "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
                               },
                               {
                                 "type": "line",
@@ -2876,7 +3462,7 @@
                                 "text": "Good luck."
                               }
                             ],
-                            "id": "ds0BER"
+                            "id": "XcCOzz"
                           }
                         ]
                       },
@@ -2907,6 +3493,583 @@
                 ]
               }
             ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "starting-off-talking-to-veos-again-if-the-player-previously-did-not-have-inventory-space-for-the-treasure-scroll"
+        ],
+        "expected": "ccc33a2de6d95166f040848faabc4fb75919d70048123f7ad8b418f58085bec1",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Ready to help with this treasure hunt?"
+          },
+          {
+            "player": "What do you need me to do?"
+          },
+          {
+            "type": "condition",
+            "text": "If the player does not have any free inventory space:",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "A8qY2A"
+              }
+            ],
+            "id": "72KzXR"
+          },
+          {
+            "type": "condition",
+            "text": "If the player has a free inventory space:",
+            "steps": [
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "Take this scroll. It should lead you to the treasure I seek. Once you've found it, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+              },
+              {
+                "type": "message",
+                "text": "Veos has given you a scroll.",
+                "id": "6c4VUj"
+              },
+              {
+                "player": "Awesome. Anything else I should know?"
+              },
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "You'll probably want a spade, I find they're pretty much always needed when it comes to hunting treasure. Check the general store if you don't have one."
+              },
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "I'll be sticking around here a little longer before heading back to my ship. If you need extra guidance with anything, just let me know and I'll see what I can do."
+              },
+              {
+                "player": "Okay, thanks Veos."
+              },
+              {
+                "type": "line",
+                "speaker": "Veos",
+                "text": "Good luck."
+              }
+            ],
+            "id": "pohdnC"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-first-clue"
+        ],
+        "expected": "cdbbaa3af569c8e77aa3e9ce72ceb98bed69b282184f1086a9da404842d65596",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "player": "I could do with some extra help."
+                          },
+                          {
+                            "type": "message",
+                            "text": "You show the scroll to Veos.",
+                            "id": "LwCVJ0"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "This is the scroll I gave you. I don't know how to solve it I'm afraid. Maybe look for someone called Bob?"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Lumbridge:",
+                            "steps": [
+                              {
+                                "type": "line",
+                                "speaker": "Veos",
+                                "text": "Well keep at it. Once you've found the treasure, meet me at my ship. It's docked at the northernmost pier in Port Sarim."
+                              },
+                              {
+                                "type": "end"
+                              }
+                            ],
+                            "id": "oANzOg"
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Port Sarim:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "2wx_K_"
+                              }
+                            ],
+                            "id": "1c5uQl"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-second-clue"
+        ],
+        "expected": "161eb406d097e4d5147dcf3deffb4b84fa6d5c23c3c583c5c6ed357e21224dc7",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "type": "message",
+                            "text": "You show the scroll to Veos.",
+                            "id": "o1ZFeh"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Looks like a map to me. I'd assume the X marks where you need to go."
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "jump",
+                            "id": "QDerlm",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "jump-4d0d79ebf9a7d483"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-third-clue"
+        ],
+        "expected": "84aa9d59bd7b30d6dba5d5fec88a142c9aedfcd2037aed4228843129d365346f",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "player": "I could do with some extra help."
+                          },
+                          {
+                            "type": "message",
+                            "text": "You show the orb to Veos.",
+                            "id": "lPfEU9"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Interesting, these are quite rare. They work using temperature. The closer you are, the hotter the orb."
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Lumbridge:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "gLxs8h"
+                              }
+                            ],
+                            "id": "ehKT6E"
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Port Sarim:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "2wx_K_"
+                              }
+                            ],
+                            "id": "aAyWpK"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "talking-to-veos-after-receiving-the-fourth-clue"
+        ],
+        "expected": "418330a4ced2f814074ff594b3676c7210418c8236e081100175df895b906799",
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Veos",
+            "text": "Hello there."
+          },
+          {
+            "player": "Hello Veos."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "Let's talk about my quest.",
+                "steps": [
+                  {
+                    "player": "Let's talk about my quest."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "How's the treasure hunt going?"
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "I could do with some extra help.",
+                        "steps": [
+                          {
+                            "player": "I could do with some extra help."
+                          },
+                          {
+                            "type": "message",
+                            "text": "You show the scroll to Veos.",
+                            "id": "J70ben"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Veos",
+                            "text": "Ah a cipher, I've seen these before. Try shifting the letters to the left or right. That normally works."
+                          }
+                        ]
+                      },
+                      {
+                        "text": "I'm still working on it.",
+                        "steps": [
+                          {
+                            "player": "I'm still working on it."
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Lumbridge:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "gLxs8h"
+                              }
+                            ],
+                            "id": "Xa8TZn"
+                          },
+                          {
+                            "type": "condition",
+                            "text": "If the player talks to Veos in Port Sarim:",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "2wx_K_"
+                              }
+                            ],
+                            "id": "nyN23M"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "text": "Tell me more about Great Kourend.",
+                "steps": [
+                  {
+                    "player": "Tell me more about Great Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "Great Kourend is a magnificent kingdom comprising of five cities. They are the cities of Arceuus, Lovakengj, Shayzien, Piscarilius and Hosidius. Each city is ruled by one of the five houses of Kourend."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "At one time, the kingdom as a whole was ruled over by a king or queen that the five houses answered to."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Veos",
+                    "text": "However, since the last King died 20 years ago, the kingdom has instead been ruled by the Kourend Council."
+                  }
+                ]
+              },
+              {
+                "text": "See you later.",
+                "steps": [
+                  {
+                    "player": "See you later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "digging-the-last-clue"
+        ],
+        "expected": "65f7604e8902c2667e7cb4cc4cb286d2d0587519480747d60cc3eeffbea5dacb",
+        "value": [
+          {
+            "type": "message",
+            "text": "You dig up an Ancient Casket. As you do, you hear a faint whispering. You can't make out what it says though...",
+            "id": "TS1Ekm"
+          },
+          {
+            "player": "Hmm... Must have been the wind."
+          },
+          {
+            "player": "Anyway, this must be the treasure that Veos is after. I should take it to him. If I remember right, he's docked at the northernmost pier in Port Sarim."
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "X Marks the Spot",
+          "variants",
+          "attempting-to-open-the-ancient-casket"
+        ],
+        "expected": "bee3b074c14d31e0af952acdf69af934fc45276472f4e3f61de56ff2ac684b8f",
+        "value": [
+          {
+            "player": "I don't think Veos would want me to open his treasure. I should take it to him. If I remember right, he's docked at the northernmost pier in Port Sarim."
           }
         ]
       }
@@ -5735,6 +6898,2338 @@
               "id": "gY5Fr3"
             }
           ]
+        }
+      }
+    ]
+  },
+  "Troll Romance": {
+    "reason": "Talking to Dunstan: \"I need a sled!!\", the anvil question and \"Nothing, thanks.\" are in the menu that follows \"Talk about a quest.\", not in the opening one. The Wiki page indents them a level short, which also left the follow-up menu with the spikes question alone.",
+    "sources": [
+      "RSProx capture of live OSRS, revision 242.1, world 478, 2026-11-08 (20261108T224006-d73fc6a.bin, sha256 580f1722b5f40d2f23e8743f71fa3d82dccf006eb7b4ab235d8d3941c6cbfb76): the opening menu \"Talk about a quest.|Talk about something else.\" (tick 25405), then \"Can you put some spikes on my Climbing boots?|I need a sled!!|Is it OK if I use your anvil?|Nothing, thanks.\" (tick 25412)"
+    ],
+    "base_sha256": "fc31e145bfef3c2b068a512d136cb95de6c9cc91a4264081d6e9d594b7b333d9",
+    "audited_sha256": "0daed9e75b5ac70a85a875eb4dd6ab9508a7562bf2572063fac8fdf2e69d4d89",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Troll Romance",
+          "variants",
+          "finding-the-flowers-talking-to-dunstan",
+          0,
+          "options"
+        ],
+        "expected": "d955bac76b1b412ce65efebd5822dea388476da35142908fe6599f204534f992",
+        "value": [
+          {
+            "text": "Talk about a quest.",
+            "steps": [
+              {
+                "player": "Hi!"
+              },
+              {
+                "type": "line",
+                "speaker": "Dunstan",
+                "text": "Hi! Did you want something?"
+              },
+              {
+                "type": "choice",
+                "options": [
+                  {
+                    "text": "Can you put some spikes on my Climbing boots?",
+                    "steps": [
+                      {
+                        "player": "Can you put some spikes on my Climbing boots?"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Dunstan",
+                        "text": "For you, no problem."
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Dunstan",
+                        "text": "Do you realise that you can only use the Climbing boots right now? The Spiked boots can only be used in the Icelands but no one's been able to get there for years!"
+                      },
+                      {
+                        "type": "choice",
+                        "options": [
+                          {
+                            "text": "Yes, but I still want them.",
+                            "steps": [
+                              {
+                                "player": "Yes, but I still want them."
+                              },
+                              {
+                                "type": "condition",
+                                "text": "If the player doesn't have an iron bar in their inventory:",
+                                "steps": [
+                                  {
+                                    "type": "call",
+                                    "branch": "KNCrM9"
+                                  }
+                                ],
+                                "id": "BRhCHm"
+                              }
+                            ]
+                          },
+                          {
+                            "text": "Oh OK, I'll leave them thanks.",
+                            "steps": [
+                              {
+                                "type": "call",
+                                "branch": "P5tfAL"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "I need a sled!!",
+                    "steps": [
+                      {
+                        "player": "I need a sled!!"
+                      },
+                      {
+                        "type": "line",
+                        "speaker": "Dunstan",
+                        "text": "Haha, very funny! Aren't you a bit old for rolling around in the snow?",
+                        "steps": [
+                          {
+                            "type": "choice",
+                            "options": [
+                              {
+                                "text": "Yes.",
+                                "steps": [
+                                  {
+                                    "player": "Yes."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "So why do you need a sled then?"
+                                  },
+                                  {
+                                    "player": "I need the sled to get to a certain location in the mountains."
+                                  },
+                                  {
+                                    "type": "jump",
+                                    "id": "b4PZnn",
+                                    "steps": [
+                                      {
+                                        "type": "call",
+                                        "branch": "jump-d2ca828ccbaebaa4"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "text": "No.",
+                                "steps": [
+                                  {
+                                    "player": "No."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Hahahaha."
+                                  },
+                                  {
+                                    "player": "No, I actually still like rolling around in the snow."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Well, I guess some of us never grow up!"
+                                  },
+                                  {
+                                    "player": "I need the sled to get to a certain location in the mountains."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Well, since you've helped my family out a couple of times, I'd be glad to build a sled for you."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Let me think..."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "..."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "Yeah, that should do it. I will need some yew or maple logs, a bar of iron and some rope."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Dunstan",
+                                    "text": "I should have my designs ready by the time you have brought me all the materials."
+                                  },
+                                  {
+                                    "type": "end"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Is it OK if I use your anvil?",
+                    "steps": [
+                      {
+                        "type": "call",
+                        "branch": "Dan08L"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Nothing, thanks.",
+                    "steps": [
+                      {
+                        "player": "Nothing, thanks."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Talk about something else."
+          }
+        ]
+      }
+    ]
+  },
+  "Vampyre Slayer": {
+    "reason": "Live OSRS since the 30 June 2026 rewrite has three Dr Harlow entrypoints the wiki transcript does not write. With a beer already held, his beer request is followed by the menu \"Alright, here you go.|No. I think you've had enough.\". After the beer is handed over and the chat is left, talking again opens on the player's \"So, about Count Draynor...\" and goes on to the stake. Using a beer on him hands it over without the \"Yes, here you go.\" line. The stake speech moves to one shared branch; its words are unchanged. No capture picks either option of the new menu, so what follows them reuses the transcript's own replies to the same choices. Where the transcript says to show the other options, live offers the other two topics and \"I'd best get going.\", so those menus are written out as calls to the transcript's branches.",
+    "sources": [
+      "RSProx capture 105341 (rev 240, 2026-08-16): the menu after \"Now, buy ush a beer.\"; a beer used on Dr Harlow, \"Cheersh, matey...\", \"Now, about Count Draynor...\"",
+      "RSProx capture 105579 (rev 241, 2026-10-27): the same menu",
+      "RSProx capture 105381 (rev 241, 2026-10-13): \"So, about Count Draynor...\" opening each talk after the beer; the topic menus after the stake",
+      "https://oldschool.runescape.wiki/w/Transcript:Vampyre_Slayer?oldid=15313161"
+    ],
+    "base_sha256": "343242bce169ea7d2c3ccd4a4a0ed3ac6ca28dc92b7b1da508a2aef81711c611",
+    "audited_sha256": "15dcdf55aa39652f24bd47089e04ba25c5d9ee66bdbfd8c4450f6a7ba81ff981",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "branches",
+          "jump-9016d2a06deabfb0",
+          4
+        ],
+        "expected": "510ec8a8ac48d2ec5f218c5541608f69db6aa90edbc27d6c53f36acc16ccfb0e",
+        "value": {
+          "type": "choice",
+          "options": [
+            {
+              "text": "You said no one's ever seen Count Draynor?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-2fdc12bcf4bee37c"
+                }
+              ]
+            },
+            {
+              "text": "So you were once a proper vampyre hunter?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-a9dda60e951d81d5"
+                }
+              ]
+            },
+            {
+              "text": "I'd best get going.",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-566892e7ad89097f"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "branches",
+          "jump-a9dda60e951d81d5",
+          11
+        ],
+        "expected": "331277c11b8f840a2cd16c4ec0e5f8f30b2a6b1d1a60a3b23936fefc5702418c",
+        "value": {
+          "type": "choice",
+          "options": [
+            {
+              "text": "What do I need to do again?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-9016d2a06deabfb0"
+                }
+              ]
+            },
+            {
+              "text": "You said no one's ever seen Count Draynor?",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-2fdc12bcf4bee37c"
+                }
+              ]
+            },
+            {
+              "text": "I'd best get going.",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-566892e7ad89097f"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "branches",
+          "jump-a9dda60e951d81d5",
+          12
+        ],
+        "expected": "1602d69339264029a46e01d9de5ac661f5060570932b519db2bae10ddfc5c421"
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "branches",
+          "jump-2fdc12bcf4bee37c",
+          8,
+          "options",
+          0,
+          "steps"
+        ],
+        "expected": "a49b6c009105b0b2830d51c957320cb58894ad94f91bbbc9fa2d1a29ba87317f",
+        "value": [
+          {
+            "type": "call",
+            "branch": "jump-9016d2a06deabfb0"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "branches",
+          "harlow-stake"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Yesh, Count Draynor! The evil nashty vampyre that no one's ever sheen! Every nowsh and then, some adventurer... theysh go and try to kill him, but none of 'em ever comesh back."
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "You want to havesh a go? Then don't be likesh them! Be prepared! Vampyres... Theysh hard to kill. Some... maybe imposhible."
+          },
+          {
+            "player": "So how do I make sure I'm prepared?"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Most vampyres regenerate. Yoush need to stop them. I knowsh a few ways, but the easiest ish a stake. Here, You can havesh thish one."
+          },
+          {
+            "type": "message",
+            "text": "Dr Harlow hands you a stake.",
+            "id": "jJK9QV"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Takesh that to Draynor Manor. Find the vampyre inshide and show him what for! When hesh weak, use a hammer to drive the stake in! Mosht general stores have them."
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Oh, and yoush should take some garlic with you as well. Vampyres don't likesh garlic."
+          },
+          {
+            "player": "Garlic? Hmm... I'll see if Morgan knows where I can get some."
+          },
+          {
+            "type": "choice",
+            "options": [
+              {
+                "text": "You said no one's ever seen Count Draynor?",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "jump-2fdc12bcf4bee37c"
+                  }
+                ]
+              },
+              {
+                "text": "So you were once a proper vampyre hunter?",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "jump-a9dda60e951d81d5"
+                  }
+                ]
+              },
+              {
+                "text": "I'd best get going.",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "jump-566892e7ad89097f"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow-talking-to-him-again",
+          1,
+          "options",
+          1,
+          "steps"
+        ],
+        "expected": "b759deecacf3c9a4b79b0574ed5a23e0752389bb7bf169662669b60c80a47621",
+        "value": [
+          {
+            "player": "Yes, here you go."
+          },
+          {
+            "type": "message",
+            "text": "You give a beer to Dr Harlow.",
+            "id": "BokFvm"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Cheersh, matey..."
+          },
+          {
+            "player": "Now, about Count Draynor..."
+          },
+          {
+            "type": "call",
+            "branch": "harlow-stake"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow-after-giving-the-beer"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "So, about Count Draynor..."
+          },
+          {
+            "type": "call",
+            "branch": "harlow-stake"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow-using-a-beer-on-him"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "message",
+            "text": "You give a beer to Dr Harlow.",
+            "id": "BokFvm"
+          },
+          {
+            "type": "line",
+            "speaker": "Dr Harlow",
+            "text": "Cheersh, matey..."
+          },
+          {
+            "player": "Now, about Count Draynor..."
+          },
+          {
+            "type": "call",
+            "branch": "harlow-stake"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Vampyre Slayer",
+          "variants",
+          "dr-harlow",
+          1,
+          "options",
+          0,
+          "steps",
+          6
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player has a beer:",
+          "id": "vampyre-slayer:beer-in-hand",
+          "steps": [
+            {
+              "type": "choice",
+              "options": [
+                {
+                  "text": "Alright, here you go.",
+                  "steps": [
+                    {
+                      "player": "Alright, here you go."
+                    },
+                    {
+                      "type": "message",
+                      "text": "You give a beer to Dr Harlow.",
+                      "id": "BokFvm"
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dr Harlow",
+                      "text": "Cheersh, matey..."
+                    },
+                    {
+                      "player": "Now, about Count Draynor..."
+                    },
+                    {
+                      "type": "call",
+                      "branch": "harlow-stake"
+                    }
+                  ]
+                },
+                {
+                  "text": "No. I think you've had enough.",
+                  "steps": [
+                    {
+                      "player": "No. I think you've had enough."
+                    },
+                    {
+                      "type": "line",
+                      "speaker": "Dr Harlow",
+                      "text": "No help for yoush then."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Vampyre Slayer",
+          "sections",
+          "dr-harlow-after-giving-the-beer"
+        ],
+        "expected": null,
+        "value": [
+          "Dr Harlow",
+          "Talking to him again",
+          "Capture: talking again after the beer"
+        ]
+      },
+      {
+        "path": [
+          "authoring",
+          "Transcript:Vampyre Slayer",
+          "sections",
+          "dr-harlow-using-a-beer-on-him"
+        ],
+        "expected": null,
+        "value": [
+          "Dr Harlow",
+          "Talking to him again",
+          "Capture: using a beer on him"
+        ]
+      }
+    ]
+  },
+  "Tribal Totem": {
+    "reason": "Cromperty's menu during the quest names the Rune Essence Mine (capture 106061, tick 16160), and the player's line follows the option. A correction rather than a source line: the option borrows its steps from Wizard Cromperty's page by its Wiki wording, and renaming it there would also change the teleport step's id.",
+    "sources": [
+      "RSProx capture 20261110T052324-57eba26 (local import 106061, revision 242, SHA-256 1b5d9cea407da226e840618b789e05b0c4f679f9b1dbc902cf9f1f8e032d784f)"
+    ],
+    "base_sha256": "b789261ea4d8ac2ab8f772c8e3976a109a4484dc17c526ef4ee510060b1b2992",
+    "audited_sha256": "45172a50a0bbd9220033d0884c8998c1bfadb132d4434351f33d0767db2d0a13",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Tribal Totem",
+          "variants",
+          "investigating-the-gpdt-depot-talking-to-wizard-cromperty",
+          2,
+          "options",
+          2,
+          "text"
+        ],
+        "expected": "2ebb924f78192ab255e96206f88fd131c75a63c994e46666f0927ac2ed0d22d2",
+        "value": "Can you teleport me to the Rune Essence Mine?"
+      },
+      {
+        "path": [
+          "records",
+          "Tribal Totem",
+          "variants",
+          "investigating-the-gpdt-depot-talking-to-wizard-cromperty",
+          2,
+          "options",
+          2,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "2ebb924f78192ab255e96206f88fd131c75a63c994e46666f0927ac2ed0d22d2",
+        "value": "Can you teleport me to the Rune Essence Mine?"
+      }
+    ]
+  },
+  "Scrambled!": {
+    "reason": "Scrambled!: give King's direct talk its greeting, shop option, third reply and recorded wording, and use the recorded jaguar egg warning.",
+    "sources": [
+      "RSProx database recording 1106 (rsprox.net, revision 237), tick 4706 on: King asked without a citizen first greets with 'Welcome, iknami. What can I get you?', offers 'Let's see what you have.', the egg line and 'Nothing, thanks.', and says 'Still, putting a broken egg back together again... Unfortunately, I also need to stay here and man the bar. However...'.",
+      "RSProx database recordings 3072 (tick 1548) and 1106 (tick 5324): 'A nearby jaguar doesn't take kindly to you trying to take one of the eggs.'"
+    ],
+    "base_sha256": "5079aaeb3551dfc9db7116424c42cc83feaf29f91cd21d6456d68a9f4eb0d47f",
+    "audited_sha256": "9accfefaea4b38ee390624f3afa3efcc5babf0b5830c4ee2077e29854c739670",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0
+        ],
+        "expected": "21723487a830434b510e272c9a6aa01d6dcaa2f6248728299a56b0eaa67731d7",
+        "insert": {
+          "type": "line",
+          "speaker": "King",
+          "text": "Welcome, iknami. What can I get you?"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0,
+          "options",
+          0,
+          "steps"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "type": "call",
+            "branch": "sch_s0"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0,
+          "options",
+          1,
+          "steps",
+          8,
+          "text"
+        ],
+        "expected": "526229355a547b77cb520375bfe2ab675ba90cfaeba463799e7aa257969bad6f",
+        "value": "Still, putting a broken egg back together again... That does sound like quite the challenge. Unfortunately, I also need to stay here and man the bar. However..."
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "starting-off-the-great-fall-talking-to-king-first-without-talking-to-anyone-else",
+          0,
+          "options",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "text": "Nothing, thanks.",
+          "steps": [
+            {
+              "type": "call",
+              "branch": "5sVo6r"
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Scrambled!",
+          "variants",
+          "talking-to-king-after-gathering-all-her-men-interacting-with-the-pile-of-eggs-jaguar-s-egg-pile",
+          0,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "5669ba1e8c582f5c75b578ea533fda678d7212d507063d3fcc63a9b06ec5f2be",
+        "value": "A nearby jaguar doesn't take kindly to you trying to take one of the eggs."
+      }
+    ]
+  },
+  "The Ribbiting Tale of a Lily Pad Labour Dispute": {
+    "reason": "The Ribbiting Tale of a Lily Pad Labour Dispute: use the recorded wording where the Wiki transcript differs (commas after 'Well', 'a dark day') and the recorded split of the frogs' introduction.",
+    "sources": [
+      "RSProx database recordings 106075 (tick 373 on), 105696 (tick 6932 on) and 1102 (tick 5650 on), all rev 237 or later: the same lines carry a comma after 'Well' ('Well, provided that doesn't happen', 'Well, I had a chat with them', 'Well, do they have a leader?') and Marcellus says 'This is a dark day' (106075 tick 1301).",
+      "The same recordings (106075 tick 452-458) split the frogs' introduction into two chat lines: '... and good old Mr Lonesome over there is' and, after Continue, 'Cuthbert.'. Recording 1695, an older revision, words the opening lines without those commas; it is not used for them."
+    ],
+    "base_sha256": "d34e1126c16b582101b244b563eac178a801cd694f86a1733494854fe971eb39",
+    "audited_sha256": "4f4fb8e0af0e3eac48dca3fff9328208d96c5feafb1efada408076dcc3eee090",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus",
+          4,
+          "options",
+          0,
+          "steps",
+          1,
+          "text"
+        ],
+        "expected": "c25cdf175c188125a56a4630e188a1f5fbeda4392951735c55040295e05930ed",
+        "value": "Ah, I see. So you're going to play dumb are you? Well, I won't fall for your lies!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus",
+          4,
+          "options",
+          0,
+          "steps",
+          5,
+          "text"
+        ],
+        "expected": "1c71a1aff0480730e3edad81a1b7c3a6552d5f366f32c8045682e63945949774",
+        "value": "You want to go near them? Well, then you're a fool! I will watch from a safe distance as they dine on your corpse!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus",
+          4,
+          "options",
+          0,
+          "steps",
+          6,
+          "player"
+        ],
+        "expected": "5ff07b935f6858199dbbf8a73d727bfb475e9505487ee811918a4c7bd0eeccf7",
+        "value": "Okay then... Well, provided that doesn't happen, I'll be back shortly to let you know what I've found."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          2,
+          "text"
+        ],
+        "expected": "9475e42c6854d56a56c775467bf91ba77609a51336ea133bba84e06df9558229",
+        "value": "Well, of course we can talk, silly. Why wouldn't we be able to?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          3,
+          "player"
+        ],
+        "expected": "3664bb81ab2d066e153c8123bd7cdd07332302cf346ab0c669d2aa9bb335be2b",
+        "value": "Well, I guess I'd just never considered it before..."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          5,
+          "player"
+        ],
+        "expected": "93ceb76740dfc203116a3d492f36f7da87bbf018cbabd5a07e96d9a30963461a",
+        "value": "Well, when you put it like that..."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          9,
+          "player"
+        ],
+        "expected": "d8e2551aedc6e832eadcf92473f505d09ff1b7b9d662d290ff46ffb695adba18",
+        "value": "Well, there's a guy over there that thinks you're all evil."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          14,
+          "text"
+        ],
+        "expected": "57a3c8565504a44c0dd43be932d8bc051ed6207c02dca539ba59796100e27cb6",
+        "value": "Oh... Well, I can't really remember. It's been so long that I've gone and totally forgotten. Hey, Gary, why are we on strike?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          18,
+          "text"
+        ],
+        "expected": "2b39de292c565ee75a5ed7bfa899b04dbbbb693412c0527ab04f992b7a49b7b5",
+        "value": "Well, he's one of them capitalists, isn't he. They see a worker demanding fair rights and they go loopy. Can't have anything getting in the way of their profit margins!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          25,
+          "text"
+        ],
+        "expected": "67db288713f305fad2a320248577022153bac2815288de9bec581640456669ef",
+        "value": "He wants to kill us?! Well, now I think we should overthrow humanity!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          30,
+          "player"
+        ],
+        "expected": "ca574a8f9e5f3d69f1aec87aadae024d545a47846e7cc33027b5c75a7e9c6fa9",
+        "value": "Right... Well, how about I go and ask him what conditions he'd be willing to accept."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          31,
+          "text"
+        ],
+        "expected": "4526c986df3e945c97aa6c47dd719bd1959b3ba4692a2df166f911f8dbccb6c9",
+        "value": "Well, that just sounds swell!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus-after-talking-to-gary-and-sue",
+          1,
+          "player"
+        ],
+        "expected": "40bac4262bdf13e7201b21e92e869baff39a27233690d805a94aa0e12195148b",
+        "value": "Well, I had a chat with them, and they're open to engaging in some peace talks."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus-after-talking-to-gary-and-sue",
+          19,
+          "text"
+        ],
+        "expected": "44e8e6e4a6320802b1264a1d32d7129f4dabf49bfe4f9408e000bd3c6d83fcf8",
+        "value": "Well, do they have a leader?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-marcellus-after-talking-to-gary-and-sue",
+          21,
+          "text"
+        ],
+        "expected": "e0c79f014d8accb29c02dffb14579f2dfb96c58b10b45c1ef0d2a06d025d3576",
+        "value": "Well, you go tell them that I'll only negotiate with their leader."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "democracy-at-work-talking-to-gary-or-sue",
+          2,
+          "text"
+        ],
+        "expected": "f9f1349fd367edb51d333495bc5757758eedfb3f1f7ddc88ed762d4928021bb0",
+        "value": "Oh, well, not really."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "democracy-at-work-talking-to-gary-or-sue",
+          4,
+          "player"
+        ],
+        "expected": "e747848fbb21ac3e425d5ea374ff21e445eb803b952cb609e186b4f5130974fb",
+        "value": "Well, would you be interested in having a leader?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "democracy-at-work-talking-to-dave-or-jane",
+          4,
+          "text"
+        ],
+        "expected": "52d74d9a82f77b22fe71222719b9468a2261145f4c54d93d77506ec29a9451d4",
+        "value": "Well, I really could do with a bit of a rest, not to mention the fact that I'm starving. Still, the lily pads are our duty. It would be wrong of us to let someone else touch them."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          0,
+          "text"
+        ],
+        "expected": "52104c700a11e3f440dfa411dcfd40713d5ad0e6e52e067c33710770e0343025",
+        "value": "Well, now that's all sorted, we can get these peace talks underway!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          6,
+          "player"
+        ],
+        "expected": "36e497b996acb499a9e8be9951ba249664d770f1290f4d13fcdded005a533bcf",
+        "value": "Well, is there anything else you can offer him?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          10,
+          "player"
+        ],
+        "expected": "b6384c7052f9164c9a5b4914adb646f26d23eff8ff0b36dfaa22f5941fb2adbc",
+        "value": "Well, maybe we can still work with that. I'm sure our friend doesn't like flies. Maybe you could deal with the flies around here for him?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue",
+          15,
+          "text"
+        ],
+        "expected": "630a0d8eece4d716003a605df756ed10e0a58a96df8c0a0658294fb3d7578fd2",
+        "value": "Well, normally I'd say in flies, but it seems we've got that covered."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-marcellus-after-talking-to-gary-and-sue",
+          2,
+          "text"
+        ],
+        "expected": "de1ed5794d115dfe71ee68d1edcf50cb921b899d34cee5861c6cc0535444e05f",
+        "value": "Well, what are they?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-marcellus-after-talking-to-gary-and-sue",
+          5,
+          "player"
+        ],
+        "expected": "2509a85e9b7f417e5c15acf3059c12a1807b2171c6b6599f3bda27eb6f8d5860",
+        "value": "Well, don't they spread disease and eat your food?"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-talking-to-gary-or-sue-2",
+          5,
+          "text"
+        ],
+        "expected": "9b280933737bd3266d82b49201c2f7a963862c1fdf5da5b34c1c0cc48f1d1192",
+        "value": "Well, it could be worse. It could be murder!"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "peace-talks-telling-marcellus-of-the-evidence",
+          5,
+          "text"
+        ],
+        "expected": "83dac3e6b44aa755abd3a2753e628b85984ca526df714fce53937e09fc8879d9",
+        "value": "I see my worst fears have come to pass. This is a dark day not just for me, but for all of humanity."
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          6,
+          "text"
+        ],
+        "expected": "678ce5228986ff7caa82b241a779206f0d9acb4be0f32883cd426795f3be10ef",
+        "value": "Well, now that we've established our remarkable linguistic capabilities, how about some introductions. I'm Sue and this is Gary. Over there you have Dave and Jane, and good old Mr Lonesome over there is"
+      },
+      {
+        "path": [
+          "records",
+          "The Ribbiting Tale of a Lily Pad Labour Dispute",
+          "variants",
+          "crazy-frogs-talking-to-the-blue-frogs",
+          7
+        ],
+        "expected": "4c7e532c06e8213a087c50c87d51ed304710c3316e0fc78278dda7bf6634a125",
+        "insert": {
+          "type": "line",
+          "speaker": "Frog",
+          "text": "Cuthbert."
+        }
+      }
+    ]
+  },
+  "The Restless Ghost": {
+    "reason": "The Restless Ghost: one menu for Father Urhney's two replies (the Wiki source outdents the amulet box, which cuts the option list in two), one start menu reading 'Yes.' and 'No.' as recorded (the Wiki source outdents Father Aereck's parting line the same way, which strands it and the 'No' option after the menu) and the recorded wording of two lines and two menu options where the transcript differs (Father Urhney's vow is one sentence; the ghost says 'and I will be free!').",
+    "sources": [
+      "RSProx database recordings 105338 (rev 240, tick 607) and 105419 (rev 241, tick 2325): the menu 'Start The Restless Ghost quest?' offers 'Yes.' and 'No.'. After 'Yes.' the conversation runs 'Likewise.', 'Take care travelling through the swamps, I have heard they can be quite dangerous.', 'I will, thanks.' and ends (105338). The transcript writes the parting line one level out, so it and the 'No' option parsed as steps after the menu; they are moved under 'Yes.' and 'No.'. Neither recording picks 'No.', so its reply is the transcript's.",
+      "RSProx database recordings 105338 (rev 240, tick 784) and 105419 (rev 241, tick 2424): Father Urhney says 'Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation.'",
+      "RSProx database recordings 105338 (tick 774) and 105419 (tick 2418): after 'What problems has he got himself into this time?' one menu offers 'He's got a ghost haunting his graveyard.' and 'You mean he gets himself into lots of problems?'. The transcript writes the amulet box one level out, inside the first option, so the second option parsed as a separate menu after the conversation's end.",
+      "RSProx database recording 105338 (ticks 923-925, quest stage 2, amulet not worn): the first conversation's option and the player's line read 'Ooh... THAT'S interesting.', as the later conversation's already do; tick 746: Father Urhney's menu reads 'I don't know, I just wanted this house.' (the player's line under it is recorded as the transcript has it, 'I don't know. I just wanted this house...', so it stays).",
+      "RSProx database recording 105338 (tick 1562): the Restless ghost says 'Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, and I will be free!'"
+    ],
+    "base_sha256": "2b4539861f1a769b7750dd6fa8c53467a4cef88379c6e356b3c6c316b7295b3e",
+    "audited_sha256": "adbdaff2325cb6c49cafdfce9991fb5c577db5999a2c33438da91621a7ccb284",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          0,
+          "text"
+        ],
+        "expected": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+        "value": "Yes."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          7
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Father Aereck",
+          "text": "Take care travelling through the swamps, I have heard they can be quite dangerous."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          7
+        ],
+        "expected": null,
+        "insert": {
+          "player": "I will, thanks."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          1
+        ],
+        "expected": null,
+        "insert": {
+          "text": "No.",
+          "steps": [
+            {
+              "player": "Sorry, I don't have time right now."
+            },
+            {
+              "type": "line",
+              "speaker": "Father Aereck",
+              "text": "Oh well. If you do have some spare time on your hands, come back and talk to me."
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          3
+        ],
+        "expected": "4846a8714796cbb3e6ba608e1ca4ceb7179c0d0ced4425a705c1e046fcd8da19"
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "starting-out",
+          1,
+          "options",
+          2,
+          "steps",
+          4
+        ],
+        "expected": "03c81dade0b7ddfdb18ce639582e4fffeb632d70fb74f5a4b19bd3e7d656fab2"
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          4,
+          "text"
+        ],
+        "expected": "8a79a06ba00d51a0005b775f1fb1bc49fdb3fc6abe32987704173a4c93cb611b",
+        "value": "Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "after-retrieving-the-skull-talking-to-the-restless-ghost",
+          3,
+          "text"
+        ],
+        "expected": "83217371125fcea4e2511f770471a73a664da79b6132eb42cb2b401d81306896",
+        "value": "Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, and I will be free!"
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "branches",
+          "jump-d68d752c416cf89a",
+          3,
+          "text"
+        ],
+        "expected": "8a79a06ba00d51a0005b775f1fb1bc49fdb3fc6abe32987704173a4c93cb611b",
+        "value": "Well, I can't go back and exorcise it. I vowed not to leave this place until I had done a full two years of prayer and meditation."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-the-restless-ghost-without-wearing-the-amulet-of-ghostspeak",
+          2,
+          "options",
+          1,
+          "text"
+        ],
+        "expected": "6d40d41b04abf321655007cae5c11a8de720ae31abaeb74460810fbbf3bcb518",
+        "value": "Ooh... THAT'S interesting."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-the-restless-ghost-without-wearing-the-amulet-of-ghostspeak",
+          2,
+          "options",
+          1,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "6d40d41b04abf321655007cae5c11a8de720ae31abaeb74460810fbbf3bcb518",
+        "value": "Ooh... THAT'S interesting."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          1,
+          "text"
+        ],
+        "expected": "0ad94437919ace47a44fb712f6f14cfb63983684ff7770e272abb46ec7afe53a",
+        "value": "I don't know, I just wanted this house."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "branches",
+          "jump-25e27eb9dd381b94",
+          2,
+          "options",
+          1,
+          "text"
+        ],
+        "expected": "0ad94437919ace47a44fb712f6f14cfb63983684ff7770e272abb46ec7afe53a",
+        "value": "I don't know, I just wanted this house."
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1
+        ],
+        "expected": null,
+        "insert": {
+          "text": "You mean he gets himself into lots of problems?",
+          "steps": [
+            {
+              "player": "You mean he gets himself into lots of problems?"
+            },
+            {
+              "type": "line",
+              "speaker": "Father Urhney",
+              "text": "Yeah. For example, when we were trainee priests he kept on getting stuck up bell ropes."
+            },
+            {
+              "type": "line",
+              "speaker": "Father Urhney",
+              "text": "Anyway. I don't have time for chitchat. What's his problem THIS time?"
+            },
+            {
+              "player": "He's got a ghost haunting his graveyard."
+            },
+            {
+              "type": "jump",
+              "id": "hSn9eY",
+              "steps": [
+                {
+                  "type": "call",
+                  "branch": "jump-d68d752c416cf89a"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "The Restless Ghost",
+          "variants",
+          "talking-to-father-urhney",
+          1,
+          "options",
+          1,
+          "steps",
+          4
+        ],
+        "expected": "3d029e1c721623ff1e663c89d56f6c6c454a475830bd03908c70ea1104814082"
+      }
+    ]
+  },
+  "Garden of Tranquillity": {
+    "reason": "Live differs from the Wiki transcript in these places, all added here: Queen Ellamaria says \"One suggests\" where the transcript has \"One suggest\"; each of the seven palace patches has an Inspect line like the two plantpots' one; she answers a player who still has the list; Bernald answers \"I accept the deal.\"; Dantaera reminds a player who agreed to take the White Tree's cutting but has not cut it; Brother Althric follows his seeds line with the well warning; Alain says \"weak-minded\" while the player's line keeps \"weak- minded\"; and five recorded lines use live's punctuation (\"would you...\", \"...and you retrieve\", and hyphens where the transcript has en dashes). New conditions carry their own ids and end the talk where live closes it.",
+    "sources": [
+      "RSProx recording GardenOfTraquility of live OSRS, revision 243: \"would you... good sir\" (tick 125), \"What I am supposed to be getting again?\" with the list (ticks 163-167), Dantaera's reminder (ticks 2261-2268), cutting the White Tree shoot (tick 2441), Brother Althric after the ring went down the well (ticks 2701-2711), the well mesbox (tick 3018), Bernald's deal (ticks 3358-3360), Alain's [Charm] reply (ticks 3537-3538), Inspect on the delphinium, snowdrop, vine, white tree and pink, red and white rosebush patches (ticks 5942-6177), \"One suggests you learn a little patience.\" (tick 6897), \"so pleased-\" and \"Roald - sorry\" (ticks 7690 and 7694), Lyra's \"Whatever you've done, I'm sure you had just cause.\" and \"*Yawn* Could you get to the point please?\" spoken by the player, and her \"this much I will say - that\" (ticks 1191-1195); the deal menus shown again after Elstan's, Lyra's and Kragen's Charm refusals (ticks 908, 1316, 1755), King Roald's \"Not really.\" in his first menu (7733-7736) and \"I thought you were going.\" after \"Get out of my castle!\" (7807-7812)"
+    ],
+    "base_sha256": "2e0510adadbdb1e5982d88129b93b4d65c1f18cfd07c4b93a9d023d46efbe01d",
+    "audited_sha256": "856be4d8e2dc7c8d6e8031c2c03e68150a76fc0f7a5910661f96728a8cd3404a",
+    "changes": [
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          11,
+          "text"
+        ],
+        "expected": "321ef197838ef7e2712b2dfc43ccdb8c4cc4052d7b45d6114d03d8e5f5c7c279",
+        "value": "One suggests you learn a little patience. These plants should not take long to grow - these patches have been filled with extremely fertile soil that was very expensive to import."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the delphinium patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow delphiniums there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIDel"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the snowdrop patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow snowdrops there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtISnw"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the vine patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow Burthorpe Vine there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIVin"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the white tree patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a White Tree there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtITre"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the pink rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a pink rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsP"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the red rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a red rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsR"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-inspecting-the-plantpots",
+          2
+        ],
+        "expected": null,
+        "insert": {
+          "type": "condition",
+          "text": "If the player inspects the white rosebush patch:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "I want you to grow a white rosebush there."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtIRsW"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-talking-to-queen-ellamaria-again",
+          0,
+          "options",
+          2,
+          "steps",
+          2
+        ],
+        "expected": "239cfeed8ef75a96e2b6c5e2245bd3da8b32ae163180c231fce7d59354b7a227",
+        "insert": {
+          "type": "condition",
+          "text": "If the player has the list:",
+          "steps": [
+            {
+              "player": "Err ... yes I do have a list..."
+            },
+            {
+              "type": "line",
+              "speaker": "Queen Ellamaria",
+              "text": "Well read it then! That should tell you everything you need to know!!"
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtHasL"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-bernald",
+          10,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps"
+        ],
+        "expected": null,
+        "value": [
+          {
+            "player": "I accept the deal."
+          },
+          {
+            "type": "line",
+            "speaker": "Bernald",
+            "text": "Oh thank you! Please speak to me again when you have cured the vines for me, and hence saved my livelihood."
+          },
+          {
+            "type": "end"
+          }
+        ]
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-dantaera-getting-the-white-tree-shoot-talking-to-dantaera-again",
+          0
+        ],
+        "expected": "4918416701bf8e3c08fbd9f17708e12af2e3f8f7319b629c817ceff700a83c26",
+        "insert": {
+          "type": "condition",
+          "text": "If the player has agreed to take the White Tree's cutting and has not cut the shoot yet:",
+          "steps": [
+            {
+              "player": "Can you remind me what we agreed about the White Tree?"
+            },
+            {
+              "type": "line",
+              "speaker": "Dantaera",
+              "text": "The last of the White Trees stands dying atop Ice Mountain. I would greatly desire that you take her last cutting - although she is then certain to die - and cultivate her offspring."
+            },
+            {
+              "player": "Oh yes, that was it. Off to Ice mountain then, I suppose."
+            },
+            {
+              "type": "end"
+            }
+          ],
+          "id": "gtDRem"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "player": "I threw it down the Edgeville well like you told me."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Brother Althric",
+          "text": "That is good. Although it could always be regained by someone using an implement long enough to reach the bottom of the well, something with a hook on the end to catch the ring with."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "type": "line",
+          "speaker": "Brother Althric",
+          "text": "I hope I haven't put any ideas into your head."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-talking-to-brother-althric-again",
+          2,
+          "steps",
+          3
+        ],
+        "expected": null,
+        "insert": {
+          "player": "Oh no, I definitely wouldn't try something like that..."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-alain",
+          0,
+          "options",
+          0,
+          "steps",
+          8,
+          "options",
+          1,
+          "steps",
+          3,
+          "text"
+        ],
+        "expected": "b96092e9c8f7ddb7fc0d9f674fd417e0d429ec8e19d6de090f37a6ecd7d72c6b",
+        "value": "You, [player name], are the one who must be weak-minded, if you consider using such a dreadful weapon. Beware - it may one day be your downfall."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "starting-off-talking-to-ellamaria",
+          15,
+          "steps",
+          2,
+          "text"
+        ],
+        "expected": "c44bdf5890777e11090ca6c13300a4e98b8e2c813ffe4fa92a07e753928a5c36",
+        "value": "Oh, what I have to deal with these days - to think this is what being a Queen has become. Very well then: would you... good sir help me with a little project of mine?"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-dantaera-getting-the-white-tree-shoot",
+          0,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "a30b04072740aec0e1cd21ca801427d8423daabcdb33a70e3ac7f9b19a14ccb3",
+        "value": "Here is the shoot that Dantaera spoke of. Everything she told me is true - this tree will die once I cut this shoot. Well, here goes..."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-brother-althric-the-edgeville-well",
+          4,
+          "steps",
+          4,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "0d1b9efb491cdcf257d897bb6536cc64db7b0195aa5d53e1b6780cc584652033",
+        "value": "...and you retrieve the Ring of Charos."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          12,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "6182ac1414327c1512f15e9fbbe4b2324e1a532ba85e2fe1d8f481f04d456347",
+        "value": "Oh yes, very nice, if a little yobbish. Rollie will be so pleased-"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "planting-the-seeds-talking-to-ellamaria-after-planting-the-seeds",
+          12,
+          "steps",
+          3,
+          "player"
+        ],
+        "expected": "823c972f0fce2a5cc55d326197d4a612a4baabb1732514f5d27e761352aa0dd4",
+        "value": "Oh, you want me to go and get Roald - sorry ... King Roald ... and bring him here. Fair enough, wait here then, I'll be back in a mo."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          0,
+          "text"
+        ],
+        "expected": "5f2bc7426bc3866e46b58342d3ae010b43f95721d402ad558aff81f9d5f9200b",
+        "value": "You say this, but you know nothing of my crimes. I cannot tell you all, but this much I will say - that being allowed to exist in this land is a privilege that must be paid for, and the cost is dear."
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          1,
+          "options",
+          0,
+          "steps",
+          0
+        ],
+        "expected": "7c99f653ba278c3ddd4239e3b9b2306fc8175d7a8185cbb6456bcecfd766a97b",
+        "insert": {
+          "player": "*Yawn* Could you get to the point please?"
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          0
+        ],
+        "expected": "9a263686a2f76670126cb39d1f2035a3b42b39553bfb813059c84aa13e5e3c01",
+        "insert": {
+          "player": "Whatever you've done, I'm sure you had just cause."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-elstan",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          2,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          10,
+          "options",
+          2,
+          "steps",
+          2,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-lyra",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          0,
+          "steps",
+          4,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          1,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          4,
+          "options",
+          2,
+          "steps",
+          2,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-kragen",
+          0,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          1,
+          "steps",
+          6,
+          "options",
+          2,
+          "steps",
+          5,
+          "reference"
+        ],
+        "expected": "add8076723729edca952b047527f439296ee90a741f1e4a935a6dbbfc2251813",
+        "value": "other"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          4
+        ],
+        "expected": "a784f7f9fe6072a86480d55509afe2237d709a0be34911bf83b48125dd24b42c"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          1
+        ],
+        "expected": null,
+        "insert": {
+          "text": "Not really.",
+          "steps": [
+            {
+              "player": "Not really."
+            },
+            {
+              "type": "line",
+              "speaker": "King Roald",
+              "text": "You will have to excuse me then. I am very busy as I have a kingdom to run!"
+            }
+          ]
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          27
+        ],
+        "expected": "773e787fc7cfc2b5cdb9b5aa14f4539db15ec18f5012a6514c6e14cc84da25fe"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          28
+        ],
+        "expected": "913b6301ee9314c0d61c07e9a98bb480cd64f501d8fb731a1fa5698acc92f090"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          29
+        ],
+        "expected": "baa2ebd9de86b1a392549dbaa01f275b9c01b50ca27c6c2a0cf0e4e6d4caa6d2"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          30
+        ],
+        "expected": "5dbab7ac0030af080e36e569f890e7845ed439882f5ff2a6aa383a0a987af100"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          2,
+          "steps",
+          31
+        ],
+        "expected": "35c34c814a032c4d58bbe6334b05f3faaa751c21c06734eef2d51cad515c3fa4"
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "I thought you were going."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "player": "I was until you spoke to me again."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "I'm sorry, I'll stop speaking to you then."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "player": "See you around."
+        }
+      },
+      {
+        "path": [
+          "records",
+          "Garden of Tranquillity",
+          "variants",
+          "talking-to-king-roald",
+          2,
+          "options",
+          0,
+          "steps",
+          3,
+          "steps",
+          0,
+          "options",
+          1,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          2
+        ],
+        "expected": "93d5764e0d5eab7da8bc83640bcfedb69fa2df1e93e6873908f8f44b65a3b039",
+        "insert": {
+          "type": "line",
+          "speaker": "King Roald",
+          "text": "Yes, see you later."
         }
       }
     ]

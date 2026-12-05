@@ -3,7 +3,7 @@
   "variants": {
     "standard-dialogue-after-the-completion-of-ernest-the-chicken": [
       {
-        "npc": "Hello deary. Don't worry, I'm friendly."
+        "npc": "Hello there, deary. Don't worry; I'm friendly."
       },
       {
         "player": "You look very familiar but I can't remember chatting to you before."
@@ -15,7 +15,7 @@
         "player": "Oh, well..."
       },
       {
-        "npc": "We still have a problem with local louts, though. Poisoning my fish, spilling my compost all over the place and causing a nuisance for the dear count."
+        "npc": "We still have a terrible problem with local louts, though. Poisoning my fish, spilling my compost all over the place and causing a nuisance for the dear count."
       },
       {
         "player": "I think..."

@@ -6827,5 +6827,274 @@
         "text": "* '''Devan Rutter:''' Word on the streets is that Conrad King has met his maker. The Queen is impressed. You should head on in and speak to her."
       }
     ]
+  },
+  "Animal Magnetism": {
+    "revision": 15263367,
+    "reason": "Animal Magnetism as the user's revision 243 capture of the whole quest plays it: Ava's greeting and the 'Start the Animal Magnetism quest?' Yes/No prompt that replaced her three-option menu, her chicken request in two lines, Alice's extra line and her greeting menu before every reminder ('I'm here about that quest.'), 'Malcolm' where the Wiki has 'your husband'/'the farmer', and the wordings 'til', 'luckily', 'hind legs ... it is suitable', 'Fenkenstrain', 'any more', 'almost' and 'in the right area', and one space after 'worries me.'.",
+    "sources": [
+      "RSProx capture AnimalMagnetism.bin (revision 243, SHA-256 202145b5a526a54c0e1c592c805e9613f4d5a9dd6a8f13c7f785db50aa56a674, a whole run of the quest, anma_main 0 -> 240): Ava's start at ticks 107-121 (the prompt at 108, her request at 119-120), Alice at 1113-1121, 1124-1129, 1197-1202, 1294-1299 and 1579-1588, Malcolm at 1159, Alice at 1191 and 1286, the crone at 1413, 1421, 1434 and 1455, Ava at 2354, 2456 and 2951, the hammer message at 2542, the twig miss at 3435 and Ava's pattern reminder at 3574",
+      "Transcript:Animal Magnetism revision 15263367 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 12,
+        "sha256": "ea6b11351d1a67380fc6fda061de79c1e6acde116950a11d32bec94242621be1",
+        "text": "* '''Ava:''' Hello and welcome to my humble abode. It's sadly rather more humble than I'd like, to be honest. Perhaps you can help with that?"
+      },
+      {
+        "line": 13,
+        "sha256": "fc0600ed0f2298b4623a1d96c11d5fc17271abf632cecb01ff7c90c34fb30146",
+        "insert_before": [
+          "* {{tselect|Start the Animal Magnetism quest?}}"
+        ],
+        "text": "* {{topt|Yes.}}"
+      },
+      {
+        "line": 20,
+        "sha256": "4284a1ed4add441e280cac9be3d01a71224c7be44c0e8e60af8278dd11a6b305",
+        "text": "** '''Ava:''' What I need is simple: a couple of undead chickens. You should be able to pick some up at the farm near Port Phasmatys."
+      },
+      {
+        "line": 21,
+        "sha256": "f01bf20c052e0cadb6057617c03a869630fafaa17f1904ac53c0cd3adce886a7",
+        "insert_before": [
+          "** '''Ava:''' I'll use one for my bed, then see what I can make from the other in the way of a reward. I have some ideas involving infinite feathers."
+        ]
+      },
+      {
+        "line": 23,
+        "sha256": "a8dbce664521721397cf9ced195482fdeccf86f2868a2393828113fdf8359d8b",
+        "text": "* {{topt|No.}}"
+      },
+      {
+        "line": 27,
+        "sha256": "aa1bb1276b3e608eefc3779042db10ec18d337bc842917c9d46efb9a88a1b376",
+        "text": ""
+      },
+      {
+        "line": 28,
+        "sha256": "8ffed5fb51017a2e0ba718a8d2c970baed603600129fb7e7916ace59b48f2362",
+        "text": ""
+      },
+      {
+        "line": 29,
+        "sha256": "1db0ec1dbac330da9bdfbf5f430b76ceca860916e695ed9785cd4d7959d2d2fa",
+        "text": ""
+      },
+      {
+        "line": 30,
+        "sha256": "96082a43a722b5abaf60246782f05410892e8ae60bfca6454eabd551a77b3de2",
+        "text": ""
+      },
+      {
+        "line": 31,
+        "sha256": "cd50055e1384f1b8373959c52cd73e877bb372d627aef5385829e0d69bdb0f91",
+        "text": ""
+      },
+      {
+        "line": 32,
+        "sha256": "f6506086ae25036f1ff5e37b34cd15d6c53859373ad7049b435cd45acdfbebb6",
+        "text": ""
+      },
+      {
+        "line": 33,
+        "sha256": "29dd93f8ba306474945d22d7b213efd6582781cd446875ab6dd594b3063f72e6",
+        "text": ""
+      },
+      {
+        "line": 34,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": ""
+      },
+      {
+        "line": 118,
+        "sha256": "a29477079fa715718ff0118280813f3045a00014f640eead9bf61c499b28916d",
+        "text": "** '''Player:''' I have a message from Malcolm. He wants you to know that he still loves you, despite his ghostly state."
+      },
+      {
+        "line": 120,
+        "sha256": "fb0002e3cfbcefa56cedf4c85d592c7c330d0fec7a38bf5e50ff3ebe874e9e41",
+        "insert_before": [
+          "** '''Alice:''' Ever since that day, I've not been able to speak to him."
+        ]
+      },
+      {
+        "line": 125,
+        "sha256": "417f67053fd223bf091334506fc2c9888e161fd75f703d5aac1fa8c9f57ef068",
+        "insert_before": [
+          "* '''Alice:''' Hello. How can I help you?",
+          "* {{topt|quest=No|What are you selling?}}",
+          "* {{topt|quest=No|Can you give me any Farming advice?}}",
+          "* {{topt|quest=No|I'm okay, thank you.}}",
+          "* {{topt|I'm here about a quest.}}",
+          "** '''Player:''' I'm here about that quest."
+        ],
+        "text": "** '''Alice:''' Have you spoken to my husband yet?"
+      },
+      {
+        "line": 126,
+        "sha256": "f9df94255e30712974d106b6d34034c326261d95e3ff423073b7caac5c1ec7a7",
+        "text": "** '''Player:''' I'm working on it"
+      },
+      {
+        "line": 127,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 137,
+        "sha256": "19b33a64582566e4b90b70dc12b5fab68f95eb946770d1764310ddefc01e7396",
+        "text": "* '''Malcolm:''' A warning to ya, too: annoy her and I'll haunt ya til yer hair turns white."
+      },
+      {
+        "line": 152,
+        "sha256": "4d65cdb05cf9c724a68da1556c0e94b401464deea136f45c6b51aa42319e283a",
+        "text": "** '''Player:''' Malcolm says he put the cash in the bank."
+      },
+      {
+        "line": 159,
+        "sha256": "5f5bcecc2f2ab7bdae946fec437608d466b05083603cb4ecdf09a62b6a114ce7",
+        "insert_before": [
+          "* '''Alice:''' Hello. How can I help you?",
+          "* {{topt|quest=No|What are you selling?}}",
+          "* {{topt|quest=No|Can you give me any Farming advice?}}",
+          "* {{topt|quest=No|I'm okay, thank you.}}",
+          "* {{topt|I'm here about a quest.}}",
+          "** '''Player:''' I'm here about that quest."
+        ],
+        "text": "** '''Alice:''' Have you asked him about the bank pass?"
+      },
+      {
+        "line": 160,
+        "sha256": "0905d201d3e96c130adf68f3a334a5215e75e7dd9a9ed9947b36fb2101f00f7c",
+        "text": "** '''Player:''' Not yet."
+      },
+      {
+        "line": 161,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 182,
+        "sha256": "7e135feed46be8f0ed73464d9e4364064945664527d50ba71ceb9b61b24c1043",
+        "text": "** '''Player:''' Malcolm says he won't trust me with the bank pass."
+      },
+      {
+        "line": 191,
+        "sha256": "d5957b6500075a1920b0bf5a68d267cbe328a18aea9140d9f10cc3ca5e639153",
+        "insert_before": [
+          "* '''Alice:''' Hello. How can I help you?",
+          "* {{topt|quest=No|What are you selling?}}",
+          "* {{topt|quest=No|Can you give me any Farming advice?}}",
+          "* {{topt|quest=No|I'm okay, thank you.}}",
+          "* {{topt|I'm here about a quest.}}",
+          "** '''Player:''' I'm here about that quest."
+        ],
+        "text": "** '''Alice:''' Have you found a way for me to talk to my husband yet?"
+      },
+      {
+        "line": 192,
+        "sha256": "56ae270a24597fa76b8880adced2e5c12932433cc1039ef5deffd81b335d18f2",
+        "text": "** '''Player:''' I've not progressed at all, I'm afraid."
+      },
+      {
+        "line": 193,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 198,
+        "sha256": "ac125755453471a19af5f9dc4a1d0d5dcc1e6bc20a765f68eac38631a24b00fd",
+        "text": "* '''Player:''' Alice and her husband Malcolm are having trouble talking to one another and said you might be able to help."
+      },
+      {
+        "line": 208,
+        "sha256": "30d481109cde987f98d314bf1d591a66f00f3bad25d0cab79ba78b3078e11f57",
+        "text": "* '''Old crone:''' The second amulet will be useful for the purpose you desire, though it won't work for any other ghost or human other than Malcolm and his wife."
+      },
+      {
+        "line": 234,
+        "sha256": "27fef335fe92814f4b540e3268c1bfbc3fdf189da705ec76476c139866415729",
+        "text": "* '''Old crone:''' Here you are; luckily, I saved some of Alice's hair in case you were careless. Which you were."
+      },
+      {
+        "line": 241,
+        "sha256": "0b3727c9fbf5958cf3e4daf923fe7968988d597658bbbcce95d4eda96c7c30e7",
+        "text": "* '''Old crone:''' Disgraceful! Deliver that amulet; a young lady's happiness depends upon it."
+      },
+      {
+        "line": 250,
+        "sha256": "77448fe741f2fcfc8aab10c1daa307bdfac4efe3f44bc4c1fbd710f7ff5733e9",
+        "insert_before": [
+          "* '''Alice:''' Hello. How can I help you?",
+          "* {{topt|quest=No|What are you selling?}}",
+          "* {{topt|quest=No|Can you give me any Farming advice?}}",
+          "* {{topt|quest=No|I'm okay, thank you.}}",
+          "* {{topt|I'm here about a quest.}}",
+          "** '''Player:''' I'm here about that quest."
+        ],
+        "text": "** '''Alice:''' Have you handed him an enhanced amulet?"
+      },
+      {
+        "line": 251,
+        "sha256": "1fb59f7a25f215d48e3c83f5ad4533840d2d6a6ee0284a8b780f15e3a650d53e",
+        "text": "** '''Player:''' I have obtained the amulet; I just haven't handed it over yet. So, it's looking good!"
+      },
+      {
+        "line": 252,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 378,
+        "sha256": "f1fe6486386108a439fc8e005deb28b7223f360745fa8b80d352f1bca5911add",
+        "text": "* '''Ava:''' Go and talk to the Witch next door. She'd talk the hind legs off a donkey but she can select the iron with which it is suitable for the chicken to interact."
+      },
+      {
+        "line": 429,
+        "sha256": "1414dda88d61dcc76021046db6eb7d958a77b52083ad30045ada0d15a52cdbdf",
+        "text": "* '''Ava:''' I can see now why Fenkenstrain prefers to work with dead folk. It can't be more frustrating than working with you."
+      },
+      {
+        "line": 433,
+        "sha256": "29ce48bce41c5a527615e31a839eb9d9093d73aed8d6e8a57ede7c52496fc742",
+        "text": "* {{tbox|You aren't in the right area for this to work.}}"
+      },
+      {
+        "line": 481,
+        "sha256": "9478f22ecf9bbfd9b2bc1bd8577e166634b9664dbfc7f86ff7767fc82ce5b8ed",
+        "text": "* '''Ava:''' Of course, you won't be able to pick your nose any more, so I suppose you'll want to try the second option."
+      },
+      {
+        "line": 567,
+        "sha256": "e8fc2ec3508c7306e1908e2f5ad228868b47665fa74cdba25c33debffc76b498",
+        "text": "* {{mes|You almost remove a suitable twig, but you don't quite manage it.}}"
+      },
+      {
+        "line": 618,
+        "sha256": "245181fb971f894e98e8937f99397a9d253aaafd4fc2f8be752b7e43cae7577d",
+        "text": "* '''Ava:''' Your short-term memory loss worries me. Combine the pattern with hard leather and some polished buttons, then hand the resulting container to me."
+      }
+    ]
+  },
+  "Witch": {
+    "revision": 15023733,
+    "reason": "The Witch's greeting and 'terrible problem' as the revision 243 capture sends them.",
+    "sources": [
+      "RSProx capture AnimalMagnetism.bin (revision 243, SHA-256 202145b5a526a54c0e1c592c805e9613f4d5a9dd6a8f13c7f785db50aa56a674, a whole run of the quest, anma_main 0 -> 240): the Witch at ticks 198 and 212",
+      "Transcript:Witch revision 15023733 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 5,
+        "sha256": "8ec3ec5ceb7df40b9ea114a94f512233ffe0a4534471e380563f1b203b1523f8",
+        "text": "* '''Witch:''' Hello there, deary. Don't worry; I'm friendly."
+      },
+      {
+        "line": 9,
+        "sha256": "7456a367785d73d80965755e24e1d914c41509a7425cc9206207d78386f6f80b",
+        "text": "* '''Witch:''' We still have a terrible problem with local louts, though. Poisoning my fish, spilling my compost all over the place and causing a nuisance for the dear count."
+      }
+    ]
   }
 }

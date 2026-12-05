@@ -38219,7 +38219,7 @@
       "text": "Dialogue referring to Aya (when doing the quest post-WGS) needs to be checked after latest update"
     },
     {
-      "line": 525,
+      "line": 552,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|initial}}"
     }

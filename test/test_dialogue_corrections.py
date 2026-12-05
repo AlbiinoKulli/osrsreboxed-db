@@ -3077,3 +3077,169 @@ def test_mage_of_zamorak_abyss_answer_after_temple_of_the_eye():
     # The group answer keeps the Wiki's opening sentence: one Temple of the Eye finisher's capture does not retire it.
     group = next(option for option in menu if option["text"] == "Can you tell me more about your group?")["steps"]
     assert group[1]["npc"].startswith("I suppose you have proven yourself trustworthy. We are a group of mages")
+
+
+def test_animal_magnetism_follows_the_revision_243_capture():
+    def words(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict):
+                for key in ("player", "npc", "text"):
+                    if (
+                        isinstance(step.get(key), str)
+                        and step.get("type") != "condition"
+                    ):
+                        found.append(step[key])
+                for nested in [
+                    step.get("steps") or [],
+                    *[o.get("steps") or [] for o in step.get("options") or []],
+                ]:
+                    found.extend(words(nested))
+        return found
+
+    dialogues = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8")
+    )
+    variants = dialogues["Animal Magnetism"]["variants"]
+
+    # Ava's start: the captured greeting, then the quest prompt in place of her three-option menu.
+    start = variants["starting-out-talking-to-ava"]
+    assert start[0]["text"] == (
+        "Hello and welcome to my humble abode. It's sadly rather more humble than I'd like, to be honest."
+        " Perhaps you can help with that?"
+    )
+    assert start[1]["prompt"] == "Start the Animal Magnetism quest?"
+    assert [option["text"] for option in start[1]["options"]] == ["Yes.", "No."]
+    yes, no = start[1]["options"]
+    assert yes["hook"] == "quest:animal-magnetism:start"
+    assert (
+        words(yes["steps"])[0] == "I would be happy to make your home a better place."
+    )
+    assert words(yes["steps"])[-3:] == [
+        "What I need is simple: a couple of undead chickens. You should be able to pick some up at the farm near Port Phasmatys.",
+        "I'll use one for my bed, then see what I can make from the other in the way of a reward."
+        " I have some ideas involving infinite feathers.",
+        "Very well then, I shall await my mystery prize with bated breath.",
+    ]
+    assert (
+        words(no["steps"])[0] == "I'm not much into interior design, to tell the truth."
+    )
+    assert "What's a nice girl like you doing in a place like this?" not in json.dumps(
+        start
+    )
+
+    # Alice greets and offers her menu before every reminder; the quest option's echo is "that quest".
+    prefix = "the-alive-undead-chickens-"
+    for slug, alice, player in (
+        (
+            "the-problem-a-matter-of-love-talking-to-alice-again-before-talking-to-her-husband-again",
+            "Have you spoken to my husband yet?",
+            "I'm working on it",
+        ),
+        (
+            "the-problem-a-matter-of-savings-talking-to-alice-again-before-talking-to-her-husband-again",
+            "Have you asked him about the bank pass?",
+            "Not yet.",
+        ),
+        (
+            "the-problem-a-matter-of-bank-accounts-talking-to-alice-before-obtaining-the-amulet",
+            "Have you found a way for me to talk to my husband yet?",
+            "I've not progressed at all, I'm afraid.",
+        ),
+        (
+            "returning-to-alice-speaking-to-alice",
+            "Have you handed him an enhanced amulet?",
+            "I have obtained the amulet; I just haven't handed it over yet. So, it's looking good!",
+        ),
+    ):
+        steps = variants[prefix + slug]
+        assert steps[0]["text"] == "Hello. How can I help you?"
+        options = steps[1]["options"]
+        assert [option["text"] for option in options] == [
+            "What are you selling?",
+            "Can you give me any Farming advice?",
+            "I'm okay, thank you.",
+            "I'm here about a quest.",
+        ]
+        assert words(options[3]["steps"]) == [
+            "I'm here about that quest.",
+            alice,
+            player,
+        ]
+
+    love = words(
+        variants[prefix + "the-problem-a-matter-of-love-talking-to-alice-again"]
+    )
+    at = love.index(
+        "I have a message from Malcolm. He wants you to know that he still loves you, despite his ghostly state."
+    )
+    assert love[at + 2] == "Ever since that day, I've not been able to speak to him."
+    text = json.dumps(dialogues["Animal Magnetism"])
+    for captured in (
+        "Malcolm says he put the cash in the bank.",
+        "Malcolm says he won't trust me with the bank pass.",
+        "A warning to ya, too: annoy her and I'll haunt ya til yer hair turns white.",
+        "Alice and her husband Malcolm are having trouble talking to one another and said you might be able to help.",
+        "though it won't work for any other ghost or human other than Malcolm and his wife.",
+        "Here you are; luckily, I saved some of Alice's hair in case you were careless. Which you were.",
+        "She'd talk the hind legs off a donkey but she can select the iron with which it is suitable",
+        "I can see now why Fenkenstrain prefers to work with dead folk.",
+        "Of course, you won't be able to pick your nose any more,",
+        "Your short-term memory loss worries me. Combine the pattern",
+    ):
+        assert captured in text
+    for wiki in (
+        "lucklily",
+        "Fenkenstain",
+        "hid legs",
+        "the the right",
+        "almoust",
+        "Your husband says",
+        "Old Crone",
+    ):
+        assert wiki not in text
+
+    for slug, message in (
+        (
+            "magnetism-helpful-witch-using-hammer-on-selected-iron-without-being-in-rimmington-mine",
+            "You aren't in the right area for this to work.",
+        ),
+        (
+            "the-bark-has-bite-a-slayer-s-perspective-failing-to-chop-an-undead-tree",
+            "You almost remove a suitable twig, but you don't quite manage it.",
+        ),
+    ):
+        assert [(step["type"], step["text"]) for step in variants[slug]] == [
+            ("message", message)
+        ]
+
+    witch = words(
+        dialogues["Witch"]["variants"][
+            "standard-dialogue-after-the-completion-of-ernest-the-chicken"
+        ]
+    )
+    assert witch[0] == "Hello there, deary. Don't worry; I'm friendly."
+    assert witch[4].startswith(
+        "We still have a terrible problem with local louts, though."
+    )
+
+    sources = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    quest = json.loads((config.DATA_PATH / "dialogues/quest-pages.json").read_text())[
+        "Transcript:Animal Magnetism"
+    ]
+    page = json.loads((config.DATA_PATH / "dialogues/wiki-pages.json").read_text())[
+        "Transcript:Witch"
+    ]
+    for name, cached in (("Animal Magnetism", quest), ("Witch", page)):
+        raw = apply_capture_lines(
+            name, cached["wikitext"], sources[name], cached["revision"]
+        )
+        assert raw != cached["wikitext"]
+        with pytest.raises(ValueError, match="Stale dialogue capture source"):
+            apply_capture_lines(
+                name, "\n" + cached["wikitext"], sources[name], cached["revision"]
+            )

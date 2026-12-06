@@ -3260,7 +3260,9 @@ def test_malcolm_two_chickens_without_tokens_is_refused():
             options(node.get("steps", []), found)
         return found
 
-    two = options(record["variants"]["standard-dialogue"], {})["Could I buy 2 chickens?"]
+    two = options(record["variants"]["standard-dialogue"], {})[
+        "Could I buy 2 chickens?"
+    ]
     short = [
         node
         for node in two

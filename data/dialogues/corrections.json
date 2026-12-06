@@ -993,7 +993,7 @@
       "https://rsprox.net/database (submission 1710: the player says \"Will do! Thanks!\" after the crossbow hand-in; the curator scene as a Black Arm Gang member)",
       "https://oldschool.runescape.wiki/w/Transcript:Charlie_the_Tramp?oldid=15017433"
     ],
-    "base_sha256": "34665968ff187b60fb044d30bad04caff6c4f9aff836b65c5c0bfeb80e8d6712",
+    "base_sha256": "9a18db40ff4589f80d257bc84fec0369ecb08d16d93e65de1ce5fe44252d0195",
     "audited_sha256": "586c20ca122fdbdda2fa89f877e27a4302a4147958ff7970605e4c656880a5a9",
     "changes": [
       {
@@ -1009,16 +1009,6 @@
         ],
         "expected": "92d960db00ddbea8c277a1b122aa42716ca759d6d3439a3fe1e7aae864e73f64",
         "value": "I'd better get going."
-      },
-      {
-        "path": [
-          "records",
-          "Shield of Arrav",
-          "variants",
-          "shared-starting-talking-to-reldo-after-reading-the-book",
-          1
-        ],
-        "expected": "b63e87929cc1cd867944a519263a291261fc0b60d1ef34814559c72a94de6e8e"
       },
       {
         "path": [

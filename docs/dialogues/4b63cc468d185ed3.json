@@ -33,11 +33,6 @@
         "npc": "That depends. We get orders in from across the kingdom. You'll need to keep an eye out for what potions are currently desired and ensure you're making the right ones."
       },
       {
-        "type": "message",
-        "text": "",
-        "id": "SVaEy2"
-      },
-      {
         "type": "choice",
         "options": [
           {

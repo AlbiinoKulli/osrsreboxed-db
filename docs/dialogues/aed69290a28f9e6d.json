@@ -611,11 +611,6 @@
           },
           {
             "type": "message",
-            "text": "",
-            "id": "OrepvF"
-          },
-          {
-            "type": "message",
             "text": "You can't access this dock during the alpha.",
             "id": "rMF0CW"
           }

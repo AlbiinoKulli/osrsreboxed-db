@@ -2301,33 +2301,38 @@
                 "type": "jump",
                 "reference": "other",
                 "id": "pdYOZ6"
-              },
-              {
-                "type": "condition",
-                "text": "After fixing the bank booth and wall:",
-                "steps": [
-                  {
-                    "type": "line",
-                    "speaker": "Citizen",
-                    "text": "Oh, I think it's going great. We're all so pleased with the work you're doing, but there's still lots left to do."
-                  },
-                  {
-                    "type": "jump",
-                    "reference": "other",
-                    "id": "bl95gq"
-                  }
-                ],
-                "id": "_sYjNX"
               }
             ]
+          }
+        ]
+      },
+      {
+        "type": "condition",
+        "text": "After fixing the bank booth and wall:",
+        "steps": [
+          {
+            "type": "line",
+            "speaker": "Citizen",
+            "text": "Oh, I think it's going great. We're all so pleased with the work you're doing, but there's still lots left to do."
           },
+          {
+            "type": "jump",
+            "reference": "other",
+            "id": "-Zjol9"
+          }
+        ],
+        "id": "Wrtbva"
+      },
+      {
+        "type": "choice",
+        "options": [
           {
             "text": "How did everyone come to be here?",
             "steps": [
               {
                 "type": "jump",
                 "reference": "above",
-                "id": "WIEhDK"
+                "id": "M9nUUg"
               }
             ]
           },
@@ -2349,10 +2354,10 @@
                   {
                     "type": "jump",
                     "reference": "other",
-                    "id": "7_Nsx8"
+                    "id": "nKHxxO"
                   }
                 ],
-                "id": "Uo0J2B"
+                "id": "Ku941Z"
               },
               {
                 "type": "condition",
@@ -2366,10 +2371,10 @@
                   {
                     "type": "jump",
                     "reference": "other",
-                    "id": "b7nfXE"
+                    "id": "8V4pR_"
                   }
                 ],
-                "id": "Tsjeyb"
+                "id": "lUjsKV"
               },
               {
                 "type": "condition",
@@ -2383,10 +2388,10 @@
                   {
                     "type": "jump",
                     "reference": "other",
-                    "id": "JaO_dC"
+                    "id": "EahIjO"
                   }
                 ],
-                "id": "DmjXc5"
+                "id": "XNcdpB"
               }
             ]
           },
@@ -2396,7 +2401,7 @@
               {
                 "type": "jump",
                 "reference": "above",
-                "id": "JONfeG"
+                "id": "pxmOhC"
               }
             ]
           }

@@ -80696,11 +80696,6 @@
                           "player": "I'm afraid I've lost the crunchie tray you gave to me."
                         },
                         {
-                          "type": "message",
-                          "text": "",
-                          "id": "u5fks8"
-                        },
-                        {
                           "npc": "Ok, I'll give you another one. Obviously I can't expect you to cook without the proper utensils."
                         },
                         {
@@ -118304,11 +118299,6 @@
           "type": "message",
           "text": "You show the banana to King Awowogei.",
           "id": "XMrQlq"
-        },
-        {
-          "type": "message",
-          "text": "",
-          "id": "YKRyZp"
         },
         {
           "npc": "Now that's quite the banana. Where did you get it?"
@@ -345436,11 +345426,6 @@
           "id": "5mQjA2"
         },
         {
-          "type": "message",
-          "text": "",
-          "id": "WWa1TU"
-        },
-        {
           "type": "choice",
           "options": [
             {
@@ -387386,11 +387371,6 @@
               ]
             },
             {
-              "type": "message",
-              "text": "",
-              "id": "TuQUKz"
-            },
-            {
               "type": "choice",
               "prompt": "Proceed into the dream?",
               "options": [
@@ -388467,11 +388447,6 @@
             3471,
             13559
           ]
-        },
-        {
-          "type": "message",
-          "text": "",
-          "id": "wxyTP1"
         },
         {
           "type": "choice",
@@ -644227,33 +644202,38 @@
                   "type": "jump",
                   "reference": "other",
                   "id": "pdYOZ6"
-                },
-                {
-                  "type": "condition",
-                  "text": "After fixing the bank booth and wall:",
-                  "steps": [
-                    {
-                      "type": "line",
-                      "speaker": "Citizen",
-                      "text": "Oh, I think it's going great. We're all so pleased with the work you're doing, but there's still lots left to do."
-                    },
-                    {
-                      "type": "jump",
-                      "reference": "other",
-                      "id": "bl95gq"
-                    }
-                  ],
-                  "id": "_sYjNX"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "type": "condition",
+          "text": "After fixing the bank booth and wall:",
+          "steps": [
+            {
+              "type": "line",
+              "speaker": "Citizen",
+              "text": "Oh, I think it's going great. We're all so pleased with the work you're doing, but there's still lots left to do."
             },
+            {
+              "type": "jump",
+              "reference": "other",
+              "id": "-Zjol9"
+            }
+          ],
+          "id": "Wrtbva"
+        },
+        {
+          "type": "choice",
+          "options": [
             {
               "text": "How did everyone come to be here?",
               "steps": [
                 {
                   "type": "jump",
                   "reference": "above",
-                  "id": "WIEhDK"
+                  "id": "M9nUUg"
                 }
               ]
             },
@@ -644275,10 +644255,10 @@
                     {
                       "type": "jump",
                       "reference": "other",
-                      "id": "7_Nsx8"
+                      "id": "nKHxxO"
                     }
                   ],
-                  "id": "Uo0J2B"
+                  "id": "Ku941Z"
                 },
                 {
                   "type": "condition",
@@ -644292,10 +644272,10 @@
                     {
                       "type": "jump",
                       "reference": "other",
-                      "id": "b7nfXE"
+                      "id": "8V4pR_"
                     }
                   ],
-                  "id": "Tsjeyb"
+                  "id": "lUjsKV"
                 },
                 {
                   "type": "condition",
@@ -644309,10 +644289,10 @@
                     {
                       "type": "jump",
                       "reference": "other",
-                      "id": "JaO_dC"
+                      "id": "EahIjO"
                     }
                   ],
-                  "id": "DmjXc5"
+                  "id": "XNcdpB"
                 }
               ]
             },
@@ -644322,7 +644302,7 @@
                 {
                   "type": "jump",
                   "reference": "above",
-                  "id": "JONfeG"
+                  "id": "pxmOhC"
                 }
               ]
             }
@@ -663191,7 +663171,7 @@
     }
   },
   "Jim": {
-    "default": "standard-dialogue-initial-dialogue",
+    "default": "standard-dialogue-subsequent-dialogue",
     "variants": {
       "standard-dialogue-initial-dialogue": [
         {
@@ -663352,11 +663332,6 @@
         }
       ],
       "standard-dialogue-subsequent-dialogue": [
-        {
-          "type": "message",
-          "text": "",
-          "id": "t40vx8"
-        },
         {
           "type": "choice",
           "options": [
@@ -715386,11 +715361,6 @@
       "standard-dialogue-if-the-player-has-not-upgraded-the-camulet": [
         {
           "npc": "How are you and your defective brain doing nowadays, adventurer?"
-        },
-        {
-          "type": "message",
-          "text": "",
-          "id": "5iBJdT"
         },
         {
           "player": "Hey! That's not very nice."
@@ -1138573,11 +1138543,6 @@
             },
             {
               "type": "message",
-              "text": "",
-              "id": "OrepvF"
-            },
-            {
-              "type": "message",
               "text": "You can't access this dock during the alpha.",
               "id": "rMF0CW"
             }
@@ -1220657,11 +1220622,6 @@
           ]
         },
         {
-          "type": "message",
-          "text": "",
-          "id": "EGpfbn"
-        },
-        {
           "type": "choice",
           "options": [
             {
@@ -1233967,11 +1233927,6 @@
         },
         {
           "npc": "That depends. We get orders in from across the kingdom. You'll need to keep an eye out for what potions are currently desired and ensure you're making the right ones."
-        },
-        {
-          "type": "message",
-          "text": "",
-          "id": "SVaEy2"
         },
         {
           "type": "choice",
@@ -1413929,11 +1413884,6 @@
             14285,
             14286
           ]
-        },
-        {
-          "type": "message",
-          "text": "",
-          "id": "WUTNGO"
         },
         {
           "type": "choice",
@@ -1613088,11 +1613038,6 @@
     "steps": [
       {
         "npc": "Hey, are you wanting to try some of my fine wines and spirits? All brewed locally on Karamja island."
-      },
-      {
-        "type": "message",
-        "text": "",
-        "id": "3XaP1Q"
       },
       {
         "type": "choice",

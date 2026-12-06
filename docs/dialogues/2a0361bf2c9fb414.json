@@ -7115,11 +7115,6 @@
             ]
           },
           {
-            "type": "message",
-            "text": "",
-            "id": "TuQUKz"
-          },
-          {
             "type": "choice",
             "prompt": "Proceed into the dream?",
             "options": [
@@ -8196,11 +8191,6 @@
           3471,
           13559
         ]
-      },
-      {
-        "type": "message",
-        "text": "",
-        "id": "wxyTP1"
       },
       {
         "type": "choice",

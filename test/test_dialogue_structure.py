@@ -410,7 +410,9 @@ def test_condition_run_continue_resumes_at_the_anchored_tail_after_the_run():
     ]
     for condition in yes[:3]:
         assert condition["steps"][-1]["reference"] == "continue"
-        assert not any("npc" in node and "point you" in node["npc"] for node in condition["steps"])
+        assert not any(
+            "npc" in node and "point you" in node["npc"] for node in condition["steps"]
+        )
     # A run whose last condition has no anchored tail is left as written: the
     # page's only anchor sits in a later menu, not in that run.
     assert [node.get("type") for node in steps] == ["condition", "condition", "choice"]
@@ -462,7 +464,10 @@ def test_reviewed_source_anchor_can_start_at_a_branch_first_node():
         "If the homeowner is about to leave:",
         "If this is the first time:",
     ]
-    for invalid in ({"expected": "above"}, {"expected": "above", "at": destination, "after": destination}):
+    for invalid in (
+        {"expected": "above"},
+        {"expected": "above", "at": destination, "after": destination},
+    ):
         with pytest.raises(ValueError, match="Invalid dialogue navigation anchor"):
             resolve_navigation(copy.deepcopy(value), {source: invalid})
 
@@ -779,3 +784,44 @@ def test_explicit_single_option_condition_prose_keeps_its_menu(opening, kind):
     menu = value["variants"]["standard-dialogue"][0]
     assert menu["type"] == kind
     assert menu["options"][0]["text"] == "If the player receives coins:"
+
+
+def test_condition_after_an_option_that_jumps_away_stays_a_sibling():
+    """A tcond after an option that ends {{tact|other}} is not that option's check."""
+    value = record(
+        "Citizen",
+        """==Standard dialogue==
+* {{tselect|Select an Option}}
+* {{topt|What do you think of your town?}}
+** '''Player:''' What do you think of your town?
+** '''Citizen:''' It's a lot better now.
+** {{tact|other}}
+* {{tcond|After fixing the bank booth and wall:}}
+** '''Citizen:''' Oh, I think it's going great.
+** {{tact|other}}
+* {{topt|How did everyone come to be here?}}
+** '''Player:''' How did everyone come to be here?
+""",
+    )
+    steps = value["variants"]["standard-dialogue"]
+    assert [step["type"] for step in steps] == ["choice", "condition", "choice"]
+    assert steps[1]["text"] == "After fixing the bank booth and wall:"
+    assert [option["text"] for option in steps[2]["options"]] == [
+        "How did everyone come to be here?"
+    ]
+
+
+def test_blank_message_box_is_dropped():
+    """Transcript:Zembo writes an empty {{tbox|}} between his greeting and the menu."""
+    value = record(
+        "Zembo",
+        """==Standard dialogue==
+* '''Zembo:''' Hey, are you wanting to try some of my fine wines and spirits?
+* {{tbox|}}
+* {{tselect|Select an Option}}
+* {{topt|No, thank you.}}
+** '''Player:''' No, thank you.
+""",
+    )
+    steps = value["variants"]["standard-dialogue"]
+    assert [step.get("type") for step in steps] == [None, "choice"]

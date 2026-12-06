@@ -257,6 +257,16 @@ def parse_step(raw, issues, line):
                     section=section,
                     text=clean(t.get(1).value) if t.has(1) else "",
                 )
+        if name in ("tbox", "mes") and not t.has(1):
+            # A raw colour tag's "=" turns the text into a named parameter:
+            # {{tbox|<col=800000>Warning: ...}} (Transcript:Dream Mentor) has a
+            # parameter "<col" and no text. Put it back together as the text.
+            for param in t.params:
+                if str(param.name).strip().startswith("<"):
+                    value = f"{param.name}={param.value}"
+                    t.remove(param)
+                    t.add("1", value)
+                    break
         args = {str(p.name).strip(): clean(p.value) for p in t.params}
         text = args.get("1", "")
         if name == "topt":
@@ -302,9 +312,15 @@ def parse_step(raw, issues, line):
                 }[name],
                 text=text,
             )
+            if name == "tbox" and not any(str(p.value).strip() for p in t.params):
+                # Written {{tbox}} or {{tbox|}}: nothing in the source.
+                node["_blank"] = True
             if "pic" in args:
                 node["image"] = args["pic"]
             if node["type"] == "message" and t.has(1):
+                # Raw client colour tags in the source go to `styled` only.
+                node["text"] = re.sub(r"</?col(?:=[0-9a-fA-F]{6})?>", "", text)
+                text = node["text"]
                 styled = clean(t.get(1).value, colours=True)
                 if styled != text:
                     node["styled"] = styled
@@ -829,18 +845,14 @@ def drop_blank_messages(steps):
     """Drop {{tbox|}} lines that carry nothing.
 
     Some transcripts write an empty {{tbox|}} between an NPC line and a menu
-    (Transcript:Zembo). It has no text, picture or steps, so it would only show
-    a blank message box. Empty boxes that hold steps are kept.
+    (Transcript:Zembo). It would only show a blank message box. Only a box that
+    is empty in the source goes, and not one that holds steps, so a box whose
+    text the parser failed to read still shows up as blank.
     """
     steps[:] = [
         node
         for node in steps
-        if not (
-            node.get("type") == "message"
-            and not node.get("text")
-            and "image" not in node
-            and not node.get("steps")
-        )
+        if not (node.pop("_blank", False) and not node.get("steps"))
     ]
     for node in steps:
         drop_blank_messages(node.get("steps", []))

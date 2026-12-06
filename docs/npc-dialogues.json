@@ -387371,6 +387371,12 @@
               ]
             },
             {
+              "type": "message",
+              "text": "Warning: You can proceed into the dream, but if you die you will lose your items and have to find your way back to the island. The lectern in the dream has a right-click option to leave should you want a fast exit!",
+              "styled": "<col=800000>Warning: <col=000000>You can proceed into the dream, but if you die you will lose your <col=000000>items and have to find your way back to the island. The lectern in <col=000000>the dream has a right-click option to leave should you want a fast <col=000000>exit!",
+              "id": "IdcJie"
+            },
+            {
               "type": "choice",
               "prompt": "Proceed into the dream?",
               "options": [
@@ -388447,6 +388453,12 @@
             3471,
             13559
           ]
+        },
+        {
+          "type": "message",
+          "text": "Warning: You can proceed into the dream, but if you die you will lose your items and have to find your way back to the island. The lectern in the dream has a right-click option to leave should you want a fast exit!",
+          "styled": "<col=800000>Warning: <col=000000>You can proceed into the dream, but if you die you will lose your <col=000000>items and have to find your way back to the island. The lectern in <col=000000>the dream has a right-click option to leave should you want a fast <col=000000>exit!",
+          "id": "e03Ds1"
         },
         {
           "type": "choice",
@@ -1233927,6 +1233939,12 @@
         },
         {
           "npc": "That depends. We get orders in from across the kingdom. You'll need to keep an eye out for what potions are currently desired and ensure you're making the right ones."
+        },
+        {
+          "npc": "Now, as you produce these potions, you'll collect resin from each of the three reagents. This resin will demonstrate how well you've worked and can be traded in for some rewards."
+        },
+        {
+          "npc": "Right, that covers the basics. You can head in and get started now if you want, but first I'd suggest we do a quick run through of the step-by-step process you'll need to follow."
         },
         {
           "type": "choice",

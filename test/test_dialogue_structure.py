@@ -825,3 +825,19 @@ def test_blank_message_box_is_dropped():
     )
     steps = value["variants"]["standard-dialogue"]
     assert [step.get("type") for step in steps] == [None, "choice"]
+
+
+def test_raw_colour_tag_in_a_box_keeps_its_text():
+    """Dream Mentor's warning: the "=" in <col=...> must not hide the text."""
+    issues = []
+    node = update.parse_step(
+        "{{tbox|<col=800000>Warning: <col=000000>You can proceed into the dream.}}",
+        issues,
+        1,
+    )
+    assert node["type"] == "message"
+    assert node["text"] == "Warning: You can proceed into the dream."
+    assert node["styled"] == (
+        "<col=800000>Warning: <col=000000>You can proceed into the dream."
+    )
+    assert "_blank" not in node

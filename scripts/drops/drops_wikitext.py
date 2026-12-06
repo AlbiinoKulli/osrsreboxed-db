@@ -1032,9 +1032,9 @@ def _combat_achievement_rate_note(clue_type: str, rarity: str) -> Optional[str]:
 
 NPC_INFOBOX_START = re.compile(r"\{\{Infobox\s+(?:Monster|NPC)\b", re.I)
 VERSIONED_ID_FIELD = re.compile(r"\|\s*id(\d+)\s*=\s*([\d,\s]+)", re.I | re.M)
-# The whole field: a list can open with a non-numeric token (Alomone's "hist1204,12092,...");
-# _parse_id_list keeps only the numeric ones.
-BARE_ID_FIELD = re.compile(r"\|\s*id\s*=\s*([^\n|}]+)", re.I | re.M)
+# The whole field up to a comment: a list can open with a non-numeric token (Alomone's
+# "hist1204,12092,..."), which _parse_id_list drops; "<!--" ends it (JalTok-Jad's "10623<!--").
+BARE_ID_FIELD = re.compile(r"\|\s*id\s*=\s*([^\n|}<]+)", re.I | re.M)
 ANY_ID_FIELD = re.compile(r"^\s*\|id(\d*)\s*=\s*(.+?)\s*$", re.I | re.M)
 DROP_VERSION_FIELD = re.compile(r"^\s*\|dropversion(\d+)\s*=\s*(.+)$", re.I | re.M)
 

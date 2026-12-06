@@ -3243,3 +3243,35 @@ def test_animal_magnetism_follows_the_revision_243_capture():
             apply_capture_lines(
                 name, "\n" + cached["wikitext"], sources[name], cached["revision"]
             )
+
+
+def test_temple_of_ikov_follows_the_revision_243_capture():
+    def words(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict):
+                for key in ("player", "npc", "text"):
+                    if isinstance(step.get(key), str):
+                        found.append(step[key])
+                for nested in [step.get("steps") or [], *[o.get("steps") or [] for o in step.get("options") or []]]:
+                    found.extend(words(nested))
+        return found
+
+    variants = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())["Temple of Ikov"]["variants"]
+    menu = next(step for step in variants["starting-out-talking-to-lucien"] if step.get("type") == "choice")
+    assert [option["text"] for option in menu["options"]] == [
+        "Why can't you get it yourself?",
+        "What's the reward?!",
+        "Oh no! Sounds far too dangerous!",
+    ]
+    # The player's own line after the option keeps the Wiki's wording, as the capture shows it.
+    assert "What's the reward?" in words(variants["starting-out-talking-to-lucien"])
+
+    assert words(variants["finishing-up-talking-to-lucien-after-agreeing-to-help-the-guardians"]) == [
+        "Yes?",
+        "Sorry! Can you remind me of my mission?",
+        "My patience grows thin hero!",
+        "I need the Staff of Armadyl. It's in the Temple of Ikov, near Hemenster.",
+    ]
+    # The staff hand-in stays as the Wiki has it.
+    assert words(variants["finishing-up-talking-to-lucien-near-varrock"])[0] == "Have you got the Staff of Armadyl yet?"

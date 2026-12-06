@@ -7096,5 +7096,33 @@
         "text": "* '''Witch:''' We still have a terrible problem with local louts, though. Poisoning my fish, spilling my compost all over the place and causing a nuisance for the dear count."
       }
     ]
+  },
+  "Temple of Ikov": {
+    "revision": 15324881,
+    "reason": "Temple of Ikov as the user's revision 243 capture plays it: Lucien's first menu offers \"What's the reward?!\" with its apostrophe, and the house Lucien, once the player has agreed to help the Guardians (ikov 70, ikov_lucien_vis 2), answers Talk-to with the short reminder the capture records instead of asking for the staff. The Wiki's own wording is kept everywhere else.",
+    "sources": [
+      "RSProx capture TempleOfIkov.bin (revision 243, SHA-256 0c8e2beb154cb751dc1db1bfc5f811004767fc470e52a961317697d129e69e2c, a whole run of the quest on the Guardians' side, ikov 0 -> 80): Lucien's menu at tick 219, the house Lucien at ticks 3141-3146 (ikov 70)",
+      "Transcript:Temple of Ikov revision 15324881 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 31,
+        "sha256": "d9f5db2486468293a158c46977ad0e3f11251d7b12d1e558add0d38be6c60b04",
+        "text": "* {{topt|What's the reward?!}}"
+      },
+      {
+        "line": 335,
+        "sha256": "37e28befc58d663a8084d140fb13abe9751c9845192b5bc2a8149fa826e85296",
+        "insert_before": [
+          "===Talking to Lucien after agreeing to help the Guardians===",
+          "* '''Lucien:''' Yes?",
+          "* '''Player:''' Sorry! Can you remind me of my mission?",
+          "* '''Lucien:''' My patience grows thin hero!",
+          "* '''Lucien:''' I need the Staff of Armadyl. It's in the Temple of Ikov, near Hemenster.",
+          "* {{tact|end}}",
+          ""
+        ]
+      }
+    ]
   }
 }

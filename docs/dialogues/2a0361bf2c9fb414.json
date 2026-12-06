@@ -7116,8 +7116,9 @@
           },
           {
             "type": "message",
-            "text": "",
-            "id": "TuQUKz"
+            "text": "Warning: You can proceed into the dream, but if you die you will lose your items and have to find your way back to the island. The lectern in the dream has a right-click option to leave should you want a fast exit!",
+            "styled": "<col=800000>Warning: <col=000000>You can proceed into the dream, but if you die you will lose your <col=000000>items and have to find your way back to the island. The lectern in <col=000000>the dream has a right-click option to leave should you want a fast <col=000000>exit!",
+            "id": "IdcJie"
           },
           {
             "type": "choice",
@@ -8199,8 +8200,9 @@
       },
       {
         "type": "message",
-        "text": "",
-        "id": "wxyTP1"
+        "text": "Warning: You can proceed into the dream, but if you die you will lose your items and have to find your way back to the island. The lectern in the dream has a right-click option to leave should you want a fast exit!",
+        "styled": "<col=800000>Warning: <col=000000>You can proceed into the dream, but if you die you will lose your <col=000000>items and have to find your way back to the island. The lectern in <col=000000>the dream has a right-click option to leave should you want a fast <col=000000>exit!",
+        "id": "e03Ds1"
       },
       {
         "type": "choice",

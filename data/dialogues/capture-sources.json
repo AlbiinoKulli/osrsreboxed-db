@@ -7124,5 +7124,23 @@
         ]
       }
     ]
+  },
+  "Supervisor Lalo": {
+    "revision": 14874168,
+    "reason": "The Wiki's first-time transcript has an empty {{tbox|}} where live says two more lines before the run-through choice (recording 4184, tick 147, right after \"That depends...\"; varbit 11336 mm_met_supervisor goes 0->1 on that continue). The empty box is replaced by those two lines.",
+    "sources": [
+      "RSProx recording 4184 (rsprox.net), ticks 146-148: IfSetText 231:6 and MessageGame type 114 for both lines",
+      "Transcript:Supervisor Lalo revision 14874168 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 15,
+        "sha256": "1d06d9b95328cd32a11e3e1756e9b3c087420d92cb9d1dbdabedee19d055a97d",
+        "insert_before": [
+          "* '''Supervisor Lalo:''' Now, as you produce these potions, you'll collect resin from each of the three reagents. This resin will demonstrate how well you've worked and can be traded in for some rewards."
+        ],
+        "text": "* '''Supervisor Lalo:''' Right, that covers the basics. You can head in and get started now if you want, but first I'd suggest we do a quick run through of the step-by-step process you'll need to follow."
+      }
+    ]
   }
 }

@@ -162,11 +162,6 @@
                         "player": "I'm afraid I've lost the crunchie tray you gave to me."
                       },
                       {
-                        "type": "message",
-                        "text": "",
-                        "id": "u5fks8"
-                      },
-                      {
                         "npc": "Ok, I'll give you another one. Obviously I can't expect you to cook without the proper utensils."
                       },
                       {

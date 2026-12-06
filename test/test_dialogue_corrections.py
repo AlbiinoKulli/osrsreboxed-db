@@ -3306,3 +3306,54 @@ def test_temple_of_ikov_follows_the_revision_243_capture():
     ]
     # The staff hand-in stays as the Wiki has it.
     assert words(variants["finishing-up-talking-to-lucien-near-varrock"])[0] == "Have you got the Staff of Armadyl yet?"
+
+
+def test_romeo_and_juliet_follows_the_revision_243_capture():
+    def words(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict):
+                for key in ("player", "npc", "text"):
+                    if isinstance(step.get(key), str):
+                        found.append(step[key])
+                for nested in [
+                    step.get("steps") or [],
+                    *[o.get("steps") or [] for o in step.get("options") or []],
+                ]:
+                    found.extend(words(nested))
+        return found
+
+    records = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())
+    variants = records["Romeo & Juliet"]["variants"]
+    sermon = words(variants["finding-father-lawrence-talking-to-father-lawrence"])
+    assert "Can't you see that I'm in the middle of a sermon?!" in sermon
+    assert (
+        "Ok, okay... what do you want so I can get rid of you and continue with my sermon?"
+        in sermon
+    )
+    assert "Crypt! Again... very creepy! You must have some strange hobbies." in sermon
+    assert (
+        words(variants["finding-father-lawrence-talking-to-father-lawrence-again"])[-1]
+        == "I'll get right on it."
+    )
+    # The Apothecary's berry menu closes with "Okay, thanks.", the option and the player's line.
+    apothecary = words(variants["making-the-cadava-potion-talking-to-the-apothecary"])
+    assert "Okay, thanks." in apothecary and "Ok, thanks." not in apothecary
+    assert any(
+        "Good work! Okay, take it to Juliet" in line
+        for line in words(
+            variants["making-the-cadava-potion-talking-to-father-lawrence"]
+        )
+    )
+    assert any(
+        "a freeloader like Romeo!" in line
+        for record in variants.values()
+        for line in words(record)
+    )
+
+    lawrence = words(records["Father Lawrence"]["variants"]["standard-dialogue"])
+    whiskey = "Oh, to be a father in the times of whiskey! I sing and I drink and I wake up in gutters."
+    assert lawrence[lawrence.index(whiskey) + 1] == "Good morning."
+    assert lawrence[lawrence.index("Good morning.") + 1] == "Top of the morning to you."
+    # The random reply the capture never showed stays as the Wiki has it.
+    assert "To err is human, to forgive, quite difficult." in lawrence

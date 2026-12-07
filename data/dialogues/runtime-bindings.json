@@ -981,5 +981,17 @@
         "at": "Transcript:Secrets of the North#on-the-trail-talking-to-hazeel-alomone/node:7554b07d6ec25fce"
       }
     }
+  },
+  "Underground Pass": {
+    "navigation": {
+      "Transcript:Underground Pass#the-underground-pass-talking-to-kamen-again-after-receiving-free-food/node:e1ee95e49c6048ff": {
+        "expected": "above",
+        "at": "Transcript:Underground Pass#the-underground-pass-talking-to-kamen-again-after-receiving-free-food/node:de5e6bce874febbe"
+      },
+      "Transcript:Underground Pass#the-underground-pass-talking-to-kamen-again-after-receiving-free-food/node:f68bc1e59b12d58f": {
+        "expected": "above",
+        "at": "Transcript:Underground Pass#the-underground-pass-talking-to-kamen-again-after-receiving-free-food/node:c5cd48dd0e5595b3"
+      }
+    }
   }
 }

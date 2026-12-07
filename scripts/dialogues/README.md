@@ -285,7 +285,11 @@ candle." answers end in a bare `above` and resume after "Yes please.", at the
 coin check; Death to the Dorgeshuun's tour stop borrows that body and carries
 the same two annotations. Malcolm's "Could I buy 2 chickens?" without 20
 ecto-tokens ends in a bare `above` written directly below the one-chicken
-refusal; it starts `at` that refusal, not at the one-chicken option.
+refusal; it starts `at` that refusal, not at the one-chicken option. Kamen's
+"Well maybe a good meal?" menu in Underground Pass (after the brew is refused)
+writes both options as a bare `above`; they start `at` the "Okay then." and
+"No thanks." bodies of his earlier food-sale menu, which makes the same offer
+with the same labels.
 
 `{{tact|continue|X}}` keeps the name X. When conditions of one run continue to an
 `{{Anchor|X}}` that the Wiki writes straight after the run's last condition's own

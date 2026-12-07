@@ -3437,6 +3437,16 @@ def test_shield_of_arrav_follows_the_revision_243_captures():
         "Do you have anything to trade?",
         "I'd better get going.",
     ]
+    assert labels("shared-starting-talking-to-reldo-after-joining-a-gang") == [
+        "Do you have anything to trade?",
+        "I'd better get going.",
+    ]
+    # Everyday options the Wiki leaves empty have their answers.
+    for variant, steps in variants.items():
+        if "-reldo" in variant or "-king-roald" in variant:
+            for step in steps:
+                for option in step.get("options") or []:
+                    assert option.get("steps"), (variant, option["text"])
     # The payment conditions belong to the option they answer, so the menu keeps what follows them.
     paid = "black-arm-gang-talking-to-charlie-the-tramp-after-accepting-katrine-s-task"
     assert labels(paid) == [

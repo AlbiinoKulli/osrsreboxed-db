@@ -142,8 +142,11 @@ def test_quantity_export_preserves_npc_mappings_and_unrelated_reward_paths():
     # needs encounter-specific multi-recipient loot and is deliberately unmapped.
     # The Wilderness Slayer Cave's black dragons and ice giants, and the three
     # Ancient Prison spiritual creatures, have their own tables.
-    assert len(dump["tables"]) == 1142
-    assert len(dump["npcs"]) == 3237
+    # A row's own dropversion splits six pages' tables by version (six more tables:
+    # Goblin (Goblin Village)'s red and green goblins, for one), and leaves Damis' first
+    # form and four of the Scar's lesser demons, with no row of their own, no table.
+    assert len(dump["tables"]) == 1148
+    assert len(dump["npcs"]) == 3236
     for table_id, npc_ids in (
         ("black_dragon_drop_table_wilderness", ("7861", "7862", "7863")),
         ("ice_giant_drop_table_wilderness", ("7878", "7879", "7880")),

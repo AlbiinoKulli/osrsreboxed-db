@@ -36,7 +36,7 @@ import ast
 import json
 import math
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from functools import lru_cache
 from pathlib import Path
@@ -105,6 +105,9 @@ class ParsedDrop:
     group_weight_numerator: int = 0
     group_weight_denominator: int = 0
     roll_group: str = ""
+    # The row's own ``dropversion``: only that infobox version drops it (Goblin (Goblin Village)'s
+    # Red goblin mail, Damis' Shadow diamond); "" when every version on the table does.
+    drop_version: str = ""
 
 
 @dataclass
@@ -1036,7 +1039,10 @@ VERSIONED_ID_FIELD = re.compile(r"\|\s*id(\d+)\s*=\s*([\d,\s]+)", re.I | re.M)
 # "hist1204,12092,..."), which _parse_id_list drops; "<!--" ends it (JalTok-Jad's "10623<!--").
 BARE_ID_FIELD = re.compile(r"\|\s*id\s*=\s*([^\n|}<]+)", re.I | re.M)
 ANY_ID_FIELD = re.compile(r"^\s*\|id(\d*)\s*=\s*(.+?)\s*$", re.I | re.M)
-DROP_VERSION_FIELD = re.compile(r"^\s*\|dropversion(\d+)\s*=\s*(.+)$", re.I | re.M)
+# ``[ \t]`` not ``\s``: an empty ``|dropversion1 =`` must not read the next line as its value.
+DROP_VERSION_FIELD = re.compile(
+    r"^[ \t]*\|dropversion(\d+)[ \t]*=[ \t]*(.+)$", re.I | re.M
+)
 
 
 def _npc_infobox_source(wikitext: str) -> str:
@@ -1619,6 +1625,7 @@ def _parse_drop_line(
             subsection=subsection,
             is_nothing=True,
             rolls=_roll_count(params),
+            drop_version=params.get("dropversion", "").strip(),
         )
 
     quantity, is_noted = parse_wiki_quantity(params.get("quantity", "").strip() or "1")
@@ -1645,6 +1652,7 @@ def _parse_drop_line(
         quantity_condition=quantity_condition_from_notes(
             quantity, quantity_note_values, relevant_notes
         ),
+        drop_version=params.get("dropversion", "").strip(),
     )
 
 
@@ -2099,6 +2107,90 @@ def expand_unique_templates(
     return UNIQUE_TEMPLATE.sub(replace, wikitext)
 
 
+def _version_ids(wikitext: str) -> Dict[str, Set[int]]:
+    """Each infobox version name (dropversion, version, "Level N"; lower case) to its NPC ids.
+
+    A combined dropversion such as Ankou's "Regular,Free-to-play,Level 86" names each part.
+    """
+    named: Dict[str, Set[int]] = {}
+    for name, ids in parse_npc_ids_by_drop_table(
+        wikitext, include_versions=True
+    ).items():
+        for part in name.split(","):
+            if part.strip():
+                named.setdefault(part.strip().lower(), set()).update(ids)
+    return named
+
+
+def split_row_drop_versions(
+    table: ParsedDropTable, version_ids: Dict[str, Set[int]]
+) -> List[ParsedDropTable]:
+    """Give a row with its own ``dropversion`` only to that version's NPC ids.
+
+    ``{{DropsLine|...|dropversion=Second form}}`` on Damis' page means only the second form
+    drops the Shadow diamond; Goblin (Goblin Village) gives Red goblin mail to the red goblins
+    and Green goblin mail to the green ones. The table's ids are grouped by the rows they
+    keep. A group left with no row and no shared-table access gets no table (Damis' first
+    form); when more than one group keeps rows, each is its own table, named after the
+    versions of the rows it keeps, and a group keeping none of them keeps the table's name.
+    A row naming a version no id of the table has is left for every id, and so is every
+    row for an id that no infobox version names.
+    """
+    table_ids = set(table.npc_ids)
+    versions = {
+        drop.drop_version.lower()
+        for drop in table.drops
+        if drop.drop_version
+        and version_ids.get(drop.drop_version.lower(), set()) & table_ids
+    }
+    if not versions:
+        return [table]
+
+    # An id no infobox version names (Ancient Zygomite's Ancient Fungi) keeps every row.
+    versioned = set().union(*version_ids.values())
+
+    def keeps(drop: ParsedDrop, npc_id: int) -> bool:
+        version = drop.drop_version.lower()
+        return (
+            version not in versions
+            or npc_id not in versioned
+            or npc_id in version_ids[version]
+        )
+
+    groups: Dict[Tuple[int, ...], List[int]] = {}
+    for npc_id in table.npc_ids:
+        kept = tuple(i for i, drop in enumerate(table.drops) if keeps(drop, npc_id))
+        groups.setdefault(kept, []).append(npc_id)
+    if len(groups) == 1:
+        return [table]
+
+    filled = [
+        (kept, ids) for kept, ids in groups.items() if kept or table.subtable_accesses
+    ]
+    split = []
+    for kept, ids in filled:
+        variant = table.drop_variant
+        if len(filled) > 1:
+            names = list(
+                dict.fromkeys(
+                    table.drops[i].drop_version
+                    for i in kept
+                    if table.drops[i].drop_version.lower() in versions
+                )
+            )
+            if names:
+                variant = " ".join(part for part in [variant, ", ".join(names)] if part)
+        split.append(
+            replace(
+                table,
+                drop_variant=variant,
+                drops=[table.drops[i] for i in kept],
+                npc_ids=ids,
+            )
+        )
+    return split
+
+
 def parse_all_drop_tables(
     wikitext: str,
     include_rewards: bool = False,
@@ -2277,7 +2369,10 @@ def parse_all_drop_tables(
                     npc_id for npc_id in table.npc_ids if npc_id not in named_ids
                 ]
 
-    return tables
+    version_ids = _version_ids(wikitext)
+    return [
+        part for table in tables for part in split_row_drop_versions(table, version_ids)
+    ]
 
 
 def _resolve_drop_rarity(drop: ParsedDrop, page_vars: Dict[str, str]) -> ParsedDrop:

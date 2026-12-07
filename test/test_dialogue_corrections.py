@@ -3357,3 +3357,50 @@ def test_romeo_and_juliet_follows_the_revision_243_capture():
     assert lawrence[lawrence.index("Good morning.") + 1] == "Top of the morning to you."
     # The random reply the capture never showed stays as the Wiki has it.
     assert "To err is human, to forgive, quite difficult." in lawrence
+
+
+def test_underground_pass_follows_the_revision_243_capture():
+    def words(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict):
+                for key in ("player", "npc", "text"):
+                    if isinstance(step.get(key), str):
+                        found.append(step[key])
+                for nested in [step.get("steps") or [], *[o.get("steps") or [] for o in step.get("options") or []]]:
+                    found.extend(words(nested))
+        return found
+
+    variants = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())["Underground Pass"]["variants"]
+    assert words(variants["the-underground-pass-talking-to-koftik-at-the-bridge-again"]) == [
+        "Hi Koftik.",
+        "Hello adventurer. Have you found the way across yet?",
+        "Not yet. Got any suggestions?",
+        "I'm afraid not. It's possible that whoever was here before left something of use behind though. "
+        "I had a look through their things and found some cloth along with the charred remains of some arrows.",
+        "Their stuff is by the fire if you want to have a look.",
+    ]
+    niloof = words(variants["the-underground-pass-talking-to-niloof"])
+    assert niloof[1] == "That's right, I'm on a quest for King Lathas. I need to find a way through these caverns."
+    assert niloof[-6:] == [
+        "She lives on the platforms above, we dare not go there. Here, take some food to aid your journey.",
+        "With 3 or more inventory spaces open:",
+        "The dwarf gives you some food.",
+        "Thanks. Take care.",
+        "You too.",
+        # Niloof's no-room condition has no recorded or Wiki line: it ends there.
+        "Without enough inventory space:",
+    ]
+    kamen = words(variants["the-underground-pass-talking-to-kamen-again-after-receiving-free-food"])
+    assert (
+        "Ha ha! I warned you that it's strong stuff. A good meal may sober you up a bit. "
+        "I could part with some food for a few coins." in kamen
+    )
+    # Leaving the pass by its exit keeps its box.
+    assert words(variants["the-underground-pass-exiting-back-out-to-west-ardougne"]) == ["You leave the Underground Pass..."]
+    koftik = words(variants["the-underground-pass-talking-to-koftik"])
+    assert koftik[-1] == (
+        "Koftik leads you back through the winding caverns to the entrance. "
+        "But it feels like part of you has been left behind..."
+    )
+    assert "You leave the Underground Pass..." not in koftik

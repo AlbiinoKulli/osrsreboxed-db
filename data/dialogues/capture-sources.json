@@ -7236,5 +7236,65 @@
         "text": "* '''Supervisor Lalo:''' Right, that covers the basics. You can head in and get started now if you want, but first I'd suggest we do a quick run through of the step-by-step process you'll need to follow."
       }
     ]
+  },
+  "Underground Pass": {
+    "revision": 15314876,
+    "reason": "Underground Pass as the user's revision 243 capture plays it: Koftik at the bridge answers a second talk with his repeat lines instead of handing out cloth again; Niloof hears the player out, then hands over a meat pizza and a meat pie and says goodbye; Kamen's offer after the free food is worded as live sends it; and Koftik leading the player out ends on his box, with no further 'You leave' box. The Wiki's own wording is kept everywhere else.",
+    "sources": [
+      "RSProx capture Underground Pass.bin (revision 243.1, SHA-256 07af8d160f64cc3e31ec6b1553aee9fe02998fe46ef180630cb9209a16e1e509, a whole run of the quest, upass 0 -> 11): Koftik at the bridge again at ticks 543-553, Niloof at ticks 4061-4116, Kamen at ticks 5174-5227, Koftik leading the player out at ticks 5784-5838",
+      "Transcript:Underground Pass revision 15314876 as cached; all other lines are parsed unchanged. Niloof's no-room condition has no recorded or Wiki line, so it ends without the food"
+    ],
+    "lines": [
+      {
+        "line": 155,
+        "sha256": "a4ee93fc7358be1d0405d2104155a880e5a992fa56012521d35ca910b1d16760",
+        "insert_before": [
+          "===Talking to Koftik at the bridge again===",
+          "* '''Player:''' Hi Koftik.",
+          "* '''Koftik:''' Hello adventurer. Have you found the way across yet?",
+          "* '''Player:''' Not yet. Got any suggestions?",
+          "* '''Koftik:''' I'm afraid not. It's possible that whoever was here before left something of use behind though. I had a look through their things and found some cloth along with the charred remains of some arrows.",
+          "* '''Koftik:''' Their stuff is by the fire if you want to have a look.",
+          "* {{tact|end}}",
+          ""
+        ]
+      },
+      {
+        "line": 548,
+        "sha256": "141c4e6dd1a44de7a8ce93fef4947573119702e6065379f0da49b8b9d173af7a",
+        "insert_before": [
+          "* '''Player:''' That's right, I'm on a quest for King Lathas. I need to find a way through these caverns."
+        ]
+      },
+      {
+        "line": 554,
+        "sha256": "ab18b06e5f71ebae6c2c23385c061a614a073fa3544eae6252471a6573656a9e",
+        "text": "* '''Niloof:''' She lives on the platforms above, we dare not go there. Here, take some food to aid your journey."
+      },
+      {
+        "line": 555,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "",
+        "insert_before": [
+          "* {{tcond|With 3 or more inventory spaces open:}}",
+          "** {{tbox|pic=Meat pizza detail.png|pic2=Meat pie detail.png|The dwarf gives you some food.}}",
+          "** '''Player:''' Thanks. Take care.",
+          "** '''Niloof:''' You too.",
+          "** {{tact|end}}",
+          "* {{tcond|Without enough inventory space:}}",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 610,
+        "sha256": "e484e5c528aae285f4b631c64da3d08357bbdcfcc9e59fedb4036f1ed0f3532f",
+        "text": "** '''Kamen:''' Ha ha! I warned you that it's strong stuff. A good meal may sober you up a bit. I could part with some food for a few coins."
+      },
+      {
+        "line": 1022,
+        "sha256": "6ccb83b9f326142c7088882d2bc8a761da88f98442d95f99670b6c149e860331",
+        "text": ""
+      }
+    ]
   }
 }

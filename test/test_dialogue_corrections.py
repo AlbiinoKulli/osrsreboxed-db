@@ -3404,3 +3404,87 @@ def test_underground_pass_follows_the_revision_243_capture():
         "But it feels like part of you has been left behind..."
     )
     assert "You leave the Underground Pass..." not in koftik
+
+
+def test_shield_of_arrav_follows_the_revision_243_captures():
+    name = "Shield of Arrav"
+    source = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text(
+            encoding="utf-8"
+        )
+    )[name]
+    page = json.loads(
+        (config.DATA_PATH / "dialogues" / "quest-pages.json").read_text(
+            encoding="utf-8"
+        )
+    )["Transcript:" + name]
+    apply_capture_lines(name, page["wikitext"], source, page["revision"])
+    with pytest.raises(ValueError):
+        apply_capture_lines(name, page["wikitext"], source, page["revision"] + 1)
+
+    variants = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())[name][
+        "variants"
+    ]
+
+    def menu(variant):
+        return next(s["options"] for s in variants[variant] if s.get("options"))
+
+    def labels(variant):
+        return [option["text"] for option in menu(variant)]
+
+    assert labels("shared-starting-talking-to-reldo-after-asking-about-the-gangs") == [
+        "About those gangs...",
+        "Do you have anything to trade?",
+        "I'd better get going.",
+    ]
+    assert labels("shared-starting-talking-to-reldo-after-joining-a-gang") == [
+        "Do you have anything to trade?",
+        "I'd better get going.",
+    ]
+    # Everyday options the Wiki leaves empty have their answers.
+    for variant, steps in variants.items():
+        if "-reldo" in variant or "-king-roald" in variant:
+            for step in steps:
+                for option in step.get("options") or []:
+                    assert option.get("steps"), (variant, option["text"])
+    # The payment conditions belong to the option they answer, so the menu keeps what follows them.
+    paid = "black-arm-gang-talking-to-charlie-the-tramp-after-accepting-katrine-s-task"
+    assert labels(paid) == [
+        "Who are you?",
+        "Any idea where the Phoenix Gang are based?",
+        "Okay, here you go.",
+        "Sorry, I haven't got any.",
+    ]
+    assert [step["type"] for step in menu(paid)[1]["steps"]] == ["condition"] * 2
+    assert sum(1 for step in variants[paid] if step.get("options")) == 1
+    for katrine in (
+        "black-arm-gang-talking-to-katrine-after-joining-the-black-arm-gang",
+        "post-quest-talking-to-katrine-as-a-member-of-the-black-arm-gang",
+    ):
+        assert labels(katrine) == [
+            "So I'm part of the gang now?",
+            "Who are all the other people here?",
+            "Teach me to be a top class criminal!",
+        ]
+    straven = "phoenix-gang-talking-to-straven-or-opening-the-door-after-accepting-his-task"
+    assert json.dumps(variants[straven]).count("How's your little mission going?") == 1
+    chest = json.dumps(variants["phoenix-gang-searching-the-phoenix-gang-s-chest"])
+    assert "You search the chest." not in chest
+    assert "This must be the Shield of Arrav!" in chest
+    curator = variants["finishing-up-talking-to-curator-haig-halen"]
+    assert curator[0]["text"] == "Welcome to the museum of Varrock."
+    gangs = [
+        (step["text"], step["steps"][0]["player"])
+        for step in curator
+        if step.get("type") == "condition"
+    ]
+    assert gangs == [
+        (
+            "If the player is in the Phoenix Gang:",
+            "I obtained this half from the Phoenix Gang. The Black Arm Gang might have the other half.",
+        ),
+        (
+            "If the player is in the Black Arm Gang:",
+            "I obtained this half from the Black Arm Gang. I wonder if the Phoenix Gang might have the other half.",
+        ),
+    ]

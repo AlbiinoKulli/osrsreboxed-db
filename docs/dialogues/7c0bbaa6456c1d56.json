@@ -162,10 +162,22 @@
             ]
           },
           {
-            "text": "Do you have anything to trade?"
+            "text": "Do you have anything to trade?",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "E-5bHF"
+              }
+            ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -210,7 +222,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -265,7 +283,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -346,7 +370,122 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "shared-starting-talking-to-reldo-after-asking-about-the-gangs": [
+      {
+        "type": "line",
+        "speaker": "Reldo",
+        "text": "Hello there, [player name].",
+        "speaker_ids": [
+          4242,
+          4243
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "About those gangs...",
+            "steps": [
+              {
+                "player": "About those gangs..."
+              },
+              {
+                "type": "line",
+                "speaker": "Reldo",
+                "text": "I'm afraid I don't know exactly where to find them. However, I hear Baraek, the fur trader in the market, has had connections with the Phoenix Gang.",
+                "speaker_ids": [
+                  4242,
+                  4243
+                ]
+              },
+              {
+                "player": "And the Black Arm Gang?"
+              },
+              {
+                "type": "line",
+                "speaker": "Reldo",
+                "text": "There are rumours that they are based in the south west corner of the city. Charlie the Tramp might be able to tell you more. He knows that part of Varrock well.",
+                "speaker_ids": [
+                  4242,
+                  4243
+                ]
+              },
+              {
+                "player": "Thanks! I'll get to it!"
+              },
+              {
+                "type": "line",
+                "speaker": "Reldo",
+                "text": "Good luck.",
+                "speaker_ids": [
+                  4242,
+                  4243
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Do you have anything to trade?",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "E-5bHF"
+              }
+            ]
+          },
+          {
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "shared-starting-talking-to-reldo-after-joining-a-gang": [
+      {
+        "type": "line",
+        "speaker": "Reldo",
+        "text": "Hello there, [player name].",
+        "speaker_ids": [
+          4242,
+          4243
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
+          {
+            "text": "Do you have anything to trade?",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "E-5bHF"
+              }
+            ]
+          },
+          {
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -432,9 +571,9 @@
                 "text": "If the player has coins in their inventory:",
                 "steps": [
                   {
-                    "type": "action",
-                    "text": "(Player gives Charlie 1 coin.)",
-                    "id": "SPAjYU"
+                    "type": "message",
+                    "text": "You give a coin to Charlie.",
+                    "id": "8EMgG4"
                   },
                   {
                     "type": "line",
@@ -462,51 +601,26 @@
                         "text": "Don't I get some sort of quest hint or something now?",
                         "steps": [
                           {
-                            "player": "So...don't I get some sort of quest hint or something now?"
-                          },
-                          {
-                            "type": "line",
-                            "speaker": "Charlie the Tramp",
-                            "text": "Huh? What do you mean? That wasn't why I asked you for money.",
-                            "speaker_ids": [
-                              5209
-                            ]
-                          },
-                          {
-                            "type": "line",
-                            "speaker": "Charlie the Tramp",
-                            "text": "I just need to eat...",
-                            "speaker_ids": [
-                              5209
-                            ]
-                          },
-                          {
-                            "type": "end"
+                            "type": "call",
+                            "branch": "1gt2p8"
                           }
                         ]
                       }
                     ]
                   }
                 ],
-                "id": "Vd68yh"
+                "id": "CXBfz5"
               },
               {
                 "type": "condition",
                 "text": "If the player does not have coins in their inventory:",
                 "steps": [
                   {
-                    "player": "Oh wait. I haven't got any, sorry."
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Charlie the Tramp",
-                    "text": "Thanks anyway.",
-                    "speaker_ids": [
-                      5209
-                    ]
+                    "type": "call",
+                    "branch": "1to67U"
                   }
                 ],
-                "id": "jyd1Up"
+                "id": "RCLVJV"
               }
             ]
           },
@@ -657,7 +771,7 @@
                                         "steps": [
                                           {
                                             "type": "call",
-                                            "branch": "jump-4c4f33465d8c5b21"
+                                            "branch": "jump-ba17ce389e8ca588"
                                           }
                                         ]
                                       }
@@ -688,7 +802,7 @@
                                       {
                                         "type": "line",
                                         "speaker": "Katrine",
-                                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+                                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
                                         "speaker_ids": [
                                           5210
                                         ]
@@ -970,119 +1084,19 @@
             ]
           },
           {
-            "text": "Any idea where the Phoenix Gang are based?"
-          }
-        ]
-      },
-      {
-        "type": "condition",
-        "text": "If you haven't yet paid Charlie for the information:",
-        "steps": [
-          {
-            "player": "Any idea where the Phoenix Gang are based?"
-          },
-          {
-            "type": "line",
-            "speaker": "Charlie the Tramp",
-            "text": "Sure, I know everything there is to know about this city. I'd be happy to tell you for ten coins.",
-            "speaker_ids": [
-              5209
-            ]
-          },
-          {
-            "type": "choice",
-            "options": [
+            "text": "Any idea where the Phoenix Gang are based?",
+            "steps": [
               {
-                "text": "Okay, that sounds fair.",
+                "type": "condition",
+                "text": "If you haven't yet paid Charlie for the information:",
                 "steps": [
                   {
-                    "player": "Okay, that sounds fair."
-                  },
-                  {
-                    "type": "message",
-                    "text": "You give ten coins to Charlie.",
-                    "id": "-YbdFO"
+                    "player": "Any idea where the Phoenix Gang are based?"
                   },
                   {
                     "type": "line",
                     "speaker": "Charlie the Tramp",
-                    "text": "Perfect! Now listen closely. The Phoenix Gang can be found east of here. Take the southern alley past the Blue Moon Inn and look for a building owned by the VTAM corporation.",
-                    "speaker_ids": [
-                      5209
-                    ]
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Charlie the Tramp",
-                    "text": "Their main hideout is in that building, with their weapon stash being two buildings east of it. Good luck getting into either without being a member of their gang though.",
-                    "speaker_ids": [
-                      5209
-                    ]
-                  },
-                  {
-                    "player": "Without being a member of their gang? That might be problematic."
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Charlie the Tramp",
-                    "text": "Well, your best bet would probably be to find someone who isn't a member of the Black Arm Gang and get them to infiltrate the ranks of the Phoenix Gang for you.",
-                    "speaker_ids": [
-                      5209
-                    ]
-                  },
-                  {
-                    "player": "Someone? Like who?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Charlie the Tramp",
-                    "text": "There's plenty of other adventurers about besides yourself. I'm sure if you asked one of them nicely they would help you.",
-                    "speaker_ids": [
-                      5209
-                    ]
-                  },
-                  {
-                    "player": "I see..."
-                  },
-                  {
-                    "type": "end"
-                  }
-                ]
-              },
-              {
-                "text": "Ten coins? That's too much! I'll give you five.",
-                "steps": [
-                  {
-                    "player": "Ten coins? That's too much! I'll give you five."
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Charlie the Tramp",
-                    "text": "I guess that'll have to do then.",
-                    "speaker_ids": [
-                      5209
-                    ]
-                  },
-                  {
-                    "type": "message",
-                    "text": "You give five coins to Charlie.",
-                    "id": "24Nlqb"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Charlie the Tramp",
-                    "text": "Great, thanks.",
-                    "speaker_ids": [
-                      5209
-                    ]
-                  },
-                  {
-                    "player": "So where can I find the Phoenix Gang then?"
-                  },
-                  {
-                    "type": "line",
-                    "speaker": "Charlie the Tramp",
-                    "text": "If you pay me five more coins, I'll tell you.",
+                    "text": "Sure, I know everything there is to know about this city. I'd be happy to tell you for ten coins.",
                     "speaker_ids": [
                       5209
                     ]
@@ -1091,15 +1105,15 @@
                     "type": "choice",
                     "options": [
                       {
-                        "text": "That's not fair, but I guess I don't have a choice.",
+                        "text": "Okay, that sounds fair.",
                         "steps": [
                           {
-                            "player": "That's not fair, but I guess I don't have a choice."
+                            "player": "Okay, that sounds fair."
                           },
                           {
                             "type": "message",
-                            "text": "You give five coins to Charlie.",
-                            "id": "Fo_zeD"
+                            "text": "You give ten coins to Charlie.",
+                            "id": "vqCbPb"
                           },
                           {
                             "type": "line",
@@ -1148,15 +1162,136 @@
                         ]
                       },
                       {
-                        "text": "You thieving gutter-scum! You'd better watch your back!",
+                        "text": "Ten coins? That's too much! I'll give you five.",
                         "steps": [
                           {
-                            "player": "You thieving gutter-scum! You'd better watch your back!"
+                            "player": "Ten coins? That's too much! I'll give you five."
                           },
                           {
                             "type": "line",
                             "speaker": "Charlie the Tramp",
-                            "text": "Yeah, sure, whatever. You don't frighten me, pal.",
+                            "text": "I guess that'll have to do then.",
+                            "speaker_ids": [
+                              5209
+                            ]
+                          },
+                          {
+                            "type": "message",
+                            "text": "You give five coins to Charlie.",
+                            "id": "4B02GK"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Charlie the Tramp",
+                            "text": "Great, thanks.",
+                            "speaker_ids": [
+                              5209
+                            ]
+                          },
+                          {
+                            "player": "So where can I find the Phoenix Gang then?"
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Charlie the Tramp",
+                            "text": "If you pay me five more coins, I'll tell you.",
+                            "speaker_ids": [
+                              5209
+                            ]
+                          },
+                          {
+                            "type": "choice",
+                            "options": [
+                              {
+                                "text": "That's not fair, but I guess I don't have a choice.",
+                                "steps": [
+                                  {
+                                    "player": "That's not fair, but I guess I don't have a choice."
+                                  },
+                                  {
+                                    "type": "message",
+                                    "text": "You give five coins to Charlie.",
+                                    "id": "-8uDmL"
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Charlie the Tramp",
+                                    "text": "Perfect! Now listen closely. The Phoenix Gang can be found east of here. Take the southern alley past the Blue Moon Inn and look for a building owned by the VTAM corporation.",
+                                    "speaker_ids": [
+                                      5209
+                                    ]
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Charlie the Tramp",
+                                    "text": "Their main hideout is in that building, with their weapon stash being two buildings east of it. Good luck getting into either without being a member of their gang though.",
+                                    "speaker_ids": [
+                                      5209
+                                    ]
+                                  },
+                                  {
+                                    "player": "Without being a member of their gang? That might be problematic."
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Charlie the Tramp",
+                                    "text": "Well, your best bet would probably be to find someone who isn't a member of the Black Arm Gang and get them to infiltrate the ranks of the Phoenix Gang for you.",
+                                    "speaker_ids": [
+                                      5209
+                                    ]
+                                  },
+                                  {
+                                    "player": "Someone? Like who?"
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Charlie the Tramp",
+                                    "text": "There's plenty of other adventurers about besides yourself. I'm sure if you asked one of them nicely they would help you.",
+                                    "speaker_ids": [
+                                      5209
+                                    ]
+                                  },
+                                  {
+                                    "player": "I see..."
+                                  },
+                                  {
+                                    "type": "end"
+                                  }
+                                ]
+                              },
+                              {
+                                "text": "You thieving gutter-scum! You'd better watch your back!",
+                                "steps": [
+                                  {
+                                    "player": "You thieving gutter-scum! You'd better watch your back!"
+                                  },
+                                  {
+                                    "type": "line",
+                                    "speaker": "Charlie the Tramp",
+                                    "text": "Yeah, sure, whatever. You don't frighten me, pal.",
+                                    "speaker_ids": [
+                                      5209
+                                    ]
+                                  },
+                                  {
+                                    "type": "end"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Never mind. I'll find it myself.",
+                        "steps": [
+                          {
+                            "player": "Never mind. I'll find it myself."
+                          },
+                          {
+                            "type": "line",
+                            "speaker": "Charlie the Tramp",
+                            "text": "Well, you know where to find me if you get lost!",
                             "speaker_ids": [
                               5209
                             ]
@@ -1168,91 +1303,125 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "id": "Nu3qZf"
               },
               {
-                "text": "Never mind. I'll find it myself.",
+                "type": "condition",
+                "text": "Asking again after already paying Charlie for the information:",
                 "steps": [
                   {
-                    "player": "Never mind. I'll find it myself."
+                    "player": "Any idea where the Phoenix Gang are based?"
                   },
                   {
                     "type": "line",
                     "speaker": "Charlie the Tramp",
-                    "text": "Well, you know where to find me if you get lost!",
+                    "text": "Well, given you paid up, I guess I can remind you. The Phoenix Gang can be found east of here. Take the southern alley past the Blue Moon Inn and look for a building owned by the VTAM corporation.",
                     "speaker_ids": [
                       5209
                     ]
                   },
                   {
-                    "type": "end"
+                    "type": "line",
+                    "speaker": "Charlie the Tramp",
+                    "text": "Their main hideout is in that building, with their weapon stash being two buildings east of it. Good luck getting into either without being a member of their gang though.",
+                    "speaker_ids": [
+                      5209
+                    ]
+                  },
+                  {
+                    "player": "Without being a member of their gang? That might be problematic."
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Charlie the Tramp",
+                    "text": "Well, your best bet would probably be to find someone who isn't a member of the Black Arm Gang and get them to infiltrate the ranks of the Phoenix Gang for you.",
+                    "speaker_ids": [
+                      5209
+                    ]
+                  },
+                  {
+                    "player": "Someone? Like who?"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Charlie the Tramp",
+                    "text": "There's plenty of other adventurers about besides yourself. I'm sure if you asked one of them nicely they would help you.",
+                    "speaker_ids": [
+                      5209
+                    ]
+                  },
+                  {
+                    "player": "I see..."
                   }
-                ]
+                ],
+                "id": "xFWv9q"
               }
             ]
-          }
-        ],
-        "id": "87Td1l"
-      },
-      {
-        "type": "condition",
-        "text": "Asking again after already paying Charlie for the information:",
-        "steps": [
-          {
-            "player": "Any idea where the Phoenix Gang are based?"
           },
           {
-            "type": "line",
-            "speaker": "Charlie the Tramp",
-            "text": "Well, given you paid up, I guess I can remind you. The Phoenix Gang can be found east of here. Take the southern alley past the Blue Moon Inn and look for a building owned by the VTAM corporation.",
-            "speaker_ids": [
-              5209
+            "text": "Okay, here you go.",
+            "steps": [
+              {
+                "player": "Okay, here you go."
+              },
+              {
+                "type": "condition",
+                "text": "If the player has coins in their inventory:",
+                "steps": [
+                  {
+                    "type": "message",
+                    "text": "You give a coin to Charlie.",
+                    "id": "XxRFFb"
+                  },
+                  {
+                    "type": "line",
+                    "speaker": "Charlie the Tramp",
+                    "text": "Hey, thanks a lot!",
+                    "speaker_ids": [
+                      5209
+                    ]
+                  },
+                  {
+                    "type": "choice",
+                    "options": [
+                      {
+                        "text": "No problem.",
+                        "steps": [
+                          {
+                            "player": "No problem."
+                          },
+                          {
+                            "type": "end"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Don't I get some sort of quest hint or something now?",
+                        "steps": [
+                          {
+                            "type": "call",
+                            "branch": "1gt2p8"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "id": "kwCiqp"
+              },
+              {
+                "type": "condition",
+                "text": "If the player does not have coins in their inventory:",
+                "steps": [
+                  {
+                    "type": "call",
+                    "branch": "1to67U"
+                  }
+                ],
+                "id": "K5JBMS"
+              }
             ]
-          },
-          {
-            "type": "line",
-            "speaker": "Charlie the Tramp",
-            "text": "Their main hideout is in that building, with their weapon stash being two buildings east of it. Good luck getting into either without being a member of their gang though.",
-            "speaker_ids": [
-              5209
-            ]
-          },
-          {
-            "player": "Without being a member of their gang? That might be problematic."
-          },
-          {
-            "type": "line",
-            "speaker": "Charlie the Tramp",
-            "text": "Well, your best bet would probably be to find someone who isn't a member of the Black Arm Gang and get them to infiltrate the ranks of the Phoenix Gang for you.",
-            "speaker_ids": [
-              5209
-            ]
-          },
-          {
-            "player": "Someone? Like who?"
-          },
-          {
-            "type": "line",
-            "speaker": "Charlie the Tramp",
-            "text": "There's plenty of other adventurers about besides yourself. I'm sure if you asked one of them nicely they would help you.",
-            "speaker_ids": [
-              5209
-            ]
-          },
-          {
-            "player": "I see..."
-          },
-          {
-            "type": "end"
-          }
-        ],
-        "id": "aL2Zvt"
-      },
-      {
-        "type": "choice",
-        "options": [
-          {
-            "text": "Okay, here you go."
           },
           {
             "text": "Sorry, I haven't got any.",
@@ -1360,7 +1529,7 @@
         "type": "choice",
         "options": [
           {
-            "text": "So I'm a part of the gang now?",
+            "text": "So I'm part of the gang now?",
             "steps": [
               {
                 "player": "So I'm part of the gang now?"
@@ -1379,10 +1548,10 @@
             ]
           },
           {
-            "text": "Who are all those people in there?",
+            "text": "Who are all the other people here?",
             "steps": [
               {
-                "player": "Who are all those people in there?"
+                "player": "Who are all the other people here?"
               },
               {
                 "type": "line",
@@ -1414,7 +1583,7 @@
               {
                 "type": "line",
                 "speaker": "Katrine",
-                "text": "Teach yourself.",
+                "text": "No. Teach yourself.",
                 "speaker_ids": [
                   5210
                 ]
@@ -1593,7 +1762,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -1646,10 +1821,9 @@
                         "text": "If the player has 20 coins.",
                         "steps": [
                           {
-                            "type": "action",
-                            "action": "give",
-                            "text": "20 coins",
-                            "id": "6ECylA"
+                            "type": "message",
+                            "text": "You give 20 coins to Baraek.",
+                            "id": "c0yaZy"
                           },
                           {
                             "type": "line",
@@ -1676,7 +1850,7 @@
                             "type": "end"
                           }
                         ],
-                        "id": "2Xp29A"
+                        "id": "Z6dcUt"
                       },
                       {
                         "type": "condition",
@@ -1686,7 +1860,7 @@
                             "player": "Uh... oops. I don't actually have 20 coins. Silly me."
                           }
                         ],
-                        "id": "FiBzaC"
+                        "id": "lGFlW-"
                       }
                     ]
                   },
@@ -1874,14 +2048,6 @@
         "type": "condition",
         "text": "If the player doesn't have the intel report.",
         "steps": [
-          {
-            "type": "line",
-            "speaker": "Straven",
-            "text": "How's your little mission going?",
-            "speaker_ids": [
-              5212
-            ]
-          },
           {
             "player": "I don't have it yet..."
           },
@@ -2146,11 +2312,6 @@
     ],
     "phoenix-gang-searching-the-phoenix-gang-s-chest": [
       {
-        "type": "message",
-        "text": "You search the chest.",
-        "id": "qwKjWm"
-      },
-      {
         "type": "condition",
         "text": "If the player doesn't have the shield half in their inventory:",
         "steps": [
@@ -2158,6 +2319,9 @@
             "type": "message",
             "text": "You open the chest and find half of a shield inside.",
             "id": "1Bl-Ee"
+          },
+          {
+            "player": "This must be the Shield of Arrav! Well... half of it at least. I wonder where the other half is..."
           },
           {
             "type": "end"
@@ -2491,7 +2655,13 @@
             ]
           },
           {
-            "text": "I'd better get going."
+            "text": "I'd better get going.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "JpsEac"
+              }
+            ]
           }
         ]
       }
@@ -2664,7 +2834,24 @@
         "text": "This is incredible! But where's the other half?"
       },
       {
-        "player": "I obtained this half from the [Phoenix Gang/Black Arm Gang]. I wonder if the [Black Arm Gang/Phoenix Gang] might have the other half."
+        "type": "condition",
+        "text": "If the player is in the Phoenix Gang:",
+        "steps": [
+          {
+            "player": "I obtained this half from the Phoenix Gang. The Black Arm Gang might have the other half."
+          }
+        ],
+        "id": "8WFkRJ"
+      },
+      {
+        "type": "condition",
+        "text": "If the player is in the Black Arm Gang:",
+        "steps": [
+          {
+            "player": "I obtained this half from the Black Arm Gang. I wonder if the Phoenix Gang might have the other half."
+          }
+        ],
+        "id": "argSaU"
       },
       {
         "type": "line",
@@ -2686,8 +2873,8 @@
       },
       {
         "type": "message",
-        "text": "The curator gives you two half-certificates.",
-        "id": "2pltJk"
+        "text": "You give the shield half to the curator and he gives you two half-certificates.",
+        "id": "uVC1_f"
       }
     ],
     "finishing-up-talking-to-the-curator-again-after-giving-him-the-shield-half": [
@@ -2819,7 +3006,13 @@
             ]
           },
           {
-            "text": "Not really."
+            "text": "Not really.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "mFRlX3"
+              }
+            ]
           }
         ]
       }
@@ -2892,7 +3085,13 @@
             ]
           },
           {
-            "text": "Not really."
+            "text": "Not really.",
+            "steps": [
+              {
+                "type": "call",
+                "branch": "mFRlX3"
+              }
+            ]
           }
         ]
       }
@@ -3013,7 +3212,7 @@
         "type": "choice",
         "options": [
           {
-            "text": "So I'm a part of the gang now?",
+            "text": "So I'm part of the gang now?",
             "steps": [
               {
                 "player": "So I'm part of the gang now?"
@@ -3032,15 +3231,15 @@
             ]
           },
           {
-            "text": "Who are all those people in there?",
+            "text": "Who are all the other people here?",
             "steps": [
               {
                 "type": "jump",
-                "id": "o3QQcL",
+                "id": "6PL6lJ",
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-02b11f4d72c86448"
+                    "branch": "jump-a5f9c89955f1f428"
                   }
                 ]
               }
@@ -3055,7 +3254,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-d7c8efe7f0c6faef"
+                    "branch": "jump-82acfe7676d96267"
                   }
                 ]
               }
@@ -3109,7 +3308,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-4c4f33465d8c5b21"
+                    "branch": "jump-ba17ce389e8ca588"
                   }
                 ]
               }
@@ -3140,7 +3339,7 @@
               {
                 "type": "line",
                 "speaker": "Katrine",
-                "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+                "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
                 "speaker_ids": [
                   5210
                 ]
@@ -3271,7 +3470,7 @@
         ]
       }
     ],
-    "jump-4c4f33465d8c5b21": [
+    "jump-ba17ce389e8ca588": [
       {
         "type": "line",
         "speaker": "Katrine",
@@ -3283,7 +3482,7 @@
       {
         "type": "line",
         "speaker": "Katrine",
-        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
         "speaker_ids": [
           5210
         ]
@@ -3491,7 +3690,7 @@
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-4c4f33465d8c5b21"
+                            "branch": "jump-ba17ce389e8ca588"
                           }
                         ]
                       }
@@ -3522,7 +3721,7 @@
                       {
                         "type": "line",
                         "speaker": "Katrine",
-                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to aquire a couple for us, it would be very much appreciated.",
+                        "text": "We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated.",
                         "speaker_ids": [
                           5210
                         ]
@@ -3702,9 +3901,9 @@
         "type": "end"
       }
     ],
-    "jump-02b11f4d72c86448": [
+    "jump-a5f9c89955f1f428": [
       {
-        "player": "Who are all those people in there?"
+        "player": "Who are all the other people here?"
       },
       {
         "type": "line",
@@ -3729,14 +3928,14 @@
         "type": "end"
       }
     ],
-    "jump-d7c8efe7f0c6faef": [
+    "jump-82acfe7676d96267": [
       {
         "player": "Teach me to be a top class criminal."
       },
       {
         "type": "line",
         "speaker": "Katrine",
-        "text": "Teach yourself.",
+        "text": "No. Teach yourself.",
         "speaker_ids": [
           5210
         ]
@@ -3774,6 +3973,20 @@
         "player": "Ah well."
       }
     ],
+    "JpsEac": [
+      {
+        "player": "I'd better get going."
+      },
+      {
+        "type": "line",
+        "speaker": "Reldo",
+        "text": "Until next time.",
+        "speaker_ids": [
+          4242,
+          4243
+        ]
+      }
+    ],
     "BjBECD": [
       {
         "player": "Who are you?"
@@ -3790,6 +4003,35 @@
         "type": "jump",
         "reference": "other",
         "id": "Kfx_xM"
+      }
+    ],
+    "1gt2p8": [
+      {
+        "player": "Don't I get some sort of quest hint or something now?"
+      },
+      {
+        "type": "line",
+        "speaker": "Charlie the Tramp",
+        "text": "Huh? What do you mean? That wasn't why I asked you for money. I just need to eat...",
+        "speaker_ids": [
+          5209
+        ]
+      },
+      {
+        "type": "end"
+      }
+    ],
+    "1to67U": [
+      {
+        "player": "Oh wait. I haven't got any, sorry."
+      },
+      {
+        "type": "line",
+        "speaker": "Charlie the Tramp",
+        "text": "Thanks anyway.",
+        "speaker_ids": [
+          5209
+        ]
       }
     ],
     "mDlx17": [
@@ -3815,6 +4057,24 @@
         "text": "You startin? I hope your nose falls off!",
         "speaker_ids": [
           5209
+        ]
+      }
+    ],
+    "mFRlX3": [
+      {
+        "player": "Not really."
+      },
+      {
+        "type": "line",
+        "speaker": "King Roald",
+        "text": "You will have to excuse me then. I am very busy as I have a kingdom to run!",
+        "speaker_ids": [
+          1399,
+          4163,
+          5215,
+          8042,
+          11019,
+          12621
         ]
       }
     ]

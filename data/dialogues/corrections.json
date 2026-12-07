@@ -4405,13 +4405,14 @@
     ]
   },
   "Baraek": {
-    "reason": "Baraek's quest option label as captured live; the player's spoken reply was not captured and stays as the wiki gives it. His medium-clue answer prompt is spoken by Baraek, as captured live; the Wiki transcript names Dunstan there (a copy from Dunstan's page).",
+    "reason": "Baraek's quest option label and the player's spoken replies to it and to his fur price, as captured live. His medium-clue answer prompt is spoken by Baraek, as captured live; the Wiki transcript names Dunstan there (a copy from Dunstan's page).",
     "sources": [
       "https://rsprox.net/database (submission 1705: Baraek's menu \"Can you sell me some furs?|Can you tell me where I can find the Phoenix Gang?|Hello! I'm in search of a quest.\")",
-      "rsprox transcript revision 227, submission 91: message_game dialogue \"Baraek|Please enter the answer to the question.\" with Baraek's chathead (chat_left)"
+      "rsprox transcript revision 227, submission 91: message_game dialogue \"Baraek|Please enter the answer to the question.\" with Baraek's chathead (chat_left)",
+      "RSProx capture ShieldOfArrav-PhoenixGang.bin (revision 243): the fur sale and the quest question at ticks 915-931"
     ],
     "base_sha256": "2eab0cecc54f058cfe0c0c6a509f25c64759481e4d9152e7b261d5cfcd91aa28",
-    "audited_sha256": "89b1ca9a207047d30f1b80fb70c4cbd0788e5f0e8ff06fb5a890ebbac4621301",
+    "audited_sha256": "1c9e26486457112eb7a56959b3e307967b01c62214be0da47904388187b5ca9f",
     "changes": [
       {
         "path": [
@@ -4439,6 +4440,42 @@
         "value": {
           "npc": "Please enter the answer to the question."
         }
+      },
+      {
+        "path": [
+          "records",
+          "Baraek",
+          "variants",
+          "standard-dialogue",
+          0,
+          "options",
+          0,
+          "steps",
+          2,
+          "options",
+          0,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "e6dfde99cf486a77d53218d19160679ad7ad4d63d8275886927d1466478cb195",
+        "value": "Yeah, okay, here you go."
+      },
+      {
+        "path": [
+          "records",
+          "Baraek",
+          "variants",
+          "standard-dialogue",
+          0,
+          "options",
+          1,
+          "steps",
+          0,
+          "player"
+        ],
+        "expected": "65836edfc3fa180e75bef5dfeed4f88a1cc53a66d45c251258be8345cb989c23",
+        "value": "Hello! I'm in search of a quest."
       }
     ]
   },

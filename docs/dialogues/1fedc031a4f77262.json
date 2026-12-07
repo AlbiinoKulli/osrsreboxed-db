@@ -21,7 +21,7 @@
                     "text": "Yeah, okay, here you go.",
                     "steps": [
                       {
-                        "player": "Yeah, OK, here you go."
+                        "player": "Yeah, okay, here you go."
                       },
                       {
                         "type": "condition",
@@ -130,7 +130,7 @@
             "text": "Hello! I'm in search of a quest.",
             "steps": [
               {
-                "player": "Hello! I am in search of a quest."
+                "player": "Hello! I'm in search of a quest."
               },
               {
                 "npc": "Sorry kiddo, I'm a fur trader not a damsel in distress."

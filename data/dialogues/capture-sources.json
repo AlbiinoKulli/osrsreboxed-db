@@ -7310,7 +7310,51 @@
       {
         "line": 36,
         "sha256": "8c1a66a890bf53912b14e9296af9f50f9415a3e2e3bb305315115ee39f264186",
-        "text": "* {{topt|quest=no|I'd better get going.}}"
+        "text": "* {{topt|quest=no|I'd better get going.}}",
+        "insert_before": [
+          "** '''Player:''' Do you have anything to trade?",
+          "** '''Reldo:''' Only knowledge.",
+          "** '''Player:''' How much do you want for that then?",
+          "** '''Reldo:''' No, sorry, that was just my little joke. I'm not the trading type.",
+          "** '''Player:''' Ah well.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 37,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 47,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 62,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 79,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}"
+        ]
       },
       {
         "line": 80,
@@ -7329,6 +7373,24 @@
           "** {{tact|end}}",
           "* {{topt|quest=no|Do you have anything to trade?}}",
           "* {{topt|quest=no|I'd better get going.}}",
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}",
+          "",
+          "===Talking to Reldo after joining a gang===",
+          "* '''Reldo:''' Hello there, [player name].",
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=no|Do you have anything to trade?}}",
+          "** '''Player:''' Do you have anything to trade?",
+          "** '''Reldo:''' Only knowledge.",
+          "** '''Player:''' How much do you want for that then?",
+          "** '''Reldo:''' No, sorry, that was just my little joke. I'm not the trading type.",
+          "** '''Player:''' Ah well.",
+          "** {{tact|end}}",
+          "* {{topt|quest=no|I'd better get going.}}",
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}",
           ""
         ]
       },
@@ -7675,6 +7737,15 @@
         "text": "** '''Katrine:''' No. Teach yourself."
       },
       {
+        "line": 319,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
         "line": 330,
         "sha256": "803f56a5516f3c2cbbf554f7ed4a4c7d6b495b2b095eb5767f1cffc4eaa279ef",
         "text": "** {{topt|Okay, here's 20 coins.}}"
@@ -7722,6 +7793,15 @@
         ]
       },
       {
+        "line": 519,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' I'd better get going.",
+          "** '''Reldo:''' Until next time.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
         "line": 562,
         "sha256": "286728271d651bfec232834323ab31354fb0fcc7a32bfa11a2911897c3202214",
         "insert_before": [
@@ -7756,6 +7836,24 @@
         "line": 573,
         "sha256": "3d0c503d5242ff787226277f493cc882542538a993ed0aff064ef0ebc46a0903",
         "text": "* {{tbox|pic=Half certificate (left) detail.png|pic2=Half certificate (left) detail.png|You give the shield half to the curator and he gives you two half-certificates.}}"
+      },
+      {
+        "line": 603,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' Not really.",
+          "** '''King Roald:''' You will have to excuse me then. I am very busy as I have a kingdom to run!",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 617,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Player:''' Not really.",
+          "** '''King Roald:''' You will have to excuse me then. I am very busy as I have a kingdom to run!",
+          "** {{tact|end}}"
+        ]
       },
       {
         "line": 643,

@@ -55745,56 +55745,56 @@
       "raw": "{{tact|continues}}"
     },
     {
-      "line": 328,
+      "line": 364,
       "reason": "Transcript missing"
     },
     {
-      "line": 464,
+      "line": 503,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 468,
+      "line": 507,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 474,
+      "line": 513,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 604,
+      "line": 646,
       "reason": "Unrecognised markup retained",
       "raw": "{{tact|Other player:}} {{mes|color=red|[player name] has dropped something for you to take.}}"
     },
     {
-      "line": 683,
+      "line": 731,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
     },
     {
-      "line": 685,
+      "line": 733,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 687,
+      "line": 735,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 690,
+      "line": 738,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 702,
+      "line": 750,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 704,
+      "line": 752,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     }

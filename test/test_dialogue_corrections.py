@@ -3488,3 +3488,57 @@ def test_shield_of_arrav_follows_the_revision_243_captures():
             "I obtained this half from the Black Arm Gang. I wonder if the Phoenix Gang might have the other half.",
         ),
     ]
+
+
+def test_underground_pass_kamens_meal_menu_resumes_his_food_sale():
+    # Transcript:Underground Pass writes Kamen's "Well maybe a good meal?" menu (after the brew is
+    # refused) with a bare {{tact|above}} under both labels. runtime-bindings.json anchors them at
+    # the bodies of his earlier food-sale menu, so "Okay then." there is the sale, never the sip.
+    record = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())["Underground Pass"]
+    branches = record.get("branches") or {}
+
+    def walk(steps):
+        for step in steps:
+            yield step
+            yield from walk(step.get("steps") or [])
+            for option in step.get("options") or []:
+                yield from walk(option.get("steps") or [])
+            if step.get("type") == "call":
+                yield from walk(branches[step["branch"]])
+
+    def words(steps):
+        return [
+            step[key]
+            for step in walk(steps)
+            for key in ("player", "npc", "text")
+            if isinstance(step.get(key), str)
+        ]
+
+    def ids(steps):
+        return [step["id"] for step in walk(steps) if step.get("type") != "jump" and "id" in step]
+
+    for name in (
+        "the-underground-pass-talking-to-kamen-again-after-receiving-free-food",
+        "the-underground-pass-talking-to-kamen",
+    ):
+        unresolved = [
+            step
+            for step in walk(record["variants"][name])
+            if step.get("type") == "jump" and step.get("reference")
+        ]
+        assert unresolved == [], name
+
+    kamen = record["variants"]["the-underground-pass-talking-to-kamen-again-after-receiving-free-food"]
+    brew, refused = kamen[-1]["options"]
+    sale_menu = brew["steps"][-1]
+    meal = refused["steps"][-1]
+    assert meal["type"] == sale_menu["type"] == "choice"
+    okay, no = meal["options"]
+    sale_okay, sale_no = sale_menu["options"]
+    assert words(okay["steps"]) == words(sale_okay["steps"])
+    assert "75 coins pleashe." in words(okay["steps"])
+    assert "You take a sip of brew from Kamen's glass..." not in words(okay["steps"])
+    assert words(no["steps"]) == words(sale_no["steps"])
+    # The sale is reached, not copied: the same condition and message ids as the first menu.
+    assert ids(okay["steps"]) == ids(sale_okay["steps"])
+    assert {"sZpzIc", "Wfkek9", "SoqzZq", "W5Jrt0"} <= set(ids(okay["steps"]))

@@ -7125,6 +7125,100 @@
       }
     ]
   },
+  "Romeo & Juliet": {
+    "revision": 15320551,
+    "reason": "Romeo & Juliet as the user's revision 243 capture plays it: Father Lawrence's sermon with live's sermon/okay wording and the space after each ellipsis, the player's \"I'll get right on it.\" after his reminder, Draul's freeloader line, the Apothecary's \"Okay, thanks.\" and Father Lawrence's \"Okay, take it to Juliet\". The Wiki's own wording is kept everywhere else.",
+    "sources": [
+      "RSProx capture Romeo&Juliet.bin (revision 243, SHA-256 39b0ab50a0b95c42431fe35958ec108e7501c41431c63ab18e454fa62c04165a, a whole run of the quest, rjquest 0 -> 100): Draul at ticks 994 and 998, the sermon at ticks 747-775, the reminder at tick 781, the Apothecary's berry menu at ticks 1077-1100, Father Lawrence with the potion at tick 1270",
+      "Transcript:Romeo & Juliet revision 15320551 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 318,
+        "sha256": "bcb7cf19287b19ec6d0a56b7f78983f8b4faf2b35b6044ba3e8f0ba4dcdd9e97",
+        "text": "* '''Draul Leptoc:''' Do you live here? If so, how's about a couple of hundred gold towards the rent eh? Pay your share I say...you don't want to be a freeloader like Romeo!"
+      },
+      {
+        "line": 324,
+        "sha256": "681682db663bd3ce6fb218d321179a69f2f009a362f840b53a76418b1cb64860",
+        "text": "* '''Father Lawrence:''' Can't you see that I'm in the middle of a sermon?!"
+      },
+      {
+        "line": 333,
+        "sha256": "f7c856b9a0643bbe7ad1b2fb59d6df97b6222c444572b0bf2d191da89b3fcd08",
+        "text": "* '''Father Lawrence:''' Ok, okay... what do you want so I can get rid of you and continue with my sermon?"
+      },
+      {
+        "line": 336,
+        "sha256": "ee2dcec1c38271483a51ab85493ba4dec9919caadbeb5b4b2cc7fae6e80554cf",
+        "text": "* '''Player:''' Yes, very confused.... Anyway, Romeo wishes to be married to Juliet! She must be rescued from her father's control!"
+      },
+      {
+        "line": 338,
+        "sha256": "82da6ac026c1727217b3101cb1bb33af009c12af0f304f471964b906c8c18b45",
+        "text": "* '''Player:''' Dead! Sounds a bit creepy to me... but please, continue."
+      },
+      {
+        "line": 339,
+        "sha256": "12ece435cf59faaa7380c8b9ff66cff7060c241552c9db4984a08dcdc2f0d881",
+        "text": "* '''Father Lawrence:''' The potion will only make Juliet 'appear' dead... then she'll be taken to the crypt..."
+      },
+      {
+        "line": 340,
+        "sha256": "47a8af1c1d41b89afaf21a4a01f33cbb1bdd7180b1f64db62dde4fb9f9019560",
+        "text": "* '''Player:''' Crypt! Again... very creepy! You must have some strange hobbies."
+      },
+      {
+        "line": 348,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "insert_before": [
+          "** '''Player:''' I'll get right on it."
+        ]
+      },
+      {
+        "line": 417,
+        "sha256": "f9d6a03759d5da665d7ccc64e48735bc34b7d7c49068c68b62c85dee335c7700",
+        "text": "**** {{topt|Okay, thanks.}}"
+      },
+      {
+        "line": 418,
+        "sha256": "ec3ca473018e39474c20239eb8df949cdd792da2f542147f4c8e6cc88cde8a52",
+        "text": "***** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 484,
+        "sha256": "415f3f7c6708cdb15e82fedd74a83021151960b61c3f60625b66ac12d36aee3c",
+        "text": "** '''Father Lawrence:''' Good! Good work! Okay, take it to Juliet, she's expecting you. I'll talk to Romeo and make sure he knows what to do."
+      }
+    ]
+  },
+  "Father Lawrence": {
+    "revision": 15137570,
+    "reason": "Father Lawrence after Juliet has the potion as the user's revision 243 capture plays it twice: his two lines are one box (\"Oh, to be a father in the times of whiskey! I sing and I drink and I wake up in gutters.\") and the player answers \"Good morning.\" before \"Top of the morning to you.\" The capture shows only that random reply, so the other one is kept as the Wiki writes it.",
+    "sources": [
+      "RSProx capture Romeo&Juliet.bin (revision 243, SHA-256 39b0ab50a0b95c42431fe35958ec108e7501c41431c63ab18e454fa62c04165a, a whole run of the quest, rjquest 0 -> 100): Father Lawrence at ticks 1853-1858 (rjquest 60) and 2121-2126 (rjquest 100)",
+      "Transcript:Father Lawrence revision 15137570 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 29,
+        "sha256": "69044e2274aa270af419232534b4908361a76effdd334c8eee7c3f9c39045c6c",
+        "text": "** '''Father Lawrence:''' Oh, to be a father in the times of whiskey! I sing and I drink and I wake up in gutters."
+      },
+      {
+        "line": 30,
+        "sha256": "59c98ebd6379d52074907d03e798333d85a1f1bfc3508c85da65ac5a40cedaab",
+        "text": ""
+      },
+      {
+        "line": 33,
+        "sha256": "47315e71f59598f90eddbb1e92c06a523ecf60f1cac49d793c6812a80d4b7a7c",
+        "insert_before": [
+          "*** '''Player:''' Good morning."
+        ]
+      }
+    ]
+  },
   "Supervisor Lalo": {
     "revision": 14874168,
     "reason": "The Wiki's first-time transcript has an empty {{tbox|}} where live says two more lines before the run-through choice (recording 4184, tick 147, right after \"That depends...\"; varbit 11336 mm_met_supervisor goes 0->1 on that continue). The empty box is replaced by those two lines.",

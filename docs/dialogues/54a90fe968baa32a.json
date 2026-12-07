@@ -109,10 +109,7 @@
         "text": "If the player has given a Cadava potion to Juliet:",
         "steps": [
           {
-            "npc": "Oh to be a father in the times of whiskey."
-          },
-          {
-            "npc": "I sing and I drink and I wake up in gutters."
+            "npc": "Oh, to be a father in the times of whiskey! I sing and I drink and I wake up in gutters."
           },
           {
             "type": "random",
@@ -120,6 +117,9 @@
               {
                 "text": "Dialogue 1",
                 "steps": [
+                  {
+                    "player": "Good morning."
+                  },
                   {
                     "npc": "Top of the morning to you."
                   }

@@ -1,5 +1,5 @@
 {
-  "default": "standard-dialogue-initial-dialogue",
+  "default": "standard-dialogue-subsequent-dialogue",
   "variants": {
     "standard-dialogue-initial-dialogue": [
       {
@@ -160,11 +160,6 @@
       }
     ],
     "standard-dialogue-subsequent-dialogue": [
-      {
-        "type": "message",
-        "text": "",
-        "id": "t40vx8"
-      },
       {
         "type": "choice",
         "options": [

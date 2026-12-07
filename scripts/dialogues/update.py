@@ -49,7 +49,11 @@ COLOUR_HEX = re.compile(r"#?([0-9a-fA-F]{6})")
 
 def colour_tag(template):
     """The client colour tag of a {{Colour|#rrggbb|...}} template, or None for a named colour."""
-    match = COLOUR_HEX.fullmatch(str(template.get(1).value).strip()) if template.has(1) else None
+    match = (
+        COLOUR_HEX.fullmatch(str(template.get(1).value).strip())
+        if template.has(1)
+        else None
+    )
     return f"<col={match[1].lower()}>" if match else None
 
 
@@ -73,7 +77,9 @@ def clean(raw, colours=False):
         elif name in ("sic", "^", "fact", "citation needed"):
             code.replace(template, "")
     # A <ref> is an editor's footnote, never speech: strip_code would keep its body.
-    for tag in code.filter_tags(recursive=False, matches=lambda node: str(node.tag).strip().lower() == "ref"):
+    for tag in code.filter_tags(
+        recursive=False, matches=lambda node: str(node.tag).strip().lower() == "ref"
+    ):
         code.remove(tag)
     # Keep unrecognised templates through strip_code rather than dropping data.
     saved = []
@@ -251,6 +257,16 @@ def parse_step(raw, issues, line):
                     section=section,
                     text=clean(t.get(1).value) if t.has(1) else "",
                 )
+        if name in ("tbox", "mes") and not t.has(1):
+            # A raw colour tag's "=" turns the text into a named parameter:
+            # {{tbox|<col=800000>Warning: ...}} (Transcript:Dream Mentor) has a
+            # parameter "<col" and no text. Put it back together as the text.
+            for param in t.params:
+                if str(param.name).strip().startswith("<"):
+                    value = f"{param.name}={param.value}"
+                    t.remove(param)
+                    t.add("1", value)
+                    break
         args = {str(p.name).strip(): clean(p.value) for p in t.params}
         text = args.get("1", "")
         if name == "topt":
@@ -296,9 +312,15 @@ def parse_step(raw, issues, line):
                 }[name],
                 text=text,
             )
+            if name == "tbox" and not any(str(p.value).strip() for p in t.params):
+                # Written {{tbox}} or {{tbox|}}: nothing in the source.
+                node["_blank"] = True
             if "pic" in args:
                 node["image"] = args["pic"]
             if node["type"] == "message" and t.has(1):
+                # Raw client colour tags in the source go to `styled` only.
+                node["text"] = re.sub(r"</?col(?:=[0-9a-fA-F]{6})?>", "", text)
+                text = node["text"]
                 styled = clean(t.get(1).value, colours=True)
                 if styled != text:
                     node["styled"] = styled
@@ -487,6 +509,16 @@ def group_options(nodes, random_options=False):
                             step["type"] != "condition"
                             or (step.get("steps") and not clause_holds_option(step))
                             for step in between
+                        )
+                        # An option whose body already leaves the conversation
+                        # (In Aid of the Myreque's citizens: "What do you think of
+                        # your town?" ends {{tact|other}}) never reaches a
+                        # following condition, so that condition is not its
+                        # post-option check.
+                        and not (
+                            any(step["type"] == "condition" for step in between)
+                            and (option_nodes[-1].get("steps") or [{}])[-1].get("type")
+                            in ("jump", "end")
                         )
                     ):
                         # Some source pages put an option's action/end/"same as
@@ -773,9 +805,14 @@ def apply_capture_lines(name, raw, source, revision=None):
             raise ValueError(f"Stale dialogue capture source: {name} line {number}")
         text = fix.get("text", body)
         inserted = fix.get("insert_before", [])
-        if not isinstance(inserted, list) or not all(isinstance(item, str) for item in inserted):
+        if not isinstance(inserted, list) or not all(
+            isinstance(item, str) for item in inserted
+        ):
             raise ValueError(f"Invalid dialogue capture source: {name} line {number}")
-        if any(not isinstance(item, str) or "\n" in item or "\r" in item for item in [text, *inserted]):
+        if any(
+            not isinstance(item, str) or "\n" in item or "\r" in item
+            for item in [text, *inserted]
+        ):
             raise ValueError(f"Invalid dialogue capture source: {name} line {number}")
         if "text" not in fix and not inserted:
             raise ValueError(f"Invalid dialogue capture source: {name} line {number}")
@@ -802,6 +839,25 @@ QUEST_WARNING_GUARDS = (
         lambda match: "If the player's skill levels are lower than the quest requirements:",
     ),
 )
+
+
+def drop_blank_messages(steps):
+    """Drop {{tbox|}} lines that carry nothing.
+
+    Some transcripts write an empty {{tbox|}} between an NPC line and a menu
+    (Transcript:Zembo). It would only show a blank message box. Only a box that
+    is empty in the source goes, and not one that holds steps, so a box whose
+    text the parser failed to read still shows up as blank.
+    """
+    steps[:] = [
+        node
+        for node in steps
+        if not (node.pop("_blank", False) and not node.get("steps"))
+    ]
+    for node in steps:
+        drop_blank_messages(node.get("steps", []))
+        for option in node.get("options", []):
+            drop_blank_messages(option.get("steps", []))
 
 
 def guard_quest_warnings(steps, guarded=False):
@@ -941,6 +997,7 @@ def parse_npc(name, raw, nav_templates=None):
         is_oracle = name == "Oracle" and variant["section_path"] == [
             "Standard dialogue"
         ]
+        drop_blank_messages(variant["steps"])
         variant["steps"] = group_options(variant["steps"], random_options=is_oracle)
         resolve_back_options(variant["steps"], issues)
         normalize_terminal_completion(variant["steps"])
@@ -1124,7 +1181,9 @@ def unmatched_shop_links(npcs, index):
 
     def walk(node):
         if isinstance(node, dict):
-            target = node.get("target") if node.get("action") == "open_interface" else None
+            target = (
+                node.get("target") if node.get("action") == "open_interface" else None
+            )
             if target and not shop_for(target, index):
                 links.add(target)
             for value in node.values():
@@ -1410,7 +1469,9 @@ def main():
     else:
         import requests
 
-        redirects = fetch_redirects(unmatched_shop_links(npcs, shops), requests.Session())
+        redirects = fetch_redirects(
+            unmatched_shop_links(npcs, shops), requests.Session()
+        )
         save(SHOP_REDIRECT_CACHE, redirects)
     resolved = resolve_shops(npcs, shops, redirects)
     # Shared quest replies retain their NPC source IDs, including inferred shops.

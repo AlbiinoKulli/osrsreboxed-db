@@ -7296,5 +7296,477 @@
         "text": ""
       }
     ]
+  },
+  "Shield of Arrav": {
+    "revision": 15263197,
+    "reason": "Shield of Arrav as the revision 243 captures play both gangs' routes: Reldo's \"I'd better get going.\" and his \"About those gangs...\" talk, Charlie's one-coin gift, Katrine's member menu and replies, Baraek's bribe wording and item box, Straven's single greeting, no text before the chest opens, the player's line after the chest, the curator's greeting, the line for each gang and his hand-over box. Charlie's two payment conditions are nested under the option they answer, so his menu keeps the options after them. The Wiki's own wording is kept everywhere else.",
+    "sources": [
+      "RSProx capture ShieldOfArrav-BlackArmGang.bin (revision 243, SHA-256 354599f436b12ff243b797a0c57c993183d22375957e3b5d0959ff675eebc7ef, blackarmgang 0 -> 4): Reldo at ticks 27-70 and 269-284, Charlie at ticks 369-453, Katrine at ticks 569-640 and 1176-1216, the curator at ticks 1356-1369",
+      "RSProx capture ShieldOfArrav-PhoenixGang.bin (revision 243, SHA-256 c99f4e480c9ca0df05a3dd47aca31ac638fca6ff2ea88a7a8ad651cbd2860c1e, phoenixgang 0 -> 10): Baraek at ticks 915-952, Straven at ticks 1128-1327, the chest at ticks 1353-1371, the curator at ticks 1728-1748",
+      "https://oldschool.runescape.wiki/w/Transcript:Charlie_the_Tramp?oldid=15017433 (his answer to a player without coins)",
+      "Transcript:Shield of Arrav revision 15263197 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 36,
+        "sha256": "8c1a66a890bf53912b14e9296af9f50f9415a3e2e3bb305315115ee39f264186",
+        "text": "* {{topt|quest=no|I'd better get going.}}"
+      },
+      {
+        "line": 80,
+        "sha256": "ba0da477c5581f053de2b313d30e1eba80325144218ef3273b311617765156cc",
+        "insert_before": [
+          "===Talking to Reldo after asking about the gangs===",
+          "* '''Reldo:''' Hello there, [player name].",
+          "* {{tselect|Select an option}}",
+          "* {{topt|About those gangs...}}",
+          "** '''Player:''' About those gangs...",
+          "** '''Reldo:''' I'm afraid I don't know exactly where to find them. However, I hear Baraek, the fur trader in the market, has had connections with the Phoenix Gang.",
+          "** '''Player:''' And the Black Arm Gang?",
+          "** '''Reldo:''' There are rumours that they are based in the south west corner of the city. Charlie the Tramp might be able to tell you more. He knows that part of Varrock well.",
+          "** '''Player:''' Thanks! I'll get to it!",
+          "** '''Reldo:''' Good luck.",
+          "** {{tact|end}}",
+          "* {{topt|quest=no|Do you have anything to trade?}}",
+          "* {{topt|quest=no|I'd better get going.}}",
+          ""
+        ]
+      },
+      {
+        "line": 94,
+        "sha256": "7021f58416880fe2c331649e2982664947a34ba4a1214b70960d9dde473cf50a",
+        "insert_before": [
+          "* {{topt|Okay, here you go.}}",
+          "** '''Player:''' Okay, here you go.",
+          "** {{tcond|If the player has coins in their inventory:}}",
+          "*** {{tbox|pic=Coins 1 detail.png|You give a coin to Charlie.}}",
+          "*** '''Charlie the Tramp:''' Hey, thanks a lot!",
+          "*** {{tselect|Select an option}}",
+          "*** {{topt|No problem.}}",
+          "**** '''Player:''' No problem.",
+          "**** {{tact|end}}",
+          "*** {{topt|Don't I get some sort of quest hint or something now?}}",
+          "**** '''Player:''' Don't I get some sort of quest hint or something now?",
+          "**** '''Charlie the Tramp:''' Huh? What do you mean? That wasn't why I asked you for money. I just need to eat...",
+          "**** {{tact|end}}",
+          "** {{tcond|If the player does not have coins in their inventory:}}",
+          "*** '''Player:''' Oh wait. I haven't got any, sorry.",
+          "*** '''Charlie the Tramp:''' Thanks anyway.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 128,
+        "sha256": "dafe9485cf5d3ffea59622e93062ac0d1f2f10f92392aaa8a17cab5f8a5f3100",
+        "text": "***** '''Katrine:''' We're fresh out of crossbows, but apparently they have plenty. If someone were to acquire a couple for us, it would be very much appreciated."
+      },
+      {
+        "line": 183,
+        "sha256": "578862e063226b9dbf8fa6745a130b76c0f1c76e8e797378d9231df5d271ce2d",
+        "text": "** {{tcond|If you haven't yet paid Charlie for the information:}}"
+      },
+      {
+        "line": 184,
+        "sha256": "22d0037012273a4b7b5b24b38816f8b5775f9ed6b7520a7dcb26222e22badbda",
+        "text": "*** '''Player:''' Any idea where the Phoenix Gang are based?"
+      },
+      {
+        "line": 185,
+        "sha256": "7005446c278e0b202b315daed6662ceade166a96c5391db6ca9060867cb9f8a9",
+        "text": "*** '''Charlie the Tramp:''' Sure, I know everything there is to know about this city. I'd be happy to tell you for ten coins."
+      },
+      {
+        "line": 186,
+        "sha256": "b5aeecbaafb511b70efacefe9630c7f09d3dad3dc4420ee57b7c1d30f2c0de5a",
+        "text": "*** {{tselect|Select an option}}"
+      },
+      {
+        "line": 187,
+        "sha256": "05e6d89c6413e3394be7cbd218b15a5ff0dd157ddeec0d05d8b90a64f21cfcd9",
+        "text": "*** {{topt|Okay, that sounds fair.}}"
+      },
+      {
+        "line": 188,
+        "sha256": "3ba27589c3b0ed83754b7e909a9ef7479393486624f2701f2525139e9641cd46",
+        "text": "**** '''Player:''' Okay, that sounds fair."
+      },
+      {
+        "line": 189,
+        "sha256": "322f5e33e3602d3ef564ffbecf94b4956e5a752b5322ebecc7ffbdcdbf079c28",
+        "text": "**** {{tbox|pic=Coins 25 detail.png|You give ten coins to Charlie.}}"
+      },
+      {
+        "line": 190,
+        "sha256": "7ae1cfc323588cdbfc35c98f4afa9089b5c18cf0bce3fa4cd6f57d7318db6ec9",
+        "text": "**** '''Charlie the Tramp:''' Perfect! Now listen closely. The Phoenix Gang can be found east of here. Take the southern alley past the Blue Moon Inn and look for a building owned by the VTAM corporation."
+      },
+      {
+        "line": 191,
+        "sha256": "698d2411267614d551c72fa213ffefb93b7ec630ac89e5e546d7d62fabda0eb9",
+        "text": "**** '''Charlie the Tramp:''' Their main hideout is in that building, with their weapon stash being two buildings east of it. Good luck getting into either without being a member of their gang though."
+      },
+      {
+        "line": 192,
+        "sha256": "57fd07980b05f0af845c72e990b2d9d28c0bbddbd03ddd100ae6129ea1f802ea",
+        "text": "**** '''Player:''' Without being a member of their gang? That might be problematic."
+      },
+      {
+        "line": 193,
+        "sha256": "c3ae8b910c93f9541fc6a6fc38eea76c7fd3da056b427829f90ea7b68d6746bd",
+        "text": "**** '''Charlie the Tramp:''' Well, your best bet would probably be to find someone who isn't a member of the Black Arm Gang and get them to infiltrate the ranks of the Phoenix Gang for you."
+      },
+      {
+        "line": 194,
+        "sha256": "d839182b4bc0aba12160c8d8983ca1e750d8ca59ff3c80669c73559c0f7c8be2",
+        "text": "**** '''Player:''' Someone? Like who?"
+      },
+      {
+        "line": 195,
+        "sha256": "75c3ccfb26af85b460caa2c642f7f0dc36689c1bad9b1836b047a5e8d90cc5d9",
+        "text": "**** '''Charlie the Tramp:''' There's plenty of other adventurers about besides yourself. I'm sure if you asked one of them nicely they would help you."
+      },
+      {
+        "line": 196,
+        "sha256": "95daa973d73220cc2d91cc1f0f70f510087b9e5294e39180ad3fef3ac950657e",
+        "text": "**** '''Player:''' I see..."
+      },
+      {
+        "line": 197,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": "**** {{tact|end}}"
+      },
+      {
+        "line": 198,
+        "sha256": "7770f60c8cefdad08d9bcd0dd6b7a3c919874fb6fa7af286869a1c145f3a013d",
+        "text": "*** {{topt|Ten coins? That's too much! I'll give you five.}}"
+      },
+      {
+        "line": 199,
+        "sha256": "e55da81540370440ace87d3aec86ad749c9ceedacf08c09869f4ac467d4fa60b",
+        "text": "**** '''Player:''' Ten coins? That's too much! I'll give you five."
+      },
+      {
+        "line": 200,
+        "sha256": "677a0fbf6b650744310e643ddbda5506c74850602d53deb93cac6d52880a2cad",
+        "text": "**** '''Charlie the Tramp:''' I guess that'll have to do then."
+      },
+      {
+        "line": 201,
+        "sha256": "421d8c82df3d103382373704a31ac8f166002795ac23394d434db2656aebdb22",
+        "text": "**** {{tbox|pic=Coins 5 detail.png|You give five coins to Charlie.}}"
+      },
+      {
+        "line": 202,
+        "sha256": "13b3effef6eab3b411ea05b44065fab67cdaf88a9cb81d1c86b311bad390a00e",
+        "text": "**** '''Charlie the Tramp:''' Great, thanks."
+      },
+      {
+        "line": 203,
+        "sha256": "4da75cece43d8c10ee17bad23a09c06fa10f41b0abf2f0eb1ee87fa348ee925f",
+        "text": "**** '''Player:''' So where can I find the Phoenix Gang then?"
+      },
+      {
+        "line": 204,
+        "sha256": "4bd6efa52c9205a14a8507b290e18fe7bb41ccb95d3add4b048f26d8154d45b9",
+        "text": "**** '''Charlie the Tramp:''' If you pay me five more coins, I'll tell you."
+      },
+      {
+        "line": 205,
+        "sha256": "5849809ffa39fb4556f84af582f58c5113bc14657a73302578e5b52ba8e12fa0",
+        "text": "**** {{tselect|Select an option}}"
+      },
+      {
+        "line": 206,
+        "sha256": "f3b542127737b1c668f427090db70be7e8909729eaa56aa4af60240b91e666e4",
+        "text": "**** {{topt|That's not fair, but I guess I don't have a choice.}}"
+      },
+      {
+        "line": 207,
+        "sha256": "3cb0cd163836b67aa36e74324a54c308015814d1e0797e3bcff507489233e570",
+        "text": "***** '''Player:''' That's not fair, but I guess I don't have a choice."
+      },
+      {
+        "line": 208,
+        "sha256": "1944eb342079afc428dff6949d03a862739c274a55eb4f9349ad5df38e56e628",
+        "text": "***** {{tbox|pic=Coins 5 detail.png|You give five coins to Charlie.}}"
+      },
+      {
+        "line": 209,
+        "sha256": "d2c88cb94026edbe071a55592672f4ef171f79b851f1ddb2fd40c5114096f8c0",
+        "text": "***** '''Charlie the Tramp:''' Perfect! Now listen closely. The Phoenix Gang can be found east of here. Take the southern alley past the Blue Moon Inn and look for a building owned by the VTAM corporation."
+      },
+      {
+        "line": 210,
+        "sha256": "a01172e5848ec8facad9a546f23bd7bbcc80471ac5d46ec5329a09c7ac07fd1c",
+        "text": "***** '''Charlie the Tramp:''' Their main hideout is in that building, with their weapon stash being two buildings east of it. Good luck getting into either without being a member of their gang though."
+      },
+      {
+        "line": 211,
+        "sha256": "2c81c18048af7911445b93ce580945b8c4fa09f206012a43e3e3ea8a734ebc6e",
+        "text": "***** '''Player:''' Without being a member of their gang? That might be problematic."
+      },
+      {
+        "line": 212,
+        "sha256": "a71d0b8123d0a29beed4ff2ca753573d337111cea8b1474be8c49c58acef3b5c",
+        "text": "***** '''Charlie the Tramp:''' Well, your best bet would probably be to find someone who isn't a member of the Black Arm Gang and get them to infiltrate the ranks of the Phoenix Gang for you."
+      },
+      {
+        "line": 213,
+        "sha256": "132b66852c93807d67f417b2ef770a58eb5c3ab0ebc0b0a4364a53c16d3fdf09",
+        "text": "***** '''Player:''' Someone? Like who?"
+      },
+      {
+        "line": 214,
+        "sha256": "29a428548d25519f725893905da3a9ed6b921e19704f356163bdb0c363adf581",
+        "text": "***** '''Charlie the Tramp:''' There's plenty of other adventurers about besides yourself. I'm sure if you asked one of them nicely they would help you."
+      },
+      {
+        "line": 215,
+        "sha256": "6fcec75023eb3aa0892328cb3a38251ee8f0f0bf009ae7ad8b17479a16e676de",
+        "text": "***** '''Player:''' I see..."
+      },
+      {
+        "line": 216,
+        "sha256": "f49bdf2d89cf9cd52f3e39d6f84498f4582022e54ca4f70ed00367748cdb9e93",
+        "text": "***** {{tact|end}}"
+      },
+      {
+        "line": 217,
+        "sha256": "ff1af9b4760c3bab8e5ebb67979c407fcfd5eaee662416c9f21d52e5a75f219d",
+        "text": "**** {{topt|You thieving gutter-scum! You'd better watch your back!}}"
+      },
+      {
+        "line": 218,
+        "sha256": "de86e8053fc3b4e3e12944b298958c18a993325011cc05dedd76ab3fd0981618",
+        "text": "***** '''Player:''' You thieving gutter-scum! You'd better watch your back!"
+      },
+      {
+        "line": 219,
+        "sha256": "11ae446cfebe0b68dfb27a21cf4ca5434cb320bd009dafe24d7c991556e23ca6",
+        "text": "***** '''Charlie the Tramp:''' Yeah, sure, whatever. You don't frighten me, pal."
+      },
+      {
+        "line": 220,
+        "sha256": "f49bdf2d89cf9cd52f3e39d6f84498f4582022e54ca4f70ed00367748cdb9e93",
+        "text": "***** {{tact|end}}"
+      },
+      {
+        "line": 221,
+        "sha256": "6c3b0c5aad7275e2b21b19c3a841448d89fca59e2e9eb3a8e022d523fddd97c5",
+        "text": "*** {{topt|Never mind. I'll find it myself.}}"
+      },
+      {
+        "line": 222,
+        "sha256": "dff0b66a032d08c0cce5b39a20dd1eff8b25b27405d87b51bdad6c84c1459c17",
+        "text": "**** '''Player:''' Never mind. I'll find it myself."
+      },
+      {
+        "line": 223,
+        "sha256": "92272b6a0b3b78fc5e1eba66aa6a7dd5ef60524f34c50a1e7c0a1c0bc19d2420",
+        "text": "**** '''Charlie the Tramp:''' Well, you know where to find me if you get lost!"
+      },
+      {
+        "line": 224,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": "**** {{tact|end}}"
+      },
+      {
+        "line": 225,
+        "sha256": "c72652851b4a76edd977f6534b188ff3e297acaf79289e46894cbce233a33bf0",
+        "text": "** {{tcond|Asking again after already paying Charlie for the information:}}"
+      },
+      {
+        "line": 226,
+        "sha256": "22d0037012273a4b7b5b24b38816f8b5775f9ed6b7520a7dcb26222e22badbda",
+        "text": "*** '''Player:''' Any idea where the Phoenix Gang are based?"
+      },
+      {
+        "line": 227,
+        "sha256": "ae1d737676da77a22ad5812c35261a0360d152e978e0ff22a9cf44ebbfeba963",
+        "text": "*** '''Charlie the Tramp:''' Well, given you paid up, I guess I can remind you. The Phoenix Gang can be found east of here. Take the southern alley past the Blue Moon Inn and look for a building owned by the VTAM corporation."
+      },
+      {
+        "line": 228,
+        "sha256": "d43019ac49f9065f6aa0eb32f1d4507959915a13dfb9bf50b2d2f4ec6f11e17e",
+        "text": "*** '''Charlie the Tramp:''' Their main hideout is in that building, with their weapon stash being two buildings east of it. Good luck getting into either without being a member of their gang though."
+      },
+      {
+        "line": 229,
+        "sha256": "2a15430b532d3b34e23f4ad7094eacfe891564078bb4f22544a349b21751ce69",
+        "text": "*** '''Player:''' Without being a member of their gang? That might be problematic."
+      },
+      {
+        "line": 230,
+        "sha256": "efd99a3859fd089caedb938c58de0782587c6d52b57ce7641a9d800cd5960567",
+        "text": "*** '''Charlie the Tramp:''' Well, your best bet would probably be to find someone who isn't a member of the Black Arm Gang and get them to infiltrate the ranks of the Phoenix Gang for you."
+      },
+      {
+        "line": 231,
+        "sha256": "a87895f06573b92540338b4f37877ba495efa60cdda2a6e8e70789b974711c39",
+        "text": "*** '''Player:''' Someone? Like who?"
+      },
+      {
+        "line": 232,
+        "sha256": "6c223074fc7274490203d2d2ef81520efb61a198499d2afdb0ada814151ed34e",
+        "text": "*** '''Charlie the Tramp:''' There's plenty of other adventurers about besides yourself. I'm sure if you asked one of them nicely they would help you."
+      },
+      {
+        "line": 233,
+        "sha256": "f334da6a96e3e2de553a8fd9727ea63100b22c31fe899c71f30b603ec006d1d2",
+        "text": "*** '''Player:''' I see..."
+      },
+      {
+        "line": 234,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 235,
+        "sha256": "c6d1cb35bfc5df85f670edbcfd2f769cbd048dac3c988ac3c042905a8e86b37f",
+        "text": "* {{topt|Okay, here you go.}}"
+      },
+      {
+        "line": 236,
+        "sha256": "7021f58416880fe2c331649e2982664947a34ba4a1214b70960d9dde473cf50a",
+        "insert_before": [
+          "** '''Player:''' Okay, here you go.",
+          "** {{tcond|If the player has coins in their inventory:}}",
+          "*** {{tbox|pic=Coins 1 detail.png|You give a coin to Charlie.}}",
+          "*** '''Charlie the Tramp:''' Hey, thanks a lot!",
+          "*** {{tselect|Select an option}}",
+          "*** {{topt|No problem.}}",
+          "**** '''Player:''' No problem.",
+          "**** {{tact|end}}",
+          "*** {{topt|Don't I get some sort of quest hint or something now?}}",
+          "**** '''Player:''' Don't I get some sort of quest hint or something now?",
+          "**** '''Charlie the Tramp:''' Huh? What do you mean? That wasn't why I asked you for money. I just need to eat...",
+          "**** {{tact|end}}",
+          "** {{tcond|If the player does not have coins in their inventory:}}",
+          "*** '''Player:''' Oh wait. I haven't got any, sorry.",
+          "*** '''Charlie the Tramp:''' Thanks anyway.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 252,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "insert_before": [
+          "** '''Player:''' Will do! Thanks!"
+        ]
+      },
+      {
+        "line": 258,
+        "sha256": "77a6cfe6d563b0bb456a1835fd20f33fadd803c2408d6811722dc2087b136dad",
+        "text": "* {{topt|So I'm part of the gang now?}}"
+      },
+      {
+        "line": 263,
+        "sha256": "beb75011174d51ac77a9290317bc57c15c75e9699b34a15555cb85602d475266",
+        "text": "* {{topt|Who are all the other people here?}}"
+      },
+      {
+        "line": 264,
+        "sha256": "a452f7d759354b9e3706a21452de63a264db393963bd62feb3f23018ed7c49f1",
+        "text": "** '''Player:''' Who are all the other people here?"
+      },
+      {
+        "line": 271,
+        "sha256": "346265b146879e37c41a6d54524594affd41634f52925e7e76e46b41e896ab6b",
+        "text": "** '''Katrine:''' No. Teach yourself."
+      },
+      {
+        "line": 330,
+        "sha256": "803f56a5516f3c2cbbf554f7ed4a4c7d6b495b2b095eb5767f1cffc4eaa279ef",
+        "text": "** {{topt|Okay, here's 20 coins.}}"
+      },
+      {
+        "line": 331,
+        "sha256": "4da022ccd48368c2a1eb1a8ea3400844033a3e02361ea10d460cf3491946182d",
+        "text": "*** '''Player:''' Okay, here's 20 coins."
+      },
+      {
+        "line": 333,
+        "sha256": "a24e0ca964b2d39aad785dda7df73f5f7e3775f577ab83bc9ce5a52bd38e1e39",
+        "text": "**** {{tbox|pic=Coins 25 detail.png|You give 20 coins to Baraek.}}"
+      },
+      {
+        "line": 341,
+        "sha256": "c9ba9f61915adb5b97f063c675018d7e7a1dc86d0abb09b9a41331a3604d90f9",
+        "text": "** {{topt|No, I don't do things like bribery.}}"
+      },
+      {
+        "line": 345,
+        "sha256": "91dc1f44701927f22f71d866ce9d3d3bbcd53ad2b51723d818f2ccc4bd77aa81",
+        "text": "** {{topt|Yes, I'd like to be 20 coins richer too.}}"
+      },
+      {
+        "line": 348,
+        "sha256": "83705658a4d3d59a929490c602cd2ca90a36101e25bd69e905c05c95397944b7",
+        "text": "* {{topt|quest=no|Hello! I'm in search of a quest.}}"
+      },
+      {
+        "line": 384,
+        "sha256": "739693bbc54842e794724115f4def641ddbada14e2fdd7ef32f4075a3eafeb1b",
+        "text": ""
+      },
+      {
+        "line": 439,
+        "sha256": "d8dc3576601312b51a96c044f94204ea8a16b3218720b2fd2face8d5bba07d2f",
+        "text": ""
+      },
+      {
+        "line": 442,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "insert_before": [
+          "** '''Player:''' This must be the Shield of Arrav! Well... half of it at least. I wonder where the other half is..."
+        ]
+      },
+      {
+        "line": 562,
+        "sha256": "286728271d651bfec232834323ab31354fb0fcc7a32bfa11a2911897c3202214",
+        "insert_before": [
+          "* '''Curator Haig Halen:''' Welcome to the museum of Varrock."
+        ]
+      },
+      {
+        "line": 568,
+        "sha256": "0ab92a7213bc6bf7b62cd95d37a2cd249dba002ae08cd7bc0dbd543cdd159608",
+        "text": "* {{tcond|If the player is in the Phoenix Gang:}}"
+      },
+      {
+        "line": 569,
+        "sha256": "8f8bdca986df6092b796dba9a35ca36e9311524975bbd2c3f4a1c36e940133d3",
+        "insert_before": [
+          "** '''Player:''' I obtained this half from the Phoenix Gang. The Black Arm Gang might have the other half.",
+          "* {{tcond|If the player is in the Black Arm Gang:}}",
+          "** '''Player:''' I obtained this half from the Black Arm Gang. I wonder if the Phoenix Gang might have the other half."
+        ]
+      },
+      {
+        "line": 571,
+        "sha256": "51e86c0a3b66abd8492218c48b8dac6a684c349440c1d789c85bc84e793eae8f",
+        "text": "* '''Curator Haig Halen:''' I'm afraid the reward is for the recovery of the full shield. However, what I'll do is write you out two half-certificates. If another adventurer returns the other shield half, I'll do the same for them."
+      },
+      {
+        "line": 572,
+        "sha256": "514bf0aad48c019e93cff77ae43bbc5f33c19b5c0e102bbb8238ba66470720ff",
+        "text": "* '''Curator Haig Halen:''' The two of you can then swap one of the half-certificates to make a full one each. Take that to the King and he will grant you your reward."
+      },
+      {
+        "line": 573,
+        "sha256": "3d0c503d5242ff787226277f493cc882542538a993ed0aff064ef0ebc46a0903",
+        "text": "* {{tbox|pic=Half certificate (left) detail.png|pic2=Half certificate (left) detail.png|You give the shield half to the curator and he gives you two half-certificates.}}"
+      },
+      {
+        "line": 643,
+        "sha256": "77a6cfe6d563b0bb456a1835fd20f33fadd803c2408d6811722dc2087b136dad",
+        "text": "* {{topt|So I'm part of the gang now?}}"
+      },
+      {
+        "line": 648,
+        "sha256": "beb75011174d51ac77a9290317bc57c15c75e9699b34a15555cb85602d475266",
+        "text": "* {{topt|Who are all the other people here?}}"
+      }
+    ]
   }
 }

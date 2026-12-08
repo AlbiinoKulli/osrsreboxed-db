@@ -1121,7 +1121,14 @@ def parse_npc_ids_by_drop_table(
             if not re.fullmatch(r"id\d*", key):
                 continue
             index = key[2:]
-            names = [params.get("dropversion" + index, params.get("dropversion", ""))]
+            # Numbered combined versions also describe row-level variants; keep
+            # their existing grouping. A bare field names alternative whole tables.
+            indexed_version = params.get("dropversion" + index) if index else None
+            names = (
+                [indexed_version]
+                if indexed_version is not None
+                else [name.strip() for name in params.get("dropversion", "").split(",")]
+            )
             if include_versions:
                 names.append(params.get("version" + index, params.get("version", "")))
                 combat = params.get("combat" + index, params.get("combat", ""))
@@ -1244,7 +1251,9 @@ def _version_drop_sections(
     ids_by_version = parse_npc_ids_by_drop_table(wikitext)
     taken = set().union(*(_drop_head_versions(body) for _, body in strict_sections))
     found = []
-    for match in LOOSE_DROP_TABLE_HEADING.finditer(wikitext):
+    for match in re.finditer(
+        r"^==(?!=)[ \t]*(.+?)[ \t]*==(?!=)[ \t]*$", wikitext, re.M
+    ):
         if DROP_TABLE_HEADING.match(match.group(0)):
             continue
         next_heading = LEVEL_2_HEADING.search(wikitext, match.end())
@@ -1986,7 +1995,11 @@ def _parse_subtable_accesses(body: str) -> List[ParsedSubtableAccess]:
         for template_name in template_names:
             for raw, params in extract_templates(body, template_name):
                 chance = params.get("_0", "").strip() or raw.split("|")[0].strip()
-                fraction = _first_fraction(chance) or _first_fraction(raw)
+                fraction = (
+                    (1, 1)
+                    if chance == "1"
+                    else _first_fraction(chance) or _first_fraction(raw)
+                )
                 if fraction:
                     accesses.append(
                         ParsedSubtableAccess(
@@ -2223,8 +2236,6 @@ def parse_all_drop_tables(
     wikitext = included_tables.expand(wikitext, included_templates, page_title)
     wikitext = expand_unique_templates(wikitext, unique_templates)
     sections, strict_headings = _parse_drop_table_sections(wikitext)
-    if not sections:
-        return []
     reward_policy = parse_reward_policy(wikitext)
 
     npc_ids_by_table = parse_npc_ids_by_drop_table(wikitext)
@@ -2242,19 +2253,27 @@ def parse_all_drop_tables(
             variants = [("", body)]
         planned.append((table_name, variants))
     version_sections = (
-        _version_drop_sections(wikitext, sections) if strict_headings else []
+        _version_drop_sections(wikitext, sections)
+        if strict_headings or not sections
+        else []
     )
     planned += [
         (heading, [(version, body)]) for heading, version, body in version_sections
     ]
 
     tables = []
+    header_bound_names = set()
     for table_name, variants in planned:
         for variant_name, variant_body in variants:
             variant_body, pools = included_tables.take_exclusive_tertiary(
                 variant_body, included_templates, page_title
             )
-            if variant_name:
+            header_versions = _drop_head_versions(variant_body)
+            header_version = next(iter(header_versions)) if len(header_versions) == 1 else None
+            if not strict_headings and header_version in npc_ids_by_table:
+                npc_ids = npc_ids_by_table[header_version]
+                header_bound_names.add(table_name)
+            elif variant_name:
                 npc_ids = npc_ids_for_drop_variant(
                     wikitext, variant_name, fallback_npc_ids
                 )
@@ -2360,6 +2379,8 @@ def parse_all_drop_tables(
                     npc_ids_for_drop_variant(wikitext, table.table_name, [])
                 )
         for table in tables:
+            if table.table_name in header_bound_names:
+                continue
             if re.search(
                 r"\blevels?\s+\d", table.table_name, re.I
             ) or not npc_ids_for_drop_variant(wikitext, table.table_name, []):

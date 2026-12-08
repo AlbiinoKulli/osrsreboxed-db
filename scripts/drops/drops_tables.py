@@ -1260,6 +1260,7 @@ def build_table_json(spec: DropTableSpec) -> Dict:
             _without_nulls(
                 {
                     "shared_table": access.table_key,
+                    "always": True if access.numerator == access.denominator else None,
                     "weight": access.numerator,
                     "out_of": access.denominator,
                     "rarity": _rarity(access.numerator, access.denominator),

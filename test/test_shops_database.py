@@ -675,6 +675,32 @@ def test_death_sells_escape_crystals_from_his_shop_option():
     ]
 
 
+def test_farmer_bea_trades_her_hunting_gear_after_the_birds_and_the_wasps():
+    """Bea's Hunting Gear (revision 243, The Birds and the Wasps): Farmer Bea's
+    post-quest NPC 3218 opens it with op3 "Trade". The quest-time NPCs 3216 and
+    3217 have no Trade option, so only a revision 243 NPC dump resolves it."""
+    with open(config.DOCS_PATH / "shops-items-by-shop.json", encoding="utf-8") as f:
+        shops = json.load(f)
+    bea = shops["Bea's Hunting Gear"]
+    assert [item["id"] for item in bea["items"]] == [
+        10012,
+        10025,
+        10150,
+        10006,
+        10008,
+        10029,
+        596,
+        10031,
+        34631,
+        12740,
+        12742,
+        12744,
+    ]
+    assert [(o["npc_ids"], o["option"], o["option_slot"]) for o in bea["owners"]] == [
+        ([3218], "Trade", 3)
+    ]
+
+
 def test_renamed_shortswords_stay_in_their_shops():
     """Revision 242 renamed the swords to shortswords ("Bronze sword" is
     "Bronze shortsword", 1277). The Wiki's store lines use the new names, so

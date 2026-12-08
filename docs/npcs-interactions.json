@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated": "2026-11-09",
+    "generated": "2026-12-08",
     "source": "OSRS cache NPC definitions",
     "description": "NPC click options, keyed by NPC ID. Option keys are the cache's 1-based menu slot (op1..op5); the lowest numbered option present is the default left-click action.",
-    "npc_count": 10692,
-    "npcs_in_dump": 16858,
+    "npc_count": 10772,
+    "npcs_in_dump": 17004,
     "option_slot_counts": {
-      "1": 6818,
-      "2": 4256,
-      "3": 2641,
-      "4": 1021,
-      "5": 639
+      "1": 6840,
+      "2": 4313,
+      "3": 2644,
+      "4": 1023,
+      "5": 642
     }
   },
   "npcs": {
@@ -8290,14 +8290,6 @@
       "cache_name": "eyeglo_fluffie_evil_6",
       "options": {
         "2": "Attack"
-      }
-    },
-    "1259": {
-      "npc_id": 1259,
-      "name": "Odd Old Man",
-      "cache_name": "rag_odd_old_man",
-      "options": {
-        "1": "Talk-to"
       }
     },
     "1260": {
@@ -21302,6 +21294,48 @@
       "options": {
         "1": "Talk-to",
         "3": "Trade"
+      }
+    },
+    "3217": {
+      "npc_id": 3217,
+      "name": "Farmer Bea",
+      "cache_name": "baw_bea",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "3218": {
+      "npc_id": 3218,
+      "name": "Farmer Bea",
+      "cache_name": "baw_bea_3ops",
+      "options": {
+        "1": "Talk-to",
+        "3": "Trade",
+        "4": "Swap-darts"
+      }
+    },
+    "3220": {
+      "npc_id": 3220,
+      "name": "Bee dealer",
+      "cache_name": "baw_bee_dealer",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "3226": {
+      "npc_id": 3226,
+      "name": "Swarm of wasps",
+      "cache_name": "baw_wasp_swarm",
+      "options": {
+        "1": "Catch"
+      }
+    },
+    "3227": {
+      "npc_id": 3227,
+      "name": "Swarm of wasps (furious)",
+      "cache_name": "baw_wasp_swarm_furious",
+      "options": {
+        "1": "Spray"
       }
     },
     "3231": {
@@ -35418,6 +35452,14 @@
       "options": {
         "1": "Talk-to",
         "3": "Exchange"
+      }
+    },
+    "5523": {
+      "npc_id": 5523,
+      "name": "Swarm of killer wasps",
+      "cache_name": "baw_killer_wasp_swarm",
+      "options": {
+        "1": "Catch"
       }
     },
     "5524": {
@@ -52027,14 +52069,6 @@
         "1": "Talk-to"
       }
     },
-    "8596": {
-      "npc_id": 8596,
-      "name": "Keith",
-      "cache_name": "kebos_farmer_1",
-      "options": {
-        "1": "Talk-to"
-      }
-    },
     "8598": {
       "npc_id": 8598,
       "name": "<col=00ffff>Ornate combat dummy</col>",
@@ -52303,6 +52337,14 @@
       "options": {
         "1": "Talk-to",
         "3": "Join Castle Wars"
+      }
+    },
+    "8665": {
+      "npc_id": 8665,
+      "name": "Swarm of killer wasps (furious)",
+      "cache_name": "baw_killer_wasp_swarm_furious",
+      "options": {
+        "1": "Spray"
       }
     },
     "8667": {
@@ -89890,84 +89932,44 @@
         "4": "Emote"
       }
     },
-    "16778": {
-      "npc_id": 16778,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_child_visible01",
+    "16773": {
+      "npc_id": 16773,
+      "name": "Fremennik warrior",
+      "cache_name": "graveyard_warband_boarding_npc",
       "options": {
-        "1": "Spook"
+        "1": "Talk-to"
       }
     },
-    "16779": {
-      "npc_id": 16779,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_child_visible02",
+    "16784": {
+      "npc_id": 16784,
+      "name": "Brundt the Chieftain",
+      "cache_name": "graveyard_brundt_echo",
       "options": {
-        "1": "Spook"
+        "1": "Talk-to"
       }
     },
-    "16780": {
-      "npc_id": 16780,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_child_visible03",
+    "16785": {
+      "npc_id": 16785,
+      "name": "Olaf Hradson",
+      "cache_name": "graveyard_olaf_echo",
       "options": {
-        "1": "Spook"
+        "1": "Talk-to"
       }
     },
-    "16781": {
-      "npc_id": 16781,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_child_visible04",
+    "16786": {
+      "npc_id": 16786,
+      "name": "Volf Olafson",
+      "cache_name": "graveyard_volf_echo",
       "options": {
-        "1": "Spook"
+        "1": "Talk-to"
       }
     },
-    "16782": {
-      "npc_id": 16782,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_child_visible05",
+    "16787": {
+      "npc_id": 16787,
+      "name": "R\u00e6un",
+      "cache_name": "graveyard_raeun_echo",
       "options": {
-        "1": "Spook"
-      }
-    },
-    "16794": {
-      "npc_id": 16794,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_adult_visible",
-      "options": {
-        "1": "Spook"
-      }
-    },
-    "16795": {
-      "npc_id": 16795,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_adult_visible_02",
-      "options": {
-        "1": "Spook"
-      }
-    },
-    "16796": {
-      "npc_id": 16796,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_adult_visible_03",
-      "options": {
-        "1": "Spook"
-      }
-    },
-    "16797": {
-      "npc_id": 16797,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_adult_visible_04",
-      "options": {
-        "1": "Spook"
-      }
-    },
-    "16798": {
-      "npc_id": 16798,
-      "name": "Trick or treater",
-      "cache_name": "hw26_trickortreater_adult_visible_05",
-      "options": {
-        "1": "Spook"
+        "1": "Free"
       }
     },
     "16804": {
@@ -90231,6 +90233,651 @@
       "cache_name": "wotw_forester",
       "options": {
         "1": "Talk-to"
+      }
+    },
+    "16879": {
+      "npc_id": 16879,
+      "name": "Honey Buzzard",
+      "cache_name": "baw_honey_buzzard",
+      "options": {
+        "5": "hidden"
+      }
+    },
+    "16881": {
+      "npc_id": 16881,
+      "name": "Black Honey Buzzard",
+      "cache_name": "baw_black_honey_buzzard",
+      "options": {
+        "5": "hidden"
+      }
+    },
+    "16882": {
+      "npc_id": 16882,
+      "name": "Juvenile Snail",
+      "cache_name": "snailquest_snail",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16883": {
+      "npc_id": 16883,
+      "name": "Leech",
+      "cache_name": "snailquest_leech",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16884": {
+      "npc_id": 16884,
+      "name": "SnelmLover500",
+      "cache_name": "snailquest_snelmlover",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16885": {
+      "npc_id": 16885,
+      "name": "SnelmLover500",
+      "cache_name": "snailquest_snelmlover_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16886": {
+      "npc_id": 16886,
+      "name": "Keith",
+      "cache_name": "kebos_farmer_1_vis",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16888": {
+      "npc_id": 16888,
+      "name": "Dishop Dennis",
+      "cache_name": "anl_dishop_dennis",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16889": {
+      "npc_id": 16889,
+      "name": "Sir Loin",
+      "cache_name": "anl_sir_loin",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16890": {
+      "npc_id": 16890,
+      "name": "Fermenter of chaos",
+      "cache_name": "anl_fermenter_of_chaos",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16891": {
+      "npc_id": 16891,
+      "name": "Goblin meat tenderiser",
+      "cache_name": "anl_goblin_meat_tenderiser",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16892": {
+      "npc_id": 16892,
+      "name": "Gardener of Armadyl",
+      "cache_name": "anl_gardener_of_armadyl",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16893": {
+      "npc_id": 16893,
+      "name": "Bandit cactus cultivator",
+      "cache_name": "anl_bandit_cactus_cultivator",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16895": {
+      "npc_id": 16895,
+      "name": "Odd Old Man",
+      "cache_name": "rag_odd_old_man_vis",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16896": {
+      "npc_id": 16896,
+      "name": "Odd Old Man",
+      "cache_name": "rag_odd_old_man_nosack_vis",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16897": {
+      "npc_id": 16897,
+      "name": "Death",
+      "cache_name": "rag3_death",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16898": {
+      "npc_id": 16898,
+      "name": "Romeo",
+      "cache_name": "rag3_romeo",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16899": {
+      "npc_id": 16899,
+      "name": "Gielinor Guide",
+      "cache_name": "rag3_newbie_basics_instructor",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16900": {
+      "npc_id": 16900,
+      "name": "Survival Expert",
+      "cache_name": "rag3_newbie_survival_instructor",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16901": {
+      "npc_id": 16901,
+      "name": "Fishing spot",
+      "cache_name": "rag3_newbiefishing",
+      "options": {
+        "1": "Catch"
+      }
+    },
+    "16902": {
+      "npc_id": 16902,
+      "name": "King Roald",
+      "cache_name": "rag3_king_roald",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16903": {
+      "npc_id": 16903,
+      "name": "Lost Soul",
+      "cache_name": "rag3_ghost",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16904": {
+      "npc_id": 16904,
+      "name": "Archmage Sedridor",
+      "cache_name": "rag3_head_wizard",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16905": {
+      "npc_id": 16905,
+      "name": "Archmage Sedridor",
+      "cache_name": "rag3_head_wizard_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16906": {
+      "npc_id": 16906,
+      "name": "Wizard Traiborn",
+      "cache_name": "rag3_traiborn",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16907": {
+      "npc_id": 16907,
+      "name": "Wizard Traiborn",
+      "cache_name": "rag3_traiborn_camdozaal",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16908": {
+      "npc_id": 16908,
+      "name": "Tolna",
+      "cache_name": "rag3_tolna_child",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16909": {
+      "npc_id": 16909,
+      "name": "Tolna",
+      "cache_name": "rag3_tolna1",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16910": {
+      "npc_id": 16910,
+      "name": "Tolna",
+      "cache_name": "rag3_tolna2",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16911": {
+      "npc_id": 16911,
+      "name": "Tolna",
+      "cache_name": "rag3_tolna3",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16912": {
+      "npc_id": 16912,
+      "name": "Skeletal Horror",
+      "cache_name": "rag3_skeletal_horror",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16914": {
+      "npc_id": 16914,
+      "name": "Horrifying Creature",
+      "cache_name": "rag3_stalker",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16917": {
+      "npc_id": 16917,
+      "name": "Shade",
+      "cache_name": "rag3_shade",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16919": {
+      "npc_id": 16919,
+      "name": "Ancient Banshee",
+      "cache_name": "rag3_banshee",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16921": {
+      "npc_id": 16921,
+      "name": "Ghost",
+      "cache_name": "rag3_hidden_ghost_vis",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16922": {
+      "npc_id": 16922,
+      "name": "<col=00ffff>Shadow Rift</col>",
+      "cache_name": "rag3_horror_rift",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16923": {
+      "npc_id": 16923,
+      "name": "Skeletal Hand",
+      "cache_name": "rag3_crawling_hand",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16932": {
+      "npc_id": 16932,
+      "name": "Skeleton captain",
+      "cache_name": "graveyard_echo_guard_captain_1_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16933": {
+      "npc_id": 16933,
+      "name": "Skeleton captain",
+      "cache_name": "graveyard_echo_guard_captain_2_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16934": {
+      "npc_id": 16934,
+      "name": "Skeleton captain",
+      "cache_name": "graveyard_echo_guard_captain_3_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16935": {
+      "npc_id": 16935,
+      "name": "Skeleton captain",
+      "cache_name": "graveyard_echo_guard_captain_4_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16936": {
+      "npc_id": 16936,
+      "name": "Skeleton captain",
+      "cache_name": "graveyard_echo_guard_captain_5_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16937": {
+      "npc_id": 16937,
+      "name": "Skeleton captain",
+      "cache_name": "graveyard_echo_guard_captain_6_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16938": {
+      "npc_id": 16938,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_echo_guard_minions_1_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16939": {
+      "npc_id": 16939,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_echo_guard_minions_2_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16940": {
+      "npc_id": 16940,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_echo_guard_minions_3_combat",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16943": {
+      "npc_id": 16943,
+      "name": "Fremennik warrior",
+      "cache_name": "graveyard_warband_boarding_npc_post",
+      "options": {
+        "1": "Talk-to"
+      }
+    },
+    "16944": {
+      "npc_id": 16944,
+      "name": "R\u00e6un",
+      "cache_name": "raeun",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16951": {
+      "npc_id": 16951,
+      "name": "Fremennik warrior",
+      "cache_name": "raeun_fremennik_sailor_1_free_me",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16952": {
+      "npc_id": 16952,
+      "name": "Fremennik warrior",
+      "cache_name": "raeun_fremennik_sailor_2_free_me",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16953": {
+      "npc_id": 16953,
+      "name": "Fremennik warrior",
+      "cache_name": "raeun_fremennik_sailor_3_free_me",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16957": {
+      "npc_id": 16957,
+      "name": "Soul chains",
+      "cache_name": "raeun_fremennik_sailor_1_chains_to_attack",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16958": {
+      "npc_id": 16958,
+      "name": "Soul chains",
+      "cache_name": "raeun_fremennik_sailor_2_chains_to_attack",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16959": {
+      "npc_id": 16959,
+      "name": "Soul chains",
+      "cache_name": "raeun_fremennik_sailor_3_chains_to_attack",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16971": {
+      "npc_id": 16971,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_fremennik_captains_minions_1",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16972": {
+      "npc_id": 16972,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_fremennik_captains_minions_2",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16973": {
+      "npc_id": 16973,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_fremennik_captains_minions_3",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16974": {
+      "npc_id": 16974,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_fremennik_captains_minions_4",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16975": {
+      "npc_id": 16975,
+      "name": "Skeleton Fremennik",
+      "cache_name": "graveyard_fremennik_captains_minions_volf",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16983": {
+      "npc_id": 16983,
+      "name": "Volf Olafson",
+      "cache_name": "olaf_volf_2op",
+      "options": {
+        "1": "Talk-to",
+        "3": "Exchange-all"
+      }
+    },
+    "16984": {
+      "npc_id": 16984,
+      "name": "Combo Cameron",
+      "cache_name": "pvptut_whip_maul_combo_spec",
+      "options": {
+        "1": "hidden"
+      }
+    },
+    "16985": {
+      "npc_id": 16985,
+      "name": "Kevin",
+      "cache_name": "pvptut_sa_npc_partner_extra",
+      "options": {
+        "1": "Start-practice",
+        "2": "Attack",
+        "3": "Toggle prayers",
+        "4": "Toggle movement",
+        "5": "Stop-practice"
+      }
+    },
+    "16986": {
+      "npc_id": 16986,
+      "name": "Larry",
+      "cache_name": "pvptut_sa_npc_partner_8",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16987": {
+      "npc_id": 16987,
+      "name": "Joe",
+      "cache_name": "pvptut_sa_npc_partner_9",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16988": {
+      "npc_id": 16988,
+      "name": "TankTester",
+      "cache_name": "pvptut_veng_npc_partner_1",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16989": {
+      "npc_id": 16989,
+      "name": "DharokFan",
+      "cache_name": "pvptut_veng_npc_partner_2",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16990": {
+      "npc_id": 16990,
+      "name": "2Fast4U",
+      "cache_name": "pvptut_veng_npc_partner_3",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16991": {
+      "npc_id": 16991,
+      "name": "2Fast4U",
+      "cache_name": "pvptut_veng_npc_partner_4",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16992": {
+      "npc_id": 16992,
+      "name": "2Fast4U",
+      "cache_name": "pvptut_veng_npc_partner_5",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16993": {
+      "npc_id": 16993,
+      "name": "UrSpadeIsMine",
+      "cache_name": "pvptut_veng_npc_partner_6",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16994": {
+      "npc_id": 16994,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_magic",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16995": {
+      "npc_id": 16995,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_ranged",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16996": {
+      "npc_id": 16996,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_melee",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16997": {
+      "npc_id": 16997,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_special",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16998": {
+      "npc_id": 16998,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_more_magic_than_melee",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "16999": {
+      "npc_id": 16999,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_more_melee_than_magic",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "17000": {
+      "npc_id": 17000,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_more_ranged_than_melee",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "17001": {
+      "npc_id": 17001,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_more_melee_than_ranged",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "17002": {
+      "npc_id": 17002,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_more_ranged_than_magic",
+      "options": {
+        "2": "Attack"
+      }
+    },
+    "17003": {
+      "npc_id": 17003,
+      "name": "Kasper",
+      "cache_name": "pvptut_vengeance_extended_npc_more_magic_than_ranged",
+      "options": {
+        "2": "Attack"
       }
     }
   }

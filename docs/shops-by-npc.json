@@ -2428,6 +2428,17 @@
             }
         ]
     },
+    "3218": {
+        "name": "Farmer Bea",
+        "shops": [
+            {
+                "shop_name": "Bea's Hunting Gear",
+                "option": "Trade",
+                "option_slot": 3,
+                "option_source": "click"
+            }
+        ]
+    },
     "3224": {
         "name": "Feoras",
         "shops": [

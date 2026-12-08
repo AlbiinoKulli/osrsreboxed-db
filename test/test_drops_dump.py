@@ -1757,3 +1757,58 @@ def test_rounding_must_not_turn_a_probable_drop_into_a_guarantee():
         with pytest.raises(ValueError, match="exact fraction"):
             drops_wikitext.parse_main_rarity(rarity)
     assert drops_wikitext.parse_main_rarity("100/103") == (100, 103)
+
+
+def test_gorak_level_two_tables_use_each_comma_separated_drop_version():
+    """The prose-only Drops section is followed by two level-two table sections."""
+    import json
+    from pathlib import Path
+
+    source = json.loads(
+        (
+            Path(__file__).parents[1] / "data/monsters/monsters-wiki-page-text.json"
+        ).read_text(encoding="utf-8")
+    )["Gorak"]
+    assert drops_wikitext.parse_npc_ids_by_drop_table(source) == {
+        "Gems": [1834, 3141],
+        "Full": [1834, 3141],
+    }
+    tables = [
+        table for table in drops_wikitext.parse_all_drop_tables(source) if table.npc_ids
+    ]
+    assert {table.drop_variant for table in tables} == {"Gems", "Full"}
+    for table in tables:
+        assert table.npc_ids == [1834, 3141]
+        names = {drop.name for drop in table.drops}
+        assert {"Big bones", "Clue scroll (hard)", "Long bone", "Curved bone"} <= names
+        assert ("Rune chainbody" in names) == (table.drop_variant == "Full")
+
+    gems = next(table for table in tables if table.drop_variant == "Gems")
+    assert any(
+        access.table_key == "gem" and access.numerator == access.denominator == 1
+        for access in gems.subtable_accesses
+    )
+
+    exported = drops_tables.build_table_json(drops_tables.build_table_spec("Gorak", gems, ITEMS))
+    assert next(row for row in exported["entries"] if row.get("shared_table") == "gem")["always"] is True
+
+
+def test_nechryarch_uniform_headers_bind_tables_despite_descriptive_headings():
+    """Normal/Greater tables share the superior NPC; its heading is not a version name."""
+    import json
+    from pathlib import Path
+
+    source = json.loads((Path(__file__).parents[1] / "data/monsters/monsters-wiki-page-text.json").read_text())["Nechryarch"]
+    tables = drops_wikitext.parse_all_drop_tables(source)
+    assert any(7411 in table.npc_ids and "Iorwerth" in table.table_name for table in tables)
+    assert any(7411 in table.npc_ids and "greater" in table.table_name.lower() for table in tables)
+
+
+def test_possessed_pickaxe_headers_bind_monster_ids_not_the_take_only_scenery_npc():
+    import json
+    from pathlib import Path
+
+    source = json.loads((Path(__file__).parents[1] / "data/monsters/monsters-wiki-page-text.json").read_text())["Possessed pickaxe"]
+    ids = {npc_id for table in drops_wikitext.parse_all_drop_tables(source) for npc_id in table.npc_ids}
+    assert ids == {3612, 6469, 7268}
+    assert 3613 not in ids  # Separate Infobox NPC: an Iron pickaxe with Take, not a monster.

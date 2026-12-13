@@ -939,3 +939,34 @@ def test_myreque_curpile_quiz_is_three_random_questions_and_refusal_is_a_menu_op
     # The refusal branch keeps its own lines and the punch note.
     refusal = menu["options"][1]["steps"]
     assert [step.get("text") for step in refusal if step["type"] == "line"][-1].startswith("You do if")
+
+
+def test_continue_before_a_more_options_page_goes_on_after_the_menu():
+    # Transcript:A Shell of a Friend: the first name "continue"s and the later names are "above";
+    # the "More options..." page is no reply, so the continuation is what follows the menu.
+    value = record(
+        "A quest",
+        """==Naming==
+* '''Player:''' I wonder what would fit you best...
+* {{tselect|Pick a name for the snail.}}
+* {{topt|Sprout.}}
+** '''Player:''' How about [snail name]?
+** {{tact|continue}}
+* {{topt|Sunny.}}
+** {{tact|above}}
+* {{topt|More options...}}
+** {{topt|Sasha.}}
+*** {{tact|above}}
+** {{topt|Previous options...}}
+*** {{tact|previous}}
+* '''Player:''' I'll be quick!
+* {{tact|end}}
+""",
+    )
+    enrich_records({}, {"A quest": value}, {}, update.clean)
+    steps = value.get("steps") or value["variants"]["naming"]
+    menu = next(node for node in steps if node.get("type") == "choice")
+    sprout = menu["options"][0]
+    assert sprout["text"] == "Sprout."
+    assert not any(node.get("type") == "choice" for node in follow(value, sprout["steps"]))
+    assert steps[steps.index(menu) + 1]["player"] == "I'll be quick!"

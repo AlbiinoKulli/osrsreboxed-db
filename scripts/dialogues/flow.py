@@ -844,7 +844,10 @@ def resolve_navigation(record, anchors=None):
                         ),
                         None,
                     )
-                    if next_menu is not None:
+                    # An option that is only a further page of this menu ("More options...",
+                    # A Shell of a Friend's snail names) is no reply with a follow-up: the
+                    # option ending "continue" goes on after the menu, not into that page.
+                    if next_menu is not None and next_menu > 0:
                         target = body[next_menu:]
                         break
         if target:

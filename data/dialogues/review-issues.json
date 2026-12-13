@@ -34375,26 +34375,6 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 71,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: Let's talk about my quest."
-    },
-    {
-      "line": 72,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Tomas Lawry: Very well. How goes things?"
-    },
-    {
-      "line": 73,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: I'm still working on it."
-    },
-    {
-      "line": 74,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Tomas Lawry: Well come back to me once you have the Queen of Thieves."
-    },
-    {
       "line": 77,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
@@ -46801,11 +46781,6 @@
       "line": 172,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 179,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: {{Overhead|Brassica bless these crops to grow in your name!}}"
     },
     {
       "line": 212,
@@ -59636,11 +59611,6 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 1278,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: AM NOT!"
-    },
-    {
       "line": 1638,
       "reason": "Unrecognised markup retained",
       "raw": "''(Talking to 'Sticky' Sanders, 'Lecherous' Lee, 'Eagle-eye' Shultz, Jack Sails, Murky Pat, Jenny Blade, First mate 'Davey-boy', Tommy 2-times, 'Picarron' Pete, 'Beedy-eye' Jones, 'Betty' B.Boppin, 'Beefy' Burns:)''"
@@ -61242,23 +61212,8 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 414,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Look! There she is!}}"
-    },
-    {
       "line": 423,
       "reason": "Transcript missing"
-    },
-    {
-      "line": 430,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Outlaw: {{Overhead|A human helping a goblin? You're a disgrace!}}"
-    },
-    {
-      "line": 431,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Outlaw: {{Overhead|H.A.M. will get rid of people like you!}}"
     },
     {
       "line": 433,
@@ -61270,39 +61225,14 @@
       "reason": "Transcript missing"
     },
     {
-      "line": 437,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Stupid human. You meant to do far away hits.}}"
-    },
-    {
       "line": 494,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
     },
     {
-      "line": 515,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Look! That him!}}"
-    },
-    {
-      "line": 532,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Outlaw: {{Overhead|My faith protects me!}}"
-    },
-    {
-      "line": 533,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Ha! Stupid thief pray to stop stabs, but he can't stop magic as well!}}"
-    },
-    {
       "line": 535,
       "reason": "Unrecognised markup retained",
       "raw": "'''Mudfoot''': {{Overhead|Stupid human. You meant to use fancy magic.}}"
-    },
-    {
-      "line": 537,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Stupid human. You meant to use fancy magic. Let me do close up hits.}}"
     },
     {
       "line": 575,
@@ -63862,16 +63792,6 @@
   ],
   "Transcript:Rag and Bone Man III": [
     {
-      "line": 84,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: {{Overhead|You know what... I'm done with this! I'm going to go give that old man a piece of my mind!}}"
-    },
-    {
-      "line": 89,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: {{Overhead|I'm done with these bones! Time to give that old man a piece of my mind!}}"
-    },
-    {
       "line": 97,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|below}}"
@@ -63880,36 +63800,6 @@
       "line": 155,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continue}}"
-    },
-    {
-      "line": 251,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald: {{Overhead|Clear off!}}"
-    },
-    {
-      "line": 253,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald: {{Overhead|This is a disgrace!}}"
-    },
-    {
-      "line": 255,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald: {{Overhead|Deal with this!}}"
-    },
-    {
-      "line": 353,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Wizard Traiborn: {{Overhead|Really now? Another thingummywut?}}"
-    },
-    {
-      "line": 355,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Wizard Traiborn: {{Overhead|Look at all the thingummywuts down here!}}"
-    },
-    {
-      "line": 357,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Wizard Traiborn: {{Overhead|Looks like those thingummywuts have been at it again!}}"
     },
     {
       "line": 510,
@@ -73082,71 +72972,6 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 170,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|We should head to the north east, if we want to make it to Weissmere.}}"
-    },
-    {
-      "line": 173,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|I wonder if dad will come home once we find this treasure...}}"
-    },
-    {
-      "line": 175,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Full speed ahead! Ulfric's treasure awaits us!}}"
-    },
-    {
-      "line": 177,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|I hope these ships are packed with treasure!}}"
-    },
-    {
-      "line": 179,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|You are going the wrong way, Weissmere is to the north east.}}"
-    },
-    {
-      "line": 183,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Just let me off here... I'm going to dive to find the treasure...}}"
-    },
-    {
-      "line": 185,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|A golden axe! Just beneath the water... Can you see it?}}"
-    },
-    {
-      "line": 187,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Over there... Just put the boat onto the rocks...}}"
-    },
-    {
-      "line": 191,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Don't worry about docking... Just leave the boat here...}}"
-    },
-    {
-      "line": 193,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|What do you think caused all of the ships to wreck?}}"
-    },
-    {
-      "line": 229,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Maybe you're hiding something...}}"
-    },
-    {
-      "line": 231,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Oh, what's that?}}"
-    },
-    {
-      "line": 233,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Any treasure over here?}}"
-    },
-    {
       "line": 311,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
@@ -73155,11 +72980,6 @@
       "line": 321,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 326,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|No, this can't be it...}}"
     },
     {
       "line": 465,
@@ -77318,21 +77138,6 @@
       "line": 75,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continue}}"
-    },
-    {
-      "line": 82,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Assassin 1: {{overhead|Now!}}"
-    },
-    {
-      "line": 83,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Assassin 2: {{overhead|I'm on it!}}"
-    },
-    {
-      "line": 84,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Assassin 2: {{overhead|Nothing personal, adventurer!}}"
     },
     {
       "line": 94,

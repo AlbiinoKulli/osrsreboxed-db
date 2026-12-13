@@ -169626,8 +169626,8 @@
               "text": "Yes.",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "2Soek5"
+                  "player": "Brassica bless these crops to grow in your name!",
+                  "presentation": "overhead"
                 },
                 {
                   "type": "message",
@@ -933818,8 +933818,7 @@
           ]
         },
         {
-          "type": "unavailable",
-          "id": "MffKum"
+          "player": "AM NOT!"
         },
         {
           "type": "line",
@@ -1027289,8 +1027288,16 @@
       ],
       "approaching-the-mage-outlaw": [
         {
-          "type": "unavailable",
-          "id": "zJTyaf"
+          "type": "line",
+          "speaker": "Mudfoot",
+          "text": "Look! There she is!",
+          "presentation": "overhead",
+          "speaker_ids": [
+            16829,
+            16830,
+            16831,
+            16832
+          ]
         }
       ],
       "approaching-the-mage-outlaw-talking-to-mudfoot-near-the-mage-outlaw": [
@@ -1027335,12 +1027342,34 @@
       ],
       "approaching-the-mage-outlaw-confronting-the-maging-outlaw": [
         {
-          "type": "unavailable",
-          "id": "85U1Tf"
+          "type": "line",
+          "speaker": "Outlaw",
+          "text": "A human helping a goblin? You're a disgrace!",
+          "presentation": "overhead",
+          "speaker_ids": [
+            16835,
+            16836,
+            16837,
+            16839,
+            16840,
+            16842,
+            16843
+          ]
         },
         {
-          "type": "unavailable",
-          "id": "agm5hY"
+          "type": "line",
+          "speaker": "Outlaw",
+          "text": "H.A.M. will get rid of people like you!",
+          "presentation": "overhead",
+          "speaker_ids": [
+            16835,
+            16836,
+            16837,
+            16839,
+            16840,
+            16842,
+            16843
+          ]
         },
         {
           "type": "condition",
@@ -1027369,8 +1027398,16 @@
           "text": "If the player is using melee:",
           "steps": [
             {
-              "type": "unavailable",
-              "id": "alpBOs"
+              "type": "line",
+              "speaker": "Mudfoot",
+              "text": "Stupid human. You meant to do far away hits.",
+              "presentation": "overhead",
+              "speaker_ids": [
+                16829,
+                16830,
+                16831,
+                16832
+              ]
             }
           ],
           "id": "qqo0_U"
@@ -1027765,8 +1027802,16 @@
       ],
       "confronting-the-armoured-outlaw": [
         {
-          "type": "unavailable",
-          "id": "_aOLE_"
+          "type": "line",
+          "speaker": "Mudfoot",
+          "text": "Look! That him!",
+          "presentation": "overhead",
+          "speaker_ids": [
+            16829,
+            16830,
+            16831,
+            16832
+          ]
         }
       ],
       "confronting-the-armoured-outlaw-talking-to-mudfoot-near-the-armoured-outlaw": [
@@ -1027811,12 +1027856,31 @@
       ],
       "confronting-the-armoured-outlaw-during-the-battle": [
         {
-          "type": "unavailable",
-          "id": "g-5a08"
+          "type": "line",
+          "speaker": "Outlaw",
+          "text": "My faith protects me!",
+          "presentation": "overhead",
+          "speaker_ids": [
+            16835,
+            16836,
+            16837,
+            16839,
+            16840,
+            16842,
+            16843
+          ]
         },
         {
-          "type": "unavailable",
-          "id": "ul_vxC"
+          "type": "line",
+          "speaker": "Mudfoot",
+          "text": "Ha! Stupid thief pray to stop stabs, but he can't stop magic as well!",
+          "presentation": "overhead",
+          "speaker_ids": [
+            16829,
+            16830,
+            16831,
+            16832
+          ]
         },
         {
           "type": "condition",
@@ -1027834,8 +1027898,16 @@
           "text": "If the player is using melee:",
           "steps": [
             {
-              "type": "unavailable",
-              "id": "FcQ-16"
+              "type": "line",
+              "speaker": "Mudfoot",
+              "text": "Stupid human. You meant to use fancy magic. Let me do close up hits.",
+              "presentation": "overhead",
+              "speaker_ids": [
+                16829,
+                16830,
+                16831,
+                16832
+              ]
             }
           ],
           "id": "IxjVNR"
@@ -1156886,8 +1156958,8 @@
       ],
       "starting-off-after-collecting-2-bones": [
         {
-          "type": "unavailable",
-          "id": "RGsV-P"
+          "player": "You know what... I'm done with this! I'm going to go give that old man a piece of my mind!",
+          "presentation": "overhead"
         },
         {
           "player": "You know what... I'm done with this! I'm going to go give that old man a piece of my mind!"
@@ -1156895,8 +1156967,8 @@
       ],
       "starting-off-with-each-additional-bone-drop-received": [
         {
-          "type": "unavailable",
-          "id": "s06v61"
+          "player": "I'm done with these bones! Time to give that old man a piece of my mind!",
+          "presentation": "overhead"
         },
         {
           "player": "I'm done with these bones! Time to give that old man a piece of my mind!"
@@ -1157689,8 +1157761,19 @@
               "text": "Dialogue 1:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "TzE0E-"
+                  "type": "line",
+                  "speaker": "King Roald",
+                  "text": "Clear off!",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    1399,
+                    4163,
+                    5215,
+                    8042,
+                    11019,
+                    12621,
+                    16902
+                  ]
                 }
               ]
             },
@@ -1157698,8 +1157781,19 @@
               "text": "Dialogue 2:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "id3_9K"
+                  "type": "line",
+                  "speaker": "King Roald",
+                  "text": "This is a disgrace!",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    1399,
+                    4163,
+                    5215,
+                    8042,
+                    11019,
+                    12621,
+                    16902
+                  ]
                 }
               ]
             },
@@ -1157707,8 +1157801,19 @@
               "text": "Dialogue 3:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "_Qbx2J"
+                  "type": "line",
+                  "speaker": "King Roald",
+                  "text": "Deal with this!",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    1399,
+                    4163,
+                    5215,
+                    8042,
+                    11019,
+                    12621,
+                    16902
+                  ]
                 }
               ]
             }
@@ -1158190,8 +1158295,14 @@
               "text": "Dialogue 1:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "IpgKya"
+                  "type": "line",
+                  "speaker": "Wizard Traiborn",
+                  "text": "Really now? Another thingummywut?",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    5081,
+                    16906
+                  ]
                 }
               ]
             },
@@ -1158199,8 +1158310,14 @@
               "text": "Dialogue 2:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "8vIS4k"
+                  "type": "line",
+                  "speaker": "Wizard Traiborn",
+                  "text": "Look at all the thingummywuts down here!",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    5081,
+                    16906
+                  ]
                 }
               ]
             },
@@ -1158208,8 +1158325,14 @@
               "text": "Dialogue 3:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "pBEpLf"
+                  "type": "line",
+                  "speaker": "Wizard Traiborn",
+                  "text": "Looks like those thingummywuts have been at it again!",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    5081,
+                    16906
+                  ]
                 }
               ]
             }
@@ -1584907,8 +1585030,14 @@
           "id": "WCY189"
         },
         {
-          "type": "unavailable",
-          "id": "uNSAx7"
+          "type": "line",
+          "speaker": "Volf Olafson",
+          "text": "We should head to the north east, if we want to make it to Weissmere.",
+          "presentation": "overhead",
+          "speaker_ids": [
+            4489,
+            16983
+          ]
         },
         {
           "type": "random",
@@ -1584917,8 +1585046,14 @@
               "text": "Dialogue 1:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "LwTP1q"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "I wonder if dad will come home once we find this treasure...",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             },
@@ -1584926,8 +1585061,14 @@
               "text": "Dialogue 2:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "l88iNC"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "Full speed ahead! Ulfric's treasure awaits us!",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             },
@@ -1584935,8 +1585076,14 @@
               "text": "Dialogue 3:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "JCR5Q9"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "I hope these ships are packed with treasure!",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             }
@@ -1584947,8 +1585094,14 @@
           "text": "When sailing in the wrong direction:",
           "steps": [
             {
-              "type": "unavailable",
-              "id": "p2a-PV"
+              "type": "line",
+              "speaker": "Volf Olafson",
+              "text": "You are going the wrong way, Weissmere is to the north east.",
+              "presentation": "overhead",
+              "speaker_ids": [
+                4489,
+                16983
+              ]
             }
           ],
           "id": "B5odhx"
@@ -1584964,8 +1585117,14 @@
                   "text": "Dialogue 1:",
                   "steps": [
                     {
-                      "type": "unavailable",
-                      "id": "fCblwR"
+                      "type": "line",
+                      "speaker": "Volf Olafson",
+                      "text": "Just let me off here... I'm going to dive to find the treasure...",
+                      "presentation": "overhead",
+                      "speaker_ids": [
+                        4489,
+                        16983
+                      ]
                     }
                   ]
                 },
@@ -1584973,8 +1585132,14 @@
                   "text": "Dialogue 2:",
                   "steps": [
                     {
-                      "type": "unavailable",
-                      "id": "slgR6E"
+                      "type": "line",
+                      "speaker": "Volf Olafson",
+                      "text": "A golden axe! Just beneath the water... Can you see it?",
+                      "presentation": "overhead",
+                      "speaker_ids": [
+                        4489,
+                        16983
+                      ]
                     }
                   ]
                 },
@@ -1584982,8 +1585147,14 @@
                   "text": "Dialogue 3:",
                   "steps": [
                     {
-                      "type": "unavailable",
-                      "id": "DFj0zi"
+                      "type": "line",
+                      "speaker": "Volf Olafson",
+                      "text": "Over there... Just put the boat onto the rocks...",
+                      "presentation": "overhead",
+                      "speaker_ids": [
+                        4489,
+                        16983
+                      ]
                     }
                   ]
                 }
@@ -1585004,8 +1585175,14 @@
               "text": "Dialogue 1:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "NYfEi7"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "Don't worry about docking... Just leave the boat here...",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             },
@@ -1585013,8 +1585190,14 @@
               "text": "Dialogue 2:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "2kHtOa"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "What do you think caused all of the ships to wreck?",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             }
@@ -1585179,8 +1585362,14 @@
               "text": "Dialogue 1:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "baxULk"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "Maybe you're hiding something...",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             },
@@ -1585188,8 +1585377,14 @@
               "text": "Dialogue 2:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "Q3k1LI"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "Oh, what's that?",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             },
@@ -1585197,8 +1585392,14 @@
               "text": "Dialogue 3:",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "YyeH6b"
+                  "type": "line",
+                  "speaker": "Volf Olafson",
+                  "text": "Any treasure over here?",
+                  "presentation": "overhead",
+                  "speaker_ids": [
+                    4489,
+                    16983
+                  ]
                 }
               ]
             }
@@ -1585588,8 +1585789,14 @@
           "player": "Stay behind me and try not to get hurt."
         },
         {
-          "type": "unavailable",
-          "id": "Tp6NUP"
+          "type": "line",
+          "speaker": "Volf Olafson",
+          "text": "No, this can't be it...",
+          "presentation": "overhead",
+          "speaker_ids": [
+            4489,
+            16983
+          ]
         }
       ],
       "back-in-rellekka": [
@@ -1675790,20 +1675997,16 @@
               "text": "Let's talk about my quest.",
               "steps": [
                 {
-                  "type": "unavailable",
-                  "id": "YNnJ4I"
+                  "player": "Let's talk about my quest."
                 },
                 {
-                  "type": "unavailable",
-                  "id": "Q7A5gE"
+                  "npc": "Very well. How goes things?"
                 },
                 {
-                  "type": "unavailable",
-                  "id": "rW2PPp"
+                  "player": "I'm still working on it."
                 },
                 {
-                  "type": "unavailable",
-                  "id": "iYn9YG"
+                  "npc": "Well come back to me once you have the Queen of Thieves."
                 }
               ]
             },
@@ -1760412,16 +1760615,22 @@
       ],
       "the-crux-eqal-assassin-special-attack": [
         {
-          "type": "unavailable",
-          "id": "Jbe8xB"
+          "type": "line",
+          "speaker": "Assassin 1",
+          "text": "Now!",
+          "presentation": "overhead"
         },
         {
-          "type": "unavailable",
-          "id": "gQ99JW"
+          "type": "line",
+          "speaker": "Assassin 2",
+          "text": "I'm on it!",
+          "presentation": "overhead"
         },
         {
-          "type": "unavailable",
-          "id": "82u8i9"
+          "type": "line",
+          "speaker": "Assassin 2",
+          "text": "Nothing personal, adventurer!",
+          "presentation": "overhead"
         }
       ],
       "the-crux-eqal-talking-to-thaerisk-after-killing-the-assassins": [

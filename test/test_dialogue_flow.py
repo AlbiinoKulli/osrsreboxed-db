@@ -970,3 +970,22 @@ def test_continue_before_a_more_options_page_goes_on_after_the_menu():
     assert sprout["text"] == "Sprout."
     assert not any(node.get("type") == "choice" for node in follow(value, sprout["steps"]))
     assert steps[steps.index(menu) + 1]["player"] == "I'll be quick!"
+
+
+def test_an_unclosed_bold_speaker_label_is_still_a_line():
+    # Transcript:A New Leaf, using the Prayer to Brassica: the player's overhead line has no closing '''.
+    value = record(
+        "A quest",
+        """==Prayer==
+* {{tselect|Use the prayer?}}
+* {{topt|Yes.}}
+** '''Player: {{Overhead|Brassica bless these crops to grow in your name!}}
+** {{tbox|Brassica smiles at your prayer.}}
+* {{topt|No.}}
+** {{tact|end}}
+""",
+    )
+    steps = value.get("steps") or value["variants"]["prayer"]
+    yes = steps[0]["options"][0]["steps"]
+    assert yes[0]["player"] == "Brassica bless these crops to grow in your name!"
+    assert yes[1]["type"] == "message"

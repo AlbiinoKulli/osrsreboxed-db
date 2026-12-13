@@ -204,6 +204,10 @@ def parse_step(raw, issues, line):
         node["_anchors"] = anchors
         return node
     speech = re.fullmatch(r"'''(.*?)'''\s*(.*)", raw, re.S)
+    # A label whose bold is opened but never closed is still the speaker: Transcript:A New Leaf's
+    # "'''Player: {{Overhead|Brassica bless these crops...}}" when the Prayer to Brassica is used.
+    if speech is None and raw.count("'''") == 1:
+        speech = re.fullmatch(r"'''([^'\n]+?:)\s*(.*)", raw, re.S)
     speaker = speaker_label(speech[1]) if speech else None
     if speaker is not None:
         text = clean(speech[2])

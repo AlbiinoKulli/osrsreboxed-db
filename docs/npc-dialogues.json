@@ -138668,6 +138668,642 @@
       ]
     }
   },
+  "2026 Christmas event": {
+    "default": "starting-out-speaking-to-anti-santa",
+    "variants": {
+      "starting-out-interacting-with-a-decoration-box-before-starting-the-event": [
+        {
+          "player": "I should probably leave these boxes alone. Maybe there's someone to talk to about them."
+        }
+      ],
+      "starting-out-speaking-to-anti-santa": [
+        {
+          "type": "condition",
+          "text": "Unknown condition:",
+          "steps": [
+            {
+              "player": "Anti-Santa? What are you doing here?"
+            },
+            {
+              "type": "jump",
+              "reference": "continue",
+              "id": "GZt6yK"
+            }
+          ],
+          "id": "NNOQBq"
+        },
+        {
+          "type": "condition",
+          "text": "Unknown condition:",
+          "steps": [
+            {
+              "type": "unavailable",
+              "id": "GFowHc"
+            },
+            {
+              "type": "jump",
+              "reference": "continue",
+              "id": "f4qhIE"
+            }
+          ],
+          "id": "Sr-4zy"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "It is I! The destroyer of Christmas!"
+        },
+        {
+          "player": "If you're here to ruin Christmas, I'm afraid I will have to stop you."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Ah, don't mind me. It's been awfully quiet at the South Pole so I wanted a change of scenery. I of course love the cold and quiet but..."
+        },
+        {
+          "player": "But?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "But there's not much to do beyond hatch evil schemes. My old friend Death's been very busy with all these 'Hardcore Worlds', whatever that means..."
+        },
+        {
+          "player": "You're feeling a little lonely?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Preposterous! Anti-Santa feeling lonely? Never!"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "It's just... Nice to get about and see others sometimes."
+        },
+        {
+          "player": "Well, I feel like Varrock needs some decorating for the Christmas season. Would you like to help me out? As you're already here."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Well, I suppose I could..."
+        },
+        {
+          "player": "Great! Let's get started then, shall we? There's some boxes of decorations around here I will go and put up! Come on!"
+        }
+      ],
+      "starting-out-speaking-to-anti-santa-again": [
+        {
+          "player": "Let's go put up some decorations!"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I guess I'll go and help with some of the harder to reach decorations."
+        }
+      ],
+      "starting-out-interacting-with-a-decoration-box": [
+        {
+          "type": "message",
+          "text": "You set up the decorations.",
+          "id": "9TJq-A"
+        },
+        {
+          "type": "end"
+        },
+        {
+          "type": "condition",
+          "text": "If all decoration boxes have been interacted with:",
+          "steps": [
+            {
+              "type": "message",
+              "text": "You set up the decorations.",
+              "id": "r_KyMT"
+            },
+            {
+              "player": "I think that's all the decorations. I should return to Anti-Santa to see how he is doing."
+            }
+          ],
+          "id": "qHI1hH"
+        }
+      ],
+      "starting-out-speaking-to-anti-santa-after-interacting-with-at-least-one-decoration-box": [
+        {
+          "player": "How are you getting along with the decorations?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I'm getting some of these high up decorations. I think there's some on the ground for you to set up still."
+        }
+      ],
+      "starting-out-speaking-to-anti-santa-after-interacting-with-all-decoration-boxes": [
+        {
+          "player": "I have put up all the decorations. How are you getting on?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Ah, I've just been helping with some of these high up hard to reach decorations!"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I don't really see the point in putting in so much hard work to put up these decorations just to take them down again in a few weeks."
+        },
+        {
+          "player": "Well, they're fun to look at and they put you in a Christmassy mood!"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "But what's the point!"
+        },
+        {
+          "player": "To spread a little bit of joy to others! The world would be awfully boring if it was the same thing day in day out. Why not add a little cheer to it and encourage people to give gifts and celebrate?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Hmm... I'm not sure I quite understand you mortal humans..."
+        },
+        {
+          "type": "message",
+          "text": "While you are talking, a letter falls from the sky.",
+          "id": "Ml0sHE"
+        },
+        {
+          "player": "Hmm... This seems to be a letter from Santa, I wonder what he could want."
+        }
+      ],
+      "starting-out-reclaiming-the-letter-after-losing-it": [
+        {
+          "player": "Did you see where that letter went? I seem to have misplaced it."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I have it right here. It seemed to magically appear in my sack when you dropped it."
+        }
+      ],
+      "starting-out-reading-the-letter-from-santa": [
+        {
+          "type": "unavailable",
+          "id": "QxqyT4"
+        },
+        {
+          "type": "unavailable",
+          "id": "42xiTn"
+        },
+        {
+          "type": "unavailable",
+          "id": "njbFBw"
+        },
+        {
+          "type": "unavailable",
+          "id": "Yu7e_8"
+        },
+        {
+          "type": "unavailable",
+          "id": "pDYv-a"
+        },
+        {
+          "type": "unavailable",
+          "id": "kWWGU3"
+        },
+        {
+          "type": "unavailable",
+          "id": "Avie1H"
+        },
+        {
+          "type": "unavailable",
+          "id": "MS1-Ed"
+        },
+        {
+          "type": "unavailable",
+          "id": "NVZwAZ"
+        },
+        {
+          "type": "unavailable",
+          "id": "mnkIY7"
+        }
+      ],
+      "starting-out-talking-to-anti-santa-after-reading-the-letter": [
+        {
+          "player": "This letter says something about a box of presents near here with a lock on it. Do you have any ideas for what the answer could be?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Hmm... Well it seems like it's something I wouldn't be able to guess, maybe it is to do with how I am evil and wouldn't understand Santa."
+        }
+      ],
+      "the-box-of-presents-entering-the-incorrect-code": [
+        {
+          "type": "message",
+          "text": "That didn't seem to work.",
+          "id": "p0O9FF"
+        }
+      ],
+      "the-box-of-presents-entering-the-correct-code": [
+        {
+          "type": "message",
+          "text": "You take some presents from the box.",
+          "id": "9YbIQd"
+        }
+      ],
+      "the-box-of-presents-interacting-with-the-box-of-presents-after-already-opening-it": [
+        {
+          "type": "message",
+          "text": "You have taken all of the presents that need handing out from the box.",
+          "id": "VZnZpr"
+        }
+      ],
+      "the-box-of-presents-talking-to-anti-santa-after-opening-the-box": [
+        {
+          "player": "That's a very full sack of presents you've got there."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "It feels quite strange not having my usual sack of coal."
+        },
+        {
+          "player": "Feels a bit jolly, wouldn't you say?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I'm unsure... A very unfamiliar feeling. And I just have to hand out the presents to the people on the tag? At no cost? With no coal? I thought children liked getting coal."
+        },
+        {
+          "player": "Completely for free! A gift to make the world a little bit of a better place."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Hmm... I still don't know about this. I might as well give it a try though."
+        }
+      ],
+      "the-box-of-presents-reading-the-tag-on-the-red-christmas-present": [
+        {
+          "type": "message",
+          "text": "To a boy in the south of Varrock.",
+          "id": "wxX_Np"
+        }
+      ],
+      "the-box-of-presents-reading-the-tag-on-the-yellow-christmas-present": [
+        {
+          "type": "message",
+          "text": "To a girl in the south-west of Varrock.",
+          "id": "gcQzAW"
+        }
+      ],
+      "the-box-of-presents-reading-the-tag-on-the-blue-christmas-present": [
+        {
+          "type": "message",
+          "text": "To a boy in the east of Varrock.",
+          "id": "KGI3Lk"
+        }
+      ],
+      "the-box-of-presents-talking-to-angela-before-delivering-the-presents": [
+        {
+          "type": "line",
+          "speaker": "Angela",
+          "text": "I can't wait for Santa to deliver me presents!",
+          "speaker_ids": [
+            17016,
+            17018
+          ]
+        }
+      ],
+      "the-box-of-presents-talking-to-roland-felix-madeline": [
+        {
+          "type": "condition",
+          "text": "Without a present:",
+          "steps": [
+            {
+              "type": "message",
+              "text": "You don't have a present for [Roland/Felix/Madeline]",
+              "id": "YmSWRy"
+            }
+          ],
+          "id": "7v1QSk"
+        },
+        {
+          "player": "Merry Christmas! Here's your present from Santa!"
+        },
+        {
+          "type": "line",
+          "speaker": "Roland/Felix/Madeline",
+          "text": "Yay! Thank you, Santa!"
+        }
+      ],
+      "the-box-of-presents-after-delivering-all-three-presents": [
+        {
+          "player": "That was the last of the presents from the box. I should see how Anti-Santa is getting on. He should be in one of these houses."
+        }
+      ],
+      "the-box-of-presents-talking-to-roland-again": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "type": "line",
+          "speaker": "Roland",
+          "text": "Santa got me a toy goblin monster for Christmas!",
+          "speaker_ids": [
+            17014
+          ]
+        }
+      ],
+      "the-box-of-presents-talking-to-felix-again": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "type": "line",
+          "speaker": "Felix",
+          "text": "Santa got me a toy dog for Christmas!",
+          "speaker_ids": [
+            17012
+          ]
+        }
+      ],
+      "the-box-of-presents-talking-to-madeline-again": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "type": "line",
+          "speaker": "Madeline",
+          "text": "Santa got me a toy gnome for Christmas!",
+          "speaker_ids": [
+            17013
+          ]
+        }
+      ],
+      "the-box-of-presents-searching-the-box-of-presents-after-delivering-all-the-gifts": [
+        {
+          "type": "message",
+          "text": "You have taken all of the presents that need handing out from the box.",
+          "id": "XYAIWn"
+        }
+      ],
+      "the-box-of-presents-talking-to-angela-after-delivering-the-three-presents": [
+        {
+          "type": "line",
+          "speaker": "Angela",
+          "text": "Moo!",
+          "presentation": "overhead",
+          "speaker_ids": [
+            17016,
+            17018
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "Angela",
+          "text": "Look! Look! Anti-Santa gave me this toy!",
+          "speaker_ids": [
+            17016,
+            17018
+          ]
+        },
+        {
+          "type": "message",
+          "text": "It's a toy cat.",
+          "id": "WNIdVs"
+        },
+        {
+          "type": "message",
+          "text": "Moo",
+          "id": "tS5P_W"
+        },
+        {
+          "type": "line",
+          "speaker": "Angela",
+          "text": "Moo! Hahahaha! Moo!",
+          "speaker_ids": [
+            17016,
+            17018
+          ]
+        },
+        {
+          "player": "Hmm... I think Santa's pixie workers need to work on their quality control."
+        },
+        {
+          "type": "line",
+          "speaker": "Angela",
+          "text": "I love you, Anti-Santa!",
+          "speaker_ids": [
+            17016,
+            17018
+          ]
+        }
+      ],
+      "the-box-of-presents-talking-to-anti-santa-in-angela-s-house-after-delivering-the-three-presents": [
+        {
+          "player": "I've handed out all of my presents. How are you getting on?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I've been having fun with this."
+        },
+        {
+          "player": "That's good to hear."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Oh no..."
+        },
+        {
+          "player": "What's wrong?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I just remembered... I ordered my minions to invade Varrock and destroy Christmas..."
+        },
+        {
+          "player": "Oh, that's not good."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I don't really want that to happen now. I'm having a good time."
+        },
+        {
+          "player": "Well, you're their boss right? You can just ask them to stop."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Ah, right! That's a good idea. We should find the leader and talk to them."
+        },
+        {
+          "type": "action",
+          "text": "An icefiend and a group of ice spiders and frost crabs enter Varrock",
+          "id": "MoLJOn"
+        },
+        {
+          "player": "Anti-Santa sprinted off to the square. I should follow him."
+        }
+      ],
+      "invasion-of-varrock-talking-to-the-icefiend-or-anti-santa-in-the-town-square": [
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "My minions! Cease this at once!"
+        },
+        {
+          "type": "line",
+          "speaker": "Icefiend",
+          "text": "What? But our plan is executing flawlessly! Why would you want us to stop?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "I have had a change of heart and don't want this Christmas to be destroyed."
+        },
+        {
+          "type": "line",
+          "speaker": "Icefiend",
+          "text": "HAH! You must be an imposter! The real Anti-Santa would never say such a thing. You will not trick me."
+        },
+        {
+          "player": "It's true. I have been showing Anti-Santa the magic of Christmas."
+        },
+        {
+          "type": "line",
+          "speaker": "Icefiend",
+          "text": "The Anti-Santa I know hates holidays and would never celebrate them except for celebrating his victory over destroying them. It cannot be that he is celebrating Christmas. You will not convince me."
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Thankfully no boss is complete without a failsafe for stopping his minions. Here, take this magic dust. It will teleport my minions back to the South Pole. We usually use it to make a quick escape back home but in this"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "case we can use it to send my minions home early. It should take them at least a year to make their way back."
+        }
+      ],
+      "invasion-of-varrock-talking-to-anti-santa-again-after-getting-the-magic-dust": [
+        {
+          "player": "I have the magic dust you gave me. Where should I find your minions?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "There's a few of them scattered around Varrock. Sprinkle the dust on them and it'll whisk them away to the South Pole."
+        },
+        {
+          "type": "end"
+        },
+        {
+          "type": "condition",
+          "text": "If the player has lost the magic dust:",
+          "steps": [
+            {
+              "player": "I seem to have misplaced your magic dust."
+            },
+            {
+              "type": "line",
+              "speaker": "Anti-Santa",
+              "text": "Huh, that's probably not the best thing to fall into other people's hands. It's quite dangerous you know. Make sure not to lose any more."
+            }
+          ],
+          "id": "QNNiGJ"
+        }
+      ],
+      "invasion-of-varrock-talking-to-the-spider-minion-crab-minion-or-icefiend": [
+        {
+          "type": "line",
+          "speaker": "Spider Minion/Crab Minion/Icefiend",
+          "text": "Gahaha! I'm gonna destroy Christmas!"
+        }
+      ],
+      "invasion-of-varrock-using-the-magic-dust-on-the-icefiend": [
+        {
+          "type": "line",
+          "speaker": "Icefiend",
+          "text": "Wait! No, no, no, no!"
+        }
+      ],
+      "invasion-of-varrock-using-the-magic-dust-on-the-spider-minion": [
+        {
+          "type": "line",
+          "speaker": "Spider Minion",
+          "text": "No! Don't teleport me away I want to destroy Christmas!"
+        }
+      ],
+      "invasion-of-varrock-using-the-magic-dust-on-the-crab-minion": [
+        {
+          "type": "line",
+          "speaker": "Crab Minion",
+          "text": "Wheeeeeeeee!"
+        }
+      ],
+      "invasion-of-varrock-after-all-three-minions-are-teleported": [
+        {
+          "type": "message",
+          "text": "From the distance you hear shouting.",
+          "id": "-vv5Mu"
+        },
+        {
+          "type": "line",
+          "speaker": "Crab Minion",
+          "text": "Retreat! Retreat! she's using that dust on us! We can't fight back against it! Retreat!"
+        },
+        {
+          "player": "Well it seems like they're all running away now. I should return to Anti-Santa."
+        },
+        {
+          "type": "end"
+        },
+        {
+          "type": "message",
+          "text": "The minions retreat! You should return to Anti-Santa.",
+          "id": "Xc-ZEq"
+        }
+      ],
+      "invasion-of-varrock-talking-to-anti-santa-after-teleporting-all-three-minions": [
+        {
+          "player": "Thank you Anti-Santa! You saved Christmas!"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Did I? I guess I did."
+        },
+        {
+          "player": "Does that make you a regular Santa now then?"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "Hmm... I'm not so sure about that. I think that was enough Christmas cheer for the next few hundred years or so. There's also other holidays that I can ruin! Mwhahahaha!"
+        }
+      ],
+      "invasion-of-varrock-talking-to-anti-santa-after-finishing-the-event": [
+        {
+          "player": "Thank you Anti-Santa for saving Christmas!"
+        },
+        {
+          "type": "line",
+          "speaker": "Anti-Santa",
+          "text": "It still feels quite weird to hear someone say that. Don't expect this from me next year."
+        }
+      ]
+    },
+    "activation": "explicit"
+  },
   "2026 Easter event": {
     "default": null,
     "variants": {
@@ -227984,6 +228620,46 @@
       "dialogue-if-the-player-has-completed-the-2018-halloween-event": [
         {
           "npc": "Uncle Eric says you're great, but he doesn't know what a bad dancer you are."
+        }
+      ]
+    }
+  },
+  "Angela": {
+    "default": "standard-dialogue-before-starting-the-2026-christmas-event",
+    "variants": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        {
+          "npc": "I can't wait for Santa to deliver me presents!"
+        }
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        {
+          "npc": "Look! Look! Anti-Santa gave me this toy!"
+        },
+        {
+          "type": "message",
+          "text": "It's a toy cat.",
+          "id": "YNM1SG"
+        },
+        {
+          "type": "message",
+          "text": "Moo",
+          "id": "oHW7Hy"
+        },
+        {
+          "npc": "Moo! Hahahaha! Moo!"
+        },
+        {
+          "player": "Hmm... I think Santa's pixie workers need to work on their quality control."
+        },
+        {
+          "npc": "I love you, Anti-Santa!"
+        }
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event-overhead-dialogue": [
+        {
+          "npc": "Moo!",
+          "presentation": "overhead"
         }
       ]
     }
@@ -633393,6 +634069,27 @@
       ]
     }
   },
+  "Felix (2026 Christmas event)": {
+    "default": "standard-dialogue-before-starting-the-2026-christmas-event",
+    "variants": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "npc": "I'm so excited for Santa to give me presents for Christmas!"
+        }
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "npc": "Santa got me a toy dog for Christmas!"
+        }
+      ]
+    }
+  },
   "Felkrash": {
     "default": null,
     "variants": {
@@ -946291,6 +946988,27 @@
       ]
     }
   },
+  "Madeline": {
+    "default": "standard-dialogue-before-starting-the-2026-christmas-event",
+    "variants": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "npc": "I'm so excited for Santa to give me presents for Christmas!"
+        }
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "npc": "Santa got me a toy gnome for Christmas!"
+        }
+      ]
+    }
+  },
   "Madison": {
     "steps": [
       {
@@ -950210,6 +950928,335 @@
         {
           "npc": "Ree!",
           "presentation": "overhead"
+        }
+      ]
+    }
+  },
+  "Magic cape": {
+    "default": null,
+    "variants": {
+      "right-click-spellbook-option-with-swaps-available-standard-spellbook": [
+        {
+          "type": "choice",
+          "prompt": "Choose spellbook: ([#]/5 left)",
+          "options": [
+            {
+              "text": "Ancient",
+              "steps": [
+                {
+                  "type": "action",
+                  "text": "The player's spellbook changes to Ancient Magicks.",
+                  "id": "W2C7Gv"
+                },
+                {
+                  "type": "message",
+                  "text": "You have changed your spellbook [#]/5 times today.",
+                  "id": "aPLroa"
+                }
+              ]
+            },
+            {
+              "text": "Lunar",
+              "steps": [
+                {
+                  "type": "action",
+                  "text": "The player's spellbook changes to the Lunar spellbook.",
+                  "id": "PBh4O4"
+                },
+                {
+                  "type": "message",
+                  "text": "You have changed your spellbook [#]/5 times today.",
+                  "id": "X04GWs"
+                }
+              ]
+            },
+            {
+              "text": "Arceuus",
+              "steps": [
+                {
+                  "type": "action",
+                  "text": "The player's spellbook changes to the Arceuus spellbook.",
+                  "id": "ReuDzu"
+                },
+                {
+                  "type": "message",
+                  "text": "You have changed your spellbook [#]/5 times today.",
+                  "id": "SQ6en9"
+                }
+              ]
+            },
+            {
+              "text": "Cancel",
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "right-click-spellbook-option-with-swaps-available-ancient-magicks": [
+        {
+          "type": "choice",
+          "prompt": "Choose spellbook: ([#]/5 left)",
+          "options": [
+            {
+              "text": "Standard",
+              "steps": [
+                {
+                  "type": "action",
+                  "text": "The player's spellbook changes to the standard spellbook.",
+                  "id": "gqdoDH"
+                },
+                {
+                  "type": "message",
+                  "text": "You have changed your spellbook [#]/5 times today.",
+                  "id": "c3acXt"
+                }
+              ]
+            },
+            {
+              "text": "Lunar",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "TqU0ya",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-0e564443938ffade"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Arceuus",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "uH069G",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-3e317ad01d98971b"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Cancel",
+              "steps": [
+                {
+                  "type": "jump",
+                  "reference": "above",
+                  "id": "XL4quP"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "right-click-spellbook-option-with-swaps-available-lunar-spellbook": [
+        {
+          "type": "choice",
+          "prompt": "Choose spellbook: ([#]/5 left)",
+          "options": [
+            {
+              "text": "Standard",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "YAAwgr",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-5136c50ad7fbfb0a"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Ancient",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "jtc1II",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-a49eea50ec5aa22c"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Arceuus",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "jWIXe7",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-3e317ad01d98971b"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Cancel",
+              "steps": [
+                {
+                  "type": "jump",
+                  "reference": "above",
+                  "id": "b5wivG"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "right-click-spellbook-option-with-swaps-available-arceuus-spellbook": [
+        {
+          "type": "choice",
+          "prompt": "Choose spellbook: ([#]/5 left)",
+          "options": [
+            {
+              "text": "Standard",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "AAV8l8",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-5136c50ad7fbfb0a"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Ancient",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "nBIpW3",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-a49eea50ec5aa22c"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Lunar",
+              "steps": [
+                {
+                  "type": "jump",
+                  "id": "nMT8jY",
+                  "steps": [
+                    {
+                      "type": "call",
+                      "branch": "jump-0e564443938ffade"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Cancel",
+              "steps": [
+                {
+                  "type": "jump",
+                  "reference": "above",
+                  "id": "gDofsw"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attempting-to-swap-after-using-all-five-available-swaps": [
+        {
+          "type": "message",
+          "text": "You may only switch spellbooks five times per day. Try again tomorrow.",
+          "id": "WsCObU"
+        }
+      ],
+      "attempting-to-swap-to-the-current-spellbook-via-the-right-click-option": [
+        {
+          "type": "message",
+          "text": "You're already on that spellbook.",
+          "id": "Sg2z39"
+        }
+      ],
+      "attempting-to-swap-to-the-lunar-spellbook-while-under-the-effect-of-spellbook-swap": [
+        {
+          "type": "message",
+          "text": "You'll already have that spellbook when the Spellbook Swap spell wears off.",
+          "id": "MPOVOD"
+        }
+      ],
+      "right-click-check-option": [
+        {
+          "type": "message",
+          "text": "You have changed your spellbook [#]/5 times today.",
+          "id": "M_W7q0"
+        }
+      ]
+    },
+    "branches": {
+      "jump-0e564443938ffade": [
+        {
+          "type": "action",
+          "text": "The player's spellbook changes to the Lunar spellbook.",
+          "id": "PBh4O4"
+        },
+        {
+          "type": "message",
+          "text": "You have changed your spellbook [#]/5 times today.",
+          "id": "X04GWs"
+        }
+      ],
+      "jump-3e317ad01d98971b": [
+        {
+          "type": "action",
+          "text": "The player's spellbook changes to the Arceuus spellbook.",
+          "id": "ReuDzu"
+        },
+        {
+          "type": "message",
+          "text": "You have changed your spellbook [#]/5 times today.",
+          "id": "SQ6en9"
+        }
+      ],
+      "jump-5136c50ad7fbfb0a": [
+        {
+          "type": "action",
+          "text": "The player's spellbook changes to the standard spellbook.",
+          "id": "gqdoDH"
+        },
+        {
+          "type": "message",
+          "text": "You have changed your spellbook [#]/5 times today.",
+          "id": "c3acXt"
+        }
+      ],
+      "jump-a49eea50ec5aa22c": [
+        {
+          "type": "action",
+          "text": "The player's spellbook changes to Ancient Magicks.",
+          "id": "W2C7Gv"
+        },
+        {
+          "type": "message",
+          "text": "You have changed your spellbook [#]/5 times today.",
+          "id": "aPLroa"
         }
       ]
     }
@@ -1221221,6 +1222268,27 @@
       "standard-dialogue": [
         {
           "npc": "Can you leave me alone please? I'm trying to study."
+        }
+      ]
+    }
+  },
+  "Roland": {
+    "default": "standard-dialogue-before-starting-the-2026-christmas-event",
+    "variants": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "npc": "I'm so excited for Santa to give me presents for Christmas!"
+        }
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        {
+          "player": "Merry Christmas!"
+        },
+        {
+          "npc": "Santa got me a toy goblin monster for Christmas!"
         }
       ]
     }

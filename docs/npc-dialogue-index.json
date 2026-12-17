@@ -143366,6 +143366,85 @@
       ]
     }
   ],
+  "17012": [
+    {
+      "page": "Transcript:Felix (2026 Christmas event)",
+      "variants": [
+        "standard-dialogue-before-starting-the-2026-christmas-event",
+        "standard-dialogue-after-completing-the-2026-christmas-event"
+      ]
+    },
+    {
+      "page": "Transcript:2026 Christmas event",
+      "variants": [
+        "the-box-of-presents-talking-to-felix-again"
+      ]
+    }
+  ],
+  "17013": [
+    {
+      "page": "Transcript:Madeline",
+      "variants": [
+        "standard-dialogue-before-starting-the-2026-christmas-event",
+        "standard-dialogue-after-completing-the-2026-christmas-event"
+      ]
+    },
+    {
+      "page": "Transcript:2026 Christmas event",
+      "variants": [
+        "the-box-of-presents-talking-to-madeline-again"
+      ]
+    }
+  ],
+  "17014": [
+    {
+      "page": "Transcript:Roland",
+      "variants": [
+        "standard-dialogue-before-starting-the-2026-christmas-event",
+        "standard-dialogue-after-completing-the-2026-christmas-event"
+      ]
+    },
+    {
+      "page": "Transcript:2026 Christmas event",
+      "variants": [
+        "the-box-of-presents-talking-to-roland-again"
+      ]
+    }
+  ],
+  "17016": [
+    {
+      "page": "Transcript:Angela",
+      "variants": [
+        "standard-dialogue-before-starting-the-2026-christmas-event",
+        "standard-dialogue-after-completing-the-2026-christmas-event",
+        "standard-dialogue-after-completing-the-2026-christmas-event-overhead-dialogue"
+      ]
+    },
+    {
+      "page": "Transcript:2026 Christmas event",
+      "variants": [
+        "the-box-of-presents-talking-to-angela-before-delivering-the-presents",
+        "the-box-of-presents-talking-to-angela-after-delivering-the-three-presents"
+      ]
+    }
+  ],
+  "17018": [
+    {
+      "page": "Transcript:Angela",
+      "variants": [
+        "standard-dialogue-before-starting-the-2026-christmas-event",
+        "standard-dialogue-after-completing-the-2026-christmas-event",
+        "standard-dialogue-after-completing-the-2026-christmas-event-overhead-dialogue"
+      ]
+    },
+    {
+      "page": "Transcript:2026 Christmas event",
+      "variants": [
+        "the-box-of-presents-talking-to-angela-before-delivering-the-presents",
+        "the-box-of-presents-talking-to-angela-after-delivering-the-three-presents"
+      ]
+    }
+  ],
   "19597": [
     {
       "page": "Transcript:Pete Kayer",

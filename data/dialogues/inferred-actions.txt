@@ -13,7 +13,7 @@ a pattern is too tight.
 Template-derived slugs (opens/opens2/receives/gives) are exact and are not
 listed here.
 
-1256 inferred steps, 4637 left as prose.
+1256 inferred steps, 4646 left as prose.
 
 
 INFERRED condition  (233 steps, 95 distinct)
@@ -1430,7 +1430,7 @@ INFERRED teleport  (364 steps, 197 distinct)
         npcs:   Witch's House
 
 
-UNMATCHED  (4637 steps, 2634 distinct) -- still prose, no action key
+UNMATCHED  (4646 steps, 2639 distinct) -- still prose, no action key
 ------------------------------------------------------------------------
   [244] Continues to another one of the random dialogue choices
         npcs:   Gate of War, Oozing barrier, Portal of Death, +1 more
@@ -2002,6 +2002,14 @@ UNMATCHED  (4637 steps, 2634 distinct) -- still prose, no action key
         npcs:   Mac
   [  2] An item from the regular loot table is dropped.
         npcs:   Maggot King
+  [  2] The player's spellbook changes to Ancient Magicks.
+        npcs:   Magic cape
+  [  2] The player's spellbook changes to the Lunar spellbook.
+        npcs:   Magic cape
+  [  2] The player's spellbook changes to the Arceuus spellbook.
+        npcs:   Magic cape
+  [  2] The player's spellbook changes to the standard spellbook.
+        npcs:   Magic cape
   [  2] The player is transformed into a mushroom.
         npcs:   Malignius Mortifer, Swan Song
   [  2] A cutscene of a poor Wise Old Man is shown
@@ -3998,6 +4006,8 @@ UNMATCHED  (4637 steps, 2634 distinct) -- still prose, no action key
         npcs:   2025 Easter event
   [  1] (All previous Halloween event rewards are unlocked if not already unlocked.)
         npcs:   2025 Halloween event
+  [  1] An icefiend and a group of ice spiders and frost crabs enter Varrock
+        npcs:   2026 Christmas event
   [  1] Archibald tips slowly off the wall
         npcs:   2026 Easter event
   [  1] The trick or treater runs away in fear.

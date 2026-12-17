@@ -1445,6 +1445,13 @@
       "raw": "{{tact|continues}}"
     }
   ],
+  "Transcript:Angela": [
+    {
+      "line": 2,
+      "reason": "Incomplete source",
+      "text": "check what she says after the event ends"
+    }
+  ],
   "Transcript:Anleif": [
     {
       "line": 23,
@@ -12042,6 +12049,13 @@
       "raw": "{{Hatnote|All of the messages are sent twice. This is not reflected below for convenience.}}"
     }
   ],
+  "Transcript:Felix (2026 Christmas event)": [
+    {
+      "line": 2,
+      "reason": "Incomplete source",
+      "text": "check what he says after the event ends"
+    }
+  ],
   "Transcript:Felkrash": [
     {
       "line": 2,
@@ -21914,6 +21928,13 @@
       "reason": "Transcript missing"
     }
   ],
+  "Transcript:Madeline": [
+    {
+      "line": 2,
+      "reason": "Incomplete source",
+      "text": "check what she says after the event ends"
+    }
+  ],
   "Transcript:Mag": [
     {
       "line": 14,
@@ -21958,6 +21979,63 @@
       "line": 68,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
+    }
+  ],
+  "Transcript:Magic cape": [
+    {
+      "line": 24,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 26,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 28,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 33,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 35,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 37,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 39,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 44,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 46,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 48,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
+    },
+    {
+      "line": 50,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|above}}"
     }
   ],
   "Transcript:Magnus Gram": [
@@ -28719,6 +28797,13 @@
       "line": 23,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continues}}"
+    }
+  ],
+  "Transcript:Roland": [
+    {
+      "line": 2,
+      "reason": "Incomplete source",
+      "text": "check what he says after the event ends"
     }
   ],
   "Transcript:Rolayne Twickit (hard)": [
@@ -45233,6 +45318,73 @@
       "line": 403,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
+    }
+  ],
+  "Transcript:2026 Christmas event": [
+    {
+      "line": 12,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continue}}"
+    },
+    {
+      "line": 14,
+      "reason": "Unrecognised markup retained",
+      "raw": "'''Player''': Is that Anti-Santa? I've only heard of you in stories!"
+    },
+    {
+      "line": 15,
+      "reason": "Unresolved dialogue reference",
+      "raw": "{{tact|continue}}"
+    },
+    {
+      "line": 66,
+      "reason": "Unrecognised markup retained",
+      "raw": "<pre>"
+    },
+    {
+      "line": 67,
+      "reason": "Unrecognised markup retained",
+      "raw": "I see that you are trying to help Anti-Santa learn what"
+    },
+    {
+      "line": 68,
+      "reason": "Unrecognised markup retained",
+      "raw": "Christmas is about, thank you. I am very busy delivering"
+    },
+    {
+      "line": 69,
+      "reason": "Unrecognised markup retained",
+      "raw": "presents around Gielinor. I would greatly appreciate your help"
+    },
+    {
+      "line": 70,
+      "reason": "Unrecognised markup retained",
+      "raw": "with delivering the presents to the children around Varrock. I"
+    },
+    {
+      "line": 71,
+      "reason": "Unrecognised markup retained",
+      "raw": "hope this can help Anti-Santa understand the meaning of"
+    },
+    {
+      "line": 72,
+      "reason": "Unrecognised markup retained",
+      "raw": "Christmas. You can find the crate of presents to the east of"
+    },
+    {
+      "line": 73,
+      "reason": "Unrecognised markup retained",
+      "raw": "Varrock Square, near a fountain. It is magically sealed to"
+    },
+    {
+      "line": 74,
+      "reason": "Unrecognised markup retained",
+      "raw": "prevent any mischievous Anti-Santas from interfering with it."
+    },
+    {
+      "line": 75,
+      "reason": "Unrecognised markup retained",
+      "raw": "</pre>"
     }
   ],
   "Transcript:2026 Easter event": [

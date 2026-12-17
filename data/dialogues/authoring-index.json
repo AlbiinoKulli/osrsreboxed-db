@@ -2709,6 +2709,29 @@
       ]
     }
   },
+  "Transcript:Angela": {
+    "source": {
+      "page": "Transcript:Angela",
+      "revision": 15436149
+    },
+    "participants": [],
+    "npc_ids": [
+      17016,
+      17018
+    ],
+    "sections": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        "Standard dialogue before starting the 2026 Christmas event"
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        "Standard dialogue after completing the 2026 Christmas event"
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event-overhead-dialogue": [
+        "Standard dialogue after completing the 2026 Christmas event",
+        "Overhead dialogue"
+      ]
+    }
+  },
   "Transcript:Angelo": {
     "source": {
       "page": "Transcript:Angelo",
@@ -22700,6 +22723,24 @@
       ]
     }
   },
+  "Transcript:Felix (2026 Christmas event)": {
+    "source": {
+      "page": "Transcript:Felix (2026 Christmas event)",
+      "revision": 15436140
+    },
+    "participants": [],
+    "npc_ids": [
+      17012
+    ],
+    "sections": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        "Standard dialogue before starting the 2026 Christmas event"
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        "Standard dialogue after completing the 2026 Christmas event"
+      ]
+    }
+  },
   "Transcript:Felkrash": {
     "source": {
       "page": "Transcript:Felkrash",
@@ -41512,6 +41553,24 @@
       ]
     }
   },
+  "Transcript:Madeline": {
+    "source": {
+      "page": "Transcript:Madeline",
+      "revision": 15436138
+    },
+    "participants": [],
+    "npc_ids": [
+      17013
+    ],
+    "sections": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        "Standard dialogue before starting the 2026 Christmas event"
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        "Standard dialogue after completing the 2026 Christmas event"
+      ]
+    }
+  },
   "Transcript:Madison": {
     "source": {
       "page": "Transcript:Madison",
@@ -41725,6 +41784,44 @@
       "overhead-dialogue-battling-another-pet-in-the-arena-in-the-menagerie": [
         "Overhead dialogue",
         "Battling another pet in the arena in the Menagerie"
+      ]
+    }
+  },
+  "Transcript:Magic cape": {
+    "source": {
+      "page": "Transcript:Magic cape",
+      "revision": 15422880
+    },
+    "participants": [],
+    "npc_ids": [],
+    "sections": {
+      "right-click-spellbook-option-with-swaps-available-standard-spellbook": [
+        "Right-click 'Spellbook' option with swaps available",
+        "Standard spellbook"
+      ],
+      "right-click-spellbook-option-with-swaps-available-ancient-magicks": [
+        "Right-click 'Spellbook' option with swaps available",
+        "Ancient Magicks"
+      ],
+      "right-click-spellbook-option-with-swaps-available-lunar-spellbook": [
+        "Right-click 'Spellbook' option with swaps available",
+        "Lunar spellbook"
+      ],
+      "right-click-spellbook-option-with-swaps-available-arceuus-spellbook": [
+        "Right-click 'Spellbook' option with swaps available",
+        "Arceuus spellbook"
+      ],
+      "attempting-to-swap-after-using-all-five-available-swaps": [
+        "Attempting to swap after using all five available swaps"
+      ],
+      "attempting-to-swap-to-the-current-spellbook-via-the-right-click-option": [
+        "Attempting to swap to the current spellbook via the right-click option"
+      ],
+      "attempting-to-swap-to-the-lunar-spellbook-while-under-the-effect-of-spellbook-swap": [
+        "Attempting to swap to the Lunar spellbook while under the effect of Spellbook Swap"
+      ],
+      "right-click-check-option": [
+        "Right-click 'Check' option"
       ]
     }
   },
@@ -54951,6 +55048,24 @@
       ],
       "standard-dialogue": [
         "Standard dialogue"
+      ]
+    }
+  },
+  "Transcript:Roland": {
+    "source": {
+      "page": "Transcript:Roland",
+      "revision": 15436142
+    },
+    "participants": [],
+    "npc_ids": [
+      17014
+    ],
+    "sections": {
+      "standard-dialogue-before-starting-the-2026-christmas-event": [
+        "Standard dialogue before starting the 2026 Christmas event"
+      ],
+      "standard-dialogue-after-completing-the-2026-christmas-event": [
+        "Standard dialogue after completing the 2026 Christmas event"
       ]
     }
   },
@@ -83848,6 +83963,160 @@
       "the-spook-a-thon-contest-trying-to-take-a-spooky-chair-before-or-after-the-event": [
         "The Spook-a-thon Contest",
         "Trying to take a spooky chair before or after the event"
+      ]
+    }
+  },
+  "Transcript:2026 Christmas event": {
+    "source": {
+      "page": "Transcript:2026 Christmas event",
+      "revision": 15435827
+    },
+    "participants": [
+      "Angela",
+      "Anti-Santa",
+      "Crab Minion",
+      "Felix (2026 Christmas event)",
+      "Icefiend (2026 Christmas event)",
+      "Madeline",
+      "Roland",
+      "Spider Minion"
+    ],
+    "sections": {
+      "starting-out-interacting-with-a-decoration-box-before-starting-the-event": [
+        "Starting out",
+        "Interacting with a decoration box before starting the event"
+      ],
+      "starting-out-speaking-to-anti-santa": [
+        "Starting out",
+        "Speaking to Anti-Santa"
+      ],
+      "starting-out-speaking-to-anti-santa-again": [
+        "Starting out",
+        "Speaking to Anti-Santa again"
+      ],
+      "starting-out-interacting-with-a-decoration-box": [
+        "Starting out",
+        "Interacting with a decoration box"
+      ],
+      "starting-out-speaking-to-anti-santa-after-interacting-with-at-least-one-decoration-box": [
+        "Starting out",
+        "Speaking to Anti-Santa after interacting with at least one decoration box"
+      ],
+      "starting-out-speaking-to-anti-santa-after-interacting-with-all-decoration-boxes": [
+        "Starting out",
+        "Speaking to Anti-Santa after interacting with all decoration boxes"
+      ],
+      "starting-out-reclaiming-the-letter-after-losing-it": [
+        "Starting out",
+        "Reclaiming the letter after losing it"
+      ],
+      "starting-out-reading-the-letter-from-santa": [
+        "Starting out",
+        "Reading the letter from Santa"
+      ],
+      "starting-out-talking-to-anti-santa-after-reading-the-letter": [
+        "Starting out",
+        "Talking to Anti-Santa after reading the letter"
+      ],
+      "the-box-of-presents-entering-the-incorrect-code": [
+        "The box of presents",
+        "Entering the incorrect code"
+      ],
+      "the-box-of-presents-entering-the-correct-code": [
+        "The box of presents",
+        "Entering the correct code"
+      ],
+      "the-box-of-presents-interacting-with-the-box-of-presents-after-already-opening-it": [
+        "The box of presents",
+        "Interacting with the box of presents after already opening it"
+      ],
+      "the-box-of-presents-talking-to-anti-santa-after-opening-the-box": [
+        "The box of presents",
+        "Talking to Anti-Santa after opening the box"
+      ],
+      "the-box-of-presents-reading-the-tag-on-the-red-christmas-present": [
+        "The box of presents",
+        "Reading the tag on the red christmas present"
+      ],
+      "the-box-of-presents-reading-the-tag-on-the-yellow-christmas-present": [
+        "The box of presents",
+        "Reading the tag on the yellow christmas present"
+      ],
+      "the-box-of-presents-reading-the-tag-on-the-blue-christmas-present": [
+        "The box of presents",
+        "Reading the tag on the blue christmas present"
+      ],
+      "the-box-of-presents-talking-to-angela-before-delivering-the-presents": [
+        "The box of presents",
+        "Talking to Angela before delivering the presents"
+      ],
+      "the-box-of-presents-talking-to-roland-felix-madeline": [
+        "The box of presents",
+        "Talking to Roland, Felix, Madeline"
+      ],
+      "the-box-of-presents-after-delivering-all-three-presents": [
+        "The box of presents",
+        "After delivering all three presents"
+      ],
+      "the-box-of-presents-talking-to-roland-again": [
+        "The box of presents",
+        "Talking to Roland again"
+      ],
+      "the-box-of-presents-talking-to-felix-again": [
+        "The box of presents",
+        "Talking to Felix again"
+      ],
+      "the-box-of-presents-talking-to-madeline-again": [
+        "The box of presents",
+        "Talking to Madeline again"
+      ],
+      "the-box-of-presents-searching-the-box-of-presents-after-delivering-all-the-gifts": [
+        "The box of presents",
+        "Searching the box of presents after delivering all the gifts"
+      ],
+      "the-box-of-presents-talking-to-angela-after-delivering-the-three-presents": [
+        "The box of presents",
+        "Talking to Angela after delivering the three presents"
+      ],
+      "the-box-of-presents-talking-to-anti-santa-in-angela-s-house-after-delivering-the-three-presents": [
+        "The box of presents",
+        "Talking to Anti-Santa in Angela's house after delivering the three presents"
+      ],
+      "invasion-of-varrock-talking-to-the-icefiend-or-anti-santa-in-the-town-square": [
+        "Invasion of Varrock",
+        "Talking to the Icefiend or Anti-Santa in the town square"
+      ],
+      "invasion-of-varrock-talking-to-anti-santa-again-after-getting-the-magic-dust": [
+        "Invasion of Varrock",
+        "Talking to Anti-Santa again after getting the magic dust"
+      ],
+      "invasion-of-varrock-talking-to-the-spider-minion-crab-minion-or-icefiend": [
+        "Invasion of Varrock",
+        "Talking to the Spider Minion, Crab Minion, or Icefiend"
+      ],
+      "invasion-of-varrock-using-the-magic-dust-on-the-icefiend": [
+        "Invasion of Varrock",
+        "Using the magic dust on the Icefiend"
+      ],
+      "invasion-of-varrock-using-the-magic-dust-on-the-spider-minion": [
+        "Invasion of Varrock",
+        "Using the magic dust on the Spider Minion"
+      ],
+      "invasion-of-varrock-using-the-magic-dust-on-the-crab-minion": [
+        "Invasion of Varrock",
+        "Using the magic dust on the Crab Minion"
+      ],
+      "invasion-of-varrock-after-all-three-minions-are-teleported": [
+        "Invasion of Varrock",
+        "After all three minions are teleported"
+      ],
+      "invasion-of-varrock-talking-to-anti-santa-after-teleporting-all-three-minions": [
+        "Invasion of Varrock",
+        "Talking to Anti-Santa after teleporting all three minions"
+      ],
+      "invasion-of-varrock-talking-to-anti-santa-after-finishing-the-event": [
+        "Invasion of Varrock",
+        "Talking to Anti-Santa after finishing the event"
       ]
     }
   },

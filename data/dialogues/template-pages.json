@@ -1203,5 +1203,13 @@
     "revision": 15312984,
     "wikitext": "{{navbox\n|title = [[Vale Totems (miniquest)]]\n|name = Vale Totems (miniquest)\n|gtitle1 = NPCs\n|gtype1 = subgroup\n|group1 = {{navbox\n  |group1 =\n   * {{chatl|Ranulph}}\n   * {{chatl|Isadora}}\n   * [[Ent (Vale Totems)|Ent]]\n  |subgroup = yes\n  |gtitle2 = Spirits\n  |group2 = \n   * [[Eagle spirit|Eagle]]\n   * [[Snake spirit|Snake]]\n   * [[Jaguar spirit|Jaguar]]\n   * [[Buffalo spirit|Buffalo]]\n   * [[Scorpion spirit|Scorpion]]\n  }}\n|gtitle2 = Scenery\n|group2 = \n * {{plink|Totem site|pic=Vale totem site icon}}\n * [[Offerings|Offering site]]\n|gtitle3 = Reward\n|group3 =\n * {{plink|Sacraments of Ent Folk}}\n|gtitle4 = Related\n|group4 =\n * [[Vale Totems|Vale Totems (minigame)]]\n * {{QGLink|Vale Totems (miniquest)}}\n * [[Transcript:Vale Totems (miniquest)|Transcript]]\n * [[Transcript:Vale Totems (miniquest)/Journal|Journal Transcript]]\n}}{{Ctg|Vale Totems (miniquest)}}<noinclude>[[Category:Quest navboxes]]</noinclude>",
     "categories": []
+  },
+  "Template:2026 Christmas event": {
+    "revision": 15436136,
+    "wikitext": "{{Navbox\n|name = 2026 Christmas event\n|title = [[2026 Christmas event]]\n|gtitle1 = NPCs\n|group1 = \n * {{chatl|Anti-Santa}}\n * {{chatl|Felix (2026 Christmas event)|txt=Felix}}\n * {{chatl|Roland}}\n * {{chatl|Madeline}}\n * {{chatl|Angela}}\n|gtitle2 = Items\n|group2 =\n * {{plink|Yellow christmas present}}\n * {{plink|Blue christmas present}}\n * {{plink|Red christmas present}}\n * {{plink|Letter from santa}}\n|gtitle3 = Scenery\n|group3 =\n * [[Decoration box]]\n * [[Box of Presents]]\n|gtitle4 = Rewards\n|gtype4 = subgroup\n|group4 = \n   {{Navbox\n   |subgroup = yes\n   |group1 =\n    * {{plink|Wrapping paper|pic=Wrapping paper (green and red)}}\n   |gtitle2 = [[Pyjamas outfit]]\n   |group2 = \n    * {{plink|Pyjama top}}\n    * {{plink|Pyjama bottoms}}\n   }}\n|gtitle5 = Related\n|group5 = \n * {{TS|2026 Christmas event|Transcript}}\n * [[Festive chocchip crunchies]]\n}}{{Ctg|2026 Christmas event}}<noinclude>[[Category:Event navboxes]]</noinclude>",
+    "categories": [
+      "Category:Event navboxes",
+      "Category:Navbox templates"
+    ]
   }
 }

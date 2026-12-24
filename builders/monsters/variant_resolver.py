@@ -279,7 +279,8 @@ def resolve(
        one, use it. If it leaves several, keep the one on the page named after the NPC.
        With no stats match, use the one on the page named after the NPC if there is exactly one.
     3. No variant lists the id: use the page named after the NPC, and only a variant whose
-       stats match the cache, and only if that is unique.
+       stats match the cache, and only if that is unique. With no stats match, the version
+       with the cache's combat level, when the page has versions of other levels too.
     """
     occurrences = index.get(npc_id, [])
     if len(occurrences) == 1:
@@ -343,4 +344,11 @@ def resolve(
         return None, f"{origin}; several variants match the cache stats"
     if occurrences and len(named) == 1:
         return named[0], f"{origin}; no stats match, page name matches"
+    if not occurrences and game_stats[0] is not None:
+        # The page's other numbers are off, but its versions differ by combat level (the
+        # Skeleton captains: level 113 Ranged, level 128 Melee): the level still tells them apart.
+        level = [variant for variant in pool if variant.stats[0] == game_stats[0]]
+        others = len(level) < len(pool)
+        if level and others and all(variant.stats == level[0].stats for variant in level):
+            return level[0], f"{origin}; only the combat level matches"
     return None, f"{origin}; no variant matches the cache stats"

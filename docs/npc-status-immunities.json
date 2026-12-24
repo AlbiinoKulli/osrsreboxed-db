@@ -23682,6 +23682,180 @@
       "immune_poison": false,
       "immune_venom": false,
       "freeze_resistance": 0
+    },
+    "16883": {
+      "name": "Leech",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16885": {
+      "name": "SnelmLover500",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16889": {
+      "name": "Sir Loin",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16890": {
+      "name": "Fermenter of chaos",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16891": {
+      "name": "Goblin meat tenderiser",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16892": {
+      "name": "Gardener of Armadyl",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16893": {
+      "name": "Bandit cactus cultivator",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16909": {
+      "name": "Tolna",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16910": {
+      "name": "Tolna",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16911": {
+      "name": "Tolna",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16912": {
+      "name": "Skeletal Horror",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16917": {
+      "name": "Shade",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16919": {
+      "name": "Ancient Banshee",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16923": {
+      "name": "Skeletal Hand",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16932": {
+      "name": "Skeleton captain",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16933": {
+      "name": "Skeleton captain",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16934": {
+      "name": "Skeleton captain",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16935": {
+      "name": "Skeleton captain",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16936": {
+      "name": "Skeleton captain",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16937": {
+      "name": "Skeleton captain",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16944": {
+      "name": "R\u00e6un",
+      "immune_poison": true,
+      "immune_venom": true,
+      "freeze_resistance": 100
+    },
+    "16951": {
+      "name": "Fremennik warrior",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16952": {
+      "name": "Fremennik warrior",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16953": {
+      "name": "Fremennik warrior",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16971": {
+      "name": "Skeleton Fremennik",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16972": {
+      "name": "Skeleton Fremennik",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16973": {
+      "name": "Skeleton Fremennik",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16974": {
+      "name": "Skeleton Fremennik",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
+    },
+    "16975": {
+      "name": "Skeleton Fremennik",
+      "immune_poison": false,
+      "immune_venom": false,
+      "freeze_resistance": 0
     }
   }
 }

@@ -334,3 +334,26 @@ def test_committed_output_keeps_normal_stats_for_the_cox_forms():
 def test_committed_output_gives_each_emissary_variant_its_own_version():
     assert _committed(14408)["wiki_url"].endswith("/Emissary_Archer#2")
     assert _committed(13737)["wiki_url"].endswith("/Emissary_Acolyte#6")
+
+
+def test_unlisted_id_takes_the_version_with_its_combat_level():
+    page = (
+        "{{Infobox Monster\n|version1 = Ranged\n|combat = 113\n|def = 50\n|id = 1\n}}\n"
+        "{{Infobox Monster\n|version1 = Melee\n|version2 = Melee (Shield)\n|combat = 128\n"
+        "|def = 50\n|id1 = 2\n|id2 = 3\n}}"
+    )
+    stats = (128.0, 100.0, 135.0, 90.0, 114.0, 1.0, 1.0)
+    variant, reason = vr.resolve(4, "Captain", stats, vr.build_index({"Captain": page}), {"Captain": page})
+    assert variant is not None and variant.stats[0] == 128.0
+    assert reason.endswith("only the combat level matches")
+    # A page whose versions all have that level tells nothing apart.
+    same = page.replace("113", "128")
+    variant, _ = vr.resolve(4, "Captain", stats, vr.build_index({"Captain": same}), {"Captain": same})
+    assert variant is None
+
+
+def test_committed_output_has_the_graveyard_captains_by_level():
+    assert _committed(16932)["max_hit"] == 15
+    assert _committed(16933)["name"] == "Skeleton captain"
+    assert _committed(16935)["max_hit"] == 14
+    assert _committed(16944)["max_hit"] == 23

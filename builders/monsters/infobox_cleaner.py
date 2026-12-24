@@ -314,14 +314,21 @@ def aggressive(value: str) -> bool:
     :param value: Template value extracted from raw wikitext.
     :return value: A cleaned aggressive value as a boolean.
     """
+    raw = (value or "").lower()
     value = clean_wikitext(value)
+    lowered = value.strip().lower()
+    # One that only turns on the player who spoke to or disturbed it is not aggressive.
+    # Checked on the raw value: clean_wikitext drops a parenthetical qualifier.
+    conditional = re.search(r"talked to|spoken to|disturbed", raw) is not None
 
-    if value.lower() in ["true", "yes"]:
-        return True
-    elif value.split(" ")[0].lower in ["true", "yes"]:
-        return True
-    else:
-        return False
+    if lowered in ["true", "yes"]:
+        return not conditional
+    # A qualified "Yes" ("Yes, unless wearing a Bandos-affiliated item", "Yes (without a
+    # greegree), ...") is an aggressive monster with exceptions, which content handles.
+    first_word = re.split(r"[\s,;:(]+", lowered, maxsplit=1)[0] if lowered else ""
+    if first_word in ["true", "yes"]:
+        return not conditional
+    return False
 
 
 def poisonous(value: str) -> bool:

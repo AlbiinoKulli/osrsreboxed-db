@@ -39,3 +39,23 @@ def test_categories_supply_npc_infobox_attributes():
     assert infobox_cleaner.categories_to_attributes(
         ["Category:Demons", "Category:Doom of Mokhaiotl"]
     ) == ["demon"]
+
+
+def test_aggressive_qualified_yes_is_aggressive():
+    # The first word was compared as an unbound method (`.lower` without the call),
+    # so every qualified "Yes" came out passive.
+    assert infobox_cleaner.aggressive("Yes") is True
+    assert infobox_cleaner.aggressive("yes") is True
+    assert infobox_cleaner.aggressive("Yes, unless wearing a Bandos-affiliated item") is True
+    assert infobox_cleaner.aggressive("Yes (without a [[greegree]]), before completing [[Monkey Madness II]]") is True
+    assert infobox_cleaner.aggressive("Yes unless wearing full [[mourner gear]]") is True
+
+
+def test_aggressive_conditional_or_no_is_passive():
+    assert infobox_cleaner.aggressive("No") is False
+    assert infobox_cleaner.aggressive("No (Yes, during specific quest(s))") is False
+    assert infobox_cleaner.aggressive("Yes, when talked to.") is False
+    assert infobox_cleaner.aggressive("Yes, after killing [[Bouncer]] and talked to.") is False
+    assert infobox_cleaner.aggressive("Yes (to the player who disturbed it)") is False
+    assert infobox_cleaner.aggressive("Varies") is False
+    assert infobox_cleaner.aggressive("") is False

@@ -13,7 +13,7 @@
         "slash"
     ],
     "attack_speed": 6,
-    "aggressive": false,
+    "aggressive": true,
     "poisonous": true,
     "venomous": false,
     "immune_poison": false,

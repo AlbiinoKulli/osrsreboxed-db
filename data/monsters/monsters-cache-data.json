@@ -333119,5 +333119,2529 @@
         "overlapTintHSL": 39188,
         "unknown1": false,
         "zbuf": true
+    },
+    "16883": {
+        "id": 16883,
+        "name": "Leech",
+        "size": 1,
+        "models": [
+            4083
+        ],
+        "standingAnimation": 1270,
+        "walkingAnimation": 1269,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 39,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            80,
+            1,
+            20,
+            25,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16885": {
+        "id": 16885,
+        "name": "SnelmLover500",
+        "size": 1,
+        "models": [
+            4099,
+            253,
+            306,
+            164,
+            179,
+            28212,
+            181,
+            490,
+            230
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 50,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            50,
+            35,
+            50,
+            35,
+            -1,
+            10
+        ],
+        "footprintSize": 51
+    },
+    "16889": {
+        "id": 16889,
+        "name": "Sir Loin",
+        "size": 1,
+        "models": [
+            215,
+            306,
+            164,
+            13318,
+            12762,
+            268,
+            4954,
+            199,
+            247
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 52,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2609,
+        "stats": [
+            40,
+            40,
+            40,
+            65,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16890": {
+        "id": 16890,
+        "name": "Fermenter of chaos",
+        "size": 1,
+        "models": [
+            208,
+            246,
+            28515,
+            26619,
+            179,
+            256,
+            286,
+            15106,
+            12770
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 53,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2609,
+        "stats": [
+            45,
+            30,
+            50,
+            60,
+            -1,
+            50
+        ],
+        "footprintSize": 51
+    },
+    "16891": {
+        "id": 16891,
+        "name": "Goblin meat tenderiser",
+        "size": 1,
+        "models": [
+            24439,
+            24442,
+            24452,
+            24461,
+            24476,
+            24490,
+            24505
+        ],
+        "standingAnimation": 6181,
+        "walkingAnimation": 6180,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 50,
+        "widthScale": 121,
+        "heightScale": 121,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2609,
+        "stats": [
+            30,
+            30,
+            65,
+            50,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16892": {
+        "id": 16892,
+        "name": "Gardener of Armadyl",
+        "size": 1,
+        "models": [
+            390,
+            54111,
+            54086,
+            353,
+            54096,
+            361,
+            46751,
+            437,
+            51079
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 64,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2609,
+        "stats": [
+            45,
+            50,
+            45,
+            90,
+            -1,
+            50
+        ],
+        "footprintSize": 51
+    },
+    "16893": {
+        "id": 16893,
+        "name": "Bandit cactus cultivator",
+        "size": 1,
+        "models": [
+            215,
+            28285,
+            248,
+            26619,
+            176,
+            181,
+            323,
+            28515,
+            15106,
+            566,
+            50871
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 57,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2609,
+        "stats": [
+            50,
+            50,
+            50,
+            50,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16903": {
+        "id": 16903,
+        "name": "Lost Soul",
+        "size": 1,
+        "models": [
+            49208
+        ],
+        "standingAnimation": 5538,
+        "walkingAnimation": 5539,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 10,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            16,
+            2,
+            12,
+            5,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16905": {
+        "id": 16905,
+        "name": "Archmage Sedridor",
+        "size": 1,
+        "models": [
+            214,
+            181,
+            250,
+            28515,
+            26619,
+            176,
+            265,
+            202,
+            534,
+            290
+        ],
+        "standingAnimation": 813,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 7,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            -1,
+            2,
+            -1,
+            10,
+            -1,
+            10
+        ],
+        "footprintSize": 51
+    },
+    "16909": {
+        "id": 16909,
+        "name": "Tolna",
+        "size": 3,
+        "models": [
+            14284
+        ],
+        "standingAnimation": 3828,
+        "walkingAnimation": 3828,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 75,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            70,
+            40,
+            70,
+            80,
+            50,
+            -1
+        ],
+        "footprintSize": 153
+    },
+    "16910": {
+        "id": 16910,
+        "name": "Tolna",
+        "size": 3,
+        "models": [
+            14284
+        ],
+        "standingAnimation": 3828,
+        "walkingAnimation": 3828,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 75,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            70,
+            40,
+            70,
+            80,
+            50,
+            -1
+        ],
+        "footprintSize": 153
+    },
+    "16911": {
+        "id": 16911,
+        "name": "Tolna",
+        "size": 3,
+        "models": [
+            14284
+        ],
+        "standingAnimation": 3828,
+        "walkingAnimation": 3828,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 75,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            70,
+            40,
+            70,
+            80,
+            50,
+            -1
+        ],
+        "footprintSize": 153
+    },
+    "16912": {
+        "id": 16912,
+        "name": "Skeletal Horror",
+        "size": 3,
+        "models": [
+            62892
+        ],
+        "standingAnimation": 15199,
+        "walkingAnimation": 15203,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 220,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            120,
+            50,
+            100,
+            300,
+            0,
+            150
+        ],
+        "footprintSize": 153
+    },
+    "16917": {
+        "id": 16917,
+        "name": "Shade",
+        "size": 1,
+        "models": [
+            4140,
+            14167
+        ],
+        "standingAnimation": 1282,
+        "walkingAnimation": 1281,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 102,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            130,
+            60,
+            70,
+            90,
+            -1,
+            60
+        ],
+        "footprintSize": 51
+    },
+    "16919": {
+        "id": 16919,
+        "name": "Ancient Banshee",
+        "size": 2,
+        "models": [
+            62870
+        ],
+        "standingAnimation": 15239,
+        "walkingAnimation": 15240,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 113,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            120,
+            60,
+            90,
+            120,
+            -1,
+            60
+        ],
+        "footprintSize": 102
+    },
+    "16923": {
+        "id": 16923,
+        "name": "Skeletal Hand",
+        "size": 2,
+        "models": [
+            62885
+        ],
+        "standingAnimation": 15246,
+        "walkingAnimation": 15247,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 71,
+        "widthScale": 208,
+        "heightScale": 208,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            250,
+            1,
+            8,
+            15,
+            -1,
+            -1
+        ],
+        "footprintSize": 102
+    },
+    "16932": {
+        "id": 16932,
+        "name": "Skeleton captain",
+        "size": 1,
+        "models": [
+            63062
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5481,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 128,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2616,
+        "stats": [
+            135,
+            90,
+            114,
+            100,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16933": {
+        "id": 16933,
+        "name": "Skeleton captain",
+        "size": 1,
+        "models": [
+            63061
+        ],
+        "standingAnimation": 15264,
+        "walkingAnimation": 5511,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 113,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2616,
+        "stats": [
+            -1,
+            90,
+            -1,
+            100,
+            135,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16934": {
+        "id": 16934,
+        "name": "Skeleton captain",
+        "size": 1,
+        "models": [
+            63063
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 128,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2616,
+        "stats": [
+            135,
+            90,
+            114,
+            100,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16935": {
+        "id": 16935,
+        "name": "Skeleton captain",
+        "size": 1,
+        "models": [
+            63061
+        ],
+        "standingAnimation": 15264,
+        "walkingAnimation": 5511,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 113,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2616,
+        "stats": [
+            -1,
+            90,
+            -1,
+            100,
+            135,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16936": {
+        "id": 16936,
+        "name": "Skeleton captain",
+        "size": 1,
+        "models": [
+            63063
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 128,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2616,
+        "stats": [
+            135,
+            90,
+            114,
+            100,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16937": {
+        "id": 16937,
+        "name": "Skeleton captain",
+        "size": 1,
+        "models": [
+            63062
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5481,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 128,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2616,
+        "stats": [
+            135,
+            90,
+            114,
+            100,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16938": {
+        "id": 16938,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63056,
+            63054,
+            21182,
+            63066,
+            63055,
+            63059,
+            21177
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5481,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 76,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2617,
+        "stats": [
+            80,
+            50,
+            70,
+            60,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16939": {
+        "id": 16939,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63056,
+            63054,
+            63058,
+            63065,
+            21177
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 76,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2617,
+        "stats": [
+            80,
+            50,
+            70,
+            60,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16940": {
+        "id": 16940,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63057,
+            63054,
+            63058,
+            63066,
+            21177,
+            63060
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 76,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2617,
+        "stats": [
+            80,
+            50,
+            70,
+            60,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16944": {
+        "id": 16944,
+        "name": "R\u00e6un",
+        "size": 1,
+        "models": [
+            63048
+        ],
+        "standingAnimation": 15269,
+        "walkingAnimation": 15270,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 376,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            130,
+            265,
+            200,
+            1250,
+            250,
+            150
+        ],
+        "footprintSize": 51
+    },
+    "16951": {
+        "id": 16951,
+        "name": "Fremennik warrior",
+        "size": 1,
+        "models": [
+            63062
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5481,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 89,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2618,
+        "stats": [
+            0,
+            0,
+            0,
+            65,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16952": {
+        "id": 16952,
+        "name": "Fremennik warrior",
+        "size": 1,
+        "models": [
+            63063
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5481,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 89,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2618,
+        "stats": [
+            0,
+            0,
+            0,
+            65,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16953": {
+        "id": 16953,
+        "name": "Fremennik warrior",
+        "size": 1,
+        "models": [
+            63062
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5481,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 89,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2618,
+        "stats": [
+            0,
+            0,
+            0,
+            65,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16957": {
+        "id": 16957,
+        "name": "Soul chains",
+        "size": 1,
+        "models": [
+            6318
+        ],
+        "standingAnimation": -1,
+        "walkingAnimation": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 0,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2620,
+        "stats": [
+            0,
+            0,
+            0,
+            100,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16958": {
+        "id": 16958,
+        "name": "Soul chains",
+        "size": 1,
+        "models": [
+            6318
+        ],
+        "standingAnimation": -1,
+        "walkingAnimation": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 0,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2620,
+        "stats": [
+            0,
+            0,
+            0,
+            100,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16959": {
+        "id": 16959,
+        "name": "Soul chains",
+        "size": 1,
+        "models": [
+            6318
+        ],
+        "standingAnimation": -1,
+        "walkingAnimation": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 0,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2620,
+        "stats": [
+            0,
+            0,
+            0,
+            100,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16971": {
+        "id": 16971,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63056,
+            63054,
+            21182,
+            63066,
+            63055,
+            63059,
+            21177
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5481,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 76,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2622,
+        "stats": [
+            80,
+            50,
+            70,
+            60,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16972": {
+        "id": 16972,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63056,
+            63054,
+            63058,
+            63065,
+            21177
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 76,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2622,
+        "stats": [
+            80,
+            50,
+            70,
+            60,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16973": {
+        "id": 16973,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63057,
+            63054,
+            63058,
+            63066,
+            21177,
+            63060
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 76,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2622,
+        "stats": [
+            80,
+            50,
+            70,
+            60,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16974": {
+        "id": 16974,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63057,
+            63054,
+            21180,
+            21200,
+            21177
+        ],
+        "standingAnimation": 15264,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 65,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2622,
+        "stats": [
+            -1,
+            50,
+            -1,
+            55,
+            80,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16975": {
+        "id": 16975,
+        "name": "Skeleton Fremennik",
+        "size": 1,
+        "models": [
+            63057,
+            63054,
+            63058,
+            63066,
+            21177,
+            63065
+        ],
+        "standingAnimation": 5483,
+        "walkingAnimation": 5479,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 76,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2622,
+        "stats": [
+            80,
+            50,
+            70,
+            60,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16985": {
+        "id": 16985,
+        "name": "Kevin",
+        "size": 1,
+        "models": [
+            8922,
+            246,
+            290,
+            512,
+            314,
+            26632,
+            258,
+            178,
+            185
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                {
+                    "text": "Start-practice"
+                },
+                {
+                    "text": "Attack"
+                },
+                {
+                    "text": "Toggle prayers"
+                },
+                {
+                    "text": "Toggle movement"
+                },
+                {
+                    "text": "Stop-practice"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 84,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            -1,
+            70,
+            -1,
+            1000,
+            99,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16986": {
+        "id": 16986,
+        "name": "Larry",
+        "size": 1,
+        "models": [
+            48301,
+            48303,
+            48302,
+            29250,
+            36325,
+            33103,
+            54326,
+            27649
+        ],
+        "standingAnimation": 7053,
+        "walkingAnimation": 7052,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            80,
+            99,
+            99,
+            99,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16987": {
+        "id": 16987,
+        "name": "Joe",
+        "size": 1,
+        "models": [
+            48301,
+            48303,
+            48302,
+            29250,
+            36325,
+            33103,
+            54326,
+            47212,
+            35376
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            80,
+            99,
+            99,
+            99,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16988": {
+        "id": 16988,
+        "name": "TankTester",
+        "size": 1,
+        "models": [
+            48301,
+            48303,
+            48302,
+            29250,
+            36325,
+            33103,
+            54326,
+            27649
+        ],
+        "standingAnimation": 7053,
+        "walkingAnimation": 7052,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            1,
+            99,
+            20,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16989": {
+        "id": 16989,
+        "name": "DharokFan",
+        "size": 1,
+        "models": [
+            6651,
+            249,
+            6670,
+            6639,
+            6660,
+            13307,
+            9638,
+            27638,
+            31227,
+            6702
+        ],
+        "standingAnimation": 2065,
+        "walkingAnimation": 2064,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            1,
+            99,
+            99,
+            -1,
+            -1
+        ],
+        "footprintSize": 51
+    },
+    "16990": {
+        "id": 16990,
+        "name": "2Fast4U",
+        "size": 1,
+        "models": [
+            3378,
+            215,
+            246,
+            50822,
+            290,
+            28810,
+            28809,
+            36319,
+            258,
+            24558,
+            37039
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 86,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            1,
+            99,
+            30,
+            99,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16991": {
+        "id": 16991,
+        "name": "2Fast4U",
+        "size": 1,
+        "models": [
+            3378,
+            215,
+            246,
+            50822,
+            290,
+            28810,
+            28809,
+            36319,
+            258,
+            24558,
+            37039
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 89,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            1,
+            99,
+            99,
+            99,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16992": {
+        "id": 16992,
+        "name": "2Fast4U",
+        "size": 1,
+        "models": [
+            3378,
+            215,
+            246,
+            50822,
+            290,
+            28810,
+            28809,
+            36319,
+            258,
+            24558,
+            37039
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 90,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            1,
+            99,
+            99,
+            99,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16993": {
+        "id": 16993,
+        "name": "UrSpadeIsMine",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            13307,
+            6674,
+            6643,
+            6667,
+            34655,
+            27638,
+            11051,
+            9620
+        ],
+        "standingAnimation": 4591,
+        "walkingAnimation": 4226,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": -1,
+        "stats": [
+            99,
+            75,
+            99,
+            99,
+            99,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16994": {
+        "id": 16994,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            5232,
+            4952,
+            5028,
+            4844,
+            13307,
+            27638,
+            11051,
+            9620
+        ],
+        "standingAnimation": 813,
+        "walkingAnimation": 1205,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16995": {
+        "id": 16995,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            34655,
+            6674,
+            6643,
+            6667,
+            13307,
+            27638,
+            11051,
+            9620
+        ],
+        "standingAnimation": 4591,
+        "walkingAnimation": 4226,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16996": {
+        "id": 16996,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            28446,
+            6674,
+            6643,
+            6667,
+            13307,
+            27638,
+            10420,
+            9620
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 1660,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16997": {
+        "id": 16997,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            47212,
+            6674,
+            6643,
+            6667,
+            13307,
+            27638,
+            9620,
+            10420
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 819,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16998": {
+        "id": 16998,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            5232,
+            6674,
+            6643,
+            4844,
+            13307,
+            27638,
+            11051,
+            9620
+        ],
+        "standingAnimation": 813,
+        "walkingAnimation": 1205,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "16999": {
+        "id": 16999,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            5232,
+            6674,
+            6643,
+            6667,
+            13307,
+            27638,
+            10420,
+            9620
+        ],
+        "standingAnimation": 813,
+        "walkingAnimation": 1205,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "17000": {
+        "id": 17000,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            28446,
+            6674,
+            6643,
+            6667,
+            13307,
+            27638,
+            11051,
+            9620
+        ],
+        "standingAnimation": 808,
+        "walkingAnimation": 1660,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "17001": {
+        "id": 17001,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            34655,
+            6674,
+            6643,
+            6667,
+            13307,
+            27638,
+            10420,
+            9620
+        ],
+        "standingAnimation": 4591,
+        "walkingAnimation": 4226,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "17002": {
+        "id": 17002,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            5232,
+            6674,
+            6643,
+            6667,
+            13307,
+            27638,
+            11051,
+            9620
+        ],
+        "standingAnimation": 813,
+        "walkingAnimation": 1205,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
+    },
+    "17003": {
+        "id": 17003,
+        "name": "Kasper",
+        "size": 1,
+        "models": [
+            21873,
+            34149,
+            9642,
+            5232,
+            4952,
+            5028,
+            4844,
+            13307,
+            27638,
+            11051,
+            9620
+        ],
+        "standingAnimation": 813,
+        "walkingAnimation": 1205,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                },
+                null,
+                null,
+                null
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 126,
+        "widthScale": 128,
+        "heightScale": 128,
+        "isInteractable": true,
+        "isFollower": false,
+        "category": 2625,
+        "stats": [
+            118,
+            120,
+            118,
+            99,
+            112,
+            99
+        ],
+        "footprintSize": 51
     }
 }
